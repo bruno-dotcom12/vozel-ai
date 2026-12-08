@@ -1,5 +1,7 @@
 # vozel.ai
 
+**Live demo:** https://vozel-ai-demo.vercel.app (no AI keys: brand reader + local rules engine. Click Cora, Pipefy or Sallve for a full sample, or paste any site.)
+
 > **Why one commit:** this is a public snapshot of a private repository with about 1,400 commits since the Adapta Hackathon. The history stays private because it contains customer research and third-party material. Details in [About this repository](#about-this-repository).
 
 Small-business founders know their market, their product and their customer better than any agency. What they lack is the time to turn that into posts every week. vozel.ai does that part.
