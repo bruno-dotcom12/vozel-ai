@@ -1,0 +1,466 @@
+{
+ "nicho": "ecommerce-dtc",
+ "kit": true,
+ "analise": {
+  "id": "3-R6XvHx",
+  "url": "https://sem-site.social.ai/erva-cuia-1yu4qc",
+  "nicho": "ecommerce-dtc",
+  "resumo_negocio": "Erva-mate de pequenos produtores gaúchos, direto na sua casa Público: Gaúchos que moram fora do Sul e pessoas de outras regiões que querem começar a tomar chimarrão com erva de qualidade",
+  "publico": "Gaúchos que moram fora do Sul e pessoas de outras regiões que querem começar a tomar chimarrão com erva de qualidade",
+  "tom_de_voz": "Conversa de balcão: direta, simples, frases curtas, humor leve, sem regionalismo e sem enfeite, na primeira pessoa do Argemiro",
+  "posicionamento": "Erva-mate de pequenos produtores gaúchos, direto na sua casa",
+  "pilares": [
+   {
+    "nome": "Problema do cliente",
+    "descricao": "Posts que nomeiam a dor que o produto resolve, com exemplos do dia a dia de quem compra."
+   },
+   {
+    "nome": "Bastidor e opinião",
+    "descricao": "O que o time aprende construindo a empresa, contado em primeira pessoa e com posição clara."
+   },
+   {
+    "nome": "Prova e resultado",
+    "descricao": "Casos, números e relatos reais, só quando existirem e estiverem autorizados."
+   }
+  ],
+  "diagnostico": [
+   {
+    "titulo": "Ainda não sabemos o que já funcionou com o seu público",
+    "texto": "Registre curtidas, comentários e alcance dos posts publicados. O próximo lote aprende com isso."
+   },
+   {
+    "titulo": "Horários ainda são hipótese",
+    "texto": "Sem dados da sua audiência, os horários do calendário são pontos de partida para teste. Revise depois de 2 semanas."
+   },
+   {
+    "titulo": "Mais contexto deixa a pauta mais parecida com você",
+    "texto": "Adicione o @ das redes e grave 1 minuto contando sobre a empresa."
+   }
+  ],
+  "estrategia": [
+   {
+    "rede": "instagram",
+    "frequencia_semanal": 1,
+    "foco": "Rede do plano: posts do calendário abaixo, com horários para testar."
+   }
+  ],
+  "posts": [
+   {
+    "id": "3-R6XvHx-p1",
+    "rede_principal": "instagram",
+    "formato": "carrossel",
+    "template": "capa-gancho",
+    "gancho": "75 graus separam quem ama chimarrão de quem desistiu dele",
+    "slides": [
+     {
+      "titulo": "75 graus separam quem ama chimarrão",
+      "texto": "de quem desistiu dele",
+      "cena": "Candid phone photo: a young man in his 20s seen from the side, grimacing after a sip from a gourd, in a small apartment kitchen in Curitiba. Light: soft window light on a cloudy day. Camera: chest height."
+     },
+     {
+      "titulo": "O filho do Seu Nelson, em Curitiba,",
+      "texto": "ganhou um kit do pai e nunca tinha tomado mate.",
+      "cena": "Candid phone photo: hands opening a cardboard gift box with a gourd and a bag of yerba mate, on a wooden table in a living room. Light: warm afternoon window light. Camera: from above.",
+      "visual": {
+       "tipo": "grifo",
+       "trecho": "ganhou um kit do pai"
+      }
+     },
+     {
+      "titulo": "Ele escreveu: \"Por que a erva queima",
+      "texto": "a minha boca?\" Todo mundo ama isso e ele achou horrível.",
+      "cena": "Candid phone photo: a young man from behind, sitting on a sofa holding a gourd and looking away, in a Curitiba apartment. Light: cool evening lamp light. Camera: over the shoulder.",
+      "visual": {
+       "tipo": "grifo",
+       "trecho": "Por que a erva queima"
+      }
+     },
+     {
+      "titulo": "Pensou que era coisa de gaúcho",
+      "texto": "e quase largou o mate e o presente do pai.",
+      "cena": "Candid phone photo: a gourd and metal straw left on a kitchen counter next to a closed cabinet, nobody in the frame. Light: dim kitchen ceiling light. Camera: chest height."
+     },
+     {
+      "titulo": "Perguntei como ele esquentou a água",
+      "texto": "e ele respondeu que estava fervendo.",
+      "cena": "Candid phone photo: a kettle boiling with steam on a stove in a home kitchen, a hand reaching for the handle. Light: cool ceiling light. Camera: chest height."
+     },
+     {
+      "titulo": "Água fervendo queima a erva",
+      "texto": "e a língua, e o mate sai amargo e agressivo.",
+      "cena": "Candid phone photo: hot water being poured onto yerba mate in a gourd, steam rising, on a wooden table. Light: warm window light. Camera: from above.",
+      "papel": "causa",
+      "visual": {
+       "tipo": "grifo",
+       "trecho": "queima a erva"
+      }
+     },
+     {
+      "titulo": "Expliquei os 75 graus: bolhinhas no fundo",
+      "texto": "da chaleira, antes de ferver\nTire do fogo nesse ponto.",
+      "cena": "Candid phone photo: a hand lifting a kettle off the stove as tiny bubbles form, in a home kitchen. Light: soft morning window light. Camera: chest height.",
+      "visual": {
+       "tipo": "checklist",
+       "itens": [
+        "Esquente a água na chaleira",
+        "Tire quando aparecerem bolhinhas no fundo",
+        "Não deixe ferver",
+        "Despeje na beira da cuia"
+       ]
+      }
+     },
+     {
+      "titulo": "Três semanas depois, ele assinou a mensal",
+      "texto": "Se você nunca tomou ou desistiu no primeiro gole, me chama no direct que eu te digo por qual kit começar.",
+      "cena": "Candid phone photo: a red gourd with yerba mate and a metal straw on a wooden table. Light: warm afternoon window light. Camera: chest height."
+     }
+    ],
+    "legendas": {
+     "instagram": "75 graus separam quem ama chimarrão de quem desistiu dele.\n\nO Seu Nelson, de Caxias, mandou um kit de presente pro filho, que mora em Curitiba e nunca tinha tomado mate. O filho me escreveu no WhatsApp perguntando por que a erva queimava na boca.\n\nPerguntei como ele esquentou a água. Era água fervendo. Expliquei os 75 graus, que é quando aparecem as primeiras bolhinhas no fundo da chaleira, antes de ferver. Três semanas depois ele assinou a mensal.\n\nSe você nunca tomou ou desistiu no primeiro gole, me chama no direct que eu te digo por qual kit começar.\n\n#chimarrao #erva #mate",
+     "linkedin": "75 graus separam quem ama chimarrão de quem desistiu dele.\n\nO Seu Nelson, de Caxias, mandou um kit de presente pro filho, que mora em Curitiba e nunca tinha tomado mate. O filho me escreveu no WhatsApp perguntando por que a erva queimava na boca.\n\nPerguntei como ele esquentou a água. Era água fervendo. Expliquei os 75 graus, que é quando aparecem as primeiras bolhinhas no fundo da chaleira, antes de ferver. Três semanas depois ele assinou a mensal.\n\nSe você nunca tomou ou desistiu no primeiro gole, me chama no direct que eu te digo por qual kit começar.",
+     "x": "75 graus separam quem ama chimarrão de quem desistiu dele.\n\nO Seu Nelson, de Caxias, mandou um kit de presente pro filho, que mora em Curitiba e nunca tinha tomado mate. O filho me escreveu no WhatsApp perguntando por que a erva queimava na boca.",
+     "facebook": "75 graus separam quem ama chimarrão de quem desistiu dele.\n\nO Seu Nelson, de Caxias, mandou um kit de presente pro filho, que mora em Curitiba e nunca tinha tomado mate. O filho me escreveu no WhatsApp perguntando por que a erva queimava na boca.\n\nPerguntei como ele esquentou a água. Era água fervendo. Expliquei os 75 graus, que é quando aparecem as primeiras bolhinhas no fundo da chaleira, antes de ferver. Três semanas depois ele assinou a mensal.\n\nSe você nunca tomou ou desistiu no primeiro gole, me chama no direct que eu te digo por qual kit começar."
+    },
+    "hashtags": [
+     "chimarrao",
+     "erva",
+     "mate"
+    ],
+    "padrao_inspirador": "carrossel--curiosidade",
+    "por_que": "Abre com um número que intriga e conta um caso real de quem queimou a boca no primeiro mate, com a causa e uma frase pronta pra guardar.",
+    "trilho": "founder",
+    "estrategia_assunto": "O primeiro mate ruim quase sempre vem da água fervendo, não de quem toma.",
+    "fio_da_historia": "Um rapaz de Curitiba que ganhou um kit do pai achou que mate queimava a boca, mas era a água fervendo; com 75 graus ele gostou e assinou.",
+    "termos": [
+     {
+      "termo": "75 graus",
+      "explicacao": "Água quente que ainda não ferveu, quando surgem as primeiras bolhinhas no fundo."
+     }
+    ],
+    "dor": {
+     "pensa": "Todo mundo ama isso e eu achei horrível, deve ser coisa de gaúcho.",
+     "perde": "Desiste do mate e do presente do pai no primeiro gole."
+    },
+    "chamada_tipo": "direct",
+    "autor": {
+     "nome": "Argemiro Sandri Bittencourt",
+     "arroba": "",
+     "selo": false
+    },
+    "molde_gancho": "[Número] separa [quem gosta] de [quem desistiu]",
+    "leitor": "cliente_final",
+    "arquetipo": "numero",
+    "forma": "serie_de_tweets_com_foto",
+    "assunto": "Água do mate",
+    "objetivo": "gerar_clientes",
+    "enderecamento": {
+     "objetivo": "gerar_clientes",
+     "publico": "Quem mora fora do Sul, provou chimarrão uma vez, achou amargo ou quente demais e desistiu",
+     "gatilho_identificacao": "Primeiro gole de mate, boca queimada, e a conclusão de que chimarrão não é pra mim",
+     "acao_esperada": "Chamar o Argemiro no direct para saber por qual kit começar"
+    },
+    "formato_motor": "carrossel",
+    "origem_tema": "founder",
+    "padrao_referencia": {
+     "nome": "Carrossel com gancho de curiosidade",
+     "fonte_url": "https://www.instagram.com/p/Db88ts1Cd3a/"
+    },
+    "chamada_final": "Se você nunca tomou ou desistiu no primeiro gole, me chama no direct que eu te digo por qual kit começar.",
+    "precisa_revisao": [],
+    "padrao_viral": {
+     "nome": "História em série de tweets com foto",
+     "origem": "biblioteca"
+    },
+    "destaque": "separam quem ama chimarrão",
+    "direcao_capa": {
+     "cena": "Candid phone photo: a young man in his 20s seen from the side, grimacing after a sip from a gourd, in a small apartment kitchen in Curitiba. Light: soft window light. Camera: chest height.",
+     "estilo": "fotografia"
+    },
+    "gatilho_salvar": "passo_a_passo",
+    "gatilho_compartilhar": "mande_para_quem",
+    "por_que_este": {
+     "frase": "Mostra que o primeiro mate ruim foi da água, não de quem toma, e dá o ponto certo da chaleira pra guardar.",
+     "prova": "Deu certo em 4 posts de 2 perfis diferentes de E-commerce / DTC nos últimos 90 dias, em média 15,2x o normal de cada perfil."
+    },
+    "principio_aplicado": null,
+    "pode_lista": true,
+    "virais_ref": [
+     "18088364426644973",
+     "18004263317991230",
+     "18110797412111641",
+     "saas-b2b-30",
+     "saas-b2b-41",
+     "fintech-33"
+    ],
+    "origem_numeros": [
+     {
+      "numero": "75",
+      "fonte": "memoria",
+      "trecho": "que a erva queimava na boca: era água fervendo. Expliquei os 75 graus e, três semanas depois, ele assinou."
+     }
+    ],
+    "origem_caso": {
+     "memoria_id": "ecommerce-dtc-m5",
+     "trecho": "O Seu Nelson, de Caxias, comprou um kit de presente pro filho que mora em Curitiba e nunca tinha tomado mate. O filho me escreveu no WhatsApp perguntando por que a erva queimava na boca. Era água fervendo. Expliquei os 75 graus. Três semanas depois ele assinou a mensal."
+    },
+    "cirurgia": {
+     "laminas": [
+      0,
+      4,
+      5,
+      6
+     ],
+     "legenda": true,
+     "gatilhos": [
+      "voz_ia",
+      "texto_confuso",
+      "H11",
+      "termo-sem-explicacao"
+     ],
+     "nota_antes": 45,
+     "dolares": 0.0332,
+     "trocou": false,
+     "nota_depois": 43,
+     "abertos": [
+      "texto_confuso",
+      "H11",
+      "termo-sem-explicacao"
+     ],
+     "motivos_abertos": [
+      "texto_confuso: \"Perguntei como ele esquentou a água\": o \"eu\" nunca diz quem é, e a capa traz \"75 graus\" sem dizer que é a temperatura da água. Em \"Pensou que era coisa de gaúcho e quase largou o mate\" abre-se uma segunda causa (preconceito), além da água ",
+      "H11: A causa (lâmina 6) é só uma frase seca e a virada falta: de explicar os 75 graus a \"assinou a mensal\" não se vê o que ele fez nem a mudança.",
+      "termo-sem-explicacao: \"75 graus\" aparece na lâmina 1 sem dizer o que é (Água quente que ainda não ferveu, quando surgem as primeiras bolhinhas no fundo.): na primeira vez que o termo aparece, diga o que ele é em palavras de quem lê, na mesma lâmina ou na seguint"
+     ]
+    },
+    "avaliacao": {
+     "nota": 45,
+     "criterios": {
+      "gancho": 6,
+      "compartilhavel": 10,
+      "utilidade": 5,
+      "historia": 7,
+      "imagem": 11,
+      "voz": 3,
+      "chamada": 3
+     },
+     "descontos": [
+      {
+       "criterio": "gancho",
+       "pontos": 19,
+       "motivo": "Capa \"75 graus separam quem ama chimarrão de quem desistiu dele\" soa como slogan e abstração; o número não diz o que mede e a dor não aparece. Quem não conhece a marca não entende o que são 75 graus na capa nem sente a dor; só vira cena na lâmina 3."
+      },
+      {
+       "criterio": "compartilhavel",
+       "pontos": 10,
+       "motivo": "A cena é simpática, mas sem emoção nem humor forte para alguém mandar a outra pessoa. Lâmina 3 só cita a pergunta do filho (\"Por que a erva queima a minha boca?\"); não diz o que ele pensa nem o que perde com a decepção."
+      },
+      {
+       "criterio": "utilidade",
+       "pontos": 10,
+       "motivo": "A lista da lâmina 7 existe só na arte e o texto da lâmina mistura passos com explicação; os passos não estão claros e prontos para copiar. Termina em venda (\"assinou a mensal\") e o caso parece prova de produto, mais anúncio do que conteúdo para seguir."
+      },
+      {
+       "criterio": "historia",
+       "pontos": 7,
+       "motivo": "A lâmina 7 mistura a explicação com a lista, e a lâmina 8 pula de \"Três semanas depois\" para a chamada sem mostrar a virada. A causa (lâmina 6) é só uma frase seca e a virada falta: de explicar os 75 graus a \"assinou a mensal\" não se vê o que ele fez nem a mudança."
+      },
+      {
+       "criterio": "historia",
+       "pontos": 1,
+       "motivo": "O corpo passa do teto (15 palavras em prosa, 25 em lista) na lâmina 8 (21 palavras): divida a lâmina em vez de encher."
+      },
+      {
+       "criterio": "imagem",
+       "pontos": 4,
+       "motivo": "Pelas descrições, as imagens são cenas caseiras sem pessoas de frente e com várias linhas de texto, mais próximas de modelo genérico que de perfil grande."
+      },
+      {
+       "criterio": "voz",
+       "pontos": 2,
+       "motivo": "\"Água fervendo queima a erva e a língua, e o mate sai amargo e agressivo.\" soa como frase montada de explicação. \"Expliquei os 75 graus: bolhinhas no fundo da chaleira, antes de ferver\" explica tudo como relatório e deixa a lâmina cortada no meio."
+      },
+      {
+       "criterio": "chamada",
+       "pontos": 2,
+       "motivo": "O convite \"me chama no direct que eu te digo por qual kit começar\" nasce da história, mas a lâmina 8 está cheia e o motivo é genérico."
+      }
+     ],
+     "zerado": false,
+     "portao": [
+      {
+       "regra": "voz_ia",
+       "motivo": "\"Água fervendo queima a erva e a língua, e o mate sai amargo e agressivo.\" soa como frase montada de explicação. \"Expliquei os 75 graus: bolhinhas no fundo da chaleira, antes de ferver\" explica tudo como relatório e deixa a lâmina cortada no meio."
+      },
+      {
+       "regra": "texto_confuso",
+       "motivo": "\"Perguntei como ele esquentou a água\": o \"eu\" nunca diz quem é, e a capa traz \"75 graus\" sem dizer que é a temperatura da água. Em \"Pensou que era coisa de gaúcho e quase largou o mate\" abre-se uma segunda causa (preconceito), além da água fervendo, e o pai, Seu Nelson, vira outro personagem."
+      }
+     ],
+     "voltas": 0,
+     "aviso": "Nota 45 de 100. Não sai como está: \"Água fervendo queima a erva e a língua, e o mate sai amargo e agressivo.\" soa como frase montada de explicação. \"Expliquei os 75 graus: bolhinhas no fundo da chaleira, antes de ferver\" explica tudo como relatório e deixa a lâmina cortada no meio; \"Perguntei como ele esquentou a água\": o \"eu\" nunca diz quem é, e a capa traz \"75 graus\" sem dizer que é a temperatura da água. Em \"Pensou que era coisa de gaúcho e quase largou o mate\" abre-se uma segunda causa (preconceito), além da água fervendo, e o pai, Seu Nelson, vira outro personagem. O que ficou fraco: gancho (Capa \"75 graus separam quem ama chimarrão de quem desistiu dele\" soa como slogan e abstração; o número não diz o que mede e a dor não aparece. Quem não conhece a marca não entende o que são 75 graus na capa nem sente a dor; só vira cena na lâmina 3); mandaria para alguém (A cena é simpática, mas sem emoção nem humor forte para alguém mandar a outra pessoa. Lâmina 3 só cita a pergunta do filho (\"Por que a erva queima a minha boca?\"); não diz o que ele pensa nem o que perde com a decepção); salvaria (A lista da lâmina 7 existe só na arte e o texto da lâmina mistura passos com explicação; os passos não estão claros e prontos para copiar. Termina em venda (\"assinou a mensal\") e o caso parece prova de produto, mais anúncio do que conteúdo para seguir)."
+    },
+    "memoria_usada": [
+     "ecommerce-dtc-m5"
+    ],
+    "revisao": [],
+    "estilo_visual": "foto_ia_realista",
+    "veio_de": [
+     {
+      "tipo": "cadastro",
+      "rotulo": "o que você contou no cadastro",
+      "item": {
+       "aba": "memoria",
+       "ancora": "memoria-ecommerce-dtc-m5"
+      }
+     }
+    ]
+   }
+  ],
+  "calendario": [
+   {
+    "data": "2026-10-08",
+    "dia_semana": "quinta",
+    "horario": "19:00",
+    "rede": "instagram",
+    "post_id": "3-R6XvHx-p1",
+    "fonte": "teste"
+   }
+  ],
+  "brand": {
+   "url": "https://sem-site.social.ai/erva-cuia-1yu4qc",
+   "dominio": "sem-site.social.ai/erva-cuia-1yu4qc",
+   "nome": "Erva & Cuia",
+   "title": "Erva-mate de pequenos produtores gaúchos, direto na sua casa",
+   "description": "Vendemos erva-mate, cuias e bombas selecionadas de produtores do Rio Grande do Sul. Moemos, embalamos e despachamos de Porto Alegre toda semana, com a data de moagem impressa no pacote.",
+   "og": {
+    "title": "Erva-mate de pequenos produtores gaúchos, direto na sua casa",
+    "description": "Vendemos erva-mate, cuias e bombas selecionadas de produtores do Rio Grande do Sul. Moemos, embalamos e despachamos de Porto Alegre toda semana, com a data de moagem impressa no pacote.",
+    "image": null
+   },
+   "favicon": null,
+   "appleTouchIcon": null,
+   "logo": null,
+   "themeColor": null,
+   "headings": {
+    "h1": [
+     "Erva-mate de pequenos produtores gaúchos, direto na sua casa"
+    ],
+    "h2": [
+     "Nossas ervas",
+     "Kits para começar",
+     "Assinatura mensal",
+     "De onde vem",
+     "Perguntas frequentes",
+     "Fale com a gente"
+    ]
+   },
+   "paragrafos": [
+    "A Erva & Cuia nasceu em Porto Alegre para resolver um problema simples: achar erva-mate boa fora do Sul não é fácil, e muita gente do Sul também compra no automático, sem saber de onde vem o que está tomando. A gente compra direto de pequenos produtores do Rio Grande do Sul e entrega na sua porta.",
+    "Trabalhamos com sete produtores, entre o Alto Uruguai, o Vale do Taquari e a Serra. Visitamos cada propriedade pelo menos uma vez por ano. Quem planta, quem seca e quem mói tem nome e sobrenome aqui no site, na página De onde vem.",
+    "Cada pacote sai com a data de moagem impressa. A erva perde aroma com o tempo, então a gente só despacha o que foi moído nos últimos 45 dias. Se o pacote chegar fora disso, a gente troca.",
+    "Para quem está começando, o Kit Primeira Roda traz um pacote de erva suave, uma cuia de porongo curada, uma bomba de inox e um guia de uma página explicando como curar a cuia e montar o mate sem queimar a erva. Não precisa entender nada para começar.",
+    "Na assinatura mensal você escolhe a erva, o tamanho do pacote e a frequência. Dá para pular um mês, trocar de erva ou cancelar direto pelo site, sem ligar para ninguém e sem justificar.",
+    "Atendemos pelo WhatsApp, e quem responde são o Osvaldo e a Daiane, que estão aqui desde o primeiro ano. Se a erva ficou amarga demais, a gente ajuda a ajustar a temperatura da água e a quantidade antes de você desistir.",
+    "\"Mudei para Florianópolis e achei que ia ficar sem a erva da minha infância. Chegou em quatro dias, com cheiro de recém-moída. Já estou na terceira assinatura.\" Letícia, cliente desde 2024."
+   ],
+   "redesEncontradas": {},
+   "handles": {},
+   "paleta": {
+    "primaria": "#2F4A2B",
+    "secundaria": "#C8A24A",
+    "destaque": "#F3EBDD",
+    "fundo": "#f7f6f2",
+    "texto": "#16130f",
+    "todas": []
+   },
+   "fontes": {
+    "titulo": "Inter",
+    "corpo": "Inter",
+    "encontradas": [],
+    "sugeridas": true
+   },
+   "avisos": [],
+   "lidoEm": "2026-10-06T18:31:31.201Z",
+   "sem_site": true,
+   "identidade": {
+    "versao": 2,
+    "origem": "gerada",
+    "paleta": {
+     "primaria": "#2f4a2b",
+     "secundaria": "#c8a24a",
+     "destaque": "#f3ebdd"
+    },
+    "fonte_titulo": "Oswald",
+    "assinatura": "numero",
+    "chamada": "TEM MAIS →",
+    "base": "claro",
+    "capa": "secundaria",
+    "acento": "primaria",
+    "grifo": "palavra_cor",
+    "composicao": "foto_atras",
+    "alinhamento": "centro",
+    "arquetipo": "editorial",
+    "referencias": [
+     "ig-18016986599869145",
+     "ig-18109003340044032",
+     "ig-17903188086577035"
+    ]
+   }
+  },
+  "origem": "ia",
+  "provedor": "claude:claude-sonnet-5-5",
+  "avisos": [
+   "O horário de quinta às 19h é um teste: sem dados da sua audiência, compare com um post de manhã na semana seguinte.",
+   "Você não contou de onde vem o número de 75 graus além do caso do Seu Nelson. Confira se quer manter essa temperatura como regra geral no post.",
+   "Sem Instagram conectado, não há dados reais da sua conta. Depois de duas semanas publicando, o calendário pode ser refeito com o que funcionou."
+  ],
+  "criadoEm": "2026-10-06T18:32:57.240Z",
+  "contexto_inferido": {
+   "nicho": "E-commerce de erva-mate, cuias e bombas",
+   "publico": "Gaúchos que moram fora do Sul e pessoas de outras regiões que querem começar a tomar chimarrão com erva de qualidade",
+   "tom_resumo": "Conversa de balcão: direta, simples, frases curtas, humor leve, sem regionalismo e sem enfeite, na primeira pessoa do Argemiro",
+   "objetivos": [
+    "gerar_clientes",
+    "autoridade_founder"
+   ],
+   "confianca": "alta"
+  },
+  "por_rede": [],
+  "comentario_frequencia": "Você não definiu frequência. Com 1 post por semana no Instagram dá para manter o ritmo sozinho, mas é pouco para medir o que funciona. Se conseguir, suba para 2 por semana.",
+  "perfil_alvo": "ambos",
+  "sem_site": true
+ },
+ "usd": 0.3014,
+ "ms": 86146,
+ "log": [
+  "[ia] embeddings voyage-4 tokens=974 731ms",
+  "[radar] 4 virais fora como referência (R1 a R3)",
+  "[analyze] escrita humana: 9 referências, 2 concorrentes",
+  "[analyze] emprestados: 0 de 15 com a mesma linguagem",
+  "[analyze] plano de chamadas (recomendado): 1 direct",
+  "[ia] gerar claude-sonnet-5-5 entrada=4503 saida=243 3392ms",
+  "[analyze] casamento: 1 de 1 vagas pela IA, 1 com recusa, 1 com o fato trocado",
+  "[ia] aquecer claude-sonnet-5-5 entrada=5 saida=0 cache_leitura=28913 cache_escrita=11425 4235ms",
+  "[ia] gerar claude-opus-5-5 entrada=11218 saida=2736 cache_leitura=6344 pensou 27073ms",
+  "[ia] avaliador-ganchos claude-sonnet-5-5 entrada=637 saida=534 cache_leitura=5624 5103ms",
+  "[analyze] ciclo: ganchos pelo avaliador em 1 de 1 vagas (p1 numero 15/25)",
+  "[analyze] estrategia p1: {\"objetivo\":\"Fazer quem acha que não gosta de mate querer provar de novo com a erva certa.\",\"leitor\":\"Quem é de fora do Sul, provou chimarrão uma vez e achou amargo ou quente demais.\",\"sente\":\"Ele pensa: 'tentei, queimou a boca, isso não é pra mim'.\",\"assunto\":\"O primeiro mate ruim quase sempre vem da água fervendo, não de quem toma.\",\"forma\":\"nenhum:\",\"forma_copiavel\":0,\"formato\":\"carrossel\",\"gancho\":\"75 graus separam quem ama chimarrão de quem desistiu dele.\",\"fora\":[\"Pacote parado três semanas na transportadora\",\"Cuias mofadas e a quase falência de 2022\",\"Taxa de cancelamento da assinatura\"],\"venda\":\"Os kits para começar trazem a erva fresca e o jeito certo de preparar, com o founder respondendo.\"}",
+  "[analyze] estrategista: 1 de 1 vagas em 32.2s (forma: 0 do radar, 0 de concorrente, 1 sem; 0 fio)",
+  "[ia] resto-geral claude-sonnet-5-5 entrada=394 saida=609 cache_leitura=40338 6037ms",
+  "[ia] post-1 claude-sonnet-5-5 entrada=7170 saida=2341 cache_leitura=40338 15107ms",
+  "[ia] gerar-ao-vivo claude-haiku-4-5-20251001 entrada=1629 saida=58 988ms",
+  "[ia] gerar gemini-3.8-flash entrada=3024 saida=6 1740ms",
+  "[ia] gerar claude-sonnet-5-5 entrada=4700 saida=1171 6412ms",
+  "[analyze] portão: 3-R6XvHx-p1 lamina-longa,termo-sem-explicacao",
+  "[analyze] portão (post 1): 1 posts reprovados, 1 limpos na reescrita",
+  "[analyze] visual: 3-R6XvHx-p1 comparacao-sem-caso,passo-solto",
+  "[ia] avaliador-post claude-sonnet-5-5 entrada=1675 saida=1729 cache_leitura=5973 cache_escrita=1832 11452ms",
+  "[ia] gerar claude-sonnet-5-5 entrada=3091 saida=520 3776ms",
+  "[ia] avaliador-post claude-sonnet-5-5 entrada=1614 saida=1705 cache_leitura=7805 12215ms",
+  "[analyze] ciclo (post 1): 3-R6XvHx-p1 nota 45 > 43 (0 voltas, 27.5 s, US$ 0.0596)",
+  "[analyze] costura: 3-R6XvHx-p1 frases 18->18, palavras por frase 7.9->7.9, ligadas 0.39->0.39",
+  "[analyze] post 1 checado aos 86.0s",
+  "[analyze] lote em paralelo: 1 posts em 86s",
+  "[analyze] etapas: referências do nicho 1.9s US$0.0001 | contexto 0.0s US$0.0000 | casamento empresa x viral 3.4s US$0.0114 | estrategista do lote 32.2s US$0.1099 | tiques (post 1) 0.0s US$0.0000 | português (post 1) 1.0s US$0.0019 | portão (post 1) 8.3s US$0.0234 | ciclo (post 1) 27.5s US$0.0596 | escrita e checagem dos posts 51.9s US$0.1457 | tiques do lote 0.0s US$0.0000 | fotos e origens 0.0s US$0.0000 | checagens 0.0s US$0.0000 | total 86.1s"
+ ]
+}

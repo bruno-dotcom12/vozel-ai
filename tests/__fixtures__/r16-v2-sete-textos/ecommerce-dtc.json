@@ -1,0 +1,278 @@
+{
+ "nicho": "ecommerce-dtc",
+ "congelado_de": "data/qualidade/r16/amostra/pautas/ecommerce-dtc.json (amostra v2, 06/10, posts[0])",
+ "analise": {
+  "posts": [
+   {
+    "id": "3-R6XvHx-p1",
+    "rede_principal": "instagram",
+    "formato": "carrossel",
+    "template": "capa-gancho",
+    "gancho": "75 graus separam quem ama chimarrão de quem desistiu dele",
+    "slides": [
+     {
+      "titulo": "75 graus separam quem ama chimarrão",
+      "texto": "de quem desistiu dele",
+      "cena": "Candid phone photo: a young man in his 20s seen from the side, grimacing after a sip from a gourd, in a small apartment kitchen in Curitiba. Light: soft window light on a cloudy day. Camera: chest height."
+     },
+     {
+      "titulo": "O filho do Seu Nelson, em Curitiba,",
+      "texto": "ganhou um kit do pai e nunca tinha tomado mate.",
+      "cena": "Candid phone photo: hands opening a cardboard gift box with a gourd and a bag of yerba mate, on a wooden table in a living room. Light: warm afternoon window light. Camera: from above.",
+      "visual": {
+       "tipo": "grifo",
+       "trecho": "ganhou um kit do pai"
+      }
+     },
+     {
+      "titulo": "Ele escreveu: \"Por que a erva queima",
+      "texto": "a minha boca?\" Todo mundo ama isso e ele achou horrível.",
+      "cena": "Candid phone photo: a young man from behind, sitting on a sofa holding a gourd and looking away, in a Curitiba apartment. Light: cool evening lamp light. Camera: over the shoulder.",
+      "visual": {
+       "tipo": "grifo",
+       "trecho": "Por que a erva queima"
+      }
+     },
+     {
+      "titulo": "Pensou que era coisa de gaúcho",
+      "texto": "e quase largou o mate e o presente do pai.",
+      "cena": "Candid phone photo: a gourd and metal straw left on a kitchen counter next to a closed cabinet, nobody in the frame. Light: dim kitchen ceiling light. Camera: chest height."
+     },
+     {
+      "titulo": "Perguntei como ele esquentou a água",
+      "texto": "e ele respondeu que estava fervendo.",
+      "cena": "Candid phone photo: a kettle boiling with steam on a stove in a home kitchen, a hand reaching for the handle. Light: cool ceiling light. Camera: chest height."
+     },
+     {
+      "titulo": "Água fervendo queima a erva",
+      "texto": "e a língua, e o mate sai amargo e agressivo.",
+      "cena": "Candid phone photo: hot water being poured onto yerba mate in a gourd, steam rising, on a wooden table. Light: warm window light. Camera: from above.",
+      "papel": "causa",
+      "visual": {
+       "tipo": "grifo",
+       "trecho": "queima a erva"
+      }
+     },
+     {
+      "titulo": "Expliquei os 75 graus: bolhinhas no fundo",
+      "texto": "da chaleira, antes de ferver\nTire do fogo nesse ponto.",
+      "cena": "Candid phone photo: a hand lifting a kettle off the stove as tiny bubbles form, in a home kitchen. Light: soft morning window light. Camera: chest height.",
+      "visual": {
+       "tipo": "checklist",
+       "itens": [
+        "Esquente a água na chaleira",
+        "Tire quando aparecerem bolhinhas no fundo",
+        "Não deixe ferver",
+        "Despeje na beira da cuia"
+       ]
+      }
+     },
+     {
+      "titulo": "Três semanas depois, ele assinou a mensal",
+      "texto": "Se você nunca tomou ou desistiu no primeiro gole, me chama no direct que eu te digo por qual kit começar.",
+      "cena": "Candid phone photo: a red gourd with yerba mate and a metal straw on a wooden table. Light: warm afternoon window light. Camera: chest height."
+     }
+    ],
+    "legendas": {
+     "instagram": "75 graus separam quem ama chimarrão de quem desistiu dele.\n\nO Seu Nelson, de Caxias, mandou um kit de presente pro filho, que mora em Curitiba e nunca tinha tomado mate. O filho me escreveu no WhatsApp perguntando por que a erva queimava na boca.\n\nPerguntei como ele esquentou a água. Era água fervendo. Expliquei os 75 graus, que é quando aparecem as primeiras bolhinhas no fundo da chaleira, antes de ferver. Três semanas depois ele assinou a mensal.\n\nSe você nunca tomou ou desistiu no primeiro gole, me chama no direct que eu te digo por qual kit começar.\n\n#chimarrao #erva #mate",
+     "linkedin": "75 graus separam quem ama chimarrão de quem desistiu dele.\n\nO Seu Nelson, de Caxias, mandou um kit de presente pro filho, que mora em Curitiba e nunca tinha tomado mate. O filho me escreveu no WhatsApp perguntando por que a erva queimava na boca.\n\nPerguntei como ele esquentou a água. Era água fervendo. Expliquei os 75 graus, que é quando aparecem as primeiras bolhinhas no fundo da chaleira, antes de ferver. Três semanas depois ele assinou a mensal.\n\nSe você nunca tomou ou desistiu no primeiro gole, me chama no direct que eu te digo por qual kit começar.",
+     "x": "75 graus separam quem ama chimarrão de quem desistiu dele.\n\nO Seu Nelson, de Caxias, mandou um kit de presente pro filho, que mora em Curitiba e nunca tinha tomado mate. O filho me escreveu no WhatsApp perguntando por que a erva queimava na boca.",
+     "facebook": "75 graus separam quem ama chimarrão de quem desistiu dele.\n\nO Seu Nelson, de Caxias, mandou um kit de presente pro filho, que mora em Curitiba e nunca tinha tomado mate. O filho me escreveu no WhatsApp perguntando por que a erva queimava na boca.\n\nPerguntei como ele esquentou a água. Era água fervendo. Expliquei os 75 graus, que é quando aparecem as primeiras bolhinhas no fundo da chaleira, antes de ferver. Três semanas depois ele assinou a mensal.\n\nSe você nunca tomou ou desistiu no primeiro gole, me chama no direct que eu te digo por qual kit começar."
+    },
+    "hashtags": [
+     "chimarrao",
+     "erva",
+     "mate"
+    ],
+    "padrao_inspirador": "carrossel--curiosidade",
+    "por_que": "Abre com um número que intriga e conta um caso real de quem queimou a boca no primeiro mate, com a causa e uma frase pronta pra guardar.",
+    "trilho": "founder",
+    "estrategia_assunto": "O primeiro mate ruim quase sempre vem da água fervendo, não de quem toma.",
+    "fio_da_historia": "Um rapaz de Curitiba que ganhou um kit do pai achou que mate queimava a boca, mas era a água fervendo; com 75 graus ele gostou e assinou.",
+    "termos": [
+     {
+      "termo": "75 graus",
+      "explicacao": "Água quente que ainda não ferveu, quando surgem as primeiras bolhinhas no fundo."
+     }
+    ],
+    "dor": {
+     "pensa": "Todo mundo ama isso e eu achei horrível, deve ser coisa de gaúcho.",
+     "perde": "Desiste do mate e do presente do pai no primeiro gole."
+    },
+    "chamada_tipo": "direct",
+    "autor": {
+     "nome": "Argemiro Sandri Bittencourt",
+     "arroba": "",
+     "selo": false
+    },
+    "molde_gancho": "[Número] separa [quem gosta] de [quem desistiu]",
+    "leitor": "cliente_final",
+    "arquetipo": "numero",
+    "forma": "serie_de_tweets_com_foto",
+    "assunto": "Água do mate",
+    "objetivo": "gerar_clientes",
+    "enderecamento": {
+     "objetivo": "gerar_clientes",
+     "publico": "Quem mora fora do Sul, provou chimarrão uma vez, achou amargo ou quente demais e desistiu",
+     "gatilho_identificacao": "Primeiro gole de mate, boca queimada, e a conclusão de que chimarrão não é pra mim",
+     "acao_esperada": "Chamar o Argemiro no direct para saber por qual kit começar"
+    },
+    "formato_motor": "carrossel",
+    "origem_tema": "founder",
+    "padrao_referencia": {
+     "nome": "Carrossel com gancho de curiosidade",
+     "fonte_url": "https://www.instagram.com/p/Db88ts1Cd3a/"
+    },
+    "chamada_final": "Se você nunca tomou ou desistiu no primeiro gole, me chama no direct que eu te digo por qual kit começar.",
+    "precisa_revisao": [],
+    "padrao_viral": {
+     "nome": "História em série de tweets com foto",
+     "origem": "biblioteca"
+    },
+    "destaque": "separam quem ama chimarrão",
+    "direcao_capa": {
+     "cena": "Candid phone photo: a young man in his 20s seen from the side, grimacing after a sip from a gourd, in a small apartment kitchen in Curitiba. Light: soft window light. Camera: chest height.",
+     "estilo": "fotografia"
+    },
+    "gatilho_salvar": "passo_a_passo",
+    "gatilho_compartilhar": "mande_para_quem",
+    "por_que_este": {
+     "frase": "Mostra que o primeiro mate ruim foi da água, não de quem toma, e dá o ponto certo da chaleira pra guardar.",
+     "prova": "Deu certo em 4 posts de 2 perfis diferentes de E-commerce / DTC nos últimos 90 dias, em média 15,2x o normal de cada perfil."
+    },
+    "principio_aplicado": null,
+    "pode_lista": true,
+    "virais_ref": [
+     "18088364426644973",
+     "18004263317991230",
+     "18110797412111641",
+     "saas-b2b-30",
+     "saas-b2b-41",
+     "fintech-33"
+    ],
+    "origem_numeros": [
+     {
+      "numero": "75",
+      "fonte": "memoria",
+      "trecho": "que a erva queimava na boca: era água fervendo. Expliquei os 75 graus e, três semanas depois, ele assinou."
+     }
+    ],
+    "origem_caso": {
+     "memoria_id": "ecommerce-dtc-m5",
+     "trecho": "O Seu Nelson, de Caxias, comprou um kit de presente pro filho que mora em Curitiba e nunca tinha tomado mate. O filho me escreveu no WhatsApp perguntando por que a erva queimava na boca. Era água fervendo. Expliquei os 75 graus. Três semanas depois ele assinou a mensal."
+    },
+    "cirurgia": {
+     "laminas": [
+      0,
+      4,
+      5,
+      6
+     ],
+     "legenda": true,
+     "gatilhos": [
+      "voz_ia",
+      "texto_confuso",
+      "H11",
+      "termo-sem-explicacao"
+     ],
+     "nota_antes": 45,
+     "dolares": 0.0332,
+     "trocou": false,
+     "nota_depois": 43,
+     "abertos": [
+      "texto_confuso",
+      "H11",
+      "termo-sem-explicacao"
+     ],
+     "motivos_abertos": [
+      "texto_confuso: \"Perguntei como ele esquentou a água\": o \"eu\" nunca diz quem é, e a capa traz \"75 graus\" sem dizer que é a temperatura da água. Em \"Pensou que era coisa de gaúcho e quase largou o mate\" abre-se uma segunda causa (preconceito), além da água ",
+      "H11: A causa (lâmina 6) é só uma frase seca e a virada falta: de explicar os 75 graus a \"assinou a mensal\" não se vê o que ele fez nem a mudança.",
+      "termo-sem-explicacao: \"75 graus\" aparece na lâmina 1 sem dizer o que é (Água quente que ainda não ferveu, quando surgem as primeiras bolhinhas no fundo.): na primeira vez que o termo aparece, diga o que ele é em palavras de quem lê, na mesma lâmina ou na seguint"
+     ]
+    },
+    "avaliacao": {
+     "nota": 45,
+     "criterios": {
+      "gancho": 6,
+      "compartilhavel": 10,
+      "utilidade": 5,
+      "historia": 7,
+      "imagem": 11,
+      "voz": 3,
+      "chamada": 3
+     },
+     "descontos": [
+      {
+       "criterio": "gancho",
+       "pontos": 19,
+       "motivo": "Capa \"75 graus separam quem ama chimarrão de quem desistiu dele\" soa como slogan e abstração; o número não diz o que mede e a dor não aparece. Quem não conhece a marca não entende o que são 75 graus na capa nem sente a dor; só vira cena na lâmina 3."
+      },
+      {
+       "criterio": "compartilhavel",
+       "pontos": 10,
+       "motivo": "A cena é simpática, mas sem emoção nem humor forte para alguém mandar a outra pessoa. Lâmina 3 só cita a pergunta do filho (\"Por que a erva queima a minha boca?\"); não diz o que ele pensa nem o que perde com a decepção."
+      },
+      {
+       "criterio": "utilidade",
+       "pontos": 10,
+       "motivo": "A lista da lâmina 7 existe só na arte e o texto da lâmina mistura passos com explicação; os passos não estão claros e prontos para copiar. Termina em venda (\"assinou a mensal\") e o caso parece prova de produto, mais anúncio do que conteúdo para seguir."
+      },
+      {
+       "criterio": "historia",
+       "pontos": 7,
+       "motivo": "A lâmina 7 mistura a explicação com a lista, e a lâmina 8 pula de \"Três semanas depois\" para a chamada sem mostrar a virada. A causa (lâmina 6) é só uma frase seca e a virada falta: de explicar os 75 graus a \"assinou a mensal\" não se vê o que ele fez nem a mudança."
+      },
+      {
+       "criterio": "historia",
+       "pontos": 1,
+       "motivo": "O corpo passa do teto (15 palavras em prosa, 25 em lista) na lâmina 8 (21 palavras): divida a lâmina em vez de encher."
+      },
+      {
+       "criterio": "imagem",
+       "pontos": 4,
+       "motivo": "Pelas descrições, as imagens são cenas caseiras sem pessoas de frente e com várias linhas de texto, mais próximas de modelo genérico que de perfil grande."
+      },
+      {
+       "criterio": "voz",
+       "pontos": 2,
+       "motivo": "\"Água fervendo queima a erva e a língua, e o mate sai amargo e agressivo.\" soa como frase montada de explicação. \"Expliquei os 75 graus: bolhinhas no fundo da chaleira, antes de ferver\" explica tudo como relatório e deixa a lâmina cortada no meio."
+      },
+      {
+       "criterio": "chamada",
+       "pontos": 2,
+       "motivo": "O convite \"me chama no direct que eu te digo por qual kit começar\" nasce da história, mas a lâmina 8 está cheia e o motivo é genérico."
+      }
+     ],
+     "zerado": false,
+     "portao": [
+      {
+       "regra": "voz_ia",
+       "motivo": "\"Água fervendo queima a erva e a língua, e o mate sai amargo e agressivo.\" soa como frase montada de explicação. \"Expliquei os 75 graus: bolhinhas no fundo da chaleira, antes de ferver\" explica tudo como relatório e deixa a lâmina cortada no meio."
+      },
+      {
+       "regra": "texto_confuso",
+       "motivo": "\"Perguntei como ele esquentou a água\": o \"eu\" nunca diz quem é, e a capa traz \"75 graus\" sem dizer que é a temperatura da água. Em \"Pensou que era coisa de gaúcho e quase largou o mate\" abre-se uma segunda causa (preconceito), além da água fervendo, e o pai, Seu Nelson, vira outro personagem."
+      }
+     ],
+     "voltas": 0,
+     "aviso": "Nota 45 de 100. Não sai como está: \"Água fervendo queima a erva e a língua, e o mate sai amargo e agressivo.\" soa como frase montada de explicação. \"Expliquei os 75 graus: bolhinhas no fundo da chaleira, antes de ferver\" explica tudo como relatório e deixa a lâmina cortada no meio; \"Perguntei como ele esquentou a água\": o \"eu\" nunca diz quem é, e a capa traz \"75 graus\" sem dizer que é a temperatura da água. Em \"Pensou que era coisa de gaúcho e quase largou o mate\" abre-se uma segunda causa (preconceito), além da água fervendo, e o pai, Seu Nelson, vira outro personagem. O que ficou fraco: gancho (Capa \"75 graus separam quem ama chimarrão de quem desistiu dele\" soa como slogan e abstração; o número não diz o que mede e a dor não aparece. Quem não conhece a marca não entende o que são 75 graus na capa nem sente a dor; só vira cena na lâmina 3); mandaria para alguém (A cena é simpática, mas sem emoção nem humor forte para alguém mandar a outra pessoa. Lâmina 3 só cita a pergunta do filho (\"Por que a erva queima a minha boca?\"); não diz o que ele pensa nem o que perde com a decepção); salvaria (A lista da lâmina 7 existe só na arte e o texto da lâmina mistura passos com explicação; os passos não estão claros e prontos para copiar. Termina em venda (\"assinou a mensal\") e o caso parece prova de produto, mais anúncio do que conteúdo para seguir)."
+    },
+    "memoria_usada": [
+     "ecommerce-dtc-m5"
+    ],
+    "revisao": [],
+    "estilo_visual": "foto_ia_realista",
+    "veio_de": [
+     {
+      "tipo": "cadastro",
+      "rotulo": "o que você contou no cadastro",
+      "item": {
+       "aba": "memoria",
+       "ancora": "memoria-ecommerce-dtc-m5"
+      }
+     }
+    ]
+   }
+  ]
+ }
+}

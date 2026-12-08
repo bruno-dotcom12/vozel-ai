@@ -1,0 +1,52 @@
+{
+ "versao": 1,
+ "trechos": [
+  {
+   "ini_ms": 0,
+   "fim_ms": 32880
+  },
+  {
+   "ini_ms": 33060,
+   "fim_ms": 60000
+  }
+ ],
+ "gancho_tela": {
+  "texto": "Como eu consegui meu emprego como",
+  "ini_ms": 0,
+  "fim_ms": 3000
+ },
+ "legenda": {
+  "estilo": "destaque",
+  "cor_destaque": "#7C3AED",
+  "fonte": "Montserrat",
+  "palavras_por_bloco": 3,
+  "correcoes": []
+ },
+ "duracao_alvo_s": 45,
+ "capa": {
+  "quadro_ms": 500,
+  "texto": "Como eu consegui meu emprego como"
+ },
+ "aparar": {
+  "inicio_ms": 0,
+  "fim_ms": 60000
+ },
+ "estilo_edicao": {
+  "id": "mentor-firme",
+  "origem": "padrao",
+  "por_que": "Estilo padrão: mentor firme.",
+  "ritmo": "normal",
+  "movimento": "suave",
+  "legenda_tamanho": "normal",
+  "legenda_janela_ms": 1400,
+  "palavra_chave": true,
+  "gancho": {
+   "fonte": "DM Serif Display",
+   "posicao": "topo",
+   "fundo": "caixa",
+   "tom": "claro",
+   "caixa_alta": false,
+   "grifo": "cor"
+  }
+ }
+}

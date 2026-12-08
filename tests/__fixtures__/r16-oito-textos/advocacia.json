@@ -1,0 +1,583 @@
+{
+ "nicho": "advocacia",
+ "kit": true,
+ "analise": {
+  "id": "98Ggl_Y2",
+  "url": "https://sem-site.social.ai/meireles-prado-advocacia-para-pequenos-n-12uq5m",
+  "nicho": "advocacia",
+  "resumo_negocio": "Advocacia que cabe no caixa de quem empreende Público: Donos de padarias, salões, lojas, restaurantes, estúdios e prestadores de serviço em Florianópolis e região.",
+  "publico": "Donos de padarias, salões, lojas, restaurantes, estúdios e prestadores de serviço em Florianópolis e região.",
+  "tom_de_voz": "Direto e acolhedor, em frases curtas e palavras do dia a dia, sem juridiquês, como uma conversa na mesa do café. Na primeira pessoa da advogada, sem prometer resultado.",
+  "posicionamento": "Advocacia que cabe no caixa de quem empreende",
+  "pilares": [
+   {
+    "nome": "Problema do cliente",
+    "descricao": "Posts que nomeiam a dor que o produto resolve, com exemplos do dia a dia de quem compra."
+   },
+   {
+    "nome": "Bastidor e opinião",
+    "descricao": "O que o time aprende construindo a empresa, contado em primeira pessoa e com posição clara."
+   },
+   {
+    "nome": "Prova e resultado",
+    "descricao": "Casos, números e relatos reais, só quando existirem e estiverem autorizados."
+   }
+  ],
+  "diagnostico": [
+   {
+    "titulo": "Ainda não sabemos o que já funcionou com o seu público",
+    "texto": "Registre curtidas, comentários e alcance dos posts publicados. O próximo lote aprende com isso."
+   },
+   {
+    "titulo": "Horários ainda são hipótese",
+    "texto": "Sem dados da sua audiência, os horários do calendário são pontos de partida para teste. Revise depois de 2 semanas."
+   },
+   {
+    "titulo": "Mais contexto deixa a pauta mais parecida com você",
+    "texto": "Adicione o @ das redes e grave 1 minuto contando sobre a empresa."
+   }
+  ],
+  "estrategia": [
+   {
+    "rede": "instagram",
+    "frequencia_semanal": 1,
+    "foco": "Rede do plano: posts do calendário abaixo, com horários para testar."
+   }
+  ],
+  "posts": [
+   {
+    "id": "98Ggl_Y2-p1",
+    "rede_principal": "instagram",
+    "formato": "carrossel",
+    "template": "capa-gancho",
+    "gancho": "De 30 donos que me procuraram, 22 chegaram tarde demais",
+    "slides": [
+     {
+      "titulo": "De 30 donos que me procuraram, 22 chegaram tarde demais",
+      "texto": "Contei meus últimos clientes novos e só 8 vieram prevenir",
+      "cena": "Candid phone photo: a baker in her fifties behind a bakery counter at dawn, flour on her apron, looking tired toward the street. Light: cold ceiling lamp mixed with early window light. Camera: chest height, slightly from the side."
+     },
+     {
+      "titulo": "Os outros 22 só chegaram com o problema na mão",
+      "texto": "Era cobrança ou processo já em andamento, quando sobrava pouco para escolher.",
+      "cena": "Candid phone photo: a salon owner standing between two empty hairdresser chairs, arms crossed, worried look. Light: afternoon light through the salon window. Camera: from across the room, waist height.",
+      "visual": {
+       "tipo": "numero",
+       "destaque": "22 de 30",
+       "legenda": "clientes novos que só vieram depois do problema"
+      }
+     },
+     {
+      "titulo": "Por que chegam tarde",
+      "texto": "O dono acha que advogado custa caro.",
+      "papel": "causa",
+      "cena": "Candid phone photo: a shop owner at a small store counter hesitating with a pen over a printed paper, a shop assistant waiting beside him. Light: warm fluorescent shop light. Camera: over the shoulder.",
+      "visual": {
+       "tipo": "comparacao",
+       "antes": "Revisar o contrato antes de assinar custa uma fração",
+       "depois": "Resolver depois custa bem mais, porque o problema cresceu"
+      }
+     },
+     {
+      "titulo": "Por que chegam tarde",
+      "texto": "Só que problema parado cresce e o conserto sai bem mais caro que a revisão.",
+      "cena": "Candid phone photo: a shop owner at a small store counter hesitating with a pen over a printed paper, a shop assistant waiting beside him. Light: warm fluorescent shop light. Camera: over the shoulder.",
+      "continua": true
+     },
+     {
+      "titulo": "O que eu faço desde então",
+      "texto": "Ligo para alguém de confiança antes de assinar contrato e antes de demitir.",
+      "cena": "Candid phone photo: hands holding a pen above a printed contract on a wooden table, a notebook beside it. Light: soft window light. Camera: from above.",
+      "visual": {
+       "tipo": "checklist",
+       "itens": [
+        "Antes de assinar contrato",
+        "Antes de demitir alguém"
+       ]
+      }
+     },
+     {
+      "titulo": "",
+      "texto": "Mande este post para ele, que decide com você no contrato e na demissão.",
+      "cena": "Candid phone photo: two small business partners talking at the counter of their bakery after closing, seen from behind. Light: warm evening light from the street window. Camera: chest height, from behind."
+     }
+    ],
+    "legendas": {
+     "instagram": "De 30 donos que me procuraram, 22 chegaram tarde demais.\n\nQuando contei meus últimos clientes novos, só 8 tinham vindo antes do problema. Esse número é o que eu quero inverter.\n\nTodo mundo me diz que advogado é caro. Eu respondo que depende de quando você chama: revisar um contrato antes de assinar costuma custar uma fração do que custa resolver depois.\n\nTem quem prefira não mexer, com medo de piorar. Eu entendo, mas problema jurídico parado geralmente cresce.\n\nSe você tem sócio, mande este post para ele, porque é com ele que você decide assinar contrato e demitir.\n\n#advocaciaparapequenosnegocios #donodenegocio",
+     "linkedin": "De 30 donos que me procuraram, 22 chegaram tarde demais.\n\nQuando contei meus últimos clientes novos, só 8 tinham vindo antes do problema. Esse número é o que eu quero inverter.\n\nTodo mundo me diz que advogado é caro. Eu respondo que depende de quando você chama: revisar um contrato antes de assinar costuma custar uma fração do que custa resolver depois.\n\nTem quem prefira não mexer, com medo de piorar. Eu entendo, mas problema jurídico parado geralmente cresce.\n\nSe você tem sócio, mande este post para ele, porque é com ele que você decide assinar contrato e demitir.",
+     "x": "De 30 donos que me procuraram, 22 chegaram tarde demais.\n\nQuando contei meus últimos clientes novos, só 8 tinham vindo antes do problema. Esse número é o que eu quero inverter.",
+     "facebook": "De 30 donos que me procuraram, 22 chegaram tarde demais.\n\nQuando contei meus últimos clientes novos, só 8 tinham vindo antes do problema. Esse número é o que eu quero inverter.\n\nTodo mundo me diz que advogado é caro. Eu respondo que depende de quando você chama: revisar um contrato antes de assinar costuma custar uma fração do que custa resolver depois.\n\nTem quem prefira não mexer, com medo de piorar. Eu entendo, mas problema jurídico parado geralmente cresce.\n\nSe você tem sócio, mande este post para ele, porque é com ele que você decide assinar contrato e demitir."
+    },
+    "hashtags": [
+     "advocaciaparapequenosnegocios",
+     "donodenegocio"
+    ],
+    "padrao_inspirador": "carrossel--contraintuitivo",
+    "por_que": "Abre com um número real que surpreende, explica o porquê em poucas lâminas e fecha pedindo para encaminhar, como o carrossel contraintuitivo de origem.",
+    "trilho": "founder",
+    "estrategia_assunto": "A maioria dos donos chega ao advogado tarde demais, e o momento de chamar decide o custo.",
+    "chamada_tipo": "compartilhar",
+    "autor": {
+     "nome": "Camila Meireles Prado",
+     "arroba": "",
+     "selo": false
+    },
+    "molde_gancho": "De [número] [pessoas do público] que [me procuraram], [número] [chegaram tarde demais].",
+    "leitor": "cliente_final",
+    "arquetipo": "numero",
+    "forma": "curiosidade_com_dado",
+    "assunto": "Chamar advogado antes",
+    "objetivo": "autoridade_founder",
+    "enderecamento": {
+     "objetivo": "autoridade_founder",
+     "publico": "Dono de padaria, salão ou loja em Florianópolis que assina contrato e contrata gente sem consultar ninguém",
+     "gatilho_identificacao": "Acha que advogado é caro e só serve quando o problema já estourou",
+     "acao_esperada": "Mandar o post para o sócio, que decide com ele assinar contrato ou demitir"
+    },
+    "formato_motor": "carrossel",
+    "origem_tema": "founder",
+    "padrao_referencia": {
+     "nome": "Carrossel com gancho de contraintuitivo",
+     "fonte_url": "https://www.instagram.com/p/DdttHOpD-TI/"
+    },
+    "chamada_final": "Mande este post para o seu sócio, que decide com você o contrato e a contratação.",
+    "precisa_revisao": [],
+    "padrao_viral": {
+     "nome": "Carrossel com gancho de contraintuitivo",
+     "origem": "ao_vivo"
+    },
+    "destaque": "22 chegaram tarde demais",
+    "direcao_capa": {
+     "cena": "Candid phone photo: a baker in her fifties behind a bakery counter at dawn, flour on her apron, looking tired toward the street. Light: cold ceiling lamp mixed with early window light. Camera: chest height.",
+     "estilo": "fotografia"
+    },
+    "gatilho_salvar": "referencia",
+    "gatilho_compartilhar": "mande_para_quem",
+    "por_que_este": {
+     "frase": "Abre com o seu número de 30 clientes, explica por que o dono chama tarde e termina pedindo para mandar ao sócio."
+    },
+    "principio_aplicado": null,
+    "viral_origem": {
+     "id": "18085401923694588",
+     "nicho": "advocacia",
+     "emprestado": false,
+     "formato": "carrossel",
+     "capa": {
+      "layout": "colagem",
+      "posicao_texto": "topo",
+      "tamanho_texto": "grande",
+      "caixa_alta": true,
+      "destaque": "caixa",
+      "fundo": "escuro",
+      "elementos": [
+       "recorte de personagem",
+       "faixa de destaque",
+       "logo"
+      ],
+      "palavras": 4
+     },
+     "numero": "4,8x o normal do perfil",
+     "miniatura": "advocacia/18085401923694588.webp",
+     "publicado_em": "2026-09-25T14:45:09+00:00",
+     "motivo": "Abre com uma surpresa curta, resolve uma dúvida real em poucas lâminas e fecha pedindo para encaminhar.",
+     "dna": {
+      "versao": 1,
+      "quadro": "4:5",
+      "identidade": {
+       "cores": {
+        "fundo": "#005776",
+        "texto": "#ffffff",
+        "destaque": "#f3a918",
+        "apoio": "#e02475"
+       },
+       "tom_fundo": "escuro",
+       "cores_fortes": 3,
+       "fonte_titulo": {
+        "estilo": "sans-condensada",
+        "peso": "black"
+       },
+       "fonte_corpo": {
+        "estilo": "sans-grotesca",
+        "peso": "regular"
+       },
+       "textura": "granulada"
+      },
+      "moldura": {
+       "cabecalho": "logo",
+       "rodape": "nenhum",
+       "seta_deslize": false,
+       "numeracao": false,
+       "borda": "nenhuma"
+      },
+      "motivo_recorrente": "rabiscos coloridos em estilo giz/pincelada no fundo azul texturizado",
+      "laminas": [
+       {
+        "n": 1,
+        "papel": "capa",
+        "composicao": "texto-topo-foto-base",
+        "texto": {
+         "posicao": "topo",
+         "alinhamento": "centro",
+         "tamanho_titulo": "enorme",
+         "palavras_titulo": 4,
+         "palavras_corpo": 21,
+         "caixa_alta": true,
+         "grifo": "caixa",
+         "onde_grifo": "o título inteiro"
+        },
+        "imagem": {
+         "tipo": "ilustracao",
+         "quem": "personagem",
+         "enquadramento": "meio-corpo",
+         "ocupa": "metade",
+         "descricao": "personagem bebê dinossauro saindo de uma casca de ovo quebrada com braços abertos"
+        },
+        "proporcao": "equilibrado",
+        "fundo": "escuro",
+        "texto_tom": "claro",
+        "funcao": "abre com meme e pergunta comum sobre contestação de paternidade",
+        "texto_visivel": "NÃO É O PAPAI!? Enquanto estava vivo, meu pai registrou uma criança, mesmo não sendo sua filha biológica. Eu posso contestar essa paternidade? NÃO!"
+       },
+       {
+        "n": 2,
+        "papel": "miolo",
+        "composicao": "foto-lado-texto",
+        "texto": {
+         "posicao": "topo",
+         "alinhamento": "esquerda",
+         "tamanho_titulo": "grande",
+         "palavras_titulo": 6,
+         "palavras_corpo": 32,
+         "caixa_alta": true,
+         "grifo": "caixa",
+         "onde_grifo": "o título inteiro"
+        },
+        "imagem": {
+         "tipo": "ilustracao",
+         "quem": "personagem",
+         "enquadramento": "close-rosto",
+         "ocupa": "terco",
+         "descricao": "personagem pai dinossauro verde com camisa xadrez sorrindo no canto inferior direito"
+        },
+        "proporcao": "mais-texto",
+        "fundo": "escuro",
+        "texto_tom": "claro",
+        "funcao": "apresenta a tese jurídica objetiva com grifos coloridos",
+        "texto_visivel": "#stj PATERNIDADE REGISTRADA, SÓ O PAI PODE CONTESTAR! Só o pai que consta no registro de nascimento que pode propor a ação negatória de paternidade..."
+       },
+       {
+        "n": 3,
+        "papel": "fecho",
+        "composicao": "so-texto",
+        "texto": {
+         "posicao": "centro",
+         "alinhamento": "esquerda",
+         "tamanho_titulo": "medio",
+         "palavras_titulo": 4,
+         "palavras_corpo": 6,
+         "caixa_alta": false,
+         "grifo": "nenhum",
+         "onde_grifo": ""
+        },
+        "imagem": {
+         "tipo": "nenhuma",
+         "quem": "ninguem",
+         "enquadramento": null,
+         "ocupa": null,
+         "descricao": ""
+        },
+        "proporcao": "so-texto",
+        "fundo": "claro",
+        "texto_tom": "escuro",
+        "funcao": "encerra com chamada para compartilhamento e logo oficial",
+        "texto_visivel": "Conhece alguém nessa situação? Então, encaminha esse carrossel pra ela. STJ SUPERIOR TRIBUNAL DE JUSTIÇA"
+       }
+      ],
+      "ritmo": "capa pop com meme e pergunta, lâmina com resposta jurídica e personagem, fecho claro com chamada",
+      "exige": []
+     }
+    },
+    "virais_ref": [
+     "saas-b2b-05",
+     "saas-b2b-32",
+     "fintech-44"
+    ],
+    "origem_numeros": [
+     {
+      "numero": "30",
+      "fonte": "memoria",
+      "trecho": "Dos últimos 30 clientes novos que atendi, 22 só vieram depois que o problema já tinha acontecido. Só 8 vieram prevenir."
+     },
+     {
+      "numero": "22",
+      "fonte": "memoria",
+      "trecho": "Dos últimos 30 clientes novos que atendi, 22 só vieram depois que o problema já tinha acontecido. Só 8 vieram prevenir."
+     },
+     {
+      "numero": "8",
+      "fonte": "memoria",
+      "trecho": "22 só vieram depois que o problema já tinha acontecido. Só 8 vieram prevenir."
+     }
+    ],
+    "origem_caso": {
+     "memoria_id": "advocacia-m7",
+     "trecho": "Dos últimos 30 clientes novos que atendi, 22 só vieram depois de o problema já ter acontecido. Só 8 vieram prevenir. Esse número é o que eu quero inverter."
+    },
+    "cirurgia": {
+     "laminas": [
+      2,
+      3
+     ],
+     "legenda": false,
+     "gatilhos": [
+      "voz_ia",
+      "H11"
+     ],
+     "nota_antes": 46,
+     "dolares": 0.0245,
+     "trocou": false,
+     "nota_depois": 40,
+     "abertos": [
+      "voz_ia",
+      "H11"
+     ],
+     "motivos_abertos": [
+      "voz_ia: \"Só que problema parado cresce e o conserto sai bem mais caro que a revisão.\" \"Por que chegam tarde\"",
+      "H11: A causa (o dono acha que advogado custa caro) é rasa, a lâmina 4 explica como manual e falta mostrar o que o leitor faz de concreto."
+     ]
+    },
+    "avaliacao": {
+     "nota": 46,
+     "criterios": {
+      "gancho": 6,
+      "compartilhavel": 13,
+      "utilidade": 8,
+      "historia": 2,
+      "imagem": 11,
+      "voz": 1,
+      "chamada": 5
+     },
+     "descontos": [
+      {
+       "criterio": "gancho",
+       "pontos": 19,
+       "motivo": "A capa já entrega o número e a causa (chegaram tarde demais); o que resta para deslizar é só a explicação, não há mistério. A capa é um dado do advogado sobre seus clientes; o leitor não sente na pele a dor de perder dinheiro ou de ser pego pelo problema."
+      },
+      {
+       "criterio": "compartilhavel",
+       "pontos": 7,
+       "motivo": "É um dado informativo, sem emoção nem humor forte o bastante para alguém mostrar a outra pessoa."
+      },
+      {
+       "criterio": "utilidade",
+       "pontos": 7,
+       "motivo": "A lâmina 5 só diz ligar antes de assinar e antes de demitir; não há frase pronta, checklist nem conta para guardar."
+      },
+      {
+       "criterio": "historia",
+       "pontos": 8,
+       "motivo": "Não há cena com conflito e virada; é um dado seguido de explicação, sem um caso em que algo dá errado e muda. A lâmina 4 é continuação solta da 3 e a 5 vira lista que repete; a sequência não puxa e não fecha como história."
+      },
+      {
+       "criterio": "historia",
+       "pontos": 3,
+       "motivo": "A lista da lâmina 5 repete em tópicos o que o texto já tinha dito."
+      },
+      {
+       "criterio": "historia",
+       "pontos": 2,
+       "motivo": "O corpo passa do teto (12 palavras em prosa, 25 em lista) nas lâminas 4 e 6 (15 e 14 palavras): divida a lâmina em vez de encher."
+      },
+      {
+       "criterio": "imagem",
+       "pontos": 4,
+       "motivo": "A lâmina 2 mistura foto, número e texto, e a 3 traz o antes/depois na arte; a composição fica de modelo e sem frase de impacto limpa sobre a foto."
+      },
+      {
+       "criterio": "voz",
+       "pontos": 4,
+       "motivo": "\"Só que problema parado cresce e o conserto sai bem mais caro que a revisão.\" Não há diálogo nem citação do cliente; só o advogado contando em primeira pessoa números, sem fala de gente."
+      }
+     ],
+     "zerado": false,
+     "portao": [
+      {
+       "regra": "voz_ia",
+       "motivo": "\"Só que problema parado cresce e o conserto sai bem mais caro que a revisão.\" \"Por que chegam tarde\""
+      }
+     ],
+     "voltas": 0,
+     "aviso": "Nota 46 de 100. Não sai como está: \"Só que problema parado cresce e o conserto sai bem mais caro que a revisão.\" \"Por que chegam tarde\". O que ficou fraco: gancho (A capa já entrega o número e a causa (chegaram tarde demais); o que resta para deslizar é só a explicação, não há mistério. A capa é um dado do advogado sobre seus clientes; o leitor não sente na pele a dor de perder dinheiro ou de ser pego pelo problema); história (Não há cena com conflito e virada; é um dado seguido de explicação, sem um caso em que algo dá errado e muda. A lâmina 4 é continuação solta da 3 e a 5 vira lista que repete; a sequência não puxa e não fecha como história); mandaria para alguém (É um dado informativo, sem emoção nem humor forte o bastante para alguém mostrar a outra pessoa)."
+    },
+    "memoria_usada": [
+     "advocacia-m7",
+     "advocacia-m10",
+     "advocacia-m11"
+    ],
+    "revisao": [],
+    "estilo_visual": "foto_ia_realista",
+    "veio_de": [
+     {
+      "tipo": "cadastro",
+      "rotulo": "o que você contou no cadastro",
+      "item": {
+       "aba": "memoria",
+       "ancora": "memoria-advocacia-m7"
+      }
+     }
+    ]
+   }
+  ],
+  "calendario": [
+   {
+    "data": "2026-10-13",
+    "dia_semana": "terça",
+    "horario": "12:00",
+    "rede": "instagram",
+    "post_id": "98Ggl_Y2-p1",
+    "fonte": "teste"
+   }
+  ],
+  "brand": {
+   "url": "https://sem-site.social.ai/meireles-prado-advocacia-para-pequenos-n-12uq5m",
+   "dominio": "sem-site.social.ai/meireles-prado-advocacia-para-pequenos-n-12uq5m",
+   "nome": "Meireles & Prado Advocacia para Pequenos Negócios",
+   "title": "Advocacia que cabe no caixa de quem empreende",
+   "description": "Escritório em Florianópolis que cuida de contratos, cobranças e questões trabalhistas de pequenos negócios, com atendimento direto com a advogada e linguagem sem juridiquês.",
+   "og": {
+    "title": "Advocacia que cabe no caixa de quem empreende",
+    "description": "Escritório em Florianópolis que cuida de contratos, cobranças e questões trabalhistas de pequenos negócios, com atendimento direto com a advogada e linguagem sem juridiquês.",
+    "image": null
+   },
+   "favicon": null,
+   "appleTouchIcon": null,
+   "logo": null,
+   "themeColor": null,
+   "headings": {
+    "h1": [
+     "Advocacia que cabe no caixa de quem empreende"
+    ],
+    "h2": [
+     "O que fazemos",
+     "Para quem trabalhamos",
+     "Como funciona o atendimento",
+     "Quem está por trás",
+     "O que dizem os clientes",
+     "Fale com a gente"
+    ]
+   },
+   "paragrafos": [
+    "Somos um escritório pequeno, no Centro de Florianópolis, que cuida do jurídico de quem tem negócio pequeno: loja, restaurante, estúdio, consultório, prestador de serviço. Contratos, cobranças, questões trabalhistas e regularização do dia a dia.",
+    "A maioria dos nossos clientes tem entre 1 e 20 funcionários e nunca teve um advogado de confiança. Chegam quando já tem um problema na mesa: um contrato mal feito, um ex-funcionário reclamando, um cliente que não paga.",
+    "O atendimento começa com uma conversa de 40 minutos, por vídeo ou aqui no escritório. Você conta a situação, a gente analisa os documentos e explica em português claro quais são os caminhos, os riscos e o que cada um custa. Quem decide é você.",
+    "Nosso diferencial é a prevenção. Boa parte do trabalho é revisar contrato antes de assinar, ajustar a rotina trabalhista e organizar a papelada. Isso costuma sair mais barato do que resolver o problema depois.",
+    "Trabalhamos com honorários combinados por escrito antes de começar, sem surpresa no meio do caminho. Também temos planos mensais de acompanhamento para quem quer ter alguém para ligar quando surgir a dúvida.",
+    "Nenhum advogado sério pode prometer resultado, então a gente não promete. Você vai saber em que pé está o seu caso e o que esperar de cada etapa.",
+    "\"Fechei o contrato com meu fornecedor sem ler direito e a Camila me mostrou três cláusulas que me deixariam na mão. Renegociamos antes de assinar. Hoje ligo para ela antes de qualquer papel novo.\" Renato, dono de uma padaria no Estreito."
+   ],
+   "redesEncontradas": {},
+   "handles": {},
+   "paleta": {
+    "primaria": "#1F3A4D",
+    "secundaria": "#E8E2D6",
+    "destaque": "#C2703D",
+    "fundo": "#f7f6f2",
+    "texto": "#16130f",
+    "todas": []
+   },
+   "fontes": {
+    "titulo": "Inter",
+    "corpo": "Inter",
+    "encontradas": [],
+    "sugeridas": true
+   },
+   "avisos": [],
+   "lidoEm": "2026-10-06T17:07:03.523Z",
+   "sem_site": true,
+   "identidade": {
+    "versao": 2,
+    "origem": "gerada",
+    "paleta": {
+     "primaria": "#1f3a4d",
+     "secundaria": "#e8e2d6",
+     "destaque": "#c2703d"
+    },
+    "fonte_titulo": "Archivo Black",
+    "assinatura": "numero",
+    "chamada": "TEM MAIS →",
+    "base": "escuro",
+    "capa": "escuro",
+    "acento": "primaria",
+    "grifo": "sublinhado",
+    "composicao": "foto_atras",
+    "alinhamento": "esquerda",
+    "arquetipo": "print",
+    "referencias": [
+     "ig-17907172587506893",
+     "ig-18101580458379401",
+     "ig-17885783076486812"
+    ]
+   }
+  },
+  "origem": "ia",
+  "provedor": "claude:claude-sonnet-5-5",
+  "avisos": [
+   "Mande uma foto real de um cliente (com a autorização dele): um formato que está rendendo no seu nicho precisa dela.",
+   "Mande uma foto sua de verdade (rosto, trabalhando ou falando): os posts que mais rendem no seu nicho agora mostram quem fala, e com ela a pauta pode seguir esse formato.",
+   "A foto de contrato assinado ficou de fora porque o post fala de chegar antes do problema; use outra capa se preferir.",
+   "Ainda não há dados da sua audiência. O horário sugerido é um teste: compare manhã e noite nas próximas semanas.",
+   "Confirme se o número de 30 donos e 22 que chegaram tarde ainda vale na data da publicação."
+  ],
+  "criadoEm": "2026-10-06T17:08:21.693Z",
+  "contexto_inferido": {
+   "nicho": "advocacia consultiva para pequenos negóc",
+   "publico": "Donos de padarias, salões, lojas, restaurantes, estúdios e prestadores de serviço em Florianópolis e região.",
+   "tom_resumo": "Direto e acolhedor, em frases curtas e palavras do dia a dia, sem juridiquês, como uma conversa na mesa do café. Na primeira pessoa da advogada, sem prometer resultado.",
+   "objetivos": [
+    "autoridade_founder",
+    "gerar_clientes"
+   ],
+   "confianca": "alta"
+  },
+  "por_rede": [],
+  "comentario_frequencia": "Você não escolheu uma frequência. Com 1 post por semana, a rotina fica leve para quem cuida de tudo sozinha, mas é pouco para ser encontrada antes do problema. Vale subir para 2 ou 3 quando o ritmo estiver firme.",
+  "perfil_alvo": "founder",
+  "sem_site": true
+ },
+ "usd": 0.2597,
+ "ms": 78304,
+ "log": [
+  "[ia] embeddings voyage-4 tokens=501 941ms",
+  "[radar] 3 virais fora como referência (R1 a R3)",
+  "[analyze] escrita humana: 6 referências, 2 concorrentes",
+  "[analyze] emprestados: 9 de 13 com a mesma linguagem",
+  "[analyze] plano de chamadas (recomendado): 1 compartilhar",
+  "[ia] aquecer claude-sonnet-5-5 entrada=5 saida=0 cache_leitura=28683 cache_escrita=10963 2113ms",
+  "[ia] gerar claude-sonnet-5-5 entrada=3396 saida=236 2937ms",
+  "[analyze] casamento: 1 de 1 vagas pela IA",
+  "[ia] gerar claude-opus-5-5 entrada=7717 saida=1965 cache_leitura=5629 18767ms",
+  "[ia] avaliador-ganchos claude-sonnet-5-5 entrada=607 saida=441 cache_leitura=4386 4831ms",
+  "[analyze] ciclo: ganchos pelo avaliador em 1 de 1 vagas (p1 numero 20/25)",
+  "[analyze] estrategia p1: {\"objetivo\":\"Mostrar autoridade com um dado real e fazer o dono chamar ajuda antes do problema.\",\"leitor\":\"Dono de padaria, salão ou loja em Florianópolis que assina contrato e contrata sem consultar ninguém.\",\"sente\":\"Acha que advogado é caro e só serve quando a coisa já estourou.\",\"assunto\":\"A maioria dos donos chega ao advogado tarde demais, e o momento de chamar decide o custo.\",\"forma\":\"radar:18085401923694588\",\"forma_copiavel\":8,\"formato\":\"carrossel\",\"gancho\":\"De 30 donos que me procuraram, 22 chegaram tarde demais.\",\"fora\":[\"Clientes chegam quase só por indicação, o que soa como pouco alcance\",\"Detalhes de quanto custou o acordo da dona de salão\"],\"venda\":\"Ela é a advogada que você chama antes de assinar ou demitir, por uma fração do custo de depois.\"}",
+  "[analyze] estrategista: 1 de 1 vagas em 23.6s (forma: 1 do radar, 0 de concorrente, 0 sem; 0 fio)",
+  "[ia] resto-geral claude-sonnet-5-5 entrada=399 saida=532 cache_leitura=39646 4380ms",
+  "[ia] post-1 claude-sonnet-5-5 entrada=9006 saida=2003 cache_leitura=39646 13943ms",
+  "[ia] gerar claude-haiku-4-5-20251001 entrada=204 saida=71 1031ms",
+  "[analyze] tiques (post 1): 1 posts reprovados, 1 corrigidos (saúde)",
+  "[ia] gerar-ao-vivo claude-haiku-4-5-20251001 entrada=1460 saida=119 1366ms",
+  "[analyze] português (post 1): 2 correções",
+  "[ia] gerar gemini-3.8-flash entrada=2866 saida=155 4128ms",
+  "[analyze] escrita por IA: 98Ggl_Y2-p1 contradicao",
+  "[ia] gerar claude-sonnet-5-5 entrada=4483 saida=1587 7820ms",
+  "[analyze] portão: 98Ggl_Y2-p1 esqueleto-diferente,lamina-longa,ritmo-de-ia,gancho-fraco,causa-longa",
+  "[analyze] portão (post 1): 1 posts reprovados, 1 limpos na reescrita",
+  "[ia] avaliador-post claude-sonnet-5-5 entrada=1400 saida=1271 cache_leitura=4571 cache_escrita=2953 8772ms",
+  "[ia] gerar claude-sonnet-5-5 entrada=1910 saida=140 2028ms",
+  "[ia] avaliador-post claude-sonnet-5-5 entrada=1369 saida=1501 cache_leitura=7524 11212ms",
+  "[analyze] ciclo (post 1): 98Ggl_Y2-p1 nota 46 > 40 (0 voltas, 22.0 s, US$ 0.0483)",
+  "[analyze] costura: 98Ggl_Y2-p1 frases 11->12, palavras por frase 10.9->9.6, ligadas 0.64->0.58",
+  "[analyze] post 1 checado aos 78.1s",
+  "[analyze] lote em paralelo: 1 posts em 78s",
+  "[analyze] etapas: referências do nicho 3.4s US$0.0000 | contexto 0.0s US$0.0000 | casamento empresa x viral 2.9s US$0.0092 | estrategista do lote 23.6s US$0.0789 | tiques (post 1) 1.1s US$0.0006 | português (post 1) 1.4s US$0.0021 | portão (post 1) 12.3s US$0.0276 | ciclo (post 1) 22.0s US$0.0483 | escrita e checagem dos posts 51.0s US$0.1385 | tiques do lote 0.0s US$0.0000 | fotos e origens 0.0s US$0.0000 | checagens 0.1s US$0.0000 | total 78.3s"
+ ]
+}

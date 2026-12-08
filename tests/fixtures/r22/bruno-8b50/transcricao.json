@@ -1,0 +1,562 @@
+{
+ "provedor": "whisper-1",
+ "idioma": "pt",
+ "palavras": [
+  {
+   "texto": "tá",
+   "ini_ms": 0,
+   "fim_ms": 820
+  },
+  {
+   "texto": "agora",
+   "ini_ms": 820,
+   "fim_ms": 1520
+  },
+  {
+   "texto": "eu",
+   "ini_ms": 1520,
+   "fim_ms": 1760
+  },
+  {
+   "texto": "vou",
+   "ini_ms": 1760,
+   "fim_ms": 1980
+  },
+  {
+   "texto": "fazer",
+   "ini_ms": 1980,
+   "fim_ms": 2200
+  },
+  {
+   "texto": "a",
+   "ini_ms": 2200,
+   "fim_ms": 2420
+  },
+  {
+   "texto": "minha",
+   "ini_ms": 2420,
+   "fim_ms": 2860
+  },
+  {
+   "texto": "coleção",
+   "ini_ms": 2860,
+   "fim_ms": 3480
+  },
+  {
+   "texto": "não",
+   "ini_ms": 3480,
+   "fim_ms": 4320
+  },
+  {
+   "texto": "liga",
+   "ini_ms": 4320,
+   "fim_ms": 4480
+  },
+  {
+   "texto": "pro",
+   "ini_ms": 4480,
+   "fim_ms": 4640
+  },
+  {
+   "texto": "meu",
+   "ini_ms": 4640,
+   "fim_ms": 5060
+  },
+  {
+   "texto": "cabelo",
+   "ini_ms": 5060,
+   "fim_ms": 5100
+  },
+  {
+   "texto": "porque",
+   "ini_ms": 5100,
+   "fim_ms": 5760
+  },
+  {
+   "texto": "fica",
+   "ini_ms": 5760,
+   "fim_ms": 7140
+  },
+  {
+   "texto": "preguiça",
+   "ini_ms": 7140,
+   "fim_ms": 7360
+  },
+  {
+   "texto": "de",
+   "ini_ms": 7360,
+   "fim_ms": 7680
+  },
+  {
+   "texto": "arrumar",
+   "ini_ms": 7680,
+   "fim_ms": 8180
+  },
+  {
+   "texto": "tem",
+   "ini_ms": 8180,
+   "fim_ms": 8860
+  },
+  {
+   "texto": "esse",
+   "ini_ms": 8860,
+   "fim_ms": 9460
+  },
+  {
+   "texto": "que",
+   "ini_ms": 9460,
+   "fim_ms": 10660
+  },
+  {
+   "texto": "é",
+   "ini_ms": 10660,
+   "fim_ms": 10920
+  },
+  {
+   "texto": "desse",
+   "ini_ms": 10920,
+   "fim_ms": 11120
+  },
+  {
+   "texto": "cara",
+   "ini_ms": 11120,
+   "fim_ms": 11380
+  },
+  {
+   "texto": "aqui",
+   "ini_ms": 11380,
+   "fim_ms": 12020
+  },
+  {
+   "texto": "que",
+   "ini_ms": 12020,
+   "fim_ms": 12700
+  },
+  {
+   "texto": "ele",
+   "ini_ms": 12700,
+   "fim_ms": 13000
+  },
+  {
+   "texto": "fala",
+   "ini_ms": 13000,
+   "fim_ms": 13080
+  },
+  {
+   "texto": "sobre",
+   "ini_ms": 13080,
+   "fim_ms": 13240
+  },
+  {
+   "texto": "a",
+   "ini_ms": 13240,
+   "fim_ms": 13560
+  },
+  {
+   "texto": "vida",
+   "ini_ms": 13560,
+   "fim_ms": 13560
+  },
+  {
+   "texto": "dele",
+   "ini_ms": 13560,
+   "fim_ms": 14080
+  },
+  {
+   "texto": "tal",
+   "ini_ms": 15060,
+   "fim_ms": 15740
+  },
+  {
+   "texto": "decisão",
+   "ini_ms": 15740,
+   "fim_ms": 16420
+  },
+  {
+   "texto": "olha",
+   "ini_ms": 16420,
+   "fim_ms": 17060
+  },
+  {
+   "texto": "o",
+   "ini_ms": 17060,
+   "fim_ms": 17140
+  },
+  {
+   "texto": "que",
+   "ini_ms": 17140,
+   "fim_ms": 17140
+  },
+  {
+   "texto": "eu",
+   "ini_ms": 17140,
+   "fim_ms": 17320
+  },
+  {
+   "texto": "tenho",
+   "ini_ms": 17320,
+   "fim_ms": 17340
+  },
+  {
+   "texto": "aqui",
+   "ini_ms": 17340,
+   "fim_ms": 18640
+  },
+  {
+   "texto": "eu",
+   "ini_ms": 18640,
+   "fim_ms": 19420
+  },
+  {
+   "texto": "tenho",
+   "ini_ms": 19420,
+   "fim_ms": 19660
+  },
+  {
+   "texto": "também",
+   "ini_ms": 19660,
+   "fim_ms": 19980
+  },
+  {
+   "texto": "amor",
+   "ini_ms": 19980,
+   "fim_ms": 20340
+  },
+  {
+   "texto": "o",
+   "ini_ms": 20340,
+   "fim_ms": 21380
+  },
+  {
+   "texto": "seu",
+   "ini_ms": 21380,
+   "fim_ms": 21580
+  },
+  {
+   "texto": "livro",
+   "ini_ms": 21580,
+   "fim_ms": 21920
+  },
+  {
+   "texto": "tem",
+   "ini_ms": 21920,
+   "fim_ms": 23160
+  },
+  {
+   "texto": "esse",
+   "ini_ms": 23160,
+   "fim_ms": 23380
+  },
+  {
+   "texto": "que",
+   "ini_ms": 23380,
+   "fim_ms": 23520
+  },
+  {
+   "texto": "é",
+   "ini_ms": 23520,
+   "fim_ms": 23560
+  },
+  {
+   "texto": "famoso",
+   "ini_ms": 23560,
+   "fim_ms": 24100
+  },
+  {
+   "texto": "que",
+   "ini_ms": 24100,
+   "fim_ms": 25100
+  },
+  {
+   "texto": "é",
+   "ini_ms": 25100,
+   "fim_ms": 25440
+  },
+  {
+   "texto": "como",
+   "ini_ms": 25440,
+   "fim_ms": 25620
+  },
+  {
+   "texto": "fazer",
+   "ini_ms": 25620,
+   "fim_ms": 25960
+  },
+  {
+   "texto": "amigos",
+   "ini_ms": 25960,
+   "fim_ms": 26360
+  },
+  {
+   "texto": "influenciar",
+   "ini_ms": 26360,
+   "fim_ms": 26980
+  },
+  {
+   "texto": "pessoas",
+   "ini_ms": 26980,
+   "fim_ms": 27560
+  },
+  {
+   "texto": "é",
+   "ini_ms": 27560,
+   "fim_ms": 28420
+  },
+  {
+   "texto": "bom",
+   "ini_ms": 28420,
+   "fim_ms": 29400
+  },
+  {
+   "texto": "é",
+   "ini_ms": 29400,
+   "fim_ms": 30380
+  },
+  {
+   "texto": "mas",
+   "ini_ms": 30380,
+   "fim_ms": 31460
+  },
+  {
+   "texto": "se",
+   "ini_ms": 31460,
+   "fim_ms": 31820
+  },
+  {
+   "texto": "passa",
+   "ini_ms": 31820,
+   "fim_ms": 32000
+  },
+  {
+   "texto": "da",
+   "ini_ms": 32000,
+   "fim_ms": 32220
+  },
+  {
+   "texto": "tipo",
+   "ini_ms": 32220,
+   "fim_ms": 32800
+  },
+  {
+   "texto": "você",
+   "ini_ms": 32800,
+   "fim_ms": 33320
+  },
+  {
+   "texto": "lê",
+   "ini_ms": 33320,
+   "fim_ms": 33320
+  },
+  {
+   "texto": "50",
+   "ini_ms": 33320,
+   "fim_ms": 33680
+  },
+  {
+   "texto": "páginas",
+   "ini_ms": 33680,
+   "fim_ms": 34140
+  },
+  {
+   "texto": "é",
+   "ini_ms": 34140,
+   "fim_ms": 34360
+  },
+  {
+   "texto": "a",
+   "ini_ms": 34360,
+   "fim_ms": 34520
+  },
+  {
+   "texto": "mesma",
+   "ini_ms": 34520,
+   "fim_ms": 34520
+  },
+  {
+   "texto": "coisa",
+   "ini_ms": 34520,
+   "fim_ms": 34760
+  },
+  {
+   "texto": "que",
+   "ini_ms": 34760,
+   "fim_ms": 35000
+  },
+  {
+   "texto": "tudo",
+   "ini_ms": 35000,
+   "fim_ms": 35860
+  },
+  {
+   "texto": "tem",
+   "ini_ms": 35860,
+   "fim_ms": 36180
+  },
+  {
+   "texto": "esse",
+   "ini_ms": 36180,
+   "fim_ms": 36540
+  },
+  {
+   "texto": "que",
+   "ini_ms": 36540,
+   "fim_ms": 37260
+  },
+  {
+   "texto": "é",
+   "ini_ms": 37260,
+   "fim_ms": 37360
+  },
+  {
+   "texto": "do",
+   "ini_ms": 37360,
+   "fim_ms": 37580
+  },
+  {
+   "texto": "chinês",
+   "ini_ms": 37760,
+   "fim_ms": 38480
+  },
+  {
+   "texto": "tem",
+   "ini_ms": 38480,
+   "fim_ms": 39200
+  },
+  {
+   "texto": "diário",
+   "ini_ms": 39200,
+   "fim_ms": 39420
+  },
+  {
+   "texto": "de",
+   "ini_ms": 39420,
+   "fim_ms": 39760
+  },
+  {
+   "texto": "banana",
+   "ini_ms": 39760,
+   "fim_ms": 40120
+  },
+  {
+   "texto": "tem",
+   "ini_ms": 40120,
+   "fim_ms": 42020
+  },
+  {
+   "texto": "de",
+   "ini_ms": 42020,
+   "fim_ms": 42540
+  },
+  {
+   "texto": "empreendedorismo",
+   "ini_ms": 42540,
+   "fim_ms": 44040
+  },
+  {
+   "texto": "o",
+   "ini_ms": 44680,
+   "fim_ms": 45700
+  },
+  {
+   "texto": "velho",
+   "ini_ms": 45700,
+   "fim_ms": 46440
+  },
+  {
+   "texto": "de",
+   "ini_ms": 46440,
+   "fim_ms": 46760
+  },
+  {
+   "texto": "vestidor",
+   "ini_ms": 46760,
+   "fim_ms": 47500
+  },
+  {
+   "texto": "tem",
+   "ini_ms": 47500,
+   "fim_ms": 49260
+  },
+  {
+   "texto": "vamos",
+   "ini_ms": 49260,
+   "fim_ms": 50820
+  },
+  {
+   "texto": "convencer",
+   "ini_ms": 50820,
+   "fim_ms": 51320
+  },
+  {
+   "texto": "alguém",
+   "ini_ms": 51320,
+   "fim_ms": 51680
+  },
+  {
+   "texto": "em",
+   "ini_ms": 51680,
+   "fim_ms": 52000
+  },
+  {
+   "texto": "90",
+   "ini_ms": 52000,
+   "fim_ms": 52300
+  },
+  {
+   "texto": "segundos",
+   "ini_ms": 52300,
+   "fim_ms": 53340
+  },
+  {
+   "texto": "manual",
+   "ini_ms": 53340,
+   "fim_ms": 54400
+  },
+  {
+   "texto": "de",
+   "ini_ms": 54400,
+   "fim_ms": 54640
+  },
+  {
+   "texto": "persuasão",
+   "ini_ms": 54760,
+   "fim_ms": 56160
+  },
+  {
+   "texto": "tem",
+   "ini_ms": 56160,
+   "fim_ms": 57560
+  },
+  {
+   "texto": "esse",
+   "ini_ms": 57560,
+   "fim_ms": 58220
+  },
+  {
+   "texto": "que",
+   "ini_ms": 58220,
+   "fim_ms": 58480
+  },
+  {
+   "texto": "é",
+   "ini_ms": 58480,
+   "fim_ms": 58600
+  },
+  {
+   "texto": "daqueles",
+   "ini_ms": 58600,
+   "fim_ms": 59000
+  },
+  {
+   "texto": "que",
+   "ini_ms": 59000,
+   "fim_ms": 59780
+  },
+  {
+   "texto": "ele",
+   "ini_ms": 59780,
+   "fim_ms": 59780
+  }
+ ],
+ "texto": "tá agora eu vou fazer a minha coleção não liga pro meu cabelo porque fica preguiça de arrumar tem esse que é desse cara aqui que ele fala sobre a vida dele tal decisão olha o que eu tenho aqui eu tenho também amor o seu livro tem esse que é famoso que é como fazer amigos influenciar pessoas é bom é mas se passa da tipo você lê 50 páginas é a mesma coisa que tudo tem esse que é do chinês tem diário de banana tem de empreendedorismo o velho de vestidor tem vamos convencer alguém em 90 segundos manual de persuasão tem esse que é daqueles que ele"
+}

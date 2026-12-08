@@ -1,0 +1,46 @@
+{
+ "gerado_em": "2026-10-03T04:53:49.445Z",
+ "empresas": 26,
+ "modelos": 127,
+ "max_distantes": 0.05,
+ "por_modelo": {
+  "voyage-4": {
+   "provedor": "voyage",
+   "limiar": 0.496,
+   "pares_mesmo_nicho": 93,
+   "pares_distantes": 2714,
+   "mediana_mesmo_nicho": 0.494,
+   "mediana_distantes": 0.393,
+   "passa_mesmo_nicho": 0.495,
+   "passa_distantes": 0.05,
+   "exemplo_mae_x_conciliacao": {
+    "cosseno": 0.389,
+    "passa": false
+   },
+   "canada_x_conciliacao": {
+    "cosseno": 0.337,
+    "passa": false,
+    "gancho": "COMO EU CONSEGUI MEU EMPREGO NO CANADÁ?"
+   }
+  },
+  "text-embedding-3-small": {
+   "provedor": "openai",
+   "limiar": 0.444,
+   "pares_mesmo_nicho": 93,
+   "pares_distantes": 2714,
+   "mediana_mesmo_nicho": 0.431,
+   "mediana_distantes": 0.323,
+   "passa_mesmo_nicho": 0.43,
+   "passa_distantes": 0.05,
+   "exemplo_mae_x_conciliacao": {
+    "cosseno": 0.218,
+    "passa": false
+   },
+   "canada_x_conciliacao": {
+    "cosseno": 0.231,
+    "passa": false,
+    "gancho": "COMO EU CONSEGUI MEU EMPREGO NO CANADÁ?"
+   }
+  }
+ }
+}

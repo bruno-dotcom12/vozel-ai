@@ -1,0 +1,265 @@
+{
+ "nicho": "advocacia",
+ "congelado_de": "data/qualidade/r16/amostra/pautas/advocacia.json (amostra v2, 06/10, posts[0])",
+ "analise": {
+  "posts": [
+   {
+    "id": "ZZ3F0gmT-p1",
+    "rede_principal": "instagram",
+    "formato": "carrossel",
+    "template": "capa-gancho",
+    "gancho": "Fornecedor mandou a renovação\nVocê assinou na mesma tarde",
+    "slides": [
+     {
+      "titulo": "Fornecedor mandou a renovação\nVocê assinou na mesma tarde",
+      "texto": "A multa pra sair estava numa frase que ninguém leu",
+      "cena": "Candid phone photo: a tired small restaurant owner in an apron, pen in hand, hesitating at a back table before opening time. Light: cold ceiling lamp mixed with window light. Camera: chest height."
+     },
+     {
+      "titulo": "Dono de restaurante recebe a renovação",
+      "texto": "O contrato novo que vem quando o antigo vence.",
+      "cena": "Candid phone photo: owner's hands wiping a steel kitchen counter at the end of a busy lunch in a small Florianópolis restaurant. Light: warm kitchen light. Camera: from above.",
+      "visual": {
+       "tipo": "grifo",
+       "trecho": "o contrato novo"
+      }
+     },
+     {
+      "titulo": "Ele pensa: se esse fornecedor piorar,",
+      "texto": "vou ter que pagar pra sair?",
+      "cena": "Candid phone photo: a worried restaurant owner looking sideways at crates of vegetables delivered at the back door. Light: late afternoon daylight. Camera: over the shoulder."
+     },
+     {
+      "titulo": "Por que ninguém lê",
+      "texto": "Chega num dia corrido, e quem tem pressa assina sem ver o preço de sair.",
+      "cena": "Candid phone photo: a restaurant owner carrying trays through a crowded lunch rush, no time to stop. Light: warm indoor light. Camera: chest height, in motion.",
+      "papel": "causa"
+     },
+     {
+      "titulo": "Esse preço é a multa de rescisão",
+      "texto": "o valor pago pra encerrar o contrato antes do fim.",
+      "cena": "Candid phone photo: a salon owner's hands folding towels next to a closed shop door, thoughtful moment. Light: soft window light. Camera: from above.",
+      "visual": {
+       "tipo": "grifo",
+       "trecho": "encerrar o contrato antes do fim"
+      }
+     },
+     {
+      "titulo": "Eu procuro a frase \"em caso de rescisão\"",
+      "texto": "e calculo quanto pagaria pra sair amanhã.",
+      "cena": "Candid phone photo: a small shop owner's hand holding a pen over a wooden table, calm and focused. Light: window light. Camera: from above.",
+      "visual": {
+       "tipo": "checklist",
+       "itens": [
+        "Procure \"em caso de rescisão\"",
+        "Calcule quanto pagaria pra sair amanhã",
+        "Veja se esse valor cabe no caixa"
+       ]
+      }
+     },
+     {
+      "titulo": "Antes da próxima renovação",
+      "texto": "Mande pro sócio que assina os contratos do fornecedor, pros dois lerem a multa antes da próxima renovação.",
+      "cena": "Candid phone photo: two small business partners standing at a bakery counter talking, seen from the side. Light: morning daylight through the shop window. Camera: chest height."
+     }
+    ],
+    "legendas": {
+     "instagram": "Fornecedor mandou a renovação e você assinou na mesma tarde?\n\nPra mim, contrato bom é o que o dono consegue ler sozinho e entender o que acontece se algo der errado. Se precisa de advogado pra traduzir, o contrato falhou.\n\nA frase que mais pesa no caixa costuma ser a da multa de rescisão, o valor que você paga pra encerrar o contrato antes do fim. Ela fica no meio da renovação, que chega pronta num dia corrido.\n\nRevisar antes de assinar costuma custar bem menos do que resolver depois. Guarde esta conta: procure \"em caso de rescisão\" e calcule quanto você pagaria pra sair amanhã.\n\nMande esse post pro sócio que assina os contratos do fornecedor, pros dois lerem a multa antes da próxima renovação.\n\n#contrato #pequenonegocio #florianopolis",
+     "linkedin": "Fornecedor mandou a renovação e você assinou na mesma tarde?\n\nPra mim, contrato bom é o que o dono consegue ler sozinho e entender o que acontece se algo der errado. Se precisa de advogado pra traduzir, o contrato falhou.\n\nA frase que mais pesa no caixa costuma ser a da multa de rescisão, o valor que você paga pra encerrar o contrato antes do fim. Ela fica no meio da renovação, que chega pronta num dia corrido.\n\nRevisar antes de assinar costuma custar bem menos do que resolver depois. Guarde esta conta: procure \"em caso de rescisão\" e calcule quanto você pagaria pra sair amanhã.\n\nMande esse post pro sócio que assina os contratos do fornecedor, pros dois lerem a multa antes da próxima renovação.",
+     "x": "Fornecedor mandou a renovação. Você assinou na mesma tarde.\n\nPra mim, contrato bom é o que o dono consegue ler sozinho e entender o que acontece se algo der errado. Se precisa de advogado pra traduzir, o contrato falhou.",
+     "facebook": "Fornecedor mandou a renovação e você assinou na mesma tarde?\n\nPra mim, contrato bom é o que o dono consegue ler sozinho e entender o que acontece se algo der errado. Se precisa de advogado pra traduzir, o contrato falhou.\n\nA frase que mais pesa no caixa costuma ser a da multa de rescisão, o valor que você paga pra encerrar o contrato antes do fim. Ela fica no meio da renovação, que chega pronta num dia corrido.\n\nRevisar antes de assinar costuma custar bem menos do que resolver depois."
+    },
+    "hashtags": [
+     "contrato",
+     "pequenonegocio",
+     "florianopolis"
+    ],
+    "padrao_inspirador": "Carrossel com gancho de erro percebido tarde",
+    "por_que": "Abre com uma cena que o dono de negócio reconhece e entrega uma frase pronta pra salvar e um motivo claro pra mandar ao sócio.",
+    "trilho": "founder",
+    "estrategia_assunto": "A multa de rescisão escondida no contrato de fornecedor pesa no caixa e dá para negociar antes de assinar.",
+    "fio_da_historia": "Uma dona de restaurante quase renovou quatro contratos com multa de 30%, porque a renovação chega pronta e ninguém lê quanto custa sair.",
+    "termos": [
+     {
+      "termo": "multa de rescisão",
+      "explicacao": "O valor que você paga se quiser encerrar o contrato antes do fim."
+     },
+     {
+      "termo": "renovação",
+      "explicacao": "O contrato novo que o fornecedor manda quando o antigo vence."
+     }
+    ],
+    "dor": {
+     "pensa": "Se esse fornecedor piorar, eu vou ter que pagar para sair?",
+     "perde": "Até 30% do valor do contrato só para trocar de fornecedor."
+    },
+    "chamada_tipo": "compartilhar",
+    "autor": {
+     "nome": "Camila Meireles Prado",
+     "arroba": "",
+     "selo": false
+    },
+    "molde_gancho": "[Algo que chega pronto]. Você [fez algo rápido demais].",
+    "leitor": "cliente_final",
+    "arquetipo": "numero",
+    "forma": "curiosidade_com_dado",
+    "assunto": "Multa de rescisão",
+    "objetivo": "autoridade_founder",
+    "enderecamento": {
+     "objetivo": "autoridade_founder",
+     "publico": "dono de restaurante, salão ou loja em Florianópolis que assina renovação de fornecedor sem ler",
+     "gatilho_identificacao": "A renovação chega pronta, ele assina na correria e teme ficar preso num contrato que não entendeu.",
+     "acao_esperada": "Mandar o post para o sócio que assina os contratos de fornecedor e salvar a frase pra usar na próxima renovação."
+    },
+    "formato_motor": "carrossel",
+    "origem_tema": "founder",
+    "padrao_referencia": {
+     "nome": "Carrossel com gancho de erro percebido tarde",
+     "fonte_url": ""
+    },
+    "chamada_final": "Mande pro sócio que assina os contratos do fornecedor, pros dois lerem a multa antes da próxima renovação.",
+    "precisa_revisao": [],
+    "padrao_viral": {
+     "nome": "Carrossel com gancho de erro percebido tarde",
+     "origem": "biblioteca"
+    },
+    "destaque": "assinou na mesma tarde",
+    "direcao_capa": {
+     "cena": "Candid phone photo: a tired small restaurant owner at a back table before opening, pen in hand, hesitating. Light: cold ceiling lamp and window light. Camera: chest height.",
+     "estilo": "fotografia"
+    },
+    "gatilho_salvar": "checklist",
+    "gatilho_compartilhar": "mande_para_quem",
+    "por_que_este": {
+     "frase": "Mostra a cena da renovação assinada na pressa e termina numa conta simples que o dono guarda e manda pro sócio."
+    },
+    "principio_aplicado": null,
+    "pode_lista": true,
+    "origem_numeros": [],
+    "origem_caso": {
+     "memoria_id": "advocacia-m8",
+     "trecho": "Contrato bom é o que o dono do negócio consegue ler sozinho e entender o que vai acontecer se algo der errado. Se ele precisa de advogado para traduzir, o contrato falhou. Quantidade de página nem entra na conta."
+    },
+    "cirurgia": {
+     "laminas": [
+      0,
+      3,
+      4,
+      6
+     ],
+     "legenda": true,
+     "gatilhos": [
+      "voz_ia",
+      "texto_confuso",
+      "H11",
+      "molde-a-mostra"
+     ],
+     "nota_antes": 52,
+     "dolares": 0.0344,
+     "trocou": false,
+     "nota_depois": 49,
+     "abertos": [
+      "H11",
+      "causa-longa"
+     ],
+     "motivos_abertos": [
+      "H11: A causa na lâmina 4 ('quem tem pressa assina sem ver o preço de sair') é rápida e não mostra o mecanismo; não há virada nem desfecho para o dono.",
+      "causa-longa: a lâmina 4 (a da causa) tem 22 palavras: comece pelo porquê numa frase de 9 a 12 palavras, como gente fala em voz alta, e deixe o resto só se for uma imagem concreta do dia a dia; até 20 palavras (teto 20). Se ela soa como explicação de man"
+     ]
+    },
+    "avaliacao": {
+     "nota": 52,
+     "criterios": {
+      "gancho": 13,
+      "compartilhavel": 10,
+      "utilidade": 10,
+      "historia": 4,
+      "imagem": 10,
+      "voz": 0,
+      "chamada": 5
+     },
+     "descontos": [
+      {
+       "criterio": "gancho",
+       "pontos": 6,
+       "motivo": "Nada concreto nas 7 primeiras palavras do gancho (pessoa com nome, número, objeto ou lugar)."
+      },
+      {
+       "criterio": "gancho",
+       "pontos": 6,
+       "motivo": "A frase mais forte ('A multa pra sair estava numa frase que ninguém leu') abre, mas a lâmina 7 fecha com instrução de mandar, sem retomar a frase como lição."
+      },
+      {
+       "criterio": "compartilhavel",
+       "pontos": 10,
+       "motivo": "Falta emoção ou humor forte; o tom é de aviso didático, nada que faça alguém querer mostrar a outra pessoa por rir ou sentir. Na lâmina 3 há um pensamento ('vou ter que pagar pra sair?'), mas só uma linha; falta o que ele perde e quem conta mostrar que já viu isso."
+      },
+      {
+       "criterio": "utilidade",
+       "pontos": 5,
+       "motivo": "A lâmina 6 junta os passos numa só e na arte 'Veja se esse valor cabe no caixa' é conselho vago, sem número ou exemplo para copiar."
+      },
+      {
+       "criterio": "historia",
+       "pontos": 10,
+       "motivo": "O dono de restaurante é genérico, sem nome, valor de multa ou número; é uma cena típica e não um caso concreto. Não há virada: nada dá errado de fato nem muda, o post só avisa do risco e passa direto ao método."
+      },
+      {
+       "criterio": "historia",
+       "pontos": 1,
+       "motivo": "O corpo passa do teto (15 palavras em prosa, 25 em lista) na lâmina 7 (18 palavras): divida a lâmina em vez de encher."
+      },
+      {
+       "criterio": "imagem",
+       "pontos": 5,
+       "motivo": "A lâmina 5 mostra uma dona de salão dobrando toalhas para falar de multa de rescisão, e a 2 mostra mãos limpando bancada, que não ilustram a renovação."
+      },
+      {
+       "criterio": "voz",
+       "pontos": 5,
+       "motivo": "\"Pra mim, contrato bom é o que o dono consegue ler sozinho\" e \"Revisar antes de assinar costuma custar bem menos\" soam como frase montada de redação. \"multa de rescisão\" é termo do ramo e só é explicada na lâmina 5; \"renovação\" também aparece sem explicação logo na capa."
+      }
+     ],
+     "zerado": false,
+     "portao": [
+      {
+       "regra": "voz_ia",
+       "motivo": "\"Pra mim, contrato bom é o que o dono consegue ler sozinho\" e \"Revisar antes de assinar costuma custar bem menos\" soam como frase montada de redação. \"Por que ninguém lê\" é título que nomeia a parte da explicação, e \"Antes da próxima renovação\" é rótulo de fecho."
+      },
+      {
+       "regra": "texto_confuso",
+       "motivo": "\"Fornecedor mandou a renovação\" sem dizer quem é o 'você'; \"Ele pensa\" na lâmina 3 e 'Eu procuro' na 6 sem dizer quem conta; \"Esse preço é a multa de rescisão\" aparece sem o preço ter sido dito antes. \"o valor pago pra encerrar o contrato antes do fim\" aparece na lâmina de dona de salão; o post troca de dono de restaurante para dona de salão e para sócios, e de 'você' para 'ele' para 'eu'."
+      }
+     ],
+     "voltas": 0,
+     "aviso": "Nota 52 de 100. Não sai como está: \"Pra mim, contrato bom é o que o dono consegue ler sozinho\" e \"Revisar antes de assinar costuma custar bem menos\" soam como frase montada de redação. \"Por que ninguém lê\" é título que nomeia a parte da explicação, e \"Antes da próxima renovação\" é rótulo de fecho; \"Fornecedor mandou a renovação\" sem dizer quem é o 'você'; \"Ele pensa\" na lâmina 3 e 'Eu procuro' na 6 sem dizer quem conta; \"Esse preço é a multa de rescisão\" aparece sem o preço ter sido dito antes. \"o valor pago pra encerrar o contrato antes do fim\" aparece na lâmina de dona de salão; o post troca de dono de restaurante para dona de salão e para sócios, e de 'você' para 'ele' para 'eu'. O que ficou fraco: gancho (Nada concreto nas 7 primeiras palavras do gancho (pessoa com nome, número, objeto ou lugar)); história (O dono de restaurante é genérico, sem nome, valor de multa ou número; é uma cena típica e não um caso concreto. Não há virada: nada dá errado de fato nem muda, o post só avisa do risco e passa direto ao método); mandaria para alguém (Falta emoção ou humor forte; o tom é de aviso didático, nada que faça alguém querer mostrar a outra pessoa por rir ou sentir. Na lâmina 3 há um pensamento ('vou ter que pagar pra sair?'), mas só uma linha; falta o que ele perde e quem conta mostrar que já viu isso)."
+    },
+    "memoria_usada": [
+     "advocacia-m8",
+     "advocacia-m10"
+    ],
+    "revisao": [],
+    "estilo_visual": "foto_real",
+    "midia_id": "69740a9d-0590-41a9-87d3-4dba1f2c1ff7",
+    "veio_de": [
+     {
+      "tipo": "cadastro",
+      "rotulo": "o que você contou no cadastro",
+      "item": {
+       "aba": "memoria",
+       "ancora": "memoria-advocacia-m8"
+      }
+     },
+     {
+      "tipo": "foto",
+      "rotulo": "foto sua",
+      "item": {
+       "aba": "fotos",
+       "ancora": "midia-69740a9d-0590-41a9-87d3-4dba1f2c1ff7"
+      }
+     }
+    ]
+   }
+  ]
+ }
+}

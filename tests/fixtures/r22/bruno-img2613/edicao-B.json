@@ -1,0 +1,72 @@
+{
+ "versao": 1,
+ "trechos": [
+  {
+   "ini_ms": 1400,
+   "fim_ms": 6120
+  },
+  {
+   "ini_ms": 7240,
+   "fim_ms": 9680
+  },
+  {
+   "ini_ms": 9880,
+   "fim_ms": 11460
+  },
+  {
+   "ini_ms": 11600,
+   "fim_ms": 16060
+  },
+  {
+   "ini_ms": 16500,
+   "fim_ms": 17980
+  },
+  {
+   "ini_ms": 18300,
+   "fim_ms": 25040
+  },
+  {
+   "ini_ms": 25440,
+   "fim_ms": 30573
+  }
+ ],
+ "gancho_tela": {
+  "texto": "Perguntar de verdade é a coisa mais",
+  "ini_ms": 0,
+  "fim_ms": 3000
+ },
+ "legenda": {
+  "estilo": "destaque",
+  "cor_destaque": "#7C3AED",
+  "fonte": "Montserrat",
+  "palavras_por_bloco": 3,
+  "correcoes": []
+ },
+ "duracao_alvo_s": 45,
+ "capa": {
+  "quadro_ms": 1900,
+  "texto": "Perguntar de verdade é a coisa mais"
+ },
+ "aparar": {
+  "inicio_ms": 0,
+  "fim_ms": 30573
+ },
+ "estilo_edicao": {
+  "id": "mentor-firme",
+  "origem": "padrao",
+  "por_que": "Estilo padrão: mentor firme.",
+  "ritmo": "normal",
+  "movimento": "suave",
+  "legenda_tamanho": "normal",
+  "legenda_janela_ms": 1400,
+  "palavra_chave": true,
+  "gancho": {
+   "fonte": "DM Serif Display",
+   "posicao": "topo",
+   "fundo": "caixa",
+   "tom": "claro",
+   "caixa_alta": false,
+   "grifo": "cor"
+  }
+ }
+}

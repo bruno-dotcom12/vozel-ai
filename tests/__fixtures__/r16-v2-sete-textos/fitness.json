@@ -1,0 +1,525 @@
+{
+ "nicho": "fitness",
+ "congelado_de": "data/qualidade/r16/amostra/pautas/fitness.json (amostra v2, 06/10, posts[0])",
+ "analise": {
+  "posts": [
+   {
+    "id": "zyf4MfH9-p1",
+    "rede_principal": "instagram",
+    "formato": "carrossel",
+    "template": "capa-gancho",
+    "hashtags": [
+     "treinodeforca",
+     "depoisdos40",
+     "ribeiraopreto"
+    ],
+    "padrao_inspirador": "carrossel--polemica",
+    "por_que": "Confronta a crença de que desistir é culpa da pessoa, como o viral que questiona uma regra do nicho, e traz uma cena real que a leitora reconhece.",
+    "trilho": "founder",
+    "estrategia_assunto": "Desistir da academia no terceiro mês não é preguiça, é falta de alguém que te ensine.",
+    "fio_da_historia": "A dona Lourdes quase desistiu da academia porque ninguém ensinou o básico a ela, não por causa da idade.",
+    "termos": [
+     {
+      "termo": "avaliação de movimento",
+      "explicacao": "Antes de treinar, o professor olha como você se mexe para saber por onde começar."
+     }
+    ],
+    "dor": {
+     "pensa": "Já passei da idade, todo mundo aqui sabe menos eu.",
+     "perde": "Ela passou 2 anos sem levantar do sofá sem apoio."
+    },
+    "chamada_tipo": "direct",
+    "autor": {
+     "nome": "Luciana Moraes Vidal",
+     "arroba": "",
+     "selo": false
+    },
+    "molde_gancho": "[Momento da desistência]: [o que você faz] e [o que sente].",
+    "leitor": "cliente_final",
+    "arquetipo": "cena_do_grupo",
+    "forma": "frase_sobre_foto",
+    "assunto": "Desistir da academia",
+    "pedido_kit": {
+     "fotos": 3,
+     "numero": false,
+     "para": "a próxima pauta",
+     "texto": "Mande 3 fotos reais desta semana (o trabalho, o produto ou o lugar): com elas, a próxima pauta usa foto sua no lugar de ilustração."
+    },
+    "objetivo": "gerar_clientes",
+    "enderecamento": {
+     "objetivo": "gerar_clientes",
+     "publico": "Mulher de uns 50 anos, moradora de Ribeirão Preto, que já tentou academia grande, se sentiu perdida e acha que passou da idade",
+     "gatilho_identificacao": "Entrar na academia, ninguém olhar, ter vergonha de perguntar como usar o aparelho e sumir no terceiro mês achando que o problema era ela",
+     "acao_esperada": "Chamar a Luciana no direct para ver como seria a aula experimental, e mandar o post para a irmã ou amiga que também largou a academia"
+    },
+    "formato_motor": "carrossel",
+    "origem_tema": "founder",
+    "padrao_referencia": {
+     "nome": "Carrossel com gancho de polêmica",
+     "fonte_url": "https://www.instagram.com/p/DeB_ydVkZCM/"
+    },
+    "chamada_final": "Se você sumiu da academia no terceiro mês, me chama no direct pra ver como seria sua aula experimental.",
+    "precisa_revisao": [
+     "Mande 3 fotos reais desta semana (o trabalho, o produto ou o lugar): com elas, a próxima pauta usa foto sua no lugar de ilustração."
+    ],
+    "padrao_viral": {
+     "nome": "Carrossel com gancho de polêmica",
+     "origem": "ao_vivo"
+    },
+    "destaque": "você para de ir",
+    "direcao_capa": {
+     "cena": "Candid phone photo: a woman around 55, seen from the side, standing hesitant between gym machines in a large gym, looking lost. Light: cold fluorescent ceiling light. Camera: chest height.",
+     "estilo": "fotografia"
+    },
+    "gatilho_salvar": "nenhum",
+    "gatilho_compartilhar": "opiniao_forte",
+    "por_que_este": {
+     "frase": "Abre na culpa que a leitora conhece, conta a cena da dona Lourdes e vira a culpa pro outro lado, um post pra mandar pra irmã."
+    },
+    "principio_aplicado": null,
+    "viral_origem": {
+     "id": "18150320602548178",
+     "nicho": "fitness",
+     "emprestado": false,
+     "formato": "carrossel",
+     "capa": {
+      "layout": "foto-cheia",
+      "posicao_texto": "topo",
+      "tamanho_texto": "grande",
+      "caixa_alta": true,
+      "destaque": "caixa",
+      "fundo": "foto",
+      "elementos": [
+       "caixa de texto solida"
+      ],
+      "palavras": 4
+     },
+     "numero": "3,4x o normal do perfil",
+     "miniatura": "fitness/18150320602548178.webp",
+     "publicado_em": "2026-09-23T19:49:33+00:00",
+     "motivo": "Ela confronta a crença de que o problema é da pessoa e mostra uma cena real.",
+     "dna": {
+      "versao": 1,
+      "quadro": "4:5",
+      "identidade": {
+       "cores": {
+        "fundo": "#1a334d",
+        "texto": "#ffffff",
+        "destaque": "#000000",
+        "apoio": "#ffffff"
+       },
+       "tom_fundo": "foto",
+       "cores_fortes": 1,
+       "fonte_titulo": {
+        "estilo": "serifa-editorial",
+        "peso": "regular"
+       },
+       "fonte_corpo": {
+        "estilo": "serifa-texto",
+        "peso": "regular"
+       },
+       "textura": "foto"
+      },
+      "moldura": {
+       "cabecalho": "nenhum",
+       "rodape": "nenhum",
+       "seta_deslize": false,
+       "numeracao": false,
+       "borda": "nenhuma"
+      },
+      "motivo_recorrente": "caixa retangular de cor sólida sobreposta a fotos espontâneas de celular na academia",
+      "laminas": [
+       {
+        "n": 1,
+        "papel": "capa",
+        "composicao": "cartao",
+        "texto": {
+         "posicao": "topo",
+         "alinhamento": "centro",
+         "tamanho_titulo": "grande",
+         "palavras_titulo": 4,
+         "palavras_corpo": 0,
+         "caixa_alta": true,
+         "grifo": "caixa",
+         "onde_grifo": "o título inteiro"
+        },
+        "imagem": {
+         "tipo": "pessoa",
+         "quem": "pessoa-generica",
+         "enquadramento": "corpo-inteiro",
+         "ocupa": "cheia",
+         "descricao": "homem fazendo supino na academia vestindo calça jeans clara e camiseta preta"
+        },
+        "proporcao": "mais-imagem",
+        "fundo": "foto",
+        "texto_tom": "claro",
+        "funcao": "abre com pergunta provocativa sobre quebra de regra comum em foto real",
+        "texto_visivel": "CALÇA JEANS NA ACADEMIA?!"
+       },
+       {
+        "n": 2,
+        "papel": "miolo",
+        "composicao": "colagem",
+        "texto": {
+         "posicao": "centro",
+         "alinhamento": "centro",
+         "tamanho_titulo": "medio",
+         "palavras_titulo": 15,
+         "palavras_corpo": 0,
+         "caixa_alta": false,
+         "grifo": "caixa",
+         "onde_grifo": "o título inteiro"
+        },
+        "imagem": {
+         "tipo": "bastidor",
+         "quem": "pessoa-generica",
+         "enquadramento": "plano-aberto",
+         "ocupa": "cheia",
+         "descricao": "mosaico de quatro fotos mostrando diferentes alunos treinando de calça jeans e roupas casuais"
+        },
+        "proporcao": "mais-imagem",
+        "fundo": "foto",
+        "texto_tom": "claro",
+        "funcao": "apresenta a tese central com colagem de evidências reais",
+        "texto_visivel": "Conseguimos superar a barreira da “roupa adequada” para a prática de exercícios na Academia da Universidade."
+       },
+       {
+        "n": 3,
+        "papel": "miolo",
+        "composicao": "cartao",
+        "texto": {
+         "posicao": "base",
+         "alinhamento": "centro",
+         "tamanho_titulo": "pequeno",
+         "palavras_titulo": 0,
+         "palavras_corpo": 53,
+         "caixa_alta": false,
+         "grifo": "caixa",
+         "onde_grifo": "o texto inteiro"
+        },
+        "imagem": {
+         "tipo": "pessoa",
+         "quem": "pessoa-generica",
+         "enquadramento": "meio-corpo",
+         "ocupa": "cheia",
+         "descricao": "aluno sentado em aparelho de musculação vestindo calça jeans azul e tênis caramelo"
+        },
+        "proporcao": "mais-imagem",
+        "fundo": "foto",
+        "texto_tom": "escuro",
+        "funcao": "contextualiza o problema histórico e o discurso limitante sobre vestimenta",
+        "texto_visivel": "É reproduzido um discurso de que haveria roupa adequada para fazer exercícios físicos. Isso acontece frequentemente nas aulas de Educação Física na escola..."
+       },
+       {
+        "n": 4,
+        "papel": "miolo",
+        "composicao": "cartao",
+        "texto": {
+         "posicao": "topo",
+         "alinhamento": "centro",
+         "tamanho_titulo": "pequeno",
+         "palavras_titulo": 19,
+         "palavras_corpo": 8,
+         "caixa_alta": false,
+         "grifo": "caixa",
+         "onde_grifo": "os dois blocos"
+        },
+        "imagem": {
+         "tipo": "pessoa",
+         "quem": "pessoa-generica",
+         "enquadramento": "meio-corpo",
+         "ocupa": "cheia",
+         "descricao": "visão superior de aluno de calça jeans fazendo exercício com barra no chão azul"
+        },
+        "proporcao": "mais-imagem",
+        "fundo": "foto",
+        "texto_tom": "escuro",
+        "funcao": "relata a dificuldade de mudar o paradigma e reforça o propósito",
+        "texto_visivel": "Em nossa academia, foram necessários anos para mudar esse paradigma... Facilitar o acesso e reduzir barreiras foi o caminho."
+       },
+       {
+        "n": 5,
+        "papel": "miolo",
+        "composicao": "cartao",
+        "texto": {
+         "posicao": "base",
+         "alinhamento": "centro",
+         "tamanho_titulo": "pequeno",
+         "palavras_titulo": 0,
+         "palavras_corpo": 52,
+         "caixa_alta": false,
+         "grifo": "caixa",
+         "onde_grifo": "o texto inteiro"
+        },
+        "imagem": {
+         "tipo": "bastidor",
+         "quem": "pessoa-generica",
+         "enquadramento": "plano-aberto",
+         "ocupa": "cheia",
+         "descricao": "grupo de rapazes em torno de um aparelho de musculação em sala de treino"
+        },
+        "proporcao": "mais-imagem",
+        "fundo": "foto",
+        "texto_tom": "escuro",
+        "funcao": "descreve o processo prático de mudança de cultura no dia a dia",
+        "texto_visivel": "A cada dia que alguém chegava e às vezes pedia permissão para treinar com a roupa que já estava, proveniente da aula ou do trabalho..."
+       },
+       {
+        "n": 6,
+        "papel": "miolo",
+        "composicao": "cartao",
+        "texto": {
+         "posicao": "base",
+         "alinhamento": "centro",
+         "tamanho_titulo": "pequeno",
+         "palavras_titulo": 0,
+         "palavras_corpo": 29,
+         "caixa_alta": false,
+         "grifo": "caixa",
+         "onde_grifo": "o texto inteiro"
+        },
+        "imagem": {
+         "tipo": "pessoa",
+         "quem": "pessoa-generica",
+         "enquadramento": "meio-corpo",
+         "ocupa": "cheia",
+         "descricao": "três jovens de costas na academia vestindo chinelo, calça jeans larga e bermuda"
+        },
+        "proporcao": "mais-imagem",
+        "fundo": "foto",
+        "texto_tom": "escuro",
+        "funcao": "contrasta a realidade da academia com o padrão irreal das redes sociais",
+        "texto_visivel": "Mesmo com as redes sociais mostrando diariamente “a melhor roupa” para cada modalidade esportiva ou de exercícios... conseguimos superar essa."
+       },
+       {
+        "n": 7,
+        "papel": "fecho",
+        "composicao": "texto-sobre-foto",
+        "texto": {
+         "posicao": "centro",
+         "alinhamento": "centro",
+         "tamanho_titulo": "medio",
+         "palavras_titulo": 4,
+         "palavras_corpo": 31,
+         "caixa_alta": false,
+         "grifo": "nenhum",
+         "onde_grifo": ""
+        },
+        "imagem": {
+         "tipo": "bastidor",
+         "quem": "pessoa-generica",
+         "enquadramento": "plano-aberto",
+         "ocupa": "cheia",
+         "descricao": "dois alunos de calça jeans em aparelhos de musculação sobre piso azul"
+        },
+        "proporcao": "equilibrado",
+        "fundo": "foto",
+        "texto_tom": "claro",
+        "funcao": "conclui com pergunta retórica e reflexão final diretamente sobre a foto",
+        "texto_visivel": "Calça jeans na academia? Sim. Aqui derrubamos a barreira da \"vestimenta ideal\" e mais pessoas fazem exercícios... por que impor mais uma?"
+       }
+      ],
+      "ritmo": "capa com foto polêmica e caixa no topo, miolo com fotos reais e caixas narrativas, fecho reforçando a mensagem",
+      "exige": []
+     }
+    },
+    "virais_ref": [
+     "18214900354360546",
+     "fintech-31",
+     "healthtech-41",
+     "edtech-34"
+    ],
+    "gancho": "Terceiro mês de academia: você para de ir e se culpa",
+    "slides": [
+     {
+      "titulo": "Terceiro mês de academia: você para de ir e se culpa",
+      "texto": "",
+      "cena": "Candid phone photo: a woman around 55, seen from the side, standing hesitant between gym machines in a large gym, looking lost. Light: cold fluorescent ceiling light. Camera: chest height."
+     },
+     {
+      "titulo": "Dona Lourdes, 58 anos, estava no terceiro mês de academia",
+      "texto": "e não usava nenhum aparelho sozinha, com vergonha de perguntar.",
+      "cena": "Candid phone photo: a woman around 58, from behind, standing in front of a leg press machine in a big gym, hands at her sides, unsure. Light: bright overhead gym lights. Camera: over the shoulder.",
+      "visual": {
+       "tipo": "grifo",
+       "trecho": "com vergonha de perguntar"
+      }
+     },
+     {
+      "titulo": "Ela pensava: \"Já passei da idade",
+      "texto": "e todo mundo aqui sabe mais do que eu.\"",
+      "cena": "Candid phone photo: a woman around 58 sitting on a bench at the edge of a gym floor, looking down at her hands while others train blurred behind her. Light: cold ceiling light. Camera: slightly from above.",
+      "visual": {
+       "tipo": "grifo",
+       "trecho": "Já passei da idade"
+      }
+     },
+     {
+      "titulo": "Eu parei com ela por 40 minutos",
+      "texto": "e ensinei só a levantar de uma cadeira, com controle.",
+      "cena": "Candid phone photo: a fitness instructor's hands guiding the elbow of an older woman rising slowly from a plain wooden chair in a quiet studio. Light: soft afternoon window light. Camera: chest height."
+     },
+     {
+      "titulo": "Ela chorou, porque fazia 2 anos",
+      "texto": "que não levantava do sofá sem apoio.",
+      "cena": "Candid phone photo: an older woman standing up from a chair in a small studio, one hand on her chest, face partly turned away, emotional. Light: warm late afternoon window light. Camera: from the side at chest height."
+     },
+     {
+      "titulo": "Ninguém mostrou o básico a ela",
+      "texto": "Ela saía da academia achando que o problema era seu corpo.",
+      "cena": "Candid phone photo: a woman in her fifties walking out of a big gym entrance at dusk with a sports bag, shoulders low. Light: dim evening street light. Camera: from behind at chest height.",
+      "papel": "causa"
+     },
+     {
+      "titulo": "Turma de até 6 pessoas no Passo Firme",
+      "texto": "Me chama no direct pra ver como seria sua aula experimental.",
+      "cena": "Candid phone photo: a small group of six women over 40 training at a studio, an instructor adjusting one woman's posture with a kettlebell. Light: warm light from large windows. Camera: chest height."
+     }
+    ],
+    "legendas": {
+     "instagram": "Terceiro mês de academia: você para de ir e se culpa.\n\nA dona Lourdes, 58 anos, estava quase desistindo da academia onde eu trabalhava, porque não usava aparelho sozinha e tinha vergonha de perguntar.\n\nSentei com ela 40 minutos numa tarde e ensinei só a levantar de uma cadeira com controle. Ela chorou, porque fazia 2 anos que não levantava do sofá sem apoio.\n\nTarde demais pra treinar força eu nunca vi. O que vi foi academia que não sabe receber quem tem 50 ou 60 anos.\n\nNo Passo Firme, a turma é de até 6 pessoas e, antes de treinar, eu olho como você se mexe pra saber por onde começar. Assim ninguém fica perdida.\n\nSe você sumiu da academia no terceiro mês, me chama no direct pra ver como seria sua aula experimental.\n\n#treinodeforca #depoisdos40 #ribeiraopreto",
+     "linkedin": "Terceiro mês de academia: você para de ir e se culpa.\n\nA dona Lourdes, 58 anos, estava quase desistindo da academia onde eu trabalhava. Não usava aparelho sozinha e tinha vergonha de perguntar.\n\nSentei com ela 40 minutos numa tarde e ensinei só a levantar de uma cadeira com controle. Ela chorou, fazia 2 anos que não levantava do sofá sem apoio.\n\nTarde demais pra treinar força eu nunca vi. O que vi foi academia que não sabe receber quem tem 50 ou 60 anos.\n\nNo Passo Firme, a turma é de até 6 pessoas e, antes de treinar, eu olho como você se mexe pra saber por onde começar. Assim ninguém fica perdida.\n\nSe você sumiu da academia no terceiro mês, me chama no direct pra ver como seria sua aula experimental. E manda este post pra irmã ou amiga que também largou.",
+     "x": "Terceiro mês de academia: você para de ir e se culpa.\n\nA dona Lourdes, 58 anos, estava quase desistindo da academia onde eu trabalhava. Não usava aparelho sozinha e tinha vergonha de perguntar.",
+     "facebook": "Terceiro mês de academia: você para de ir e se culpa.\n\nA dona Lourdes, 58 anos, estava quase desistindo da academia onde eu trabalhava. Não usava aparelho sozinha e tinha vergonha de perguntar.\n\nSentei com ela 40 minutos numa tarde e ensinei só a levantar de uma cadeira com controle. Ela chorou, fazia 2 anos que não levantava do sofá sem apoio.\n\nTarde demais pra treinar força eu nunca vi. O que vi foi academia que não sabe receber quem tem 50 ou 60 anos."
+    },
+    "origem_numeros": [
+     {
+      "numero": "58 anos",
+      "fonte": "memoria",
+      "trecho": "A dona Lourdes, 58 anos, estava quase desistindo da academia onde eu trabalhava. Fiquei 40 minutos ensinando só ela a levantar de uma cadeira com controle. Ela"
+     },
+     {
+      "numero": "40 minutos",
+      "fonte": "memoria",
+      "trecho": "quase desistindo da academia onde eu trabalhava. Fiquei 40 minutos ensinando só ela a levantar de uma cadeira com controle. Ela chorou, fazia 2 anos que não"
+     },
+     {
+      "numero": "2 anos",
+      "fonte": "memoria",
+      "trecho": "a levantar de uma cadeira com controle. Ela chorou, fazia 2 anos que não levantava do sofá sem apoio. Naquela noite decidi abrir o meu espaço."
+     },
+     {
+      "numero": "6",
+      "fonte": "memoria",
+      "trecho": "e uma sala alugada atrás de uma padaria. Tinha 8 halteres, 6 elásticos e um tapete emprestado da minha irmã. No segundo mês quase fechei por falta de caixa."
+     },
+     {
+      "numero": "50",
+      "fonte": "memoria",
+      "trecho": "força eu nunca vi. Tem academia que não sabe receber quem tem 50 ou 60 anos. Quando o lugar é feito pra você, o corpo responde, devagar."
+     },
+     {
+      "numero": "60 anos",
+      "fonte": "memoria",
+      "trecho": "nunca vi. Tem academia que não sabe receber quem tem 50 ou 60 anos. Quando o lugar é feito pra você, o corpo responde, devagar."
+     }
+    ],
+    "origem_caso": {
+     "memoria_id": "fitness-m1",
+     "trecho": "A dona Lourdes, 58 anos, estava quase desistindo da academia onde eu trabalhava. Fiquei 40 minutos ensinando só ela a levantar de uma cadeira com controle. Ela chorou, fazia 2 anos que não levantava do sofá sem apoio. Naquela noite decidi abrir o meu espaço."
+    },
+    "cirurgia": {
+     "laminas": [
+      3,
+      5
+     ],
+     "legenda": true,
+     "gatilhos": [
+      "texto_confuso",
+      "texto_confuso",
+      "H11"
+     ],
+     "nota_antes": 71,
+     "dolares": 0.0311,
+     "trocou": false,
+     "nota_depois": 75,
+     "abertos": [
+      "texto_confuso",
+      "texto_confuso",
+      "H11",
+      "voz_ia"
+     ],
+     "motivos_abertos": [
+      "texto_confuso: Na lâmina 4 \"Eu parei com ela\" aparece sem dizer quem é o \"eu\" (instrutor) nas lâminas, e a lâmina 7 \"Passo Firme\" surge sem apresentação. Há duas causas: \"com vergonha de perguntar\" / \"Já passei da idade\" e depois \"Ninguém mostrou o básico",
+      "texto_confuso: As lâminas dão mais de uma causa («vergonha de perguntar e achar que passou da idade» e «ninguém mostrou o básico a ela»): fique com a do fio e tire a outra.",
+      "H11: A lâmina 6 dá a causa como \"ninguém mostrou o básico\" enquanto a 2 e a 3 davam vergonha e idade; e não explica por que levantar da cadeira resolveu a vergonha.",
+      "voz_ia: \"Ela achava que o problema era ela\" tem ritmo de redação pronta, e \"Tarde demais pra treinar força eu nunca vi\" na legenda soa montado. \"Ela achava que o problema era ela\" explica a lição como relatório, sem deixar o leitor completar, e rep"
+     ]
+    },
+    "avaliacao": {
+     "nota": 71,
+     "criterios": {
+      "gancho": 13,
+      "compartilhavel": 20,
+      "utilidade": 8,
+      "historia": 10,
+      "imagem": 11,
+      "voz": 4,
+      "chamada": 5
+     },
+     "descontos": [
+      {
+       "criterio": "gancho",
+       "pontos": 12,
+       "motivo": "A capa \"Terceiro mês de academia: você para de ir e se culpa\" descreve o problema como título e aponta o dedo para o leitor, sem tensão nem cena."
+      },
+      {
+       "criterio": "utilidade",
+       "pontos": 7,
+       "motivo": "Não há lista, passos nem frase pronta para guardar; a lâmina 4 só conta o que foi feito com a Lourdes."
+      },
+      {
+       "criterio": "historia",
+       "pontos": 5,
+       "motivo": "A lâmina 6 \"Ninguém mostrou o básico a ela\" solta uma tese e a lâmina 7 pula para o anúncio sem ligar a cadeira ao treino. A lâmina 6 dá a causa como \"ninguém mostrou o básico\" enquanto a 2 e a 3 davam vergonha e idade; e não explica por que levantar da cadeira resolveu a vergonha."
+      },
+      {
+       "criterio": "imagem",
+       "pontos": 4,
+       "motivo": "Só as lâminas 2 e 3 têm grifo; capa e lâmina 5 (\"2 anos\") ficam sem destaque."
+      },
+      {
+       "criterio": "voz",
+       "pontos": 1,
+       "motivo": "\"Ela saía da academia achando que o problema era seu corpo.\""
+      }
+     ],
+     "zerado": false,
+     "portao": [
+      {
+       "regra": "texto_confuso",
+       "motivo": "Na lâmina 4 \"Eu parei com ela\" aparece sem dizer quem é o \"eu\" (instrutor) nas lâminas, e a lâmina 7 \"Passo Firme\" surge sem apresentação. Há duas causas: \"com vergonha de perguntar\" / \"Já passei da idade\" e depois \"Ninguém mostrou o básico a ela\"."
+      },
+      {
+       "regra": "texto_confuso",
+       "motivo": "As lâminas dão mais de uma causa («vergonha de perguntar e achar que passou da idade» e «ninguém mostrou o básico a ela»): fique com a do fio e tire a outra."
+      }
+     ],
+     "voltas": 0,
+     "aviso": "Nota 71 de 100. Não sai como está: Na lâmina 4 \"Eu parei com ela\" aparece sem dizer quem é o \"eu\" (instrutor) nas lâminas, e a lâmina 7 \"Passo Firme\" surge sem apresentação. Há duas causas: \"com vergonha de perguntar\" / \"Já passei da idade\" e depois \"Ninguém mostrou o básico a ela\"; As lâminas dão mais de uma causa («vergonha de perguntar e achar que passou da idade» e «ninguém mostrou o básico a ela»): fique com a do fio e tire a outra. O que ficou fraco: gancho (A capa \"Terceiro mês de academia: você para de ir e se culpa\" descreve o problema como título e aponta o dedo para o leitor, sem tensão nem cena); salvaria (Não há lista, passos nem frase pronta para guardar; a lâmina 4 só conta o que foi feito com a Lourdes); história (A lâmina 6 \"Ninguém mostrou o básico a ela\" solta uma tese e a lâmina 7 pula para o anúncio sem ligar a cadeira ao treino. A lâmina 6 dá a causa como \"ninguém mostrou o básico\" enquanto a 2 e a 3 davam vergonha e idade; e não explica por que levantar da cadeira resolveu a vergonha)."
+    },
+    "memoria_usada": [
+     "fitness-m1",
+     "fitness-m7"
+    ],
+    "revisao": [
+     {
+      "texto": "Mande 3 fotos reais desta semana (o trabalho, o produto ou o lugar): com elas, a próxima pauta usa foto sua no lugar de ilustração.",
+      "nivel": "sugestao"
+     }
+    ],
+    "estilo_visual": "foto_ia_realista",
+    "veio_de": [
+     {
+      "tipo": "cadastro",
+      "rotulo": "o que você contou no cadastro",
+      "item": {
+       "aba": "memoria",
+       "ancora": "memoria-fitness-m1"
+      }
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,89 @@
+{
+ "versao": "amostra-r16-texto-v1",
+ "dado_em": "2026-10-06",
+ "quem": "Bruno",
+ "como": "Bruno leu o texto dos 8 posts na página (sem imagem) e mandou as frases no chat; o balde é inferido da frase pelo Maestro (ele não marcou balde).",
+ "pedido": "Analise textos humanos em reddit, emails feito por gente real, x, faca uma analise de como escrver mais normal e brasileira, analise posts que tenham lingaugem humana ( nao gaste api, gaste token ) e assim treine o nosso modelo com texto humanizado, apos consertar, faca as imagens",
+ "avaliacoes": [
+  {
+   "id": "r16-f25dba32de",
+   "vaga": 1,
+   "nicho": "pets",
+   "formato": "carrossel",
+   "origem": "motor",
+   "rodada": "r16-texto",
+   "balde_inferido": "jogaria",
+   "frase": "muito IA, esta sem gancho humanizada e provocante, nao conta hitoria de forma fluida, a pessoa fica confusa ao ler para saber oq esta acontecendo"
+  },
+  {
+   "id": "r16-b38c20a9c5",
+   "vaga": 2,
+   "nicho": "fitness",
+   "formato": "carrossel",
+   "origem": "motor",
+   "rodada": "r16-texto",
+   "balde_inferido": "postaria",
+   "frase": "gosto, aprofundaria um pouco mais com validacao de dor disso mas gostei"
+  },
+  {
+   "id": "r16-2d23fe7808",
+   "vaga": 3,
+   "nicho": "ecommerce-dtc",
+   "formato": "carrossel",
+   "origem": "motor",
+   "rodada": "r16-texto",
+   "balde_inferido": "jogaria",
+   "frase": "muito IA tambem e ainda continue na mesma reclamacao que fiz ( a pessoa nao sabe se o problema e erva antiga ou erva que esquentou dms) decide um caminho e aprofunde nele"
+  },
+  {
+   "id": "r16-bf44dc6398",
+   "vaga": 4,
+   "nicho": "imobiliario",
+   "formato": "carrossel",
+   "origem": "motor",
+   "rodada": "r16-texto",
+   "balde_inferido": "editaria",
+   "frase": "nao entendi muito o pq do papel da matricula, explicar mais sobre ela, pq ficou em divida, nao explicou muito a dor e preocupacao"
+  },
+  {
+   "id": "r16-69f21f9e5e",
+   "vaga": 5,
+   "nicho": "fintech",
+   "formato": "carrossel",
+   "origem": "motor",
+   "rodada": "r16-texto",
+   "balde_inferido": "jogaria",
+   "frase": "gancho fraco com muito jeito de IA, dificul de entender a historia tb"
+  },
+  {
+   "id": "r16-a7a00f7d31",
+   "vaga": 6,
+   "nicho": "saas-b2b",
+   "formato": "roteiro",
+   "origem": "motor",
+   "rodada": "r16-texto",
+   "balde_inferido": "postaria",
+   "frase": "bom post"
+  },
+  {
+   "id": "r16-88a7f8e872",
+   "vaga": 7,
+   "nicho": "alimentacao",
+   "formato": "carrossel",
+   "origem": "motor",
+   "rodada": "r16-texto",
+   "balde_inferido": "jogaria",
+   "frase": "dificil leitura, nao entendi muito a dor nem a problematica, textos confusos"
+  },
+  {
+   "id": "r16-ed7695ffee",
+   "vaga": 8,
+   "nicho": "advocacia",
+   "formato": "carrossel",
+   "origem": "motor",
+   "rodada": "r16-texto",
+   "balde_inferido": "jogaria",
+   "frase": "dificil de entender tb, muito confuso, sem gancho direto para atacar a dor e preencher a atencao da pessoa"
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "versao": "amostra-r16-v2",
+ "dado_em": "2026-10-06",
+ "quem": "Bruno",
+ "como": "Por áudio transcrito no chat, depois de ver a página com imagem e arte (amostra v2).",
+ "geral": "Analisar se está humanizado, com fluidez e com cadência simples e fácil para todo mundo entender. Não precisa fazer outra amostra (está demorando muito e gastando muito). Faça a análise, corrija, ponha o juiz para analisar, faça uma auditoria se corrigiu realmente tudo que foi dito, pergunte tudo que for possível, e diga os próximos passos.",
+ "avaliacoes": [
+  {
+   "id": "r16-0f72c3c041",
+   "vaga": 1,
+   "nicho": "pets",
+   "formato": "carrossel",
+   "rodada": "r16-v2",
+   "frase": "Imagens muito boas, gancho bom. Fonte meio muito simples nas outras lâminas. A história não está boa: as frases não se coligam, a pessoa não entende ('O Thor se estressava quando a brincadeira esquentava... Eu fiquei olhando e vi que a bagunça no calor era o problema. Passei ele para um grupo menor...'). Voz não muito humanizada. Faltou história."
+  },
+  {
+   "id": "r16-9cdb020e02",
+   "vaga": 2,
+   "nicho": "fitness",
+   "formato": "carrossel",
+   "rodada": "r16-v2",
+   "frase": "Tá bom. Lâmina 4 ('Eu parei com ela por 40 minutos e ensinei só a levantar de uma cadeira com controle') não está humanizada. Fonte ruim, muito simples, e muda ao longo do post. O resto legal: falta humanização e fluidez entre as lâminas, contar realmente uma história, e fontes boas."
+  },
+  {
+   "id": "r16-29aeab0876",
+   "vaga": 3,
+   "nicho": "ecommerce-dtc",
+   "formato": "carrossel",
+   "rodada": "r16-v2",
+   "frase": "Lâmina 3: 'Por que a erva queima' numa fonte e 'a minha boca?' em outra, dentro do mesmo texto. A história está boa, pegando só a água fervendo e não a moagem: a moagem vai para outro post. Contar uma história de cada vez."
+  },
+  {
+   "id": "r16-f6aee9dec6",
+   "vaga": 4,
+   "nicho": "imobiliario",
+   "formato": "carrossel",
+   "rodada": "r16-v2",
+   "frase": "Gancho ruim porque a capa não tem imagem: a pessoa tem de arrastar para ver uma imagem; a frase com imagem no fundo, como nos outros. História legal mas confusa: não ficou claro quem pediu a matrícula (a compradora ou a corretora) nem por que três meses depois ela comprou outro."
+  },
+  {
+   "id": "r16-eb1b96a83b",
+   "vaga": 5,
+   "nicho": "fintech",
+   "formato": "carrossel",
+   "rodada": "r16-v2",
+   "frase": "Gancho: não entendi nada, muito ruim, sem imagem ('Vânia apagou a mensagem de cobrança da mensalidade antes de enviar': quem envia? é só apagar?). Fluidez ruim, frases difíceis, não coliga as lâminas. Legal a chamada final e a forma de contar."
+  },
+  {
+   "id": "r16-a7a00f7d31",
+   "vaga": 6,
+   "nicho": "saas-b2b",
+   "formato": "roteiro",
+   "rodada": "r16-v2",
+   "frase": "Legal a história; aprofundaria mais para ter mais história, senão o roteiro do vídeo fica muito rápido."
+  },
+  {
+   "id": "r16-959d833882",
+   "vaga": 7,
+   "nicho": "alimentacao",
+   "formato": "carrossel",
+   "rodada": "r16-v2",
+   "frase": "Gostei. Use como referência de design: as fotos, a chamada final e o gancho. Um bom post."
+  },
+  {
+   "id": "r16-41f0f1230a",
+   "vaga": 8,
+   "nicho": "advocacia",
+   "formato": "carrossel",
+   "rodada": "r16-v2",
+   "frase": "Não entendi a história. Fotos muito boas, fonte muito boa, parabéns. Mas 'o dono do restaurante recebe a renovação': renovação de quê? 'Se o fornecedor piorar': como assim? 'Por que ninguém lê': muita IA ainda. As imagens e as fontes melhoraram bastante, continue. Falta fluidez entre as lâminas e a história em si."
+  }
+ ]
+}

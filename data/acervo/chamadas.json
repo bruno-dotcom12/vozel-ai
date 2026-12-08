@@ -1,0 +1,2153 @@
+{
+  "versao": 1,
+  "gerado_em": "2026-10-04T16:15:44.585Z",
+  "geral": {
+    "posts": 725,
+    "por_tipo": {
+      "sem_chamada": {
+        "n": 346,
+        "parte": 0.477,
+        "multiplo_mediano": 3.44
+      },
+      "direct": {
+        "n": 25,
+        "parte": 0.034,
+        "multiplo_mediano": 2.93
+      },
+      "compartilhar": {
+        "n": 16,
+        "parte": 0.022,
+        "multiplo_mediano": 4.62
+      },
+      "link": {
+        "n": 113,
+        "parte": 0.156,
+        "multiplo_mediano": 3.05
+      },
+      "comentar": {
+        "n": 134,
+        "parte": 0.185,
+        "multiplo_mediano": 4.19
+      },
+      "seguir_curtir": {
+        "n": 32,
+        "parte": 0.044,
+        "multiplo_mediano": 3.68
+      },
+      "material_dm": {
+        "n": 49,
+        "parte": 0.068,
+        "multiplo_mediano": 3.64
+      },
+      "salvar": {
+        "n": 10,
+        "parte": 0.014,
+        "multiplo_mediano": 5.24
+      }
+    }
+  },
+  "nicho": {
+    "advocacia": {
+      "posts": 16,
+      "por_tipo": {
+        "sem_chamada": {
+          "n": 12,
+          "parte": 0.75,
+          "multiplo_mediano": 3.36
+        },
+        "direct": {
+          "n": 2,
+          "parte": 0.125,
+          "multiplo_mediano": 9.43
+        },
+        "compartilhar": {
+          "n": 1,
+          "parte": 0.063,
+          "multiplo_mediano": 6.86
+        },
+        "link": {
+          "n": 1,
+          "parte": 0.063,
+          "multiplo_mediano": 1.86
+        }
+      }
+    },
+    "agro": {
+      "posts": 14,
+      "por_tipo": {
+        "comentar": {
+          "n": 6,
+          "parte": 0.429,
+          "multiplo_mediano": 7.09
+        },
+        "sem_chamada": {
+          "n": 6,
+          "parte": 0.429,
+          "multiplo_mediano": 3.14
+        },
+        "direct": {
+          "n": 1,
+          "parte": 0.071,
+          "multiplo_mediano": 1.88
+        },
+        "compartilhar": {
+          "n": 1,
+          "parte": 0.071,
+          "multiplo_mediano": 1.56
+        }
+      }
+    },
+    "alimentacao": {
+      "posts": 10,
+      "por_tipo": {
+        "sem_chamada": {
+          "n": 8,
+          "parte": 0.8,
+          "multiplo_mediano": 3.25
+        },
+        "comentar": {
+          "n": 2,
+          "parte": 0.2,
+          "multiplo_mediano": 4.4
+        }
+      }
+    },
+    "arquitetura": {
+      "posts": 6,
+      "por_tipo": {
+        "sem_chamada": {
+          "n": 4,
+          "parte": 0.667,
+          "multiplo_mediano": 10.5
+        },
+        "seguir_curtir": {
+          "n": 2,
+          "parte": 0.333,
+          "multiplo_mediano": 8.46
+        }
+      }
+    },
+    "artesanato": {
+      "posts": 4,
+      "por_tipo": {
+        "comentar": {
+          "n": 2,
+          "parte": 0.5,
+          "multiplo_mediano": 24.06
+        },
+        "sem_chamada": {
+          "n": 1,
+          "parte": 0.25,
+          "multiplo_mediano": 8.01
+        },
+        "link": {
+          "n": 1,
+          "parte": 0.25,
+          "multiplo_mediano": 3.16
+        }
+      }
+    },
+    "automotivo": {
+      "posts": 7,
+      "por_tipo": {
+        "comentar": {
+          "n": 2,
+          "parte": 0.286,
+          "multiplo_mediano": 16.61
+        },
+        "sem_chamada": {
+          "n": 4,
+          "parte": 0.571,
+          "multiplo_mediano": 11.54
+        },
+        "seguir_curtir": {
+          "n": 1,
+          "parte": 0.143,
+          "multiplo_mediano": 1.64
+        }
+      }
+    },
+    "beleza": {
+      "posts": 4,
+      "por_tipo": {
+        "sem_chamada": {
+          "n": 4,
+          "parte": 1,
+          "multiplo_mediano": 7.52
+        }
+      }
+    },
+    "construcao": {
+      "posts": 1,
+      "por_tipo": {
+        "direct": {
+          "n": 1,
+          "parte": 1,
+          "multiplo_mediano": 79.81
+        }
+      }
+    },
+    "consultoria": {
+      "posts": 10,
+      "por_tipo": {
+        "comentar": {
+          "n": 2,
+          "parte": 0.2,
+          "multiplo_mediano": 110.47
+        },
+        "material_dm": {
+          "n": 1,
+          "parte": 0.1,
+          "multiplo_mediano": 34.57
+        },
+        "sem_chamada": {
+          "n": 4,
+          "parte": 0.4,
+          "multiplo_mediano": 6.75
+        },
+        "link": {
+          "n": 2,
+          "parte": 0.2,
+          "multiplo_mediano": 2.06
+        },
+        "direct": {
+          "n": 1,
+          "parte": 0.1,
+          "multiplo_mediano": 2
+        }
+      }
+    },
+    "contabilidade": {
+      "posts": 18,
+      "por_tipo": {
+        "sem_chamada": {
+          "n": 6,
+          "parte": 0.333,
+          "multiplo_mediano": 5.43
+        },
+        "link": {
+          "n": 6,
+          "parte": 0.333,
+          "multiplo_mediano": 8.24
+        },
+        "material_dm": {
+          "n": 2,
+          "parte": 0.111,
+          "multiplo_mediano": 5.26
+        },
+        "seguir_curtir": {
+          "n": 1,
+          "parte": 0.056,
+          "multiplo_mediano": 4.12
+        },
+        "comentar": {
+          "n": 3,
+          "parte": 0.167,
+          "multiplo_mediano": 2.18
+        }
+      }
+    },
+    "ecommerce-dtc": {
+      "posts": 229,
+      "por_tipo": {
+        "comentar": {
+          "n": 37,
+          "parte": 0.162,
+          "multiplo_mediano": 2.63
+        },
+        "material_dm": {
+          "n": 23,
+          "parte": 0.1,
+          "multiplo_mediano": 3.32
+        },
+        "link": {
+          "n": 49,
+          "parte": 0.214,
+          "multiplo_mediano": 2.38
+        },
+        "sem_chamada": {
+          "n": 111,
+          "parte": 0.485,
+          "multiplo_mediano": 2.39
+        },
+        "seguir_curtir": {
+          "n": 4,
+          "parte": 0.017,
+          "multiplo_mediano": 1.94
+        },
+        "direct": {
+          "n": 3,
+          "parte": 0.013,
+          "multiplo_mediano": 3.31
+        },
+        "compartilhar": {
+          "n": 1,
+          "parte": 0.004,
+          "multiplo_mediano": 1.64
+        },
+        "salvar": {
+          "n": 1,
+          "parte": 0.004,
+          "multiplo_mediano": 1.51
+        }
+      }
+    },
+    "edtech": {
+      "posts": 29,
+      "por_tipo": {
+        "seguir_curtir": {
+          "n": 2,
+          "parte": 0.069,
+          "multiplo_mediano": 39.26
+        },
+        "compartilhar": {
+          "n": 2,
+          "parte": 0.069,
+          "multiplo_mediano": 18.56
+        },
+        "sem_chamada": {
+          "n": 8,
+          "parte": 0.276,
+          "multiplo_mediano": 3.81
+        },
+        "comentar": {
+          "n": 9,
+          "parte": 0.31,
+          "multiplo_mediano": 2.59
+        },
+        "link": {
+          "n": 6,
+          "parte": 0.207,
+          "multiplo_mediano": 2.09
+        },
+        "material_dm": {
+          "n": 1,
+          "parte": 0.034,
+          "multiplo_mediano": 6.02
+        },
+        "salvar": {
+          "n": 1,
+          "parte": 0.034,
+          "multiplo_mediano": 4.38
+        }
+      }
+    },
+    "energia-solar": {
+      "posts": 1,
+      "por_tipo": {
+        "link": {
+          "n": 1,
+          "parte": 1,
+          "multiplo_mediano": 6.58
+        }
+      }
+    },
+    "escolas": {
+      "posts": 13,
+      "por_tipo": {
+        "comentar": {
+          "n": 2,
+          "parte": 0.154,
+          "multiplo_mediano": 189.12
+        },
+        "material_dm": {
+          "n": 5,
+          "parte": 0.385,
+          "multiplo_mediano": 2.56
+        },
+        "sem_chamada": {
+          "n": 5,
+          "parte": 0.385,
+          "multiplo_mediano": 5.6
+        },
+        "salvar": {
+          "n": 1,
+          "parte": 0.077,
+          "multiplo_mediano": 6.17
+        }
+      }
+    },
+    "estetica": {
+      "posts": 5,
+      "por_tipo": {
+        "sem_chamada": {
+          "n": 4,
+          "parte": 0.8,
+          "multiplo_mediano": 4.6
+        },
+        "direct": {
+          "n": 1,
+          "parte": 0.2,
+          "multiplo_mediano": 22.1
+        }
+      }
+    },
+    "eventos": {
+      "posts": 11,
+      "por_tipo": {
+        "sem_chamada": {
+          "n": 10,
+          "parte": 0.909,
+          "multiplo_mediano": 3.96
+        },
+        "seguir_curtir": {
+          "n": 1,
+          "parte": 0.091,
+          "multiplo_mediano": 2.1
+        }
+      }
+    },
+    "farmacia": {
+      "posts": 2,
+      "por_tipo": {
+        "sem_chamada": {
+          "n": 1,
+          "parte": 0.5,
+          "multiplo_mediano": 25.7
+        },
+        "link": {
+          "n": 1,
+          "parte": 0.5,
+          "multiplo_mediano": 1.59
+        }
+      }
+    },
+    "financas-pessoais": {
+      "posts": 14,
+      "por_tipo": {
+        "link": {
+          "n": 1,
+          "parte": 0.071,
+          "multiplo_mediano": 27.97
+        },
+        "compartilhar": {
+          "n": 2,
+          "parte": 0.143,
+          "multiplo_mediano": 9.31
+        },
+        "seguir_curtir": {
+          "n": 5,
+          "parte": 0.357,
+          "multiplo_mediano": 5.66
+        },
+        "sem_chamada": {
+          "n": 4,
+          "parte": 0.286,
+          "multiplo_mediano": 3.56
+        },
+        "salvar": {
+          "n": 1,
+          "parte": 0.071,
+          "multiplo_mediano": 1.98
+        },
+        "comentar": {
+          "n": 1,
+          "parte": 0.071,
+          "multiplo_mediano": 1.59
+        }
+      }
+    },
+    "fintech": {
+      "posts": 19,
+      "por_tipo": {
+        "comentar": {
+          "n": 4,
+          "parte": 0.211,
+          "multiplo_mediano": 4.03
+        },
+        "link": {
+          "n": 4,
+          "parte": 0.211,
+          "multiplo_mediano": 3.06
+        },
+        "sem_chamada": {
+          "n": 7,
+          "parte": 0.368,
+          "multiplo_mediano": 3.35
+        },
+        "material_dm": {
+          "n": 3,
+          "parte": 0.158,
+          "multiplo_mediano": 2.46
+        },
+        "seguir_curtir": {
+          "n": 1,
+          "parte": 0.053,
+          "multiplo_mediano": 3.12
+        }
+      }
+    },
+    "fisioterapia": {
+      "posts": 19,
+      "por_tipo": {
+        "link": {
+          "n": 4,
+          "parte": 0.211,
+          "multiplo_mediano": 6.56
+        },
+        "sem_chamada": {
+          "n": 7,
+          "parte": 0.368,
+          "multiplo_mediano": 5
+        },
+        "comentar": {
+          "n": 4,
+          "parte": 0.211,
+          "multiplo_mediano": 8
+        },
+        "seguir_curtir": {
+          "n": 3,
+          "parte": 0.158,
+          "multiplo_mediano": 2.63
+        },
+        "direct": {
+          "n": 1,
+          "parte": 0.053,
+          "multiplo_mediano": 2.06
+        }
+      }
+    },
+    "fitness": {
+      "posts": 9,
+      "por_tipo": {
+        "comentar": {
+          "n": 3,
+          "parte": 0.333,
+          "multiplo_mediano": 4.76
+        },
+        "sem_chamada": {
+          "n": 3,
+          "parte": 0.333,
+          "multiplo_mediano": 14.86
+        },
+        "seguir_curtir": {
+          "n": 1,
+          "parte": 0.111,
+          "multiplo_mediano": 12.61
+        },
+        "link": {
+          "n": 1,
+          "parte": 0.111,
+          "multiplo_mediano": 3.05
+        },
+        "direct": {
+          "n": 1,
+          "parte": 0.111,
+          "multiplo_mediano": 2.68
+        }
+      }
+    },
+    "fotografia": {
+      "posts": 8,
+      "por_tipo": {
+        "sem_chamada": {
+          "n": 7,
+          "parte": 0.875,
+          "multiplo_mediano": 3.38
+        },
+        "comentar": {
+          "n": 1,
+          "parte": 0.125,
+          "multiplo_mediano": 4.51
+        }
+      }
+    },
+    "franquias": {
+      "posts": 17,
+      "por_tipo": {
+        "comentar": {
+          "n": 7,
+          "parte": 0.412,
+          "multiplo_mediano": 18.23
+        },
+        "sem_chamada": {
+          "n": 5,
+          "parte": 0.294,
+          "multiplo_mediano": 2.82
+        },
+        "material_dm": {
+          "n": 2,
+          "parte": 0.118,
+          "multiplo_mediano": 14.15
+        },
+        "link": {
+          "n": 1,
+          "parte": 0.059,
+          "multiplo_mediano": 15.03
+        },
+        "direct": {
+          "n": 1,
+          "parte": 0.059,
+          "multiplo_mediano": 2.93
+        },
+        "salvar": {
+          "n": 1,
+          "parte": 0.059,
+          "multiplo_mediano": 1.57
+        }
+      }
+    },
+    "healthtech": {
+      "posts": 46,
+      "por_tipo": {
+        "sem_chamada": {
+          "n": 23,
+          "parte": 0.5,
+          "multiplo_mediano": 4.24
+        },
+        "compartilhar": {
+          "n": 5,
+          "parte": 0.109,
+          "multiplo_mediano": 4.03
+        },
+        "link": {
+          "n": 6,
+          "parte": 0.13,
+          "multiplo_mediano": 4.38
+        },
+        "comentar": {
+          "n": 7,
+          "parte": 0.152,
+          "multiplo_mediano": 4.15
+        },
+        "salvar": {
+          "n": 1,
+          "parte": 0.022,
+          "multiplo_mediano": 6.09
+        },
+        "material_dm": {
+          "n": 1,
+          "parte": 0.022,
+          "multiplo_mediano": 5.92
+        },
+        "seguir_curtir": {
+          "n": 2,
+          "parte": 0.043,
+          "multiplo_mediano": 4.61
+        },
+        "direct": {
+          "n": 1,
+          "parte": 0.022,
+          "multiplo_mediano": 3.77
+        }
+      }
+    },
+    "hotelaria": {
+      "posts": 2,
+      "por_tipo": {
+        "link": {
+          "n": 2,
+          "parte": 1,
+          "multiplo_mediano": 2.19
+        }
+      }
+    },
+    "ia-dev": {
+      "posts": 19,
+      "por_tipo": {
+        "direct": {
+          "n": 1,
+          "parte": 0.053,
+          "multiplo_mediano": 61.66
+        },
+        "sem_chamada": {
+          "n": 4,
+          "parte": 0.211,
+          "multiplo_mediano": 4.34
+        },
+        "seguir_curtir": {
+          "n": 3,
+          "parte": 0.158,
+          "multiplo_mediano": 3.27
+        },
+        "comentar": {
+          "n": 8,
+          "parte": 0.421,
+          "multiplo_mediano": 4.26
+        },
+        "link": {
+          "n": 2,
+          "parte": 0.105,
+          "multiplo_mediano": 3.3
+        },
+        "material_dm": {
+          "n": 1,
+          "parte": 0.053,
+          "multiplo_mediano": 1.85
+        }
+      }
+    },
+    "imobiliario": {
+      "posts": 16,
+      "por_tipo": {
+        "comentar": {
+          "n": 4,
+          "parte": 0.25,
+          "multiplo_mediano": 12.76
+        },
+        "sem_chamada": {
+          "n": 6,
+          "parte": 0.375,
+          "multiplo_mediano": 4
+        },
+        "direct": {
+          "n": 6,
+          "parte": 0.375,
+          "multiplo_mediano": 2.48
+        }
+      }
+    },
+    "industria": {
+      "posts": 1,
+      "por_tipo": {
+        "link": {
+          "n": 1,
+          "parte": 1,
+          "multiplo_mediano": 8.63
+        }
+      }
+    },
+    "logistica": {
+      "posts": 5,
+      "por_tipo": {
+        "link": {
+          "n": 1,
+          "parte": 0.2,
+          "multiplo_mediano": 17.47
+        },
+        "sem_chamada": {
+          "n": 4,
+          "parte": 0.8,
+          "multiplo_mediano": 2.86
+        }
+      }
+    },
+    "marketing-agencias": {
+      "posts": 25,
+      "por_tipo": {
+        "material_dm": {
+          "n": 2,
+          "parte": 0.08,
+          "multiplo_mediano": 39.39
+        },
+        "sem_chamada": {
+          "n": 11,
+          "parte": 0.44,
+          "multiplo_mediano": 8.18
+        },
+        "salvar": {
+          "n": 1,
+          "parte": 0.04,
+          "multiplo_mediano": 23.43
+        },
+        "link": {
+          "n": 3,
+          "parte": 0.12,
+          "multiplo_mediano": 2.23
+        },
+        "comentar": {
+          "n": 7,
+          "parte": 0.28,
+          "multiplo_mediano": 5.73
+        },
+        "direct": {
+          "n": 1,
+          "parte": 0.04,
+          "multiplo_mediano": 1.88
+        }
+      }
+    },
+    "maternidade-infantil": {
+      "posts": 12,
+      "por_tipo": {
+        "link": {
+          "n": 6,
+          "parte": 0.5,
+          "multiplo_mediano": 3.86
+        },
+        "sem_chamada": {
+          "n": 5,
+          "parte": 0.417,
+          "multiplo_mediano": 2.33
+        },
+        "direct": {
+          "n": 1,
+          "parte": 0.083,
+          "multiplo_mediano": 1.69
+        }
+      }
+    },
+    "medicina": {
+      "posts": 10,
+      "por_tipo": {
+        "link": {
+          "n": 2,
+          "parte": 0.2,
+          "multiplo_mediano": 15.18
+        },
+        "sem_chamada": {
+          "n": 6,
+          "parte": 0.6,
+          "multiplo_mediano": 2.11
+        },
+        "comentar": {
+          "n": 1,
+          "parte": 0.1,
+          "multiplo_mediano": 5.29
+        },
+        "compartilhar": {
+          "n": 1,
+          "parte": 0.1,
+          "multiplo_mediano": 3.71
+        }
+      }
+    },
+    "moda": {
+      "posts": 8,
+      "por_tipo": {
+        "material_dm": {
+          "n": 3,
+          "parte": 0.375,
+          "multiplo_mediano": 2.56
+        },
+        "sem_chamada": {
+          "n": 4,
+          "parte": 0.5,
+          "multiplo_mediano": 4.13
+        },
+        "comentar": {
+          "n": 1,
+          "parte": 0.125,
+          "multiplo_mediano": 1.99
+        }
+      }
+    },
+    "musica": {
+      "posts": 2,
+      "por_tipo": {
+        "sem_chamada": {
+          "n": 1,
+          "parte": 0.5,
+          "multiplo_mediano": 53.3
+        },
+        "seguir_curtir": {
+          "n": 1,
+          "parte": 0.5,
+          "multiplo_mediano": 5.37
+        }
+      }
+    },
+    "nutricao": {
+      "posts": 6,
+      "por_tipo": {
+        "sem_chamada": {
+          "n": 5,
+          "parte": 0.833,
+          "multiplo_mediano": 3.65
+        },
+        "link": {
+          "n": 1,
+          "parte": 0.167,
+          "multiplo_mediano": 4.78
+        }
+      }
+    },
+    "odontologia": {
+      "posts": 10,
+      "por_tipo": {
+        "direct": {
+          "n": 1,
+          "parte": 0.1,
+          "multiplo_mediano": 13.82
+        },
+        "link": {
+          "n": 1,
+          "parte": 0.1,
+          "multiplo_mediano": 12.61
+        },
+        "sem_chamada": {
+          "n": 7,
+          "parte": 0.7,
+          "multiplo_mediano": 3.21
+        },
+        "comentar": {
+          "n": 1,
+          "parte": 0.1,
+          "multiplo_mediano": 5.94
+        }
+      }
+    },
+    "pets": {
+      "posts": 23,
+      "por_tipo": {
+        "sem_chamada": {
+          "n": 7,
+          "parte": 0.304,
+          "multiplo_mediano": 3.65
+        },
+        "compartilhar": {
+          "n": 1,
+          "parte": 0.043,
+          "multiplo_mediano": 133.57
+        },
+        "direct": {
+          "n": 1,
+          "parte": 0.043,
+          "multiplo_mediano": 39.03
+        },
+        "link": {
+          "n": 4,
+          "parte": 0.174,
+          "multiplo_mediano": 4.67
+        },
+        "seguir_curtir": {
+          "n": 2,
+          "parte": 0.087,
+          "multiplo_mediano": 7.13
+        },
+        "material_dm": {
+          "n": 2,
+          "parte": 0.087,
+          "multiplo_mediano": 7.37
+        },
+        "comentar": {
+          "n": 4,
+          "parte": 0.174,
+          "multiplo_mediano": 4.74
+        },
+        "salvar": {
+          "n": 2,
+          "parte": 0.087,
+          "multiplo_mediano": 4.85
+        }
+      }
+    },
+    "psicologia": {
+      "posts": 9,
+      "por_tipo": {
+        "sem_chamada": {
+          "n": 6,
+          "parte": 0.667,
+          "multiplo_mediano": 7.26
+        },
+        "comentar": {
+          "n": 3,
+          "parte": 0.333,
+          "multiplo_mediano": 6.99
+        }
+      }
+    },
+    "saas-b2b": {
+      "posts": 20,
+      "por_tipo": {
+        "comentar": {
+          "n": 1,
+          "parte": 0.05,
+          "multiplo_mediano": 28.03
+        },
+        "sem_chamada": {
+          "n": 16,
+          "parte": 0.8,
+          "multiplo_mediano": 3.99
+        },
+        "seguir_curtir": {
+          "n": 1,
+          "parte": 0.05,
+          "multiplo_mediano": 15.52
+        },
+        "link": {
+          "n": 2,
+          "parte": 0.1,
+          "multiplo_mediano": 12.06
+        }
+      }
+    },
+    "seguros": {
+      "posts": 5,
+      "por_tipo": {
+        "sem_chamada": {
+          "n": 4,
+          "parte": 0.8,
+          "multiplo_mediano": 8.83
+        },
+        "comentar": {
+          "n": 1,
+          "parte": 0.2,
+          "multiplo_mediano": 3.59
+        }
+      }
+    },
+    "servicos-locais": {
+      "posts": 15,
+      "por_tipo": {
+        "comentar": {
+          "n": 5,
+          "parte": 0.333,
+          "multiplo_mediano": 11.68
+        },
+        "sem_chamada": {
+          "n": 10,
+          "parte": 0.667,
+          "multiplo_mediano": 6.34
+        }
+      }
+    },
+    "ti-servicos": {
+      "posts": 3,
+      "por_tipo": {
+        "material_dm": {
+          "n": 3,
+          "parte": 1,
+          "multiplo_mediano": 2.73
+        }
+      }
+    },
+    "turismo": {
+      "posts": 22,
+      "por_tipo": {
+        "comentar": {
+          "n": 6,
+          "parte": 0.273,
+          "multiplo_mediano": 4.55
+        },
+        "compartilhar": {
+          "n": 2,
+          "parte": 0.091,
+          "multiplo_mediano": 24.69
+        },
+        "link": {
+          "n": 4,
+          "parte": 0.182,
+          "multiplo_mediano": 3.78
+        },
+        "sem_chamada": {
+          "n": 6,
+          "parte": 0.273,
+          "multiplo_mediano": 3.58
+        },
+        "salvar": {
+          "n": 1,
+          "parte": 0.045,
+          "multiplo_mediano": 12.14
+        },
+        "seguir_curtir": {
+          "n": 2,
+          "parte": 0.091,
+          "multiplo_mediano": 5.61
+        },
+        "direct": {
+          "n": 1,
+          "parte": 0.045,
+          "multiplo_mediano": 3.63
+        }
+      }
+    }
+  },
+  "tipo_de_conta": {
+    "criador_especialista": {
+      "posts": 405,
+      "por_tipo": {
+        "sem_chamada": {
+          "n": 187,
+          "parte": 0.462,
+          "multiplo_mediano": 4.01
+        },
+        "direct": {
+          "n": 11,
+          "parte": 0.027,
+          "multiplo_mediano": 3.31
+        },
+        "compartilhar": {
+          "n": 15,
+          "parte": 0.037,
+          "multiplo_mediano": 5.2
+        },
+        "comentar": {
+          "n": 90,
+          "parte": 0.222,
+          "multiplo_mediano": 4.37
+        },
+        "seguir_curtir": {
+          "n": 25,
+          "parte": 0.062,
+          "multiplo_mediano": 3.95
+        },
+        "link": {
+          "n": 46,
+          "parte": 0.114,
+          "multiplo_mediano": 3.2
+        },
+        "material_dm": {
+          "n": 23,
+          "parte": 0.057,
+          "multiplo_mediano": 3.64
+        },
+        "salvar": {
+          "n": 8,
+          "parte": 0.02,
+          "multiplo_mediano": 6.13
+        }
+      }
+    },
+    "founder_pessoal": {
+      "posts": 118,
+      "por_tipo": {
+        "sem_chamada": {
+          "n": 80,
+          "parte": 0.678,
+          "multiplo_mediano": 2.93
+        },
+        "link": {
+          "n": 14,
+          "parte": 0.119,
+          "multiplo_mediano": 2.8
+        },
+        "comentar": {
+          "n": 20,
+          "parte": 0.169,
+          "multiplo_mediano": 3.88
+        },
+        "material_dm": {
+          "n": 1,
+          "parte": 0.008,
+          "multiplo_mediano": 2.01
+        },
+        "compartilhar": {
+          "n": 1,
+          "parte": 0.008,
+          "multiplo_mediano": 1.64
+        },
+        "seguir_curtir": {
+          "n": 1,
+          "parte": 0.008,
+          "multiplo_mediano": 15.52
+        },
+        "direct": {
+          "n": 1,
+          "parte": 0.008,
+          "multiplo_mediano": 3.63
+        }
+      }
+    },
+    "marca_produto": {
+      "posts": 68,
+      "por_tipo": {
+        "sem_chamada": {
+          "n": 25,
+          "parte": 0.368,
+          "multiplo_mediano": 2.67
+        },
+        "comentar": {
+          "n": 11,
+          "parte": 0.162,
+          "multiplo_mediano": 6.76
+        },
+        "direct": {
+          "n": 4,
+          "parte": 0.059,
+          "multiplo_mediano": 2.75
+        },
+        "link": {
+          "n": 23,
+          "parte": 0.338,
+          "multiplo_mediano": 2.25
+        },
+        "material_dm": {
+          "n": 4,
+          "parte": 0.059,
+          "multiplo_mediano": 7.36
+        },
+        "salvar": {
+          "n": 1,
+          "parte": 0.015,
+          "multiplo_mediano": 1.57
+        }
+      }
+    },
+    "servico_local": {
+      "posts": 49,
+      "por_tipo": {
+        "sem_chamada": {
+          "n": 22,
+          "parte": 0.449,
+          "multiplo_mediano": 3.57
+        },
+        "comentar": {
+          "n": 7,
+          "parte": 0.143,
+          "multiplo_mediano": 11.68
+        },
+        "seguir_curtir": {
+          "n": 2,
+          "parte": 0.041,
+          "multiplo_mediano": 1.87
+        },
+        "direct": {
+          "n": 9,
+          "parte": 0.184,
+          "multiplo_mediano": 2.7
+        },
+        "material_dm": {
+          "n": 4,
+          "parte": 0.082,
+          "multiplo_mediano": 8.04
+        },
+        "link": {
+          "n": 5,
+          "parte": 0.102,
+          "multiplo_mediano": 2.12
+        }
+      }
+    },
+    "outro": {
+      "posts": 12,
+      "por_tipo": {
+        "sem_chamada": {
+          "n": 6,
+          "parte": 0.5,
+          "multiplo_mediano": 6.74
+        },
+        "link": {
+          "n": 4,
+          "parte": 0.333,
+          "multiplo_mediano": 6.56
+        },
+        "comentar": {
+          "n": 1,
+          "parte": 0.083,
+          "multiplo_mediano": 10.34
+        },
+        "seguir_curtir": {
+          "n": 1,
+          "parte": 0.083,
+          "multiplo_mediano": 5.37
+        }
+      }
+    },
+    "plataforma_saas": {
+      "posts": 73,
+      "por_tipo": {
+        "link": {
+          "n": 21,
+          "parte": 0.288,
+          "multiplo_mediano": 3.27
+        },
+        "material_dm": {
+          "n": 17,
+          "parte": 0.233,
+          "multiplo_mediano": 3.32
+        },
+        "sem_chamada": {
+          "n": 26,
+          "parte": 0.356,
+          "multiplo_mediano": 2.17
+        },
+        "seguir_curtir": {
+          "n": 3,
+          "parte": 0.041,
+          "multiplo_mediano": 2.27
+        },
+        "comentar": {
+          "n": 5,
+          "parte": 0.068,
+          "multiplo_mediano": 2.02
+        },
+        "salvar": {
+          "n": 1,
+          "parte": 0.014,
+          "multiplo_mediano": 1.51
+        }
+      }
+    }
+  },
+  "objetivo": {
+    "opiniao": {
+      "posts": 130,
+      "por_tipo": {
+        "sem_chamada": {
+          "n": 81,
+          "parte": 0.623,
+          "multiplo_mediano": 4.29
+        },
+        "compartilhar": {
+          "n": 3,
+          "parte": 0.023,
+          "multiplo_mediano": 6.86
+        },
+        "link": {
+          "n": 7,
+          "parte": 0.054,
+          "multiplo_mediano": 2.5
+        },
+        "comentar": {
+          "n": 32,
+          "parte": 0.246,
+          "multiplo_mediano": 7.15
+        },
+        "material_dm": {
+          "n": 1,
+          "parte": 0.008,
+          "multiplo_mediano": 13.7
+        },
+        "seguir_curtir": {
+          "n": 4,
+          "parte": 0.031,
+          "multiplo_mediano": 4.08
+        },
+        "salvar": {
+          "n": 1,
+          "parte": 0.008,
+          "multiplo_mediano": 6.17
+        },
+        "direct": {
+          "n": 1,
+          "parte": 0.008,
+          "multiplo_mediano": 1.88
+        }
+      }
+    },
+    "educar": {
+      "posts": 220,
+      "por_tipo": {
+        "direct": {
+          "n": 10,
+          "parte": 0.045,
+          "multiplo_mediano": 7.27
+        },
+        "sem_chamada": {
+          "n": 67,
+          "parte": 0.305,
+          "multiplo_mediano": 2.95
+        },
+        "compartilhar": {
+          "n": 8,
+          "parte": 0.036,
+          "multiplo_mediano": 9.85
+        },
+        "comentar": {
+          "n": 47,
+          "parte": 0.214,
+          "multiplo_mediano": 4.57
+        },
+        "seguir_curtir": {
+          "n": 19,
+          "parte": 0.086,
+          "multiplo_mediano": 4.08
+        },
+        "material_dm": {
+          "n": 24,
+          "parte": 0.109,
+          "multiplo_mediano": 4.74
+        },
+        "link": {
+          "n": 36,
+          "parte": 0.164,
+          "multiplo_mediano": 3.96
+        },
+        "salvar": {
+          "n": 9,
+          "parte": 0.041,
+          "multiplo_mediano": 4.38
+        }
+      }
+    },
+    "historia": {
+      "posts": 67,
+      "por_tipo": {
+        "sem_chamada": {
+          "n": 53,
+          "parte": 0.791,
+          "multiplo_mediano": 3.27
+        },
+        "seguir_curtir": {
+          "n": 2,
+          "parte": 0.03,
+          "multiplo_mediano": 9.85
+        },
+        "comentar": {
+          "n": 6,
+          "parte": 0.09,
+          "multiplo_mediano": 3.78
+        },
+        "link": {
+          "n": 5,
+          "parte": 0.075,
+          "multiplo_mediano": 3.94
+        },
+        "direct": {
+          "n": 1,
+          "parte": 0.015,
+          "multiplo_mediano": 2.68
+        }
+      }
+    },
+    "desejo_produto": {
+      "posts": 47,
+      "por_tipo": {
+        "sem_chamada": {
+          "n": 31,
+          "parte": 0.66,
+          "multiplo_mediano": 2.62
+        },
+        "comentar": {
+          "n": 8,
+          "parte": 0.17,
+          "multiplo_mediano": 6.68
+        },
+        "material_dm": {
+          "n": 3,
+          "parte": 0.064,
+          "multiplo_mediano": 6.6
+        },
+        "link": {
+          "n": 2,
+          "parte": 0.043,
+          "multiplo_mediano": 2.79
+        },
+        "seguir_curtir": {
+          "n": 2,
+          "parte": 0.043,
+          "multiplo_mediano": 2.33
+        },
+        "direct": {
+          "n": 1,
+          "parte": 0.021,
+          "multiplo_mediano": 2.93
+        }
+      }
+    },
+    "comunidade": {
+      "posts": 116,
+      "por_tipo": {
+        "sem_chamada": {
+          "n": 72,
+          "parte": 0.621,
+          "multiplo_mediano": 3.48
+        },
+        "direct": {
+          "n": 1,
+          "parte": 0.009,
+          "multiplo_mediano": 1.88
+        },
+        "comentar": {
+          "n": 25,
+          "parte": 0.216,
+          "multiplo_mediano": 2.63
+        },
+        "link": {
+          "n": 11,
+          "parte": 0.095,
+          "multiplo_mediano": 3.63
+        },
+        "seguir_curtir": {
+          "n": 5,
+          "parte": 0.043,
+          "multiplo_mediano": 2.27
+        },
+        "compartilhar": {
+          "n": 2,
+          "parte": 0.017,
+          "multiplo_mediano": 2.84
+        }
+      }
+    },
+    "prova": {
+      "posts": 26,
+      "por_tipo": {
+        "sem_chamada": {
+          "n": 19,
+          "parte": 0.731,
+          "multiplo_mediano": 3.15
+        },
+        "material_dm": {
+          "n": 3,
+          "parte": 0.115,
+          "multiplo_mediano": 5.92
+        },
+        "link": {
+          "n": 3,
+          "parte": 0.115,
+          "multiplo_mediano": 2.09
+        },
+        "comentar": {
+          "n": 1,
+          "parte": 0.038,
+          "multiplo_mediano": 4.51
+        }
+      }
+    },
+    "venda_direta": {
+      "posts": 89,
+      "por_tipo": {
+        "link": {
+          "n": 47,
+          "parte": 0.528,
+          "multiplo_mediano": 2.55
+        },
+        "direct": {
+          "n": 11,
+          "parte": 0.124,
+          "multiplo_mediano": 3.31
+        },
+        "comentar": {
+          "n": 6,
+          "parte": 0.067,
+          "multiplo_mediano": 1.73
+        },
+        "material_dm": {
+          "n": 18,
+          "parte": 0.202,
+          "multiplo_mediano": 2.56
+        },
+        "sem_chamada": {
+          "n": 6,
+          "parte": 0.067,
+          "multiplo_mediano": 2.49
+        },
+        "compartilhar": {
+          "n": 1,
+          "parte": 0.011,
+          "multiplo_mediano": 3.3
+        }
+      }
+    },
+    "humor": {
+      "posts": 30,
+      "por_tipo": {
+        "sem_chamada": {
+          "n": 17,
+          "parte": 0.567,
+          "multiplo_mediano": 5
+        },
+        "comentar": {
+          "n": 9,
+          "parte": 0.3,
+          "multiplo_mediano": 4.01
+        },
+        "compartilhar": {
+          "n": 2,
+          "parte": 0.067,
+          "multiplo_mediano": 68
+        },
+        "link": {
+          "n": 2,
+          "parte": 0.067,
+          "multiplo_mediano": 5.14
+        }
+      }
+    }
+  },
+  "contas": {
+    "appnoz": {
+      "acima": {
+        "posts": 1,
+        "por_tipo": {
+          "link": {
+            "n": 1,
+            "parte": 1,
+            "multiplo_mediano": 2.7
+          }
+        }
+      },
+      "todos": {
+        "posts": 6,
+        "por_tipo": {
+          "link": {
+            "n": 2,
+            "parte": 0.333,
+            "multiplo_mediano": 1.85
+          },
+          "sem_chamada": {
+            "n": 4,
+            "parte": 0.667,
+            "multiplo_mediano": 0.22
+          }
+        }
+      }
+    },
+    "backstage.ed": {
+      "acima": {
+        "posts": 2,
+        "por_tipo": {
+          "sem_chamada": {
+            "n": 2,
+            "parte": 1,
+            "multiplo_mediano": 2.83
+          }
+        }
+      },
+      "todos": {
+        "posts": 6,
+        "por_tipo": {
+          "sem_chamada": {
+            "n": 5,
+            "parte": 0.833,
+            "multiplo_mediano": 1.14
+          },
+          "comentar": {
+            "n": 1,
+            "parte": 0.167,
+            "multiplo_mediano": 0.86
+          }
+        }
+      }
+    },
+    "eletricaandra": {
+      "acima": {
+        "posts": 0,
+        "por_tipo": {}
+      },
+      "todos": {
+        "posts": 6,
+        "por_tipo": {
+          "sem_chamada": {
+            "n": 5,
+            "parte": 0.833,
+            "multiplo_mediano": 1
+          },
+          "comentar": {
+            "n": 1,
+            "parte": 0.167,
+            "multiplo_mediano": 0.3
+          }
+        }
+      }
+    },
+    "julianomarchesine": {
+      "acima": {
+        "posts": 0,
+        "por_tipo": {}
+      },
+      "todos": {
+        "posts": 6,
+        "por_tipo": {
+          "sem_chamada": {
+            "n": 6,
+            "parte": 1,
+            "multiplo_mediano": 0.85
+          }
+        }
+      }
+    },
+    "tahidegmont": {
+      "acima": {
+        "posts": 2,
+        "por_tipo": {
+          "sem_chamada": {
+            "n": 2,
+            "parte": 1,
+            "multiplo_mediano": 5.53
+          }
+        }
+      },
+      "todos": {
+        "posts": 6,
+        "por_tipo": {
+          "link": {
+            "n": 1,
+            "parte": 0.167,
+            "multiplo_mediano": 0.69
+          },
+          "sem_chamada": {
+            "n": 5,
+            "parte": 0.833,
+            "multiplo_mediano": 1.13
+          }
+        }
+      }
+    }
+  },
+  "concorrentes": {
+    "eletricaandra": {
+      "usuarios": [
+        "eletriza_a_eletrica",
+        "shoppingdaeletricidade"
+      ],
+      "acima": {
+        "posts": 2,
+        "por_tipo": {
+          "sem_chamada": {
+            "n": 2,
+            "parte": 1,
+            "multiplo_mediano": 3.25
+          }
+        }
+      },
+      "todos": {
+        "posts": 12,
+        "por_tipo": {
+          "sem_chamada": {
+            "n": 11,
+            "parte": 0.917,
+            "multiplo_mediano": 1
+          },
+          "direct": {
+            "n": 1,
+            "parte": 0.083,
+            "multiplo_mediano": 1
+          }
+        }
+      }
+    },
+    "appnoz": {
+      "usuarios": [
+        "happmobi",
+        "comunitive_com"
+      ],
+      "acima": {
+        "posts": 3,
+        "por_tipo": {
+          "link": {
+            "n": 3,
+            "parte": 1,
+            "multiplo_mediano": 6
+          }
+        }
+      },
+      "todos": {
+        "posts": 12,
+        "por_tipo": {
+          "link": {
+            "n": 11,
+            "parte": 0.917,
+            "multiplo_mediano": 0.94
+          },
+          "sem_chamada": {
+            "n": 1,
+            "parte": 0.083,
+            "multiplo_mediano": 0.59
+          }
+        }
+      }
+    },
+    "tahidegmont": {
+      "usuarios": [
+        "carlacostamarcapessoal",
+        "betaflybrandmakers"
+      ],
+      "acima": {
+        "posts": 1,
+        "por_tipo": {
+          "sem_chamada": {
+            "n": 1,
+            "parte": 1,
+            "multiplo_mediano": 1.43
+          }
+        }
+      },
+      "todos": {
+        "posts": 12,
+        "por_tipo": {
+          "link": {
+            "n": 2,
+            "parte": 0.167,
+            "multiplo_mediano": null
+          },
+          "sem_chamada": {
+            "n": 9,
+            "parte": 0.75,
+            "multiplo_mediano": 1.03
+          },
+          "comentar": {
+            "n": 1,
+            "parte": 0.083,
+            "multiplo_mediano": 0.94
+          }
+        }
+      }
+    },
+    "backstage.ed": {
+      "usuarios": [
+        "omeroassessoria"
+      ],
+      "acima": {
+        "posts": 2,
+        "por_tipo": {
+          "comentar": {
+            "n": 1,
+            "parte": 0.5,
+            "multiplo_mediano": 1.33
+          },
+          "sem_chamada": {
+            "n": 1,
+            "parte": 0.5,
+            "multiplo_mediano": 1.78
+          }
+        }
+      },
+      "todos": {
+        "posts": 6,
+        "por_tipo": {
+          "sem_chamada": {
+            "n": 5,
+            "parte": 0.833,
+            "multiplo_mediano": 0.86
+          },
+          "comentar": {
+            "n": 1,
+            "parte": 0.167,
+            "multiplo_mediano": 1.33
+          }
+        }
+      }
+    },
+    "erva-e-cuia": {
+      "usuarios": [
+        "ervamatesantiago",
+        "ervamatecristalina"
+      ],
+      "acima": {
+        "posts": 3,
+        "por_tipo": {
+          "sem_chamada": {
+            "n": 3,
+            "parte": 1,
+            "multiplo_mediano": 1.8
+          }
+        }
+      },
+      "todos": {
+        "posts": 12,
+        "por_tipo": {
+          "sem_chamada": {
+            "n": 9,
+            "parte": 0.75,
+            "multiplo_mediano": 1.09
+          },
+          "link": {
+            "n": 1,
+            "parte": 0.083,
+            "multiplo_mediano": 0.42
+          },
+          "comentar": {
+            "n": 2,
+            "parte": 0.167,
+            "multiplo_mediano": 0.63
+          }
+        }
+      }
+    },
+    "conciliai": {
+      "usuarios": [
+        "conciliadoradecartao",
+        "kaminobr"
+      ],
+      "acima": {
+        "posts": 5,
+        "por_tipo": {
+          "sem_chamada": {
+            "n": 4,
+            "parte": 0.8,
+            "multiplo_mediano": 2.1
+          },
+          "link": {
+            "n": 1,
+            "parte": 0.2,
+            "multiplo_mediano": 1.25
+          }
+        }
+      },
+      "todos": {
+        "posts": 12,
+        "por_tipo": {
+          "sem_chamada": {
+            "n": 8,
+            "parte": 0.667,
+            "multiplo_mediano": 1.17
+          },
+          "link": {
+            "n": 4,
+            "parte": 0.333,
+            "multiplo_mediano": 0.73
+          }
+        }
+      }
+    },
+    "cobra-facil": {
+      "usuarios": [
+        "meujota",
+        "cora.contapj"
+      ],
+      "acima": {
+        "posts": 3,
+        "por_tipo": {
+          "sem_chamada": {
+            "n": 1,
+            "parte": 0.333,
+            "multiplo_mediano": 18.04
+          },
+          "direct": {
+            "n": 1,
+            "parte": 0.333,
+            "multiplo_mediano": 12.26
+          },
+          "comentar": {
+            "n": 1,
+            "parte": 0.333,
+            "multiplo_mediano": 1.52
+          }
+        }
+      },
+      "todos": {
+        "posts": 12,
+        "por_tipo": {
+          "sem_chamada": {
+            "n": 6,
+            "parte": 0.5,
+            "multiplo_mediano": 0.72
+          },
+          "link": {
+            "n": 2,
+            "parte": 0.167,
+            "multiplo_mediano": 0.21
+          },
+          "material_dm": {
+            "n": 1,
+            "parte": 0.083,
+            "multiplo_mediano": 1
+          },
+          "direct": {
+            "n": 1,
+            "parte": 0.083,
+            "multiplo_mediano": 12.26
+          },
+          "comentar": {
+            "n": 2,
+            "parte": 0.167,
+            "multiplo_mediano": 0.9
+          }
+        }
+      }
+    },
+    "mare-alta": {
+      "usuarios": [
+        "clickinterativo",
+        "godigiital"
+      ],
+      "acima": {
+        "posts": 2,
+        "por_tipo": {
+          "link": {
+            "n": 1,
+            "parte": 0.5,
+            "multiplo_mediano": 1.22
+          },
+          "direct": {
+            "n": 1,
+            "parte": 0.5,
+            "multiplo_mediano": 1.3
+          }
+        }
+      },
+      "todos": {
+        "posts": 12,
+        "por_tipo": {
+          "sem_chamada": {
+            "n": 6,
+            "parte": 0.5,
+            "multiplo_mediano": 1
+          },
+          "link": {
+            "n": 2,
+            "parte": 0.167,
+            "multiplo_mediano": 1.05
+          },
+          "direct": {
+            "n": 3,
+            "parte": 0.25,
+            "multiplo_mediano": 1
+          },
+          "comentar": {
+            "n": 1,
+            "parte": 0.083,
+            "multiplo_mediano": null
+          }
+        }
+      }
+    },
+    "consultorio-raiz": {
+      "usuarios": [
+        "revalorizarpsicologiaclinica",
+        "institutopensare.oficial"
+      ],
+      "acima": {
+        "posts": 3,
+        "por_tipo": {
+          "salvar": {
+            "n": 1,
+            "parte": 0.333,
+            "multiplo_mediano": 41.47
+          },
+          "sem_chamada": {
+            "n": 2,
+            "parte": 0.667,
+            "multiplo_mediano": 1.34
+          }
+        }
+      },
+      "todos": {
+        "posts": 12,
+        "por_tipo": {
+          "compartilhar": {
+            "n": 1,
+            "parte": 0.083,
+            "multiplo_mediano": 0.27
+          },
+          "link": {
+            "n": 1,
+            "parte": 0.083,
+            "multiplo_mediano": 0.65
+          },
+          "comentar": {
+            "n": 1,
+            "parte": 0.083,
+            "multiplo_mediano": 0.67
+          },
+          "salvar": {
+            "n": 1,
+            "parte": 0.083,
+            "multiplo_mediano": 41.47
+          },
+          "sem_chamada": {
+            "n": 4,
+            "parte": 0.333,
+            "multiplo_mediano": 1.33
+          },
+          "direct": {
+            "n": 4,
+            "parte": 0.333,
+            "multiplo_mediano": 0.62
+          }
+        }
+      }
+    },
+    "passo-firme": {
+      "usuarios": [
+        "academia40maisoficial",
+        "true40studio"
+      ],
+      "acima": {
+        "posts": 3,
+        "por_tipo": {
+          "direct": {
+            "n": 1,
+            "parte": 0.333,
+            "multiplo_mediano": 1.67
+          },
+          "link": {
+            "n": 1,
+            "parte": 0.333,
+            "multiplo_mediano": 2.67
+          },
+          "sem_chamada": {
+            "n": 1,
+            "parte": 0.333,
+            "multiplo_mediano": 3.31
+          }
+        }
+      },
+      "todos": {
+        "posts": 12,
+        "por_tipo": {
+          "direct": {
+            "n": 2,
+            "parte": 0.167,
+            "multiplo_mediano": 1
+          },
+          "link": {
+            "n": 3,
+            "parte": 0.25,
+            "multiplo_mediano": 1
+          },
+          "sem_chamada": {
+            "n": 7,
+            "parte": 0.583,
+            "multiplo_mediano": 1
+          }
+        }
+      }
+    },
+    "pata-mansa": {
+      "usuarios": [
+        "doguinhosparkhotel",
+        "hotelzinhosummerpet"
+      ],
+      "acima": {
+        "posts": 4,
+        "por_tipo": {
+          "sem_chamada": {
+            "n": 3,
+            "parte": 0.75,
+            "multiplo_mediano": 5.28
+          },
+          "comentar": {
+            "n": 1,
+            "parte": 0.25,
+            "multiplo_mediano": 7.9
+          }
+        }
+      },
+      "todos": {
+        "posts": 12,
+        "por_tipo": {
+          "sem_chamada": {
+            "n": 10,
+            "parte": 0.833,
+            "multiplo_mediano": 1.05
+          },
+          "comentar": {
+            "n": 1,
+            "parte": 0.083,
+            "multiplo_mediano": 7.9
+          },
+          "link": {
+            "n": 1,
+            "parte": 0.083,
+            "multiplo_mediano": 1
+          }
+        }
+      }
+    },
+    "casa-certa": {
+      "usuarios": [
+        "marcioraposoimoveis",
+        "cunhaimobiliaria.al"
+      ],
+      "acima": {
+        "posts": 3,
+        "por_tipo": {
+          "sem_chamada": {
+            "n": 2,
+            "parte": 0.667,
+            "multiplo_mediano": 1.5
+          },
+          "link": {
+            "n": 1,
+            "parte": 0.333,
+            "multiplo_mediano": 2.1
+          }
+        }
+      },
+      "todos": {
+        "posts": 12,
+        "por_tipo": {
+          "sem_chamada": {
+            "n": 9,
+            "parte": 0.75,
+            "multiplo_mediano": 1
+          },
+          "direct": {
+            "n": 2,
+            "parte": 0.167,
+            "multiplo_mediano": null
+          },
+          "link": {
+            "n": 1,
+            "parte": 0.083,
+            "multiplo_mediano": 2.1
+          }
+        }
+      }
+    }
+  }
+}

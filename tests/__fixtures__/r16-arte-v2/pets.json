@@ -1,0 +1,567 @@
+{
+ "nicho": "pets",
+ "kit": false,
+ "analise": {
+  "id": "VGK2Ii8v",
+  "url": "https://sem-site.social.ai/pata-mansa-creche-e-banho-64umj8",
+  "nicho": "pets",
+  "resumo_negocio": "Pata Mansa: creche, hotelzinho e banho para cachorro que é tratado como gente Público: Tutores de cachorro que trabalham fora e buscam um lugar confiável para deixar o cão",
+  "publico": "Tutores de cachorro que trabalham fora e buscam um lugar confiável para deixar o cão",
+  "tom_de_voz": "Calorosa e direta, frases curtas, primeira pessoa no trilho da Jéssica e voz de equipe no da marca, linguagem simples do dia a dia, com humor leve e sem regionalismo.",
+  "posicionamento": "Pata Mansa: creche, hotelzinho e banho para cachorro que é tratado como gente",
+  "pilares": [
+   {
+    "nome": "Problema do cliente",
+    "descricao": "Posts que nomeiam a dor que o produto resolve, com exemplos do dia a dia de quem compra."
+   },
+   {
+    "nome": "Bastidor e opinião",
+    "descricao": "O que o time aprende construindo a empresa, contado em primeira pessoa e com posição clara."
+   },
+   {
+    "nome": "Prova e resultado",
+    "descricao": "Casos, números e relatos reais, só quando existirem e estiverem autorizados."
+   }
+  ],
+  "diagnostico": [
+   {
+    "titulo": "Ainda não sabemos o que já funcionou com o seu público",
+    "texto": "Registre curtidas, comentários e alcance dos posts publicados. O próximo lote aprende com isso."
+   },
+   {
+    "titulo": "Horários ainda são hipótese",
+    "texto": "Sem dados da sua audiência, os horários do calendário são pontos de partida para teste. Revise depois de 2 semanas."
+   },
+   {
+    "titulo": "Mais contexto deixa a pauta mais parecida com você",
+    "texto": "Adicione o @ das redes e grave 1 minuto contando sobre a empresa."
+   }
+  ],
+  "estrategia": [
+   {
+    "rede": "instagram",
+    "frequencia_semanal": 1,
+    "foco": "Rede do plano: posts do calendário abaixo, com horários para testar."
+   }
+  ],
+  "posts": [
+   {
+    "id": "VGK2Ii8v-p1",
+    "rede_principal": "instagram",
+    "formato": "carrossel",
+    "template": "capa-gancho",
+    "gancho": "Todo tutor pergunta no portão: \"mas vai ter briga?\"",
+    "slides": [
+     {
+      "titulo": "Todo tutor pergunta no portão: \"mas vai ter briga?\"",
+      "texto": "",
+      "cena": "Candid phone photo: a Brazilian woman in her 30s holding a leash at a dog daycare gate, a labrador sitting beside her, other dogs blurred in the yard behind. Light: bright morning sun through the gate bars. Camera: chest height, slightly from the side."
+     },
+     {
+      "titulo": "No terceiro dia, o Thor, um labrador, mordeu de leve outro cachorro",
+      "texto": "e todo mundo queria tirar ele do grupo.",
+      "cena": "Candid phone photo: two dog daycare workers standing with arms crossed in a sunny yard, a yellow labrador sitting apart on the ground, other dogs playing blurred behind. Light: harsh midday sun. Camera: from a distance, eye level."
+     },
+     {
+      "titulo": "O Thor se estressava",
+      "texto": "quando a brincadeira esquentava demais, perto do meio-dia.",
+      "cena": "Candid phone photo: a group of dogs running and wrestling in a dusty sunny yard, a labrador at the edge panting with ears back. Light: strong overhead midday sun. Camera: low angle at dog height.",
+      "papel": "causa"
+     },
+     {
+      "titulo": "Eu fiquei olhando e vi que a bagunça no calor era o problema",
+      "texto": "Passei ele pra um grupo menor, com pausa antes do meio-dia.",
+      "cena": "Candid phone photo: a small group of calm dogs resting in the shade of a covered patio, a woman's hand pouring water into a bowl. Light: soft shade with warm sunlight at the edges. Camera: from above, over the shoulder."
+     },
+     {
+      "titulo": "O Thor nunca mais mordeu ninguém e hoje é o mascote",
+      "texto": "Antes de escolher creche, pergunte: quantos cachorros ficam com cada pessoa?",
+      "cena": "Candid phone photo: a labrador lying relaxed on a cool tiled floor in a dog daycare, a worker's legs and hand scratching his head. Light: soft light from a side window. Camera: low angle, floor level.",
+      "visual": {
+       "tipo": "checklist",
+       "itens": [
+        "Quantos cachorros ficam com cada monitor?",
+        "Separam por porte e temperamento?",
+        "Tem um dia de teste antes de começar?"
+       ]
+      }
+     },
+     {
+      "titulo": "Seu medo é briga?\nVem ver como seria o dia",
+      "texto": "Me chama no direct e eu conto como seria o dia de avaliação (um dia de teste pra ver com que grupo o seu cachorro fica tranquilo).",
+      "cena": "Candid phone photo: a dog owner in their 30s handing a leash to a smiling daycare worker at the front gate of a daycare, both seen from behind and the side. Light: warm early morning sun. Camera: chest height, from the side."
+     }
+    ],
+    "legendas": {
+     "instagram": "Todo tutor pergunta no portão: \"mas vai ter briga?\"\n\nEu entendo o medo, né. Você trabalha o dia todo e o bichinho fica num lugar onde você não está olhando.\n\nO Thor, um labrador, mordeu de leve outro cachorro no terceiro dia, e todo mundo queria tirar ele. Eu fiquei olhando e vi que ele só se estressava quando a brincadeira esquentava no calor. Passei ele pra um grupo menor, com pausa antes do meio-dia, e ele nunca mais mordeu ninguém.\n\nPor isso aqui são no máximo 8 cachorros por monitor, separados por porte e temperamento, e antes de começar tem o dia de avaliação, um dia de teste pra ver com que grupo o seu cachorro fica tranquilo. Briga acontece onde mistura todo mundo sem olhar, aqui a gente olha.\n\nSe o seu medo é briga, me chama no direct e eu conto como seria o dia de avaliação do seu cachorro.\n\n#creche #cachorro #cuiaba",
+     "linkedin": "Todo tutor pergunta no portão: \"mas vai ter briga?\"\n\nEu entendo o medo, né. Você trabalha o dia todo e o bichinho fica num lugar onde você não está olhando.\n\nO Thor, um labrador, mordeu de leve outro cachorro no terceiro dia, e todo mundo queria tirar ele. Eu fiquei olhando e vi que ele só se estressava quando a brincadeira esquentava no calor. Passei ele pra um grupo menor, com pausa antes do meio-dia, e ele nunca mais mordeu ninguém.\n\nPor isso aqui são no máximo 8 cachorros por monitor, separados por porte e temperamento, e antes de começar tem o dia de avaliação, um dia de teste pra ver com que grupo o seu cachorro fica tranquilo. Briga acontece onde mistura todo mundo sem olhar, aqui a gente olha.\n\nSe o seu medo é briga, me chama no direct e eu conto como seria o dia de avaliação do seu cachorro.",
+     "x": "Todo tutor pergunta no portão: \"mas vai ter briga?\"\n\nEu entendo o medo, né. Você trabalha o dia todo e o bichinho fica num lugar onde você não está olhando.",
+     "facebook": "Todo tutor pergunta no portão: \"mas vai ter briga?\"\n\nEu entendo o medo, né. Você trabalha o dia todo e o bichinho fica num lugar onde você não está olhando.\n\nO Thor, um labrador, mordeu de leve outro cachorro no terceiro dia, e todo mundo queria tirar ele. Eu fiquei olhando e vi que ele só se estressava quando a brincadeira esquentava no calor. Passei ele pra um grupo menor, com pausa antes do meio-dia, e ele nunca mais mordeu ninguém."
+    },
+    "hashtags": [
+     "creche",
+     "cachorro",
+     "cuiaba"
+    ],
+    "padrao_inspirador": "carrossel--contraintuitivo",
+    "por_que": "Abre com a pergunta que trava o tutor e revela o motivo real do comportamento nas lâminas, como o viral que explica um comportamento pelo motivo que ninguém vê.",
+    "trilho": "founder",
+    "estrategia_assunto": "Creche boa separa e diz não, porque mais cachorro brincando não deixa o seu mais feliz.",
+    "fio_da_historia": "O Thor mordeu no terceiro dia porque a brincadeira agitada no calor o estressava, e um grupo menor com pausa resolveu.",
+    "termos": [
+     {
+      "termo": "dia de avaliação",
+      "explicacao": "um dia de teste para ver com que grupo o cachorro fica tranquilo"
+     }
+    ],
+    "dor": {
+     "pensa": "E se ele brigar e ninguém estiver olhando?",
+     "perde": "A paz de trabalhar sem pensar no cachorro o dia todo."
+    },
+    "chamada_tipo": "direct",
+    "autor": {
+     "nome": "Jéssica Arruda Campos",
+     "arroba": "",
+     "selo": false
+    },
+    "molde_gancho": "Todo [quem] pergunta [onde]: \"[a dúvida do grupo]?\"",
+    "leitor": "cliente_final",
+    "arquetipo": "cena_do_grupo",
+    "forma": "frase_sobre_foto",
+    "assunto": "Medo de briga",
+    "pedido_kit": {
+     "fotos": 3,
+     "numero": false,
+     "para": "a próxima pauta",
+     "texto": "Mande 3 fotos reais desta semana (o trabalho, o produto ou o lugar): com elas, a próxima pauta usa foto sua no lugar de ilustração."
+    },
+    "objetivo": "gerar_clientes",
+    "enderecamento": {
+     "objetivo": "gerar_clientes",
+     "publico": "Tutor ou tutora que trabalha fora, pensa em pôr o cachorro na creche e tem medo de briga",
+     "gatilho_identificacao": "Medo de deixar o cachorro num monte de cachorro solto e ele voltar machucado: \"E se ele brigar e ninguém estiver olhando?\"",
+     "acao_esperada": "Chamar a Jéssica no direct para saber como seria o dia de avaliação do seu cachorro"
+    },
+    "formato_motor": "carrossel",
+    "origem_tema": "founder",
+    "padrao_referencia": {
+     "nome": "Carrossel com gancho de curiosidade",
+     "fonte_url": "https://www.instagram.com/p/DeEXrJ8Edg5/"
+    },
+    "chamada_final": "Se o seu medo é briga, me chama no direct e eu conto como seria o dia de avaliação do seu cachorro.",
+    "precisa_revisao": [
+     "Mande 3 fotos reais desta semana (o trabalho, o produto ou o lugar): com elas, a próxima pauta usa foto sua no lugar de ilustração."
+    ],
+    "padrao_viral": {
+     "nome": "Comportamento na capa e o motivo real revelado nas lâminas",
+     "origem": "ao_vivo"
+    },
+    "destaque": "mas vai ter briga?",
+    "direcao_capa": {
+     "cena": "Candid phone photo: a Brazilian woman in her 30s holding a leash at a dog daycare gate, a labrador sitting beside her, other dogs blurred in the yard behind. Light: bright morning sun through the gate bars. Camera: chest height, slightly from the side.",
+     "estilo": "fotografia"
+    },
+    "gatilho_salvar": "referencia",
+    "gatilho_compartilhar": "identidade",
+    "por_que_este": {
+     "frase": "Começa com a pergunta que o tutor faz no portão e termina na pergunta que ele leva pra escolher a creche."
+    },
+    "principio_aplicado": null,
+    "viral_origem": {
+     "id": "18098777996007970",
+     "nicho": "pets",
+     "emprestado": false,
+     "formato": "carrossel",
+     "capa": {
+      "layout": "foto-metade",
+      "posicao_texto": "topo",
+      "tamanho_texto": "grande",
+      "caixa_alta": false,
+      "destaque": "nenhum",
+      "fundo": "claro",
+      "elementos": [
+       "fotos comparativas",
+       "seta tracejada"
+      ],
+      "palavras": 8
+     },
+     "numero": "10,9x o normal do perfil",
+     "miniatura": "pets/18098777996007970.webp",
+     "publicado_em": "2026-03-30T23:33:43+00:00",
+     "motivo": "Explica um comportamento que assusta pelo motivo que ninguém vê.",
+     "dna": {
+      "versao": 1,
+      "quadro": "1:1",
+      "identidade": {
+       "cores": {
+        "fundo": "#f7f7f7",
+        "texto": "#1c1b1f",
+        "destaque": "#f5b722",
+        "apoio": null
+       },
+       "tom_fundo": "claro",
+       "cores_fortes": 2,
+       "fonte_titulo": {
+        "estilo": "manuscrita",
+        "peso": "negrito"
+       },
+       "fonte_corpo": {
+        "estilo": "sans-grotesca",
+        "peso": "regular"
+       },
+       "textura": "lisa"
+      },
+      "moldura": {
+       "cabecalho": "nenhum",
+       "rodape": "nenhum",
+       "seta_deslize": false,
+       "numeracao": false,
+       "borda": "nenhuma"
+      },
+      "motivo_recorrente": "Marca d'água grande com o arroba do autor no centro da lâmina",
+      "laminas": [
+       {
+        "n": 1,
+        "papel": "capa",
+        "composicao": "colagem",
+        "texto": {
+         "posicao": "topo",
+         "alinhamento": "centro",
+         "tamanho_titulo": "grande",
+         "palavras_titulo": 2,
+         "palavras_corpo": 16,
+         "caixa_alta": false,
+         "grifo": "nenhum",
+         "onde_grifo": ""
+        },
+        "imagem": {
+         "tipo": "objeto",
+         "quem": "ninguem",
+         "enquadramento": "detalhe",
+         "ocupa": "cheia",
+         "descricao": "Dois potes de ração comparados no topo e gato comendo na base com linha pontilhada demonstrando incômodo no bigode"
+        },
+        "proporcao": "equilibrado",
+        "fundo": "claro",
+        "texto_tom": "escuro",
+        "funcao": "Apresenta o meme visual do pote cheio versus vazio e entrega o motivo comportamental na capa",
+        "texto_visivel": "Lógica Felina. CHEIO / \"VAZIO\". O que ninguém te contou: Difícil de alcançar, Incomoda os bigodes (Sensibilidade nos bigodes). Orlando Neto Médico Veterinário."
+       },
+       {
+        "n": 2,
+        "papel": "miolo",
+        "composicao": "colagem",
+        "texto": {
+         "posicao": "topo",
+         "alinhamento": "centro",
+         "tamanho_titulo": "medio",
+         "palavras_titulo": 2,
+         "palavras_corpo": 9,
+         "caixa_alta": false,
+         "grifo": "nenhum",
+         "onde_grifo": ""
+        },
+        "imagem": {
+         "tipo": "ilustracao",
+         "quem": "personagem",
+         "enquadramento": "detalhe",
+         "ocupa": "cheia",
+         "descricao": "Fotos de dois potes azuis no topo e desenho à mão de gato comendo com linhas vermelhas pontilhadas indicando o ângulo da visão e bigodes"
+        },
+        "proporcao": "equilibrado",
+        "fundo": "claro",
+        "texto_tom": "escuro",
+        "funcao": "Reforça a explicação técnica através de desenho didático e ilustração anatômica",
+        "texto_visivel": "Lógica Felina. Cheio / Vazio. Explicação: Difícil de alcançar; Incômodo para os bigodes."
+       },
+       {
+        "n": 3,
+        "papel": "fecho",
+        "composicao": "lista",
+        "texto": {
+         "posicao": "topo",
+         "alinhamento": "centro",
+         "tamanho_titulo": "enorme",
+         "palavras_titulo": 2,
+         "palavras_corpo": 4,
+         "caixa_alta": true,
+         "grifo": "sublinhado",
+         "onde_grifo": "o resultado"
+        },
+        "imagem": {
+         "tipo": "ilustracao",
+         "quem": "ninguem",
+         "enquadramento": null,
+         "ocupa": "metade",
+         "descricao": "Ícones coloridos de redes sociais correspondentes a curtir, comentar, salvar e compartilhar, com logo do perfil na base"
+        },
+        "proporcao": "mais-texto",
+        "fundo": "claro",
+        "texto_tom": "escuro",
+        "funcao": "Fecha com chamada para engajamento em formato de lista ilustrada",
+        "texto_visivel": "E AGORA? Curta, Comente, Salve, Compartilhe. ON"
+       }
+      ],
+      "ritmo": "Capa com montagem fotográfica e explicação, lâmina 2 ilustrada à mão com o mesmo esquema, fecho com lista de CTA e ícones coloridos",
+      "exige": []
+     }
+    },
+    "origem_numeros": [
+     {
+      "numero": "8",
+      "fonte": "memoria",
+      "trecho": "pergunta se vai ter briga. Eu respondo: grupo de no máximo 8 por monitor, separado por porte e temperamento, e dia de avaliação antes. Briga acontece em"
+     }
+    ],
+    "origem_caso": {
+     "memoria_id": "pets-m2",
+     "trecho": "O Thor, um labrador, mordeu de leve outro cachorro no terceiro dia. Todo mundo queria tirar ele. Eu fiquei olhando e vi que ele só se estressava com a brincadeira agitada no calor. Mudei ele pra um grupo menor, com pausa antes do meio-dia. Nunca mais mordeu ninguém. Hoje é o mascote."
+    },
+    "cirurgia": {
+     "laminas": [
+      2,
+      3
+     ],
+     "legenda": true,
+     "gatilhos": [
+      "texto_confuso",
+      "H11"
+     ],
+     "nota_antes": 72,
+     "dolares": 0.032,
+     "trocou": false,
+     "nota_depois": 69,
+     "abertos": [
+      "texto_confuso",
+      "H11"
+     ],
+     "motivos_abertos": [
+      "texto_confuso: \"Eu fiquei olhando e vi que a bagunça no calor era o problema\": quem é esse 'eu' nunca é dito nas lâminas (dono da creche?). Lâmina 5: \"Antes de escolher creche, pergunte: quantos cachorros ficam com cada pessoa?\" abre um conselho de escolh",
+      "H11: Lâmina 4: a causa vem em duas frases juntas (bagunça no calor e grupo menor com pausa) e na 3 aparece 'se estressava' sem mostrar a mordida ligada ao calor com clareza; soa explicação, não gente falando."
+     ]
+    },
+    "avaliacao": {
+     "nota": 72,
+     "criterios": {
+      "gancho": 25,
+      "compartilhavel": 10,
+      "utilidade": 8,
+      "historia": 8,
+      "imagem": 12,
+      "voz": 4,
+      "chamada": 5
+     },
+     "descontos": [
+      {
+       "criterio": "compartilhavel",
+       "pontos": 10,
+       "motivo": "Lâmina 5: o final com o Thor virando mascote é simpático, mas não tem humor nem emoção forte o bastante para alguém mandar a outra pessoa. Lâmina 1: o medo vem só como pergunta no portão; falta o pensamento por dentro (deixar o bichinho onde não vejo) e o que o tutor perde, que só aparece na legenda."
+      },
+      {
+       "criterio": "utilidade",
+       "pontos": 7,
+       "motivo": "Lâmina 6 e a lâmina 5 empurram a avaliação da creche; o conteúdo pende para folheto da própria creche, e a lista de perguntas fica enterrada."
+      },
+      {
+       "criterio": "historia",
+       "pontos": 5,
+       "motivo": "Lâmina 4: a causa vem em duas frases juntas (bagunça no calor e grupo menor com pausa) e na 3 aparece 'se estressava' sem mostrar a mordida ligada ao calor com clareza; soa explicação, não gente falando. Lâminas 4 e 5 trazem duas ideias cada: a lâmina 5 mistura final do Thor, pergunta e lista de três itens na arte."
+      },
+      {
+       "criterio": "historia",
+       "pontos": 2,
+       "motivo": "O corpo passa do teto (15 palavras em prosa, 25 em lista) na lâmina 6 (27 palavras): divida a lâmina em vez de encher."
+      },
+      {
+       "criterio": "imagem",
+       "pontos": 3,
+       "motivo": "O avaliador tirou pontos sem dizer o motivo."
+      },
+      {
+       "criterio": "voz",
+       "pontos": 1,
+       "motivo": "\"Antes de escolher creche, pergunte: quantos cachorros ficam com cada pessoa?\" e \"Seu medo é briga?\" soam como aula e título de folheto, e a lâmina 4 explica tudo como relatório."
+      }
+     ],
+     "zerado": false,
+     "portao": [
+      {
+       "regra": "texto_confuso",
+       "motivo": "\"Eu fiquei olhando e vi que a bagunça no calor era o problema\": quem é esse 'eu' nunca é dito nas lâminas (dono da creche?). Lâmina 5: \"Antes de escolher creche, pergunte: quantos cachorros ficam com cada pessoa?\" abre um conselho de escolha de creche que a história do calor e do Thor não preparou."
+      }
+     ],
+     "voltas": 0,
+     "aviso": "Nota 72 de 100. Não sai como está: \"Eu fiquei olhando e vi que a bagunça no calor era o problema\": quem é esse 'eu' nunca é dito nas lâminas (dono da creche?). Lâmina 5: \"Antes de escolher creche, pergunte: quantos cachorros ficam com cada pessoa?\" abre um conselho de escolha de creche que a história do calor e do Thor não preparou. O que ficou fraco: mandaria para alguém (Lâmina 5: o final com o Thor virando mascote é simpático, mas não tem humor nem emoção forte o bastante para alguém mandar a outra pessoa. Lâmina 1: o medo vem só como pergunta no portão; falta o pensamento por dentro (deixar o bichinho onde não vejo) e o que o tutor perde, que só aparece na legenda); salvaria (Lâmina 6 e a lâmina 5 empurram a avaliação da creche; o conteúdo pende para folheto da própria creche, e a lista de perguntas fica enterrada); história (Lâmina 4: a causa vem em duas frases juntas (bagunça no calor e grupo menor com pausa) e na 3 aparece 'se estressava' sem mostrar a mordida ligada ao calor com clareza; soa explicação, não gente falando. Lâminas 4 e 5 trazem duas ideias cada: a lâmina 5 mistura final do Thor, pergunta e lista de três itens na arte)."
+    },
+    "memoria_usada": [
+     "pets-m2",
+     "pets-m8",
+     "pets-m11"
+    ],
+    "revisao": [
+     {
+      "texto": "Mande 3 fotos reais desta semana (o trabalho, o produto ou o lugar): com elas, a próxima pauta usa foto sua no lugar de ilustração.",
+      "nivel": "sugestao"
+     }
+    ],
+    "estilo_visual": "foto_ia_realista",
+    "veio_de": [
+     {
+      "tipo": "cadastro",
+      "rotulo": "o que você contou no cadastro",
+      "item": {
+       "aba": "memoria",
+       "ancora": "memoria-pets-m2"
+      }
+     }
+    ]
+   }
+  ],
+  "calendario": [
+   {
+    "data": "2026-10-08",
+    "dia_semana": "quinta",
+    "horario": "19:00",
+    "rede": "instagram",
+    "post_id": "VGK2Ii8v-p1",
+    "fonte": "teste"
+   }
+  ],
+  "brand": {
+   "url": "https://sem-site.social.ai/pata-mansa-creche-e-banho-64umj8",
+   "dominio": "sem-site.social.ai/pata-mansa-creche-e-banho-64umj8",
+   "nome": "Pata Mansa Creche e Banho",
+   "title": "Pata Mansa: creche, hotelzinho e banho para cachorro que é tratado como gente",
+   "description": "Creche, hotelzinho e banho e tosa em Cuiabá, com grupos pequenos separados por porte e temperamento. Seu cachorro passa o dia brincando, descansa de verdade e você recebe foto e relatório no fim do dia.",
+   "og": {
+    "title": "Pata Mansa: creche, hotelzinho e banho para cachorro que é tratado como gente",
+    "description": "Creche, hotelzinho e banho e tosa em Cuiabá, com grupos pequenos separados por porte e temperamento. Seu cachorro passa o dia brincando, descansa de verdade e você recebe foto e relatório no fim do dia.",
+    "image": null
+   },
+   "favicon": null,
+   "appleTouchIcon": null,
+   "logo": null,
+   "themeColor": null,
+   "headings": {
+    "h1": [
+     "Pata Mansa: creche, hotelzinho e banho para cachorro que é tratado como gente"
+    ],
+    "h2": [
+     "Como funciona a creche",
+     "Hotelzinho para viagens e feriados",
+     "Banho e tosa com hora marcada",
+     "Nossa equipe",
+     "Quem já deixou o cachorro com a gente",
+     "Agende uma visita"
+    ]
+   },
+   "paragrafos": [
+    "A Pata Mansa é uma creche e hotelzinho para cães no bairro Jardim das Américas, em Cuiabá. Funcionamos de segunda a sábado, das 7h às 19h, e temos vaga para cães de todos os portes, separados em grupos pequenos.",
+    "Antes de começar, todo cachorro faz um dia de avaliação. A gente observa como ele se comporta com outros cães, se tem medo de barulho, se guarda comida ou brinquedo. Com isso montamos o grupo certo para ele.",
+    "Nossa rotina tem hora de brincar, hora de água fresca, hora de cochilo em cama separada e hora de passeio no pátio gramado. Cuiabá é quente, então de 11h às 15h as brincadeiras acontecem na área coberta com ventilação e piso fresco.",
+    "No hotelzinho, cada hóspede tem baia própria com cama, e os passeios acontecem em duplas compatíveis. Você recebe foto e vídeo todo dia e pode ligar quando quiser. Exigimos carteira de vacinação em dia, vermífugo e proteção contra pulga e carrapato.",
+    "O banho e tosa é feito com hora marcada, um cachorro por vez por tosadora, sem fila e sem cachorro esperando preso na gaiola. Trabalhamos com produtos adequados para o tipo de pelo e para pele sensível.",
+    "\"Minha Pipoca tinha pânico de creche. No segundo mês ela já puxava a coleira na porta da Pata Mansa. A Jéssica me manda foto dela dormindo de barriga pra cima.\" Marilene, tutora da Pipoca, um shih tzu de 4 anos.",
+    "Quer conhecer o espaço? Marque uma visita pelo WhatsApp, traga seu cachorro para um dia de avaliação e veja como é a rotina por dentro antes de decidir."
+   ],
+   "redesEncontradas": {},
+   "handles": {},
+   "paleta": {
+    "primaria": "#2F6F5E",
+    "secundaria": "#F2B84B",
+    "destaque": "#FBF6EC",
+    "fundo": "#f7f6f2",
+    "texto": "#16130f",
+    "todas": []
+   },
+   "fontes": {
+    "titulo": "Inter",
+    "corpo": "Inter",
+    "encontradas": [],
+    "sugeridas": true
+   },
+   "avisos": [],
+   "lidoEm": "2026-10-06T18:28:40.762Z",
+   "sem_site": true,
+   "identidade": {
+    "versao": 2,
+    "origem": "gerada",
+    "paleta": {
+     "primaria": "#2f6f5e",
+     "secundaria": "#f2b84b",
+     "destaque": "#fbf6ec"
+    },
+    "fonte_titulo": "Montserrat",
+    "assinatura": "pontos",
+    "chamada": "CONTINUA →",
+    "base": "claro",
+    "capa": "cor",
+    "acento": "primaria",
+    "grifo": "palavra_cor",
+    "composicao": "foto_atras",
+    "alinhamento": "centro",
+    "arquetipo": "minimal",
+    "referencias": [
+     "ig-18029066054896709",
+     "ig-17903759124660502",
+     "ig-18292921681174835"
+    ]
+   }
+  },
+  "origem": "ia",
+  "provedor": "claude:claude-sonnet-5-5",
+  "avisos": [
+   "Ainda não há dados de audiência da conta: o horário de quinta às 19h é um teste, compare com uma manhã na mesma semana.",
+   "Depois de 2 semanas, veja qual horário trouxe mais salvamentos e mensagens e ajuste o calendário."
+  ],
+  "criadoEm": "2026-10-06T18:30:03.596Z",
+  "contexto_inferido": {
+   "nicho": "pets",
+   "publico": "Tutores de cachorro que trabalham fora e buscam um lugar confiável para deixar o cão",
+   "tom_resumo": "Calorosa e direta, frases curtas, primeira pessoa no trilho da Jéssica e voz de equipe no da marca, linguagem simples do dia a dia, com humor leve e sem regionalismo.",
+   "objetivos": [
+    "gerar_clientes",
+    "autoridade_founder"
+   ],
+   "confianca": "alta"
+  },
+  "por_rede": [],
+  "comentario_frequencia": "Com um post no lote, a frequência fica leve para quem cuida de tudo sozinha. Para criar hábito e medir resposta, 2 a 3 posts por semana no Instagram seria um bom próximo passo.",
+  "perfil_alvo": "ambos",
+  "sem_site": true
+ },
+ "usd": 0.4652,
+ "ms": 83141,
+ "log": [
+  "[ia] embeddings voyage-4 tokens=6383 1701ms",
+  "[radar] 2 virais fora como referência (R1 a R3)",
+  "[analyze] escrita humana: 10 referências, 2 concorrentes",
+  "[analyze] emprestados: 0 de 5 com a mesma linguagem",
+  "[analyze] plano de chamadas (recomendado): 1 direct",
+  "[ia] gerar claude-sonnet-5-5 entrada=5246 saida=253 2839ms",
+  "[analyze] casamento: 1 de 1 vagas pela IA, 1 com recusa, 1 com o fato trocado",
+  "[ia] aquecer claude-sonnet-5-5 entrada=5 saida=0 cache_escrita=12601 cache_escrita_1h=28913 2952ms",
+  "[ia] gerar claude-opus-5-5 entrada=12843 saida=2064 cache_escrita=6344 19271ms",
+  "[ia] avaliador-ganchos claude-sonnet-5-5 entrada=614 saida=446 cache_escrita=5624 4702ms",
+  "[analyze] ciclo: ganchos pelo avaliador em 1 de 1 vagas (p1 cena_do_grupo 18/25)",
+  "[analyze] estrategia p1: {\"objetivo\":\"Ganhar a confiança de quem tem medo de briga e trazer esse tutor para o direct.\",\"leitor\":\"Tutor que trabalha fora e pensa em creche, mas tem medo de briga.\",\"sente\":\"Medo de deixar o cachorro num monte de cachorro solto e ele voltar machucado.\",\"assunto\":\"Creche boa separa e diz não, porque mais cachorro brincando não deixa o seu mais feliz.\",\"forma\":\"radar:18098777996007970\",\"forma_copiavel\":8,\"formato\":\"carrossel\",\"gancho\":\"Todo tutor pergunta no portão: \\\"mas vai ter briga?\\\"\",\"fora\":[\"Tempestade e queda de energia\",\"Dormir no sofá da recepção\",\"Ventilador emprestado\"],\"venda\":\"Grupos pequenos por porte e temperamento, com dia de avaliação antes.\"}",
+  "[analyze] estrategista: 1 de 1 vagas em 24.0s (forma: 1 do radar, 0 de concorrente, 0 sem; 0 fio)",
+  "[ia] resto-geral claude-sonnet-5-5 entrada=399 saida=499 cache_leitura=41514 4351ms",
+  "[ia] post-1 claude-sonnet-5-5 entrada=9350 saida=2389 cache_leitura=41514 15833ms",
+  "[ia] gerar-ao-vivo claude-haiku-4-5-20251001 entrada=1587 saida=97 1042ms",
+  "[analyze] português (post 1): 2 correções",
+  "[ia] gerar gemini-3.8-flash entrada=3041 saida=10 1632ms",
+  "[ia] gerar claude-sonnet-5-5 entrada=4699 saida=975 6178ms",
+  "[analyze] portão: VGK2Ii8v-p1 capa-rodape-longo,esqueleto-diferente,lamina-longa",
+  "[analyze] portão (post 1): 1 posts reprovados, 1 limpos na reescrita",
+  "[analyze] visual: VGK2Ii8v-p1 comparacao-sem-caso,passo-solto",
+  "[ia] avaliador-post claude-sonnet-5-5 entrada=1690 saida=1420 cache_escrita=8970 10950ms",
+  "[ia] gerar claude-sonnet-5-5 entrada=2467 saida=611 3893ms",
+  "[ia] avaliador-post claude-sonnet-5-5 entrada=1698 saida=1578 cache_leitura=8970 11623ms",
+  "[analyze] ciclo (post 1): VGK2Ii8v-p1 nota 72 > 69 (0 voltas, 26.5 s, US$ 0.0720)",
+  "[analyze] costura: VGK2Ii8v-p1 frases 14->13, palavras por frase 10.3->10.2, ligadas 0.79->0.77",
+  "[analyze] post 1 checado aos 82.4s",
+  "[analyze] lote em paralelo: 1 posts em 82s",
+  "[analyze] etapas: referências do nicho 5.8s US$0.0004 | contexto 0.0s US$0.0000 | casamento empresa x viral 2.8s US$0.0130 | estrategista do lote 24.0s US$0.1441 | tiques (post 1) 0.0s US$0.0000 | português (post 1) 1.0s US$0.0021 | portão (post 1) 8.6s US$0.0215 | ciclo (post 1) 26.5s US$0.0720 | escrita e checagem dos posts 52.3s US$0.1605 | tiques do lote 0.0s US$0.0000 | fotos e origens 0.0s US$0.0000 | checagens 0.5s US$0.0000 | total 83.0s"
+ ]
+}

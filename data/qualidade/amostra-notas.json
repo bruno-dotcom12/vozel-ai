@@ -1,0 +1,3057 @@
+{
+ "versao": "r14-44d09aea",
+ "criado_em": "2026-10-04",
+ "descricao": "10 peças do motor da Rodada 14 (estrutura do viral + identidade da marca, humanização) para 8 founders fictícios, as mesmas vagas da r13. Montado por scripts/r14-amostra.ts --notas.",
+ "itens": [
+  {
+   "id": "r14-6423e6df92",
+   "tipo": "post",
+   "nicho": "saas-b2b",
+   "marca": "Conciliaí",
+   "rede": "linkedin",
+   "formato": "carrossel",
+   "post": {
+    "gancho": "Fechar o mês?",
+    "slides": [
+     {
+      "titulo": "Fechar o mês?",
+      "texto": "Antes eram 7,5"
+     },
+     {
+      "titulo": "7,5 dias",
+      "texto": "Média antes do sistema",
+      "visual": {
+       "tipo": "numero",
+       "destaque": "7,5 dias úteis",
+       "legenda": "gastos por mês em conciliação"
+      }
+     },
+     {
+      "titulo": "Mês 1",
+      "texto": "Cada divergência aparece com o motivo"
+     },
+     {
+      "titulo": "Mês 2",
+      "texto": "O lançamento certo vem sugerido"
+     },
+     {
+      "titulo": "3 dias",
+      "texto": "Média depois de dois meses",
+      "visual": {
+       "tipo": "comparacao",
+       "antes": "7,5 dias úteis",
+       "depois": "3 dias úteis"
+      }
+     },
+     {
+      "titulo": "Salve e compare",
+      "texto": "Conte quantos dias o seu financeiro leva"
+     }
+    ],
+    "legenda": "Fechar o mês? 3 dias úteis. Antes eram 7,5.\n\nNos clientes que eu acompanho, a média era 7,5 dias úteis por mês só conciliando.\n\nDepois de dois meses usando o Conciliaí, a média caiu para 3 dias.\n\nO sistema cruza extrato, maquininha e ERP. Mostra cada divergência com o motivo e sugere o lançamento certo.\n\nQuantos dias úteis o seu financeiro leva? Salve este carrossel e compare com o número da sua empresa.",
+    "hashtags": [
+     "financas",
+     "conciliacaobancaria",
+     "gestaofinanceira"
+    ]
+   },
+   "arte": {
+    "origem": "ia",
+    "post": {
+     "id": "r14-6423e6df92",
+     "rede_principal": "linkedin",
+     "formato": "carrossel",
+     "template": "capa-gancho",
+     "gancho": "Fechar o mês?",
+     "slides": [
+      {
+       "titulo": "Fechar o mês?",
+       "texto": "Antes eram 7,5"
+      },
+      {
+       "titulo": "7,5 dias",
+       "texto": "Média antes do sistema",
+       "visual": {
+        "tipo": "numero",
+        "destaque": "7,5 dias úteis",
+        "legenda": "gastos por mês em conciliação"
+       }
+      },
+      {
+       "titulo": "Mês 1",
+       "texto": "Cada divergência aparece com o motivo"
+      },
+      {
+       "titulo": "Mês 2",
+       "texto": "O lançamento certo vem sugerido"
+      },
+      {
+       "titulo": "3 dias",
+       "texto": "Média depois de dois meses",
+       "visual": {
+        "tipo": "comparacao",
+        "antes": "7,5 dias úteis",
+        "depois": "3 dias úteis"
+       }
+      },
+      {
+       "titulo": "Salve e compare",
+       "texto": "Conte quantos dias o seu financeiro leva"
+      }
+     ],
+     "hashtags": [
+      "financas",
+      "conciliacaobancaria",
+      "gestaofinanceira"
+     ],
+     "padrao_inspirador": "",
+     "por_que": "",
+     "destaque": "Fechar o mês",
+     "viral_origem": {
+      "id": "18353224621214629",
+      "nicho": "financas-pessoais",
+      "emprestado": true,
+      "formato": "carrossel",
+      "capa": {
+       "layout": "colagem",
+       "posicao_texto": "centro",
+       "tamanho_texto": "medio",
+       "caixa_alta": false,
+       "destaque": "nenhum",
+       "fundo": "foto",
+       "elementos": [
+        "personagem nostálgico",
+        "cenário de supermercado"
+       ],
+       "palavras": 7
+      },
+      "numero": "9,2x o normal do perfil",
+      "miniatura": "financas-pessoais/18353224621214629.webp",
+      "publicado_em": "2026-05-24T17:57:28+00:00",
+      "motivo": "Abre com uma pergunta sobre quanto tempo o financeiro perde e leva o dono ao número: o fechamento caiu de 7,5 para 3 dias úteis em dois meses.",
+      "dna": {
+       "versao": 1,
+       "quadro": "1:1",
+       "identidade": {
+        "cores": {
+         "fundo": "#5c4028",
+         "texto": "#ffffff",
+         "destaque": "#f7d046",
+         "apoio": "#000000"
+        },
+        "tom_fundo": "foto",
+        "cores_fortes": 1,
+        "fonte_titulo": {
+         "estilo": "sans-geometrica",
+         "peso": "negrito"
+        },
+        "fonte_corpo": {
+         "estilo": "sans-geometrica",
+         "peso": "negrito"
+        },
+        "textura": "foto"
+       },
+       "moldura": {
+        "cabecalho": "nenhum",
+        "rodape": "nenhum",
+        "seta_deslize": false,
+        "numeracao": false,
+        "borda": "nenhuma"
+       },
+       "motivo_recorrente": "divisão em dois quadros verticais com personagem em estilo desenho animado fazendo pergunta e resposta",
+       "laminas": [
+        {
+         "n": 1,
+         "papel": "capa",
+         "composicao": "colagem",
+         "texto": {
+          "posicao": "centro",
+          "alinhamento": "centro",
+          "tamanho_titulo": "medio",
+          "palavras_titulo": 3,
+          "palavras_corpo": 5,
+          "caixa_alta": false,
+          "grifo": "nenhum",
+          "onde_grifo": ""
+         },
+         "imagem": {
+          "tipo": "ilustracao",
+          "quem": "personagem",
+          "enquadramento": "meio-corpo",
+          "ocupa": "cheia",
+          "descricao": "ilustração dividida em duas cenas: personagem no supermercado com pacote de café e no caixa pagando compras"
+         },
+         "proporcao": "mais-imagem",
+         "fundo": "foto",
+         "texto_tom": "claro",
+         "funcao": "abre com pergunta sobre compra cotidiana e entrega o melhor período no segundo quadro",
+         "texto_visivel": "Compras no supermercado? Faça entre os dias 20-25."
+        },
+        {
+         "n": 2,
+         "papel": "miolo",
+         "composicao": "colagem",
+         "texto": {
+          "posicao": "centro",
+          "alinhamento": "centro",
+          "tamanho_titulo": "medio",
+          "palavras_titulo": 1,
+          "palavras_corpo": 3,
+          "caixa_alta": false,
+          "grifo": "nenhum",
+          "onde_grifo": ""
+         },
+         "imagem": {
+          "tipo": "ilustracao",
+          "quem": "personagem",
+          "enquadramento": "meio-corpo",
+          "ocupa": "cheia",
+          "descricao": "ilustração dividida: personagem tirando selfie no espelho do quarto e comprando modelo anterior em loja lotada"
+         },
+         "proporcao": "mais-imagem",
+         "fundo": "foto",
+         "texto_tom": "claro",
+         "funcao": "pergunta sobre produto de tecnologia e indica o mês ideal para economizar",
+         "texto_visivel": "iPhone? Compre em Outubro."
+        },
+        {
+         "n": 3,
+         "papel": "miolo",
+         "composicao": "colagem",
+         "texto": {
+          "posicao": "centro",
+          "alinhamento": "centro",
+          "tamanho_titulo": "medio",
+          "palavras_titulo": 1,
+          "palavras_corpo": 5,
+          "caixa_alta": false,
+          "grifo": "nenhum",
+          "onde_grifo": ""
+         },
+         "imagem": {
+          "tipo": "ilustracao",
+          "quem": "personagem",
+          "enquadramento": "meio-corpo",
+          "ocupa": "cheia",
+          "descricao": "ilustração dividida: personagem descobrindo carro zero na garagem e apertando a mão do vendedor na concessionária"
+         },
+         "proporcao": "mais-imagem",
+         "fundo": "foto",
+         "texto_tom": "claro",
+         "funcao": "pergunta sobre compra de veículo e revela a época de bater metas",
+         "texto_visivel": "Carro? Compre no fim do mês."
+        },
+        {
+         "n": 4,
+         "papel": "miolo",
+         "composicao": "colagem",
+         "texto": {
+          "posicao": "centro",
+          "alinhamento": "centro",
+          "tamanho_titulo": "medio",
+          "palavras_titulo": 4,
+          "palavras_corpo": 5,
+          "caixa_alta": false,
+          "grifo": "nenhum",
+          "onde_grifo": ""
+         },
+         "imagem": {
+          "tipo": "ilustracao",
+          "quem": "personagem",
+          "enquadramento": "meio-corpo",
+          "ocupa": "cheia",
+          "descricao": "ilustração dividida: personagem olhando vitrine de eletrodomésticos e apertando a mão de vendedor em escritório"
+         },
+         "proporcao": "mais-imagem",
+         "fundo": "foto",
+         "texto_tom": "claro",
+         "funcao": "pergunta sobre eletrodomésticos e indica os meses de queima de estoque",
+         "texto_visivel": "Geladeira, televisão e eletrodomésticos? Compre em janeiro ou novembro."
+        },
+        {
+         "n": 5,
+         "papel": "miolo",
+         "composicao": "colagem",
+         "texto": {
+          "posicao": "centro",
+          "alinhamento": "centro",
+          "tamanho_titulo": "medio",
+          "palavras_titulo": 1,
+          "palavras_corpo": 3,
+          "caixa_alta": false,
+          "grifo": "nenhum",
+          "onde_grifo": ""
+         },
+         "imagem": {
+          "tipo": "ilustracao",
+          "quem": "personagem",
+          "enquadramento": "meio-corpo",
+          "ocupa": "cheia",
+          "descricao": "ilustração dividida: personagem sentado no chão usando laptop e olhando promoção do mesmo produto no celular"
+         },
+         "proporcao": "mais-imagem",
+         "fundo": "foto",
+         "texto_tom": "claro",
+         "funcao": "pergunta sobre compra de computador e aponta o mês de melhores descontos",
+         "texto_visivel": "Laptop? Compre em Fevereiro."
+        },
+        {
+         "n": 6,
+         "papel": "miolo",
+         "composicao": "colagem",
+         "texto": {
+          "posicao": "centro",
+          "alinhamento": "centro",
+          "tamanho_titulo": "medio",
+          "palavras_titulo": 3,
+          "palavras_corpo": 3,
+          "caixa_alta": false,
+          "grifo": "nenhum",
+          "onde_grifo": ""
+         },
+         "imagem": {
+          "tipo": "ilustracao",
+          "quem": "personagem",
+          "enquadramento": "meio-corpo",
+          "ocupa": "cheia",
+          "descricao": "ilustração dividida: personagem olhando maquetes de imóveis e fechando contrato com corretor de terno"
+         },
+         "proporcao": "mais-imagem",
+         "fundo": "foto",
+         "texto_tom": "claro",
+         "funcao": "pergunta sobre imóvel e revela o melhor período do ano para negociação",
+         "texto_visivel": "Casa ou apartamento? Compre em dezembro/janeiro"
+        },
+        {
+         "n": 7,
+         "papel": "fecho",
+         "composicao": "ilustracao-com-texto",
+         "texto": {
+          "posicao": "centro",
+          "alinhamento": "centro",
+          "tamanho_titulo": "medio",
+          "palavras_titulo": 7,
+          "palavras_corpo": 6,
+          "caixa_alta": false,
+          "grifo": "nenhum",
+          "onde_grifo": ""
+         },
+         "imagem": {
+          "tipo": "ilustracao",
+          "quem": "personagem",
+          "enquadramento": "meio-corpo",
+          "ocupa": "metade",
+          "descricao": "personagem apontando vara de professor para uma lousa antiga em sala de aula rústica"
+         },
+         "proporcao": "equilibrado",
+         "fundo": "escuro",
+         "texto_tom": "claro",
+         "funcao": "fecha com convite para seguir o perfil escrito em um quadro-negro",
+         "texto_visivel": "Você aprenderá muitas coisas valiosas nesta página. Siga-nos para mais conteúdos reveladores diariamente!"
+        }
+       ],
+       "ritmo": "6 lâminas divididas em dois quadros cômicos com pergunta em cima e resposta embaixo, fechando com quadro-negro de chamada",
+       "exige": []
+      }
+     },
+     "autor": {
+      "nome": "Raquel Drummond Quintela",
+      "arroba": "",
+      "selo": false,
+      "foto": "r2:qualidade/r14/amostra-v1/r14-6423e6df92-autor.jpg"
+     }
+    },
+    "brand": {
+     "nome": "Conciliaí",
+     "dominio": "sem-site.social.ai/conciliai-om7zic",
+     "url": "https://sem-site.social.ai/conciliai-om7zic",
+     "logo": null,
+     "handles": {},
+     "paleta": {
+      "primaria": "#1F4B3F",
+      "secundaria": "#F2B84B",
+      "destaque": "#F7F5EF",
+      "fundo": "#f7f6f2",
+      "texto": "#16130f"
+     },
+     "fontes": {
+      "titulo": "Inter",
+      "corpo": "Inter"
+     }
+    },
+    "foto": "r2:qualidade/r14/amostra-v1/saas-b2b-foto-1.jpg"
+   },
+   "viral_receita": {
+    "texto_gancho": "Compras no supermercado? Faça entre os dias 20-25.",
+    "mecanismo": "Associa um item de desejo popular ao momento exato do calendário em que o preço cai por dinâmica de mercado.",
+    "laminas": [
+     {
+      "funcao": "Abre com item diário de consumo e dá a janela ideal de compra",
+      "texto": "Compras no supermercado? Faça entre os dias 20-25.",
+      "ponte": "Passa para o próximo produto de desejo comum"
+     },
+     {
+      "funcao": "Indica a melhor época para comprar celular novo gastando menos",
+      "texto": "iPhone? Compre em Outubro.",
+      "ponte": "Avança para uma compra de valor maior"
+     },
+     {
+      "funcao": "Revela o momento de fechamento de metas em veículos",
+      "texto": "Carro? Compre no fim do mês.",
+      "ponte": "Segue para produtos de casa"
+     },
+     {
+      "funcao": "Mostra os meses de queima de estoque de linha branca e TV",
+      "texto": "Geladeira, televisão e eletrodomésticos? Compre em janeiro ou novembro.",
+      "ponte": "Passa para equipamentos de trabalho e estudo"
+     },
+     {
+      "funcao": "Aponta a janela promocional pós-volta às aulas e festas",
+      "texto": "Laptop? Compre em Fevereiro.",
+      "ponte": "Finaliza com o maior bem de consumo do leitor"
+     },
+     {
+      "funcao": "Entrega a melhor época para negociar imóveis",
+      "texto": "Casa ou apartamento? Compre em dezembro/janeiro.",
+      "ponte": "Leva para o fechamento"
+     },
+     {
+      "funcao": "Pede o acompanhamento do perfil para receber mais orientações",
+      "texto": "Você aprenderá muitas coisas valiosas nesta página. Siga-nos para mais conteúdos reveladores diariamente!",
+      "ponte": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "r14-b281c7749c",
+   "tipo": "post",
+   "nicho": "saas-b2b",
+   "marca": "Conciliaí",
+   "rede": "linkedin",
+   "formato": "print-tweet",
+   "post": {
+    "gancho": "Passei dois dias atrás dos R$ 312 que faltavam no fechamento do mês.",
+    "slides": [
+     {
+      "titulo": "",
+      "texto": "Passei dois dias atrás dos R$ 312 que faltavam no fechamento do mês."
+     }
+    ],
+    "legenda": "Era taxa de antecipação de cartão cobrada.\n\nNaquela noite, em 2022, escrevi num caderno que isso não deveria ser trabalho de gente. Seis meses depois saí do emprego para montar o Conciliaí.\n\nSe o seu financeiro já passou por isso, me segue por aqui. Eu conto os casos de fechamento na mão que vejo no dia a dia.",
+    "hashtags": []
+   },
+   "arte": {
+    "origem": "ia",
+    "post": {
+     "id": "r14-b281c7749c",
+     "rede_principal": "linkedin",
+     "formato": "print-tweet",
+     "template": "print-x",
+     "gancho": "Passei dois dias atrás dos R$ 312 que faltavam no fechamento do mês.",
+     "slides": [
+      {
+       "titulo": "",
+       "texto": "Passei dois dias atrás dos R$ 312 que faltavam no fechamento do mês."
+      }
+     ],
+     "hashtags": [],
+     "padrao_inspirador": "",
+     "por_que": "",
+     "viral_origem": {
+      "id": "18102650740988534",
+      "nicho": "nutricao",
+      "emprestado": true,
+      "formato": "print-tweet",
+      "capa": {
+       "layout": "print",
+       "posicao_texto": "centro",
+       "tamanho_texto": "medio",
+       "caixa_alta": false,
+       "destaque": "nenhum",
+       "fundo": "claro",
+       "elementos": [
+        "foto de perfil pequena",
+        "nome de usuário",
+        "logo do X",
+        "emoji rindo"
+       ],
+       "palavras": 8
+      },
+      "numero": "5,8x o normal do perfil",
+      "miniatura": "nutricao/18102650740988534.webp",
+      "publicado_em": "2026-09-30T21:26:58+00:00",
+      "motivo": "Uma frase seca de quem passou dois dias atrás de R$ 312 que faltavam, com a taxa de cartão como virada. Todo financeiro se reconhece e manda para o colega.",
+      "dna": {
+       "versao": 1,
+       "quadro": "4:5",
+       "identidade": {
+        "cores": {
+         "fundo": "#ffffff",
+         "texto": "#0f1419",
+         "destaque": "#0f1419",
+         "apoio": "#536471"
+        },
+        "tom_fundo": "claro",
+        "cores_fortes": 1,
+        "fonte_titulo": {
+         "estilo": "sistema-rede",
+         "peso": "regular"
+        },
+        "fonte_corpo": {
+         "estilo": "sistema-rede",
+         "peso": "regular"
+        },
+        "textura": "lisa"
+       },
+       "moldura": {
+        "cabecalho": "perfil",
+        "rodape": "nenhum",
+        "seta_deslize": false,
+        "numeracao": false,
+        "borda": "nenhuma"
+       },
+       "motivo_recorrente": null,
+       "laminas": [
+        {
+         "n": 1,
+         "papel": "capa",
+         "composicao": "print-post",
+         "texto": {
+          "posicao": "centro",
+          "alinhamento": "esquerda",
+          "tamanho_titulo": "medio",
+          "palavras_titulo": 7,
+          "palavras_corpo": 4,
+          "caixa_alta": false,
+          "grifo": "nenhum",
+          "onde_grifo": ""
+         },
+         "imagem": {
+          "tipo": "print",
+          "quem": "criador",
+          "enquadramento": "detalhe",
+          "ocupa": "pequena",
+          "descricao": "avatar circular pequeno do criador sentado à mesa escrevendo, ícone do X.com no canto superior direito"
+         },
+         "proporcao": "so-texto",
+         "fundo": "claro",
+         "texto_tom": "escuro",
+         "funcao": "compartilha pensamento curto em tom bem-humorado sobre rotina intensa de trabalho",
+         "texto_visivel": "João Tassinary @Joao_Tassinary X.com Ultimamente, pra me ver, só sendo meu paciente. 😂"
+        }
+       ],
+       "ritmo": "imagem única em formato de print de tweet centralizado sobre fundo branco amplo",
+       "exige": []
+      }
+     },
+     "autor": {
+      "nome": "Raquel Drummond Quintela",
+      "arroba": "",
+      "selo": false,
+      "foto": "r2:qualidade/r14/amostra-v1/r14-b281c7749c-autor.jpg"
+     }
+    },
+    "brand": {
+     "nome": "Conciliaí",
+     "dominio": "sem-site.social.ai/conciliai-om7zic",
+     "url": "https://sem-site.social.ai/conciliai-om7zic",
+     "logo": null,
+     "handles": {},
+     "paleta": {
+      "primaria": "#1F4B3F",
+      "secundaria": "#F2B84B",
+      "destaque": "#F7F5EF",
+      "fundo": "#f7f6f2",
+      "texto": "#16130f"
+     },
+     "fontes": {
+      "titulo": "Inter",
+      "corpo": "Inter"
+     }
+    }
+   },
+   "viral_receita": {
+    "texto_gancho": "Ultimamente, pra me ver, só sendo meu paciente. 😂",
+    "mecanismo": "Uma frase irônica que expressa a correria do trabalho e sinaliza alta demanda, equilibrada com um desabafo sincero na legenda.",
+    "laminas": [
+     {
+      "funcao": "Apresenta a frase curta de humor sobre a rotina cheia e a dedicação ao cliente",
+      "texto": "Ultimamente, pra me ver, só sendo meu paciente. 😂",
+      "ponte": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "r14-343de0f90a",
+   "tipo": "roteiro",
+   "nicho": "saas-b2b",
+   "marca": "Conciliaí",
+   "rede": "linkedin",
+   "formato": "roteiro",
+   "roteiro": {
+    "titulo": "De quem é a conciliação: do contador ou do dono?",
+    "duracao_seg": 65,
+    "gancho": "Dois dias atrás descobri R$ 312 que sumiram do meu caixa.",
+    "gancho_tela": "Dois dias atrás de R$ 312 sumidos",
+    "cenas": [
+     {
+      "fala": "O ERP mostra o que você lançou. Ele não mostra o que o banco recebeu.",
+      "tela": "1. ERP: o que você lançou"
+     },
+     {
+      "fala": "Se ninguém cruza os dois, você confia no seu próprio lançamento. Já vi diferença de caixa mudar de nome na planilha em vez de desaparecer.",
+      "tela": "2. Diferença não some, só muda de nome"
+     },
+     {
+      "fala": "Em 2022 eram R$ 312 que faltavam no fechamento. Era taxa de antecipação de cartão em duas vendas de terça. O ERP estava certo no que registrou. O banco recebeu menos.",
+      "tela": "3. R$ 312 que o banco não pagou"
+     },
+     {
+      "fala": "Conciliar é a ponte entre os dois. Eu vejo como coisa de dono, que quer saber quanto dinheiro tem de verdade no caixa hoje, sem esperar o dia 15.",
+      "tela": "4. Caixa de hoje, não do dia 15"
+     },
+     {
+      "fala": "Quando alguém me diz que já tem ERP, eu pergunto: seu banco concorda com ele? Tente hoje: pegue o extrato de ontem e confira se cada venda de cartão entrou pelo valor lançado.",
+      "tela": "5. Teste: extrato de ontem x lançamentos"
+     }
+    ],
+    "chamada_final": "Salve este vídeo e mande para quem toca o financeiro aí, para conferir o extrato de ontem hoje.",
+    "legenda": "Quem confere se o que o banco recebeu bate com o que foi lançado na sua empresa?\n\nFaça o teste do extrato de ontem e veja quantas linhas de cartão batem.\n\nSe alguma não bater, a causa quase sempre está na taxa e não em quem lançou.",
+    "dica_gravacao": "Grave em pé, vertical, com o extrato impresso e o notebook à mão, perto da janela.",
+    "viral_origem": {
+     "id": "17927334048388031",
+     "nicho": "ecommerce-dtc",
+     "emprestado": true,
+     "formato": "video",
+     "capa": {
+      "layout": "pessoa-falando",
+      "posicao_texto": "base",
+      "tamanho_texto": "medio",
+      "caixa_alta": true,
+      "destaque": "caixa",
+      "fundo": "foto",
+      "elementos": [
+       "faixa retangular"
+      ],
+      "palavras": 10
+     },
+     "numero": "30,7x o normal do perfil",
+     "miniatura": "ecommerce-dtc/17927334048388031.webp",
+     "publicado_em": "2026-07-29T13:00:06+00:00",
+     "motivo": "Abre com a pergunta de quem é o dono do fechamento. A resposta mostra que o ERP registra o que foi lançado e só a conciliação confere o que o banco recebeu.",
+     "dna": {
+      "versao": 1,
+      "quadro": "9:16",
+      "identidade": {
+       "cores": {
+        "fundo": "#2c3b4a",
+        "texto": "#000000",
+        "destaque": "#000000",
+        "apoio": "#ffffff"
+       },
+       "tom_fundo": "foto",
+       "cores_fortes": 1,
+       "fonte_titulo": {
+        "estilo": "sans-grotesca",
+        "peso": "negrito"
+       },
+       "fonte_corpo": {
+        "estilo": "sans-grotesca",
+        "peso": "medio"
+       },
+       "textura": "foto"
+      },
+      "moldura": {
+       "cabecalho": "nenhum",
+       "rodape": "nenhum",
+       "seta_deslize": false,
+       "numeracao": false,
+       "borda": "nenhuma"
+      },
+      "motivo_recorrente": null,
+      "laminas": [
+       {
+        "n": 1,
+        "papel": "capa",
+        "composicao": "texto-sobre-foto",
+        "texto": {
+         "posicao": "base",
+         "alinhamento": "centro",
+         "tamanho_titulo": "medio",
+         "palavras_titulo": 10,
+         "palavras_corpo": 5,
+         "caixa_alta": true,
+         "grifo": "caixa",
+         "onde_grifo": "o resultado"
+        },
+        "imagem": {
+         "tipo": "pessoa",
+         "quem": "criador",
+         "enquadramento": "corpo-inteiro",
+         "ocupa": "cheia",
+         "descricao": "dois homens em pé conversando no corredor de um supermercado em frente a prateleiras cheias de produtos"
+        },
+        "proporcao": "mais-imagem",
+        "fundo": "foto",
+        "texto_tom": "escuro",
+        "funcao": "abre com pergunta direta sobre um problema operacional comum no varejo",
+        "texto_visivel": "QUEM É O RESPONSÁVEL POR CUIDAR DA DATA DE VALIDADE NO SUPERMERCADO Dúvida que todo mundo me"
+       }
+      ],
+      "ritmo": "capa de reels gravada no corredor de supermercado com caixa de pergunta sobreposta",
+      "exige": [
+       "foto-founder"
+      ]
+     },
+     "apoio": [
+      {
+       "id": "17894206203414062",
+       "nicho": "saas-b2b",
+       "numero": "3x o normal do perfil",
+       "miniatura": "saas-b2b/17894206203414062.webp",
+       "confirma": "mesma capa (pessoa falando)"
+      },
+      {
+       "id": "17867666142650736",
+       "nicho": "marketing-agencias",
+       "numero": "23,4x o normal do perfil",
+       "miniatura": "marketing-agencias/17867666142650736.webp",
+       "confirma": "mesma capa (pessoa falando), mesmas 1 lâminas"
+      }
+     ]
+    }
+   },
+   "viral_receita": {
+    "texto_gancho": "QUEM É O RESPONSÁVEL POR CUIDAR DA DATA DE VALIDADE NO SUPERMERCADO",
+    "mecanismo": "Pergunta polêmica de bastidor sobre quem é o verdadeiro dono de uma rotina crítica que sempre gera prejuízo quando ninguém assume.",
+    "laminas": [
+     {
+      "funcao": "Abre com a pergunta direta sobre uma responsabilidade operacional que costuma ficar sem dono",
+      "texto": "QUEM É O RESPONSÁVEL POR CUIDAR DA DATA DE VALIDADE NO SUPERMERCADO",
+      "ponte": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "r14-b77d13fee1",
+   "tipo": "post",
+   "nicho": "fintech",
+   "marca": "Cobra Fácil Pagamentos",
+   "rede": "instagram",
+   "formato": "carrossel",
+   "post": {
+    "gancho": "Como fazer 40 mil cobranças por mês",
+    "slides": [
+     {
+      "titulo": "Como fazer 40 mil cobranças por mês",
+      "texto": ""
+     },
+     {
+      "titulo": "A Cobra Fácil passou de 40 mil cobranças",
+      "texto": "Foi nesta semana, somando o mês. Mais de 97% com baixa automática. O dono quase não confere extrato.",
+      "visual": {
+       "tipo": "numero",
+       "destaque": "97%",
+       "legenda": "de baixa automática, nas cobranças do mês"
+      }
+     },
+     {
+      "titulo": "Cada cobrança vai por link com Pix e boleto",
+      "texto": "O cliente paga pelo celular. O sistema reconhece o pagamento e dá baixa sozinho."
+     },
+     {
+      "titulo": "Quem atrasou aparece no painel",
+      "texto": "Na segunda você abre o painel, vê quem não pagou e não precisa lembrar de cabeça."
+     },
+     {
+      "titulo": "O lembrete sai por WhatsApp",
+      "texto": "Você escolhe o tom, amigável ou firme. O aviso vai sem você ter vergonha de cobrar."
+     },
+     {
+      "titulo": "Sobra o que fica fora da baixa",
+      "texto": "Pagamento em dinheiro ou transferência avulsa. O cliente registra no painel e entra na conta."
+     },
+     {
+      "titulo": "Salve para conferir sua cobrança",
+      "texto": "Confira se a sua tem: link, baixa automática, lembrete e painel."
+     }
+    ],
+    "legenda": "Nesta semana a Cobra Fácil passou de 40 mil cobranças no mês, com mais de 97% de baixa automática.\n\nBaixa automática quer dizer que o pagamento cai e o sistema marca como pago sozinho, sem você abrir extrato.\n\nPara o dono de negócio que vende a prazo, a segunda-feira fica mais leve. O painel mostra quem atrasou e o lembrete sai pelo WhatsApp.\n\nO resto, pagamento em dinheiro ou transferência avulsa, o cliente registra no painel.\n\nSalve este carrossel para conferir a sua cobrança: tem link com Pix e boleto, baixa automática, lembrete e painel de quem atrasou?\n\n#cobranca #pequenonegocio #fintech",
+    "hashtags": [
+     "cobranca",
+     "pequenonegocio",
+     "fintech"
+    ]
+   },
+   "arte": {
+    "origem": "ia",
+    "post": {
+     "id": "r14-b77d13fee1",
+     "rede_principal": "instagram",
+     "formato": "carrossel",
+     "template": "capa-gancho",
+     "gancho": "Como fazer 40 mil cobranças por mês",
+     "slides": [
+      {
+       "titulo": "Como fazer 40 mil cobranças por mês",
+       "texto": ""
+      },
+      {
+       "titulo": "A Cobra Fácil passou de 40 mil cobranças",
+       "texto": "Foi nesta semana, somando o mês. Mais de 97% com baixa automática. O dono quase não confere extrato.",
+       "visual": {
+        "tipo": "numero",
+        "destaque": "97%",
+        "legenda": "de baixa automática, nas cobranças do mês"
+       }
+      },
+      {
+       "titulo": "Cada cobrança vai por link com Pix e boleto",
+       "texto": "O cliente paga pelo celular. O sistema reconhece o pagamento e dá baixa sozinho."
+      },
+      {
+       "titulo": "Quem atrasou aparece no painel",
+       "texto": "Na segunda você abre o painel, vê quem não pagou e não precisa lembrar de cabeça."
+      },
+      {
+       "titulo": "O lembrete sai por WhatsApp",
+       "texto": "Você escolhe o tom, amigável ou firme. O aviso vai sem você ter vergonha de cobrar."
+      },
+      {
+       "titulo": "Sobra o que fica fora da baixa",
+       "texto": "Pagamento em dinheiro ou transferência avulsa. O cliente registra no painel e entra na conta."
+      },
+      {
+       "titulo": "Salve para conferir sua cobrança",
+       "texto": "Confira se a sua tem: link, baixa automática, lembrete e painel."
+      }
+     ],
+     "hashtags": [
+      "cobranca",
+      "pequenonegocio",
+      "fintech"
+     ],
+     "padrao_inspirador": "",
+     "por_que": "",
+     "viral_origem": {
+      "id": "18167724121412551",
+      "nicho": "financas-pessoais",
+      "emprestado": true,
+      "formato": "carrossel",
+      "capa": {
+       "layout": "foto-cheia",
+       "posicao_texto": "topo",
+       "tamanho_texto": "grande",
+       "caixa_alta": false,
+       "destaque": "nenhum",
+       "fundo": "foto",
+       "elementos": [
+        "balão de fala",
+        "personagem ilustrado"
+       ],
+       "palavras": 7
+      },
+      "numero": "28x o normal do perfil",
+      "miniatura": "financas-pessoais/18167724121412551.webp",
+      "publicado_em": "2026-04-07T14:02:22+00:00",
+      "motivo": "Abre com o número exato, 40 mil cobranças e 97% de baixa automática, e mostra o que isso significa para quem vende fiado no dia a dia.",
+      "dna": {
+       "versao": 1,
+       "quadro": "4:5",
+       "identidade": {
+        "cores": {
+         "fundo": "#327768",
+         "texto": "#ffffff",
+         "destaque": "#f8cf44",
+         "apoio": "#2d6b5e"
+        },
+        "tom_fundo": "foto",
+        "cores_fortes": 2,
+        "fonte_titulo": {
+         "estilo": "sans-geometrica",
+         "peso": "negrito"
+        },
+        "fonte_corpo": {
+         "estilo": "sans-geometrica",
+         "peso": "regular"
+        },
+        "textura": "lisa"
+       },
+       "moldura": {
+        "cabecalho": "nenhum",
+        "rodape": "nenhum",
+        "seta_deslize": false,
+        "numeracao": false,
+        "borda": "nenhuma"
+       },
+       "motivo_recorrente": "caixa de texto arredondada verde na base e personagem ilustrado estilo cartoon",
+       "laminas": [
+        {
+         "n": 1,
+         "papel": "capa",
+         "composicao": "ilustracao-com-texto",
+         "texto": {
+          "posicao": "topo",
+          "alinhamento": "centro",
+          "tamanho_titulo": "grande",
+          "palavras_titulo": 6,
+          "palavras_corpo": 0,
+          "caixa_alta": false,
+          "grifo": "nenhum",
+          "onde_grifo": ""
+         },
+         "imagem": {
+          "tipo": "ilustracao",
+          "quem": "personagem",
+          "enquadramento": "meio-corpo",
+          "ocupa": "cheia",
+          "descricao": "personagem estilo cartoon de mochila sorrindo em um escritório, com balão de fala no topo"
+         },
+         "proporcao": "mais-imagem",
+         "fundo": "foto",
+         "texto_tom": "escuro",
+         "funcao": "abre com promessa prática de divisão de renda baixa",
+         "texto_visivel": "Como dividir um salário de R$1.600,00!"
+        },
+        {
+         "n": 2,
+         "papel": "miolo",
+         "composicao": "cartao",
+         "texto": {
+          "posicao": "base",
+          "alinhamento": "centro",
+          "tamanho_titulo": "medio",
+          "palavras_titulo": 8,
+          "palavras_corpo": 0,
+          "caixa_alta": false,
+          "grifo": "cor",
+          "onde_grifo": "o número"
+         },
+         "imagem": {
+          "tipo": "ilustracao",
+          "quem": "personagem",
+          "enquadramento": "meio-corpo",
+          "ocupa": "cheia",
+          "descricao": "jovem cartoon entregando cédulas de dinheiro para um casal sorridente na sala de estar"
+         },
+         "proporcao": "mais-imagem",
+         "fundo": "foto",
+         "texto_tom": "claro",
+         "funcao": "destina a primeira fatia do orçamento para ajudar a família",
+         "texto_visivel": "R$560,00 você ajuda com os gastos de casa"
+        },
+        {
+         "n": 3,
+         "papel": "miolo",
+         "composicao": "cartao",
+         "texto": {
+          "posicao": "base",
+          "alinhamento": "centro",
+          "tamanho_titulo": "medio",
+          "palavras_titulo": 7,
+          "palavras_corpo": 0,
+          "caixa_alta": false,
+          "grifo": "cor",
+          "onde_grifo": "o número"
+         },
+         "imagem": {
+          "tipo": "ilustracao",
+          "quem": "personagem",
+          "enquadramento": "meio-corpo",
+          "ocupa": "cheia",
+          "descricao": "jovem cartoon comendo hambúrguer com batatas fritas sentado perto de food truck"
+         },
+         "proporcao": "mais-imagem",
+         "fundo": "foto",
+         "texto_tom": "claro",
+         "funcao": "determina o valor mensal reservado para alimentação",
+         "texto_visivel": "R$320,00 com alimentação do dia a dia"
+        },
+        {
+         "n": 4,
+         "papel": "miolo",
+         "composicao": "cartao",
+         "texto": {
+          "posicao": "base",
+          "alinhamento": "centro",
+          "tamanho_titulo": "medio",
+          "palavras_titulo": 7,
+          "palavras_corpo": 0,
+          "caixa_alta": false,
+          "grifo": "sublinhado",
+          "onde_grifo": "o número"
+         },
+         "imagem": {
+          "tipo": "ilustracao",
+          "quem": "personagem",
+          "enquadramento": "meio-corpo",
+          "ocupa": "cheia",
+          "descricao": "jovem cartoon sorrindo enquanto usa celular no banco de trás de um carro"
+         },
+         "proporcao": "mais-imagem",
+         "fundo": "foto",
+         "texto_tom": "claro",
+         "funcao": "define o gasto previsto com transporte cotidiano",
+         "texto_visivel": "R$160,00 com transporte do dia a dia"
+        },
+        {
+         "n": 5,
+         "papel": "miolo",
+         "composicao": "cartao",
+         "texto": {
+          "posicao": "base",
+          "alinhamento": "centro",
+          "tamanho_titulo": "medio",
+          "palavras_titulo": 7,
+          "palavras_corpo": 0,
+          "caixa_alta": false,
+          "grifo": "sublinhado",
+          "onde_grifo": "o número"
+         },
+         "imagem": {
+          "tipo": "ilustracao",
+          "quem": "personagem",
+          "enquadramento": "meio-corpo",
+          "ocupa": "cheia",
+          "descricao": "jovem cartoon segurando um par de chinelos amarelos em um shopping"
+         },
+         "proporcao": "mais-imagem",
+         "fundo": "foto",
+         "texto_tom": "claro",
+         "funcao": "reserva quantia para compras pessoais e lazer",
+         "texto_visivel": "R$160,00 com lazer e qualidade de vida"
+        },
+        {
+         "n": 6,
+         "papel": "miolo",
+         "composicao": "cartao",
+         "texto": {
+          "posicao": "base",
+          "alinhamento": "centro",
+          "tamanho_titulo": "medio",
+          "palavras_titulo": 5,
+          "palavras_corpo": 0,
+          "caixa_alta": false,
+          "grifo": "sublinhado",
+          "onde_grifo": "o número"
+         },
+         "imagem": {
+          "tipo": "ilustracao",
+          "quem": "personagem",
+          "enquadramento": "meio-corpo",
+          "ocupa": "cheia",
+          "descricao": "jovem cartoon colocando notas de dinheiro dentro de um pote de vidro no quarto"
+         },
+         "proporcao": "mais-imagem",
+         "fundo": "foto",
+         "texto_tom": "claro",
+         "funcao": "indica o valor sugerido para reserva financeira",
+         "texto_visivel": "R$400,00 você pode poupar"
+        },
+        {
+         "n": 7,
+         "papel": "fecho",
+         "composicao": "cartao",
+         "texto": {
+          "posicao": "base",
+          "alinhamento": "centro",
+          "tamanho_titulo": "medio",
+          "palavras_titulo": 6,
+          "palavras_corpo": 9,
+          "caixa_alta": false,
+          "grifo": "cor",
+          "onde_grifo": "o resultado"
+         },
+         "imagem": {
+          "tipo": "ilustracao",
+          "quem": "personagem",
+          "enquadramento": "meio-corpo",
+          "ocupa": "cheia",
+          "descricao": "jovem cartoon digitando em notebook com planilha na tela sobre mesa de estudos"
+         },
+         "proporcao": "mais-imagem",
+         "fundo": "foto",
+         "texto_tom": "claro",
+         "funcao": "converte para clique no link da bio oferecendo planilha",
+         "texto_visivel": "Quer controlar suas finanças com uma planilha? Clique no link da bio e baixe a PLANILHA."
+        }
+       ],
+       "ritmo": "capa com ilustração e balão de fala, seguida de 5 lâminas ilustradas com cartão inferior dividindo valores e fecho com CTA para download de ferramenta",
+       "exige": []
+      },
+      "apoio": [
+       {
+        "id": "17883248034686670",
+        "nicho": "pets",
+        "numero": "4,7x o normal do perfil",
+        "miniatura": "pets/17883248034686670.webp",
+        "confirma": "abre do mesmo jeito, mesma capa (foto inteira com texto)"
+       }
+      ]
+     },
+     "autor": {
+      "nome": "Rodrigo Albuquerque Teixeira",
+      "arroba": "",
+      "selo": false,
+      "foto": "r2:qualidade/r14/amostra-v1/r14-b77d13fee1-autor.jpg"
+     }
+    },
+    "brand": {
+     "nome": "Cobra Fácil Pagamentos",
+     "dominio": "sem-site.social.ai/cobra-facil-pagamentos-aw2lu3",
+     "url": "https://sem-site.social.ai/cobra-facil-pagamentos-aw2lu3",
+     "logo": null,
+     "handles": {},
+     "paleta": {
+      "primaria": "#0B3C49",
+      "secundaria": "#F2A541",
+      "destaque": "#F7F3EA",
+      "fundo": "#f7f6f2",
+      "texto": "#16130f"
+     },
+     "fontes": {
+      "titulo": "Inter",
+      "corpo": "Inter"
+     }
+    },
+    "foto": "r2:qualidade/r14/amostra-v1/fintech-foto-1.jpg"
+   },
+   "viral_receita": {
+    "texto_gancho": "Como dividir um salário de R$1.600,00!",
+    "mecanismo": "valor exato de entrada do público iniciante e uma divisão mastigada em reais para cada despesa essencial",
+    "laminas": [
+     {
+      "funcao": "promete uma divisão prática para uma renda específica e realista",
+      "texto": "Como dividir um salário de R$1.600,00!",
+      "ponte": "cria a expectativa das fatias do orçamento"
+     },
+     {
+      "funcao": "indica a primeira fatia para contribuir com a casa da família",
+      "texto": "R$560,00 você ajuda com os gastos de casa",
+      "ponte": "avança para as despesas pessoais do dia a dia"
+     },
+     {
+      "funcao": "destina o valor necessário para a alimentação",
+      "texto": "R$320,00 com alimentação do dia a dia",
+      "ponte": "segue para a locomoção"
+     },
+     {
+      "funcao": "estabelece o teto para os custos de transporte",
+      "texto": "R$160,00 com transporte do dia a dia",
+      "ponte": "passa para o lazer"
+     },
+     {
+      "funcao": "reserva uma quantia para lazer e pequenas compras",
+      "texto": "R$160,00 com lazer e qualidade de vida",
+      "ponte": "cria expectativa sobre a sobra para o futuro"
+     },
+     {
+      "funcao": "revela o valor final que deve ser poupado todo mês",
+      "texto": "R$400,00 você pode poupar",
+      "ponte": "direciona para a ferramenta de controle"
+     },
+     {
+      "funcao": "oferece o modelo pronto para download",
+      "texto": "Quer controlar suas finanças com uma planilha? Clique no link da bio e baixe a PLANILHA.",
+      "ponte": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "r14-852a4ee421",
+   "tipo": "post",
+   "nicho": "ecommerce-dtc",
+   "marca": "Erva & Cuia",
+   "rede": "instagram",
+   "formato": "carrossel",
+   "post": {
+    "gancho": "Deixei o cliente pular um mês da assinatura e o cancelamento mensal caiu de 14% pra 9%.",
+    "slides": [
+     {
+      "titulo": "Deixei o cliente pular um mês. O cancelamento caiu de 14% pra 9%.",
+      "texto": ""
+     },
+     {
+      "titulo": "A assinatura mensal tinha um problema",
+      "texto": "Quem assinava e ainda tinha erva em casa só via uma saída: cancelar.",
+      "visual": {
+       "tipo": "grifo",
+       "trecho": "só via uma saída: cancelar"
+      }
+     },
+     {
+      "titulo": "O que mudou na assinatura",
+      "texto": "Comecei a deixar o cliente pular um mês, sem cancelar e sem perder a assinatura.",
+      "visual": {
+       "tipo": "checklist",
+       "itens": [
+        "Pulou o mês",
+        "Não cancelou",
+        "Assinatura segue de pé"
+       ]
+      }
+     },
+     {
+      "titulo": "O que aconteceu com o cancelamento",
+      "texto": "Em seis meses, o cancelamento mensal foi de 14% para 9%.",
+      "visual": {
+       "tipo": "comparacao",
+       "antes": "14% cancelavam por mês",
+       "depois": "9% cancelam por mês"
+      }
+     },
+     {
+      "titulo": "O que eu vi nos pedidos",
+      "texto": "Pelo que vi, o pessoal só queria dar um tempo. Pular o mês deu esse tempo."
+     },
+     {
+      "titulo": "Pra você que assina",
+      "texto": "Se a erva do mês passado ainda não acabou, é só pular o próximo. A assinatura continua sua."
+     },
+     {
+      "titulo": "Quer pular um mês ou começar?",
+      "texto": "Me chama no Instagram da Erva & Cuia e a gente acerta a sua assinatura."
+     }
+    ],
+    "legenda": "Deixei o cliente pular um mês da assinatura. O cancelamento mensal caiu de 14% pra 9% em seis meses.\n\nAntes, quem ainda tinha erva em casa só via uma saída: cancelar.\n\nHoje a pessoa pula o mês e a assinatura continua. O próximo pacote chega com a erva fresca, quando ela quiser.\n\nPelo que vi, o pessoal só queria dar um tempo.\n\nSe você mora longe do Sul e quer tomar erva boa, chama a Erva & Cuia aqui no Instagram.\n\n#chimarrao #ervamate #assinatura",
+    "hashtags": [
+     "chimarrao",
+     "ervamate",
+     "assinatura"
+    ]
+   },
+   "arte": {
+    "origem": "ia",
+    "post": {
+     "id": "r14-852a4ee421",
+     "rede_principal": "instagram",
+     "formato": "carrossel",
+     "template": "capa-gancho",
+     "gancho": "Deixei o cliente pular um mês da assinatura e o cancelamento mensal caiu de 14% pra 9%.",
+     "slides": [
+      {
+       "titulo": "Deixei o cliente pular um mês. O cancelamento caiu de 14% pra 9%.",
+       "texto": ""
+      },
+      {
+       "titulo": "A assinatura mensal tinha um problema",
+       "texto": "Quem assinava e ainda tinha erva em casa só via uma saída: cancelar.",
+       "visual": {
+        "tipo": "grifo",
+        "trecho": "só via uma saída: cancelar"
+       }
+      },
+      {
+       "titulo": "O que mudou na assinatura",
+       "texto": "Comecei a deixar o cliente pular um mês, sem cancelar e sem perder a assinatura.",
+       "visual": {
+        "tipo": "checklist",
+        "itens": [
+         "Pulou o mês",
+         "Não cancelou",
+         "Assinatura segue de pé"
+        ]
+       }
+      },
+      {
+       "titulo": "O que aconteceu com o cancelamento",
+       "texto": "Em seis meses, o cancelamento mensal foi de 14% para 9%.",
+       "visual": {
+        "tipo": "comparacao",
+        "antes": "14% cancelavam por mês",
+        "depois": "9% cancelam por mês"
+       }
+      },
+      {
+       "titulo": "O que eu vi nos pedidos",
+       "texto": "Pelo que vi, o pessoal só queria dar um tempo. Pular o mês deu esse tempo."
+      },
+      {
+       "titulo": "Pra você que assina",
+       "texto": "Se a erva do mês passado ainda não acabou, é só pular o próximo. A assinatura continua sua."
+      },
+      {
+       "titulo": "Quer pular um mês ou começar?",
+       "texto": "Me chama no Instagram da Erva & Cuia e a gente acerta a sua assinatura."
+      }
+     ],
+     "hashtags": [
+      "chimarrao",
+      "ervamate",
+      "assinatura"
+     ],
+     "padrao_inspirador": "",
+     "por_que": "",
+     "destaque": "cancelamento caiu de 14%",
+     "viral_origem": {
+      "id": "18102583265276006",
+      "nicho": "marketing-agencias",
+      "emprestado": true,
+      "formato": "carrossel",
+      "capa": {
+       "layout": "foto-metade",
+       "posicao_texto": "centro",
+       "tamanho_texto": "grande",
+       "caixa_alta": false,
+       "destaque": "nenhum",
+       "fundo": "claro",
+       "elementos": [
+        "ilustração de animal"
+       ],
+       "palavras": 18
+      },
+      "numero": "44,2x o normal do perfil",
+      "miniatura": "marketing-agencias/18102583265276006.webp",
+      "publicado_em": "2026-06-24T14:07:38+00:00",
+      "motivo": "O fato do cancelamento não cabe em nenhum modelo forte: só vira número solto. Sem forma que sirva, a vaga fica sem modelo e o fato pode ir para outro post.",
+      "dna": {
+       "versao": 1,
+       "quadro": "4:5",
+       "identidade": {
+        "cores": {
+         "fundo": "#faeec7",
+         "texto": "#e04115",
+         "destaque": "#e04115",
+         "apoio": null
+        },
+        "tom_fundo": "claro",
+        "cores_fortes": 1,
+        "fonte_titulo": {
+         "estilo": "serifa-editorial",
+         "peso": "negrito"
+        },
+        "fonte_corpo": {
+         "estilo": "sans-grotesca",
+         "peso": "regular"
+        },
+        "textura": "granulada"
+       },
+       "moldura": {
+        "cabecalho": "nenhum",
+        "rodape": "arroba",
+        "seta_deslize": false,
+        "numeracao": false,
+        "borda": "nenhuma"
+       },
+       "motivo_recorrente": "recorte em meio-tom de guaxinim pendurado de costas e tipografia vintage alaranjada",
+       "laminas": [
+        {
+         "n": 1,
+         "papel": "capa",
+         "composicao": "foto-lado-texto",
+         "texto": {
+          "posicao": "esquerda",
+          "alinhamento": "esquerda",
+          "tamanho_titulo": "grande",
+          "palavras_titulo": 17,
+          "palavras_corpo": 0,
+          "caixa_alta": false,
+          "grifo": "nenhum",
+          "onde_grifo": ""
+         },
+         "imagem": {
+          "tipo": "objeto",
+          "quem": "ninguem",
+          "enquadramento": "detalhe",
+          "ocupa": "metade",
+          "descricao": "recorte em efeito meio-tom preto e branco de um guaxinim pendurado de costas com patas abertas"
+         },
+         "proporcao": "equilibrado",
+         "fundo": "claro",
+         "texto_tom": "escuro",
+         "funcao": "abre com desabafo cômico sobre clientes sem conhecimento técnico",
+         "texto_visivel": "por favor, que o ser que não entende naaada do meu trabalho pare de achar que é especialista e passar vergonha"
+        },
+        {
+         "n": 2,
+         "papel": "fecho",
+         "composicao": "foto-lado-texto",
+         "texto": {
+          "posicao": "esquerda",
+          "alinhamento": "esquerda",
+          "tamanho_titulo": "grande",
+          "palavras_titulo": 17,
+          "palavras_corpo": 0,
+          "caixa_alta": false,
+          "grifo": "nenhum",
+          "onde_grifo": ""
+         },
+         "imagem": {
+          "tipo": "objeto",
+          "quem": "ninguem",
+          "enquadramento": "detalhe",
+          "ocupa": "metade",
+          "descricao": "recorte em meio-tom do mesmo guaxinim pendurado de costas em fundo granulado amarelado"
+         },
+         "proporcao": "equilibrado",
+         "fundo": "claro",
+         "texto_tom": "escuro",
+         "funcao": "reforça a ironia com uma segunda variação do pedido bem-humorado",
+         "texto_visivel": "por favor, me dê a autoestima de quem é medíocre (no melhor dia) na minha área de trabalho mas jura que é especialista"
+        }
+       ],
+       "ritmo": "duas lâminas reflexivas/irônicas com o mesmo layout de texto à esquerda e foto estilizada à direita",
+       "exige": []
+      },
+      "apoio": [
+       {
+        "id": "18186413854419335",
+        "nicho": "artesanato",
+        "numero": "6,3x o normal do perfil",
+        "miniatura": "artesanato/18186413854419335.webp",
+        "confirma": "abre do mesmo jeito"
+       }
+      ]
+     },
+     "autor": {
+      "nome": "Argemiro Sandri Bittencourt",
+      "arroba": "",
+      "selo": false,
+      "foto": "r2:qualidade/r14/amostra-v1/r14-852a4ee421-autor.jpg"
+     }
+    },
+    "brand": {
+     "nome": "Erva & Cuia",
+     "dominio": "sem-site.social.ai/erva-cuia-1yu4qc",
+     "url": "https://sem-site.social.ai/erva-cuia-1yu4qc",
+     "logo": null,
+     "handles": {},
+     "paleta": {
+      "primaria": "#2F4A2B",
+      "secundaria": "#C8A24A",
+      "destaque": "#F3EBDD",
+      "fundo": "#f7f6f2",
+      "texto": "#16130f"
+     },
+     "fontes": {
+      "titulo": "Inter",
+      "corpo": "Inter"
+     }
+    },
+    "foto": "r2:qualidade/r14/amostra-v1/ecommerce-dtc-foto-1.jpg"
+   },
+   "viral_receita": {
+    "texto_gancho": "por favor, que o ser que não entende naaada do meu trabalho pare de achar que é especialista e passar vergonha",
+    "mecanismo": "Transforma um incômodo diário da rotina profissional em prece irônica com visual marcante de pôster.",
+    "laminas": [
+     {
+      "funcao": "Abre com um desabafo em tom de prece contra pessoas que opinam no trabalho sem entender",
+      "texto": "Por favor, que o ser que não entende naaada do meu trabalho pare de achar que é especialista e passar vergonha",
+      "ponte": "Mantém o ritmo para entregar uma segunda frase no mesmo tom irônico"
+     },
+     {
+      "funcao": "Reforça o desabafo ironizando o excesso de confiança de quem entrega pouco resultado",
+      "texto": "Por favor, me dê a autoestima de quem é medíocre na minha área de trabalho mas jura que é especialista",
+      "ponte": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "r14-624182d638",
+   "tipo": "post",
+   "nicho": "marketing-agencias",
+   "marca": "Estúdio Maré Alta",
+   "rede": "instagram",
+   "formato": "carrossel",
+   "post": {
+    "gancho": "Clínica em Pituba: R$ 91 por agendamento no primeiro mês, R$ 58 no quarto mês.",
+    "slides": [
+     {
+      "titulo": "Clínica em Pituba: R$ 91 por agendamento no primeiro mês, R$ 58 no quarto, com R$ 2.200 por mês",
+      "texto": ""
+     },
+     {
+      "titulo": "Custo por agendamento é a conta que importa",
+      "texto": "É o que você paga de anúncio dividido pelas clientes que marcaram horário. Curtida e alcance ficam de fora."
+     },
+     {
+      "titulo": "A clínica da Renata, em Pituba",
+      "texto": "Ela é dona de uma clínica de estética. Pagava agência havia um ano e não sabia de onde vinham as clientes.",
+      "visual": {
+       "tipo": "grifo",
+       "trecho": "não sabia de onde vinham as clientes"
+      }
+     },
+     {
+      "titulo": "No primeiro mês, cada agendamento custou isto",
+      "texto": "Com R$ 2.200 de anúncio, a conta fechou em R$ 91 por agendamento.",
+      "visual": {
+       "tipo": "numero",
+       "destaque": "R$ 91",
+       "legenda": "por agendamento no primeiro mês"
+      }
+     },
+     {
+      "titulo": "O orçamento ficou parado",
+      "texto": "Seguimos em R$ 2.200 por mês. Nenhum real a mais foi para o anúncio.",
+      "visual": {
+       "tipo": "numero",
+       "destaque": "R$ 2.200",
+       "legenda": "de anúncio por mês, do primeiro ao quarto mês"
+      }
+     },
+     {
+      "titulo": "Mexemos na oferta e na página de destino",
+      "texto": "A oferta é o que a cliente recebe ao marcar. A página de destino é onde ela cai ao clicar no anúncio. Foi isso que mudou.",
+      "visual": {
+       "tipo": "checklist",
+       "itens": [
+        "A oferta do anúncio",
+        "A página de destino"
+       ]
+      }
+     },
+     {
+      "titulo": "No quarto mês, a conta ficou assim",
+      "texto": "Com os mesmos R$ 2.200, cada agendamento saiu por R$ 58.",
+      "visual": {
+       "tipo": "numero",
+       "destaque": "R$ 58",
+       "legenda": "por agendamento no quarto mês"
+      }
+     },
+     {
+      "titulo": "Três perguntas para fazer ao seu anúncio",
+      "texto": "Quanto eu invisto por mês? Quantas clientes marcaram horário? O que a pessoa vê quando clica no anúncio?",
+      "visual": {
+       "tipo": "checklist",
+       "itens": [
+        "Quanto investiu no mês",
+        "Quantas clientes agendaram",
+        "O que aparece depois do clique"
+       ]
+      }
+     }
+    ],
+    "legenda": "Na clínica da Renata, em Pituba, o custo por agendamento caiu de R$ 91 para R$ 58.\n\nO anúncio ficou em R$ 2.200 por mês, do primeiro ao quarto mês.\n\nO que mudou foi a oferta e a página de destino, o lugar onde a cliente cai quando clica.\n\nCom esse número na mão, você decide se continua, ajusta ou para.\n\nMande este post para um dono de negócio que paga anúncio e ainda não sabe quanto custa cada cliente.\n\n#marketingparanegociolocal #clinicadeestetica #salvador",
+    "hashtags": [
+     "marketingparanegociolocal",
+     "clinicadeestetica",
+     "salvador"
+    ]
+   },
+   "arte": {
+    "origem": "ia",
+    "post": {
+     "id": "r14-624182d638",
+     "rede_principal": "instagram",
+     "formato": "carrossel",
+     "template": "capa-gancho",
+     "gancho": "Clínica em Pituba: R$ 91 por agendamento no primeiro mês, R$ 58 no quarto mês.",
+     "slides": [
+      {
+       "titulo": "Clínica em Pituba: R$ 91 por agendamento no primeiro mês, R$ 58 no quarto, com R$ 2.200 por mês",
+       "texto": ""
+      },
+      {
+       "titulo": "Custo por agendamento é a conta que importa",
+       "texto": "É o que você paga de anúncio dividido pelas clientes que marcaram horário. Curtida e alcance ficam de fora."
+      },
+      {
+       "titulo": "A clínica da Renata, em Pituba",
+       "texto": "Ela é dona de uma clínica de estética. Pagava agência havia um ano e não sabia de onde vinham as clientes.",
+       "visual": {
+        "tipo": "grifo",
+        "trecho": "não sabia de onde vinham as clientes"
+       }
+      },
+      {
+       "titulo": "No primeiro mês, cada agendamento custou isto",
+       "texto": "Com R$ 2.200 de anúncio, a conta fechou em R$ 91 por agendamento.",
+       "visual": {
+        "tipo": "numero",
+        "destaque": "R$ 91",
+        "legenda": "por agendamento no primeiro mês"
+       }
+      },
+      {
+       "titulo": "O orçamento ficou parado",
+       "texto": "Seguimos em R$ 2.200 por mês. Nenhum real a mais foi para o anúncio.",
+       "visual": {
+        "tipo": "numero",
+        "destaque": "R$ 2.200",
+        "legenda": "de anúncio por mês, do primeiro ao quarto mês"
+       }
+      },
+      {
+       "titulo": "Mexemos na oferta e na página de destino",
+       "texto": "A oferta é o que a cliente recebe ao marcar. A página de destino é onde ela cai ao clicar no anúncio. Foi isso que mudou.",
+       "visual": {
+        "tipo": "checklist",
+        "itens": [
+         "A oferta do anúncio",
+         "A página de destino"
+        ]
+       }
+      },
+      {
+       "titulo": "No quarto mês, a conta ficou assim",
+       "texto": "Com os mesmos R$ 2.200, cada agendamento saiu por R$ 58.",
+       "visual": {
+        "tipo": "numero",
+        "destaque": "R$ 58",
+        "legenda": "por agendamento no quarto mês"
+       }
+      },
+      {
+       "titulo": "Três perguntas para fazer ao seu anúncio",
+       "texto": "Quanto eu invisto por mês? Quantas clientes marcaram horário? O que a pessoa vê quando clica no anúncio?",
+       "visual": {
+        "tipo": "checklist",
+        "itens": [
+         "Quanto investiu no mês",
+         "Quantas clientes agendaram",
+         "O que aparece depois do clique"
+        ]
+       }
+      }
+     ],
+     "hashtags": [
+      "marketingparanegociolocal",
+      "clinicadeestetica",
+      "salvador"
+     ],
+     "padrao_inspirador": "",
+     "por_que": "",
+     "destaque": "R$ 91 por agendamento",
+     "viral_origem": {
+      "id": "18088364426644973",
+      "nicho": "ecommerce-dtc",
+      "emprestado": true,
+      "formato": "carrossel",
+      "capa": {
+       "layout": "foto-cheia",
+       "posicao_texto": "base",
+       "tamanho_texto": "grande",
+       "caixa_alta": false,
+       "destaque": "nenhum",
+       "fundo": "foto",
+       "elementos": [],
+       "palavras": 16
+      },
+      "numero": "23,4x o normal do perfil",
+      "miniatura": "ecommerce-dtc/18088364426644973.webp",
+      "publicado_em": "2026-08-12T19:47:18+00:00",
+      "motivo": "Abre com o número que ninguém esperava e mostra o que está por trás: o custo por agendamento caiu de R$ 91 para R$ 58 com os mesmos R$ 2.200 por mês.",
+      "dna": {
+       "versao": 1,
+       "quadro": "4:5",
+       "identidade": {
+        "cores": {
+         "fundo": "#063231",
+         "texto": "#ffffff",
+         "destaque": "#e8f54a",
+         "apoio": "#f1ede4"
+        },
+        "tom_fundo": "escuro",
+        "cores_fortes": 2,
+        "fonte_titulo": {
+         "estilo": "sans-condensada",
+         "peso": "black"
+        },
+        "fonte_corpo": {
+         "estilo": "sans-grotesca",
+         "peso": "regular"
+        },
+        "textura": "lisa"
+       },
+       "moldura": {
+        "cabecalho": "nenhum",
+        "rodape": "logo",
+        "seta_deslize": false,
+        "numeracao": false,
+        "borda": "nenhuma"
+       },
+       "motivo_recorrente": "logo da marca no rodapé inferior esquerdo com fonte de dados à direita",
+       "laminas": [
+        {
+         "n": 1,
+         "papel": "capa",
+         "composicao": "texto-sobre-foto",
+         "texto": {
+          "posicao": "base",
+          "alinhamento": "centro",
+          "tamanho_titulo": "grande",
+          "palavras_titulo": 17,
+          "palavras_corpo": 0,
+          "caixa_alta": false,
+          "grifo": "nenhum",
+          "onde_grifo": ""
+         },
+         "imagem": {
+          "tipo": "produto",
+          "quem": "ninguem",
+          "enquadramento": "detalhe",
+          "ocupa": "cheia",
+          "descricao": "raquete de pádel preta furada em primeiro plano contra fundo em degradê verde e amarelo"
+         },
+         "proporcao": "mais-imagem",
+         "fundo": "foto",
+         "texto_tom": "claro",
+         "funcao": "chama atenção com afirmação impactante sobre o esporte em alta",
+         "texto_visivel": "O pádel é o esporte que mais cresce no mundo, e abre três quadras novas por dia no Brasil."
+        },
+        {
+         "n": 2,
+         "papel": "miolo",
+         "composicao": "grafico",
+         "texto": {
+          "posicao": "topo",
+          "alinhamento": "esquerda",
+          "tamanho_titulo": "grande",
+          "palavras_titulo": 10,
+          "palavras_corpo": 43,
+          "caixa_alta": false,
+          "grifo": "nenhum",
+          "onde_grifo": ""
+         },
+         "imagem": {
+          "tipo": "grafico",
+          "quem": "ninguem",
+          "enquadramento": null,
+          "ocupa": "metade",
+          "descricao": "gráfico de barras composto por pilhas verticais de bolinhas de tênis amarelas comparando anos"
+         },
+         "proporcao": "equilibrado",
+         "fundo": "escuro",
+         "texto_tom": "claro",
+         "funcao": "apresenta métrica global de crescimento com visualização criativa em gráfico",
+         "texto_visivel": "Trinta e cinco milhões de pessoas já jogam pádel no mundo. São mais de 35 milhões de praticantes em cerca de 150 países..."
+        },
+        {
+         "n": 3,
+         "papel": "miolo",
+         "composicao": "texto-sobre-foto",
+         "texto": {
+          "posicao": "topo",
+          "alinhamento": "esquerda",
+          "tamanho_titulo": "grande",
+          "palavras_titulo": 12,
+          "palavras_corpo": 35,
+          "caixa_alta": false,
+          "grifo": "nenhum",
+          "onde_grifo": ""
+         },
+         "imagem": {
+          "tipo": "pessoa",
+          "quem": "pessoa-generica",
+          "enquadramento": "plano-aberto",
+          "ocupa": "cheia",
+          "descricao": "jogador de costas em movimento em quadra azul com efeito de borrão de velocidade"
+         },
+         "proporcao": "equilibrado",
+         "fundo": "foto",
+         "texto_tom": "claro",
+         "funcao": "contextualiza o volume nacional e a velocidade de abertura de novas quadras",
+         "texto_visivel": "O Brasil já passou de 600 mil praticantes, e abre três quadras novas por dia. São mais de 600 mil brasileiros jogando..."
+        },
+        {
+         "n": 4,
+         "papel": "miolo",
+         "composicao": "texto-topo-foto-base",
+         "texto": {
+          "posicao": "topo",
+          "alinhamento": "esquerda",
+          "tamanho_titulo": "grande",
+          "palavras_titulo": 11,
+          "palavras_corpo": 46,
+          "caixa_alta": false,
+          "grifo": "nenhum",
+          "onde_grifo": ""
+         },
+         "imagem": {
+          "tipo": "pessoa",
+          "quem": "pessoa-generica",
+          "enquadramento": "meio-corpo",
+          "ocupa": "metade",
+          "descricao": "jogador agachado em quadra azul golpeando bola próxima ao chão com raquete"
+         },
+         "proporcao": "equilibrado",
+         "fundo": "escuro",
+         "texto_tom": "claro",
+         "funcao": "explica a dinâmica de consumo recorrente e exclusividade dos equipamentos",
+         "texto_visivel": "No pádel, quase nada do que você usa serve pra outra coisa. O tênis de pádel tem solo próprio. A raquete não é a de tênis..."
+        },
+        {
+         "n": 5,
+         "papel": "miolo",
+         "composicao": "comparacao",
+         "texto": {
+          "posicao": "topo",
+          "alinhamento": "esquerda",
+          "tamanho_titulo": "grande",
+          "palavras_titulo": 9,
+          "palavras_corpo": 48,
+          "caixa_alta": false,
+          "grifo": "nenhum",
+          "onde_grifo": ""
+         },
+         "imagem": {
+          "tipo": "produto",
+          "quem": "ninguem",
+          "enquadramento": "detalhe",
+          "ocupa": "metade",
+          "descricao": "três modelos diferentes de raquetes de pádel alinhados lado a lado com preços embaixo"
+         },
+         "proporcao": "equilibrado",
+         "fundo": "claro",
+         "texto_tom": "escuro",
+         "funcao": "demonstra o alto tíquete médio de entrada dos produtos da modalidade",
+         "texto_visivel": "Uma raquete de linha custa de mil a cinco mil reais. No varejo especializado, a maioria das raquetes... R$ 1200 R$ 2700 R$ 5000"
+        },
+        {
+         "n": 6,
+         "papel": "miolo",
+         "composicao": "foto-topo-texto-base",
+         "texto": {
+          "posicao": "base",
+          "alinhamento": "esquerda",
+          "tamanho_titulo": "grande",
+          "palavras_titulo": 11,
+          "palavras_corpo": 28,
+          "caixa_alta": false,
+          "grifo": "nenhum",
+          "onde_grifo": ""
+         },
+         "imagem": {
+          "tipo": "pessoa",
+          "quem": "pessoa-generica",
+          "enquadramento": "plano-aberto",
+          "ocupa": "metade",
+          "descricao": "duas mulheres jogando pádel em quadra coberta de vidro com rede ao meio"
+         },
+         "proporcao": "equilibrado",
+         "fundo": "escuro",
+         "texto_tom": "claro",
+         "funcao": "quantifica a infraestrutura nacional de quadras e clubes instalados",
+         "texto_visivel": "O Brasil já tem mais de mil quadras de pádel e 380 clubes. São mais de 1.000 quadras e 380 clubes espalhados pelo país..."
+        },
+        {
+         "n": 7,
+         "papel": "miolo",
+         "composicao": "texto-topo-foto-base",
+         "texto": {
+          "posicao": "topo",
+          "alinhamento": "esquerda",
+          "tamanho_titulo": "grande",
+          "palavras_titulo": 10,
+          "palavras_corpo": 38,
+          "caixa_alta": false,
+          "grifo": "nenhum",
+          "onde_grifo": ""
+         },
+         "imagem": {
+          "tipo": "pessoa",
+          "quem": "pessoa-generica",
+          "enquadramento": "corpo-inteiro",
+          "ocupa": "metade",
+          "descricao": "modelo deitada em pose de moda numa quadra com raquete, bolsa de grife e bolinhas espalhadas"
+         },
+         "proporcao": "equilibrado",
+         "fundo": "claro",
+         "texto_tom": "escuro",
+         "funcao": "conecta a febre esportiva com a oportunidade de mercado para moda e vestuário",
+         "texto_visivel": "Toda febre desse tamanho abre uma cadeia de produtos em volta. Não é só a raquete. Roupa, calçado e acessório entram na mesma conta..."
+        },
+        {
+         "n": 8,
+         "papel": "miolo",
+         "composicao": "lista",
+         "texto": {
+          "posicao": "topo",
+          "alinhamento": "esquerda",
+          "tamanho_titulo": "grande",
+          "palavras_titulo": 8,
+          "palavras_corpo": 67,
+          "caixa_alta": false,
+          "grifo": "nenhum",
+          "onde_grifo": ""
+         },
+         "imagem": {
+          "tipo": "nenhuma",
+          "quem": "ninguem",
+          "enquadramento": null,
+          "ocupa": null,
+          "descricao": ""
+         },
+         "proporcao": "so-texto",
+         "fundo": "cor-viva",
+         "texto_tom": "escuro",
+         "funcao": "resume os 5 aprendizados principais do carrossel em blocos numerados",
+         "texto_visivel": "O que a febre do pádel ensina sobre consumo. 1 O pádel é o esporte que mais cresce... 2 O Brasil já passou... 3 Quase nada do que se usa..."
+        },
+        {
+         "n": 9,
+         "papel": "fecho",
+         "composicao": "cartao",
+         "texto": {
+          "posicao": "topo",
+          "alinhamento": "centro",
+          "tamanho_titulo": "grande",
+          "palavras_titulo": 10,
+          "palavras_corpo": 3,
+          "caixa_alta": false,
+          "grifo": "caixa",
+          "onde_grifo": "o verbo da ação"
+         },
+         "imagem": {
+          "tipo": "produto",
+          "quem": "ninguem",
+          "enquadramento": "detalhe",
+          "ocupa": "metade",
+          "descricao": "mockup de smartphone exibindo edição de loja online de moda no aplicativo"
+         },
+         "proporcao": "equilibrado",
+         "fundo": "cor-viva",
+         "texto_tom": "escuro",
+         "funcao": "converte a atenção do tema para a oferta de criação de loja da plataforma",
+         "texto_visivel": "Uma loja online pronta em minutos. R$ 0 para começar. Profissionalize seu negócio"
+        }
+       ],
+       "ritmo": "capa com foto fechada de produto, alternância de lâminas de dados com fotos e gráficos, resumo em tópicos e fecho com mockup de produto",
+       "exige": []
+      },
+      "apoio": [
+       {
+        "id": "18095287592432466",
+        "nicho": "marketing-agencias",
+        "numero": "7,4x o normal do perfil",
+        "miniatura": "marketing-agencias/18095287592432466.webp",
+        "confirma": "mesma capa (foto inteira com texto)"
+       },
+       {
+        "id": "18029066054896709",
+        "nicho": "pets",
+        "numero": "3,5x o normal do perfil",
+        "miniatura": "pets/18029066054896709.webp",
+        "confirma": "abre do mesmo jeito, mesma capa (foto inteira com texto), mesmas 10 lâminas"
+       },
+       {
+        "id": "18167724121412551",
+        "nicho": "financas-pessoais",
+        "numero": "28x o normal do perfil",
+        "miniatura": "financas-pessoais/18167724121412551.webp",
+        "confirma": "mesma capa (foto inteira com texto)"
+       }
+      ]
+     },
+     "autor": {
+      "nome": "Sílvia Cardim Bastos",
+      "arroba": "",
+      "selo": false,
+      "foto": "r2:qualidade/r14/amostra-v1/r14-624182d638-autor.jpg"
+     }
+    },
+    "brand": {
+     "nome": "Estúdio Maré Alta",
+     "dominio": "sem-site.social.ai/estudio-mare-alta-vrzt2x",
+     "url": "https://sem-site.social.ai/estudio-mare-alta-vrzt2x",
+     "logo": null,
+     "handles": {},
+     "paleta": {
+      "primaria": "#0B3C5D",
+      "secundaria": "#F2A541",
+      "destaque": "#F7F3EA",
+      "fundo": "#f7f6f2",
+      "texto": "#16130f"
+     },
+     "fontes": {
+      "titulo": "Inter",
+      "corpo": "Inter"
+     }
+    },
+    "foto": "r2:qualidade/r14/amostra-v1/marketing-agencias-foto-1.jpg"
+   },
+   "viral_receita": {
+    "texto_gancho": "O pádel é o esporte que mais cresce no mundo, e abre três quadras novas por dia no Brasil.",
+    "mecanismo": "Pega uma febre do cotidiano e disseca os custos e o consumo por trás dela para provar uma oportunidade de negócio oculta.",
+    "laminas": [
+     {
+      "funcao": "Apresenta o dado mais impressionante sobre o crescimento de uma febre atual",
+      "texto": "O pádel é o esporte que mais cresce no mundo, e abre três quadras novas por dia no Brasil.",
+      "ponte": "Indica na lâmina seguinte que há um ecossistema financeiro ignorado por trás disso"
+     },
+     {
+      "funcao": "Muda o foco do lazer para a conta comercial gerada pelo público",
+      "texto": "Antes de ser esporte, o pádel é uma conta que não para de rodar, criando consumidores recorrentes.",
+      "ponte": "Promete mostrar os números absolutos dessa base de praticantes"
+     },
+     {
+      "funcao": "Apresenta números globais com um gráfico visual e intuitivo",
+      "texto": "Trinta e cinco milhões de pessoas já jogam pádel no mundo, com crescimento acelerado ano a ano.",
+      "ponte": "Afunila os dados mundiais para a realidade brasileira na próxima lâmina"
+     },
+     {
+      "funcao": "Mostra a velocidade de expansão no mercado local",
+      "texto": "O Brasil já passou de 600 mil praticantes e abre três quadras novas por dia, gerando novos clientes.",
+      "ponte": "Prepara a explicação do porquê o gasto é contínuo e não pontual"
+     },
+     {
+      "funcao": "Explica a especificidade do nicho que impede o reaproveitamento de itens antigos",
+      "texto": "No pádel, quase nada do que você usa serve para outra coisa: calçado específico, raquete própria e bolinhas.",
+      "ponte": "Leva para a demonstração visual de quanto custa entrar nesse esporte"
+     },
+     {
+      "funcao": "Exibe o ticket médio elevado dos produtos indispensáveis com fotos e preços",
+      "texto": "Uma raquete de linha custa de mil a cinco mil reais, e o atleta gasta antes de pisar na quadra.",
+      "ponte": "Conecta os gastos com a estrutura física que não para de crescer"
+     },
+     {
+      "funcao": "Mostra a expansão de arenas e clubes como garantia de mercado consumidor",
+      "texto": "O Brasil já tem mais de mil quadras e 380 clubes, criando demanda contínua por reposição.",
+      "ponte": "Faz o fechamento estratégico para quem trabalha com vendas online"
+     },
+     {
+      "funcao": "Conecta a febre analisada com a oportunidade para lojistas de segmentos tradicionais",
+      "texto": "Toda febre desse tamanho abre uma cadeia de produtos em volta para quem vende moda ou calçados.",
+      "ponte": "Prepara uma lista de resumo para facilitar a fixação dos aprendizados"
+     },
+     {
+      "funcao": "Sintetiza os 5 pontos centrais da análise de mercado em formato de lista",
+      "texto": "O que a febre do pádel ensina sobre consumo em 5 pontos diretos sobre recorrência e tickets.",
+      "ponte": "Leva diretamente para a chamada de ação do produto do perfil"
+     },
+     {
+      "funcao": "Oferece a solução da empresa para quem quer aproveitar novas categorias comerciais",
+      "texto": "Uma loja online pronta em minutos. R$ 0 para começar. Profissionalize seu negócio.",
+      "ponte": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "r14-57ad9b0765",
+   "tipo": "post",
+   "nicho": "psicologia",
+   "marca": "Consultório Raiz",
+   "rede": "instagram",
+   "formato": "carrossel",
+   "post": {
+    "gancho": "Quase devolvi a sala.",
+    "slides": [
+     {
+      "titulo": "Quase devolvi a sala",
+      "texto": "Em 2020, os pacientes sumiram em duas semanas."
+     },
+     {
+      "titulo": "Liguei para cada um",
+      "texto": "Propus o mesmo horário, só que online."
+     },
+     {
+      "titulo": "Quatro dias",
+      "texto": "Foi o tempo que levei para montar tudo.",
+      "visual": {
+       "tipo": "numero",
+       "destaque": "4 dias",
+       "legenda": "para montar o atendimento online"
+      }
+     },
+     {
+      "titulo": "Para quem está adiando",
+      "texto": "De 11 pacientes, 9 ficaram. Mande este post para quem está adiando."
+     }
+    ],
+    "legenda": "\"Vou devolver a sala do consultório.\" Eu quase disse isso em 2020.\n\nEm duas semanas, os pacientes sumiram. Passei uma noite inteira pensando se devolvia a sala.\n\nNo dia seguinte, liguei para cada paciente, um por um. Propus manter o mesmo horário, só que online.\n\nMontei tudo em quatro dias. De 11 pacientes, 9 ficaram.\n\nQuem adia a terapia costuma esperar o momento certo, ou um problema grave o bastante.\n\nSe lembrou de alguém que está adiando, manda este post para essa pessoa.\n\n#psicologia #terapia #natal",
+    "hashtags": [
+     "psicologia",
+     "terapia",
+     "natal"
+    ]
+   },
+   "arte": {
+    "origem": "ia",
+    "post": {
+     "id": "r14-57ad9b0765",
+     "rede_principal": "instagram",
+     "formato": "carrossel",
+     "template": "capa-gancho",
+     "gancho": "Quase devolvi a sala.",
+     "slides": [
+      {
+       "titulo": "Quase devolvi a sala",
+       "texto": "Em 2020, os pacientes sumiram em duas semanas."
+      },
+      {
+       "titulo": "Liguei para cada um",
+       "texto": "Propus o mesmo horário, só que online."
+      },
+      {
+       "titulo": "Quatro dias",
+       "texto": "Foi o tempo que levei para montar tudo.",
+       "visual": {
+        "tipo": "numero",
+        "destaque": "4 dias",
+        "legenda": "para montar o atendimento online"
+       }
+      },
+      {
+       "titulo": "Para quem está adiando",
+       "texto": "De 11 pacientes, 9 ficaram. Mande este post para quem está adiando."
+      }
+     ],
+     "hashtags": [
+      "psicologia",
+      "terapia",
+      "natal"
+     ],
+     "padrao_inspirador": "",
+     "por_que": "",
+     "destaque": "Quase devolvi a sala",
+     "viral_origem": {
+      "id": "17885783076486812",
+      "nicho": "healthtech",
+      "emprestado": true,
+      "formato": "carrossel",
+      "capa": {
+       "layout": "print",
+       "posicao_texto": "centro",
+       "tamanho_texto": "medio",
+       "caixa_alta": false,
+       "destaque": "nenhum",
+       "fundo": "escuro",
+       "elementos": [
+        "card estilo tweet",
+        "foto de gato"
+       ],
+       "palavras": 12
+      },
+      "numero": "4,6x o normal do perfil",
+      "miniatura": "healthtech/17885783076486812.webp",
+      "publicado_em": "2026-09-21T15:56:43+00:00",
+      "dna": {
+       "versao": 1,
+       "quadro": "4:5",
+       "identidade": {
+        "cores": {
+         "fundo": "#320b10",
+         "texto": "#0f1419",
+         "destaque": "#0f1419",
+         "apoio": "#ffffff"
+        },
+        "tom_fundo": "escuro",
+        "cores_fortes": 1,
+        "fonte_titulo": {
+         "estilo": "sans-grotesca",
+         "peso": "regular"
+        },
+        "fonte_corpo": {
+         "estilo": "sans-grotesca",
+         "peso": "regular"
+        },
+        "textura": "foto"
+       },
+       "moldura": {
+        "cabecalho": "nenhum",
+        "rodape": "nenhum",
+        "seta_deslize": false,
+        "numeracao": false,
+        "borda": "nenhuma"
+       },
+       "motivo_recorrente": "colagem estética dark romance ao fundo com cartão simulando tweet centralizado",
+       "laminas": [
+        {
+         "n": 1,
+         "papel": "capa",
+         "composicao": "cartao",
+         "texto": {
+          "posicao": "centro",
+          "alinhamento": "esquerda",
+          "tamanho_titulo": "medio",
+          "palavras_titulo": 4,
+          "palavras_corpo": 7,
+          "caixa_alta": false,
+          "grifo": "nenhum",
+          "onde_grifo": ""
+         },
+         "imagem": {
+          "tipo": "ilustracao",
+          "quem": "personagem",
+          "enquadramento": "close-rosto",
+          "ocupa": "pequena",
+          "descricao": "avatar ilustrado estilizado de mulher dentro do card de tweet"
+         },
+         "proporcao": "equilibrado",
+         "fundo": "escuro",
+         "texto_tom": "escuro",
+         "funcao": "abre contrapondo promessa romântica exagerada com pedido prático de saúde mental",
+         "texto_visivel": "\"Eu morreria por você\" Ok, mas você faria terapia por mim?"
+        },
+        {
+         "n": 2,
+         "papel": "miolo",
+         "composicao": "cartao",
+         "texto": {
+          "posicao": "centro",
+          "alinhamento": "esquerda",
+          "tamanho_titulo": "medio",
+          "palavras_titulo": 4,
+          "palavras_corpo": 8,
+          "caixa_alta": false,
+          "grifo": "nenhum",
+          "onde_grifo": ""
+         },
+         "imagem": {
+          "tipo": "ilustracao",
+          "quem": "personagem",
+          "enquadramento": "close-rosto",
+          "ocupa": "pequena",
+          "descricao": "avatar ilustrado estilizado de mulher dentro do card de tweet"
+         },
+         "proporcao": "equilibrado",
+         "fundo": "escuro",
+         "texto_tom": "escuro",
+         "funcao": "apresenta a segunda contraposição focada em comunicação",
+         "texto_visivel": "\"Eu morreria por você\" Ok, mas você aprenderia a se comunicar melhor por mim?"
+        },
+        {
+         "n": 3,
+         "papel": "miolo",
+         "composicao": "cartao",
+         "texto": {
+          "posicao": "centro",
+          "alinhamento": "esquerda",
+          "tamanho_titulo": "medio",
+          "palavras_titulo": 4,
+          "palavras_corpo": 8,
+          "caixa_alta": false,
+          "grifo": "nenhum",
+          "onde_grifo": ""
+         },
+         "imagem": {
+          "tipo": "ilustracao",
+          "quem": "personagem",
+          "enquadramento": "close-rosto",
+          "ocupa": "pequena",
+          "descricao": "avatar ilustrado estilizado de mulher dentro do card de tweet"
+         },
+         "proporcao": "equilibrado",
+         "fundo": "escuro",
+         "texto_tom": "escuro",
+         "funcao": "apresenta a terceira contraposição focada em mudança de comportamento",
+         "texto_visivel": "\"Eu morreria por você\" Ok, mas você faria mudanças no seu comportamento por mim?"
+        },
+        {
+         "n": 4,
+         "papel": "fecho",
+         "composicao": "cartao",
+         "texto": {
+          "posicao": "centro",
+          "alinhamento": "esquerda",
+          "tamanho_titulo": "medio",
+          "palavras_titulo": 4,
+          "palavras_corpo": 9,
+          "caixa_alta": false,
+          "grifo": "nenhum",
+          "onde_grifo": ""
+         },
+         "imagem": {
+          "tipo": "ilustracao",
+          "quem": "personagem",
+          "enquadramento": "close-rosto",
+          "ocupa": "pequena",
+          "descricao": "avatar ilustrado estilizado de mulher dentro do card de tweet"
+         },
+         "proporcao": "equilibrado",
+         "fundo": "escuro",
+         "texto_tom": "escuro",
+         "funcao": "encerra com a reflexão final sobre maturidade para lidar com conflitos",
+         "texto_visivel": "\"Eu morreria por você\" Ok, mas você pararia de fugir de conflitos por mim?"
+        }
+       ],
+       "ritmo": "card simulando tweet central sobre colagem dark fixa, variando apenas o questionamento em cada lâmina",
+       "exige": []
+      },
+      "apoio": [
+       {
+        "id": "18110210222041839",
+        "nicho": "psicologia",
+        "numero": "7,1x o normal do perfil",
+        "miniatura": "psicologia/18110210222041839.webp",
+        "confirma": "abre do mesmo jeito"
+       },
+       {
+        "id": "17962658895187235",
+        "nicho": "psicologia",
+        "numero": "10x o normal do perfil",
+        "miniatura": "psicologia/17962658895187235.webp",
+        "confirma": "abre do mesmo jeito"
+       },
+       {
+        "id": "17953155105038366",
+        "nicho": "consultoria",
+        "numero": "4,1x o normal do perfil",
+        "miniatura": "consultoria/17953155105038366.webp",
+        "confirma": "mesma capa (print), mesmas 4 lâminas"
+       }
+      ]
+     },
+     "autor": {
+      "nome": "Otávio Valadares",
+      "arroba": "",
+      "selo": false,
+      "foto": "r2:qualidade/r14/amostra-v1/r14-57ad9b0765-autor.jpg"
+     },
+     "fotos_laminas": {
+      "0": "r2:qualidade/r14/amostra-v1/r14-57ad9b0765-l0.jpg",
+      "1": "r2:qualidade/r14/amostra-v1/r14-57ad9b0765-l1.jpg",
+      "3": "r2:qualidade/r14/amostra-v1/r14-57ad9b0765-l3.jpg"
+     }
+    },
+    "brand": {
+     "nome": "Consultório Raiz",
+     "dominio": "sem-site.social.ai/consultorio-raiz-2lj0x9",
+     "url": "https://sem-site.social.ai/consultorio-raiz-2lj0x9",
+     "logo": null,
+     "handles": {},
+     "paleta": {
+      "primaria": "#2F4F4A",
+      "secundaria": "#E8DCC8",
+      "destaque": "#C97B4A",
+      "fundo": "#f7f6f2",
+      "texto": "#16130f"
+     },
+     "fontes": {
+      "titulo": "Inter",
+      "corpo": "Inter"
+     }
+    }
+   },
+   "viral_receita": {
+    "texto_gancho": "\"Eu morreria por você\" Ok, mas você faria terapia por mim?",
+    "mecanismo": "Contrasta uma promessa exagerada que todo mundo diz com o esforço prático e desconfortável que quase ninguém quer fazer.",
+    "laminas": [
+     {
+      "funcao": "Abre com o contraste direto entre drama romântico e responsabilidade emocional",
+      "texto": "\"Eu morreria por você\" Ok, mas você faria terapia por mim?",
+      "ponte": "mantém a mesma fórmula de confronto na lâmina seguinte"
+     },
+     {
+      "funcao": "Aplica o contraste à dificuldade cotidiana de conversar com clareza",
+      "texto": "\"Eu morreria por você\" Ok, mas você aprenderia a se comunicar melhor por mim?",
+      "ponte": "avança para a cobrança sobre mudança real de conduta"
+     },
+     {
+      "funcao": "Cobra disposição prática para rever comportamentos que desgastam a relação",
+      "texto": "\"Eu morreria por você\" Ok, mas você faria mudanças no seu comportamento por mim?",
+      "ponte": "avança para o teste de fuga de conversa difícil"
+     },
+     {
+      "funcao": "Finaliza confrontando a fuga de conversas difíceis e resolução de conflitos",
+      "texto": "\"Eu morreria por você\" Ok, mas você pararia de fugir de conflitos por mim?",
+      "ponte": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "r14-5121f4d56c",
+   "tipo": "post",
+   "nicho": "fitness",
+   "marca": "Estúdio Passo Firme",
+   "rede": "instagram",
+   "formato": "imagem-unica",
+   "post": {
+    "gancho": "Fechei o estúdio por 3 meses e dei aula para 22 alunos por videoconferência.",
+    "slides": [
+     {
+      "titulo": "Fechei o estúdio por 3 meses. Dei aula por videoconferência para 22 alunos. Usamos cabo de vassoura e galão de água de 5 litros. Dois terços voltaram quando reabri. Tarde demais para treinar força eu nunca vi.",
+      "texto": ""
+     }
+    ],
+    "legenda": "Fechei o estúdio por 3 meses na pandemia e dei aula por videoconferência para 22 alunos, com cabo de vassoura e galão de água de 5 litros. Dois terços voltaram quando reabri.\n\nTarde demais para treinar força eu nunca vi.\n\nQuando o lugar é feito para você, o corpo responde, devagar. Tem academia que não sabe receber quem tem 50 ou 60 anos. Isso é problema do lugar, não da sua idade.\n\nNo Passo Firme as aulas têm no máximo 6 pessoas. A aluna mais velha tem 72 anos e agacha com halter.\n\nSe você acha que já passou da idade, vem treinar uma aula experimental e me conta. Marque aqui nos comentários quem você levaria junto.\n\n#treinodeforca #depoisdos40 #ribeiraopreto",
+    "hashtags": [
+     "treinodeforca",
+     "depoisdos40",
+     "ribeiraopreto"
+    ]
+   },
+   "arte": {
+    "origem": "ia",
+    "post": {
+     "id": "r14-5121f4d56c",
+     "rede_principal": "instagram",
+     "formato": "imagem-unica",
+     "template": "citacao",
+     "gancho": "Fechei o estúdio por 3 meses e dei aula para 22 alunos por videoconferência.",
+     "slides": [
+      {
+       "titulo": "Fechei o estúdio por 3 meses. Dei aula por videoconferência para 22 alunos. Usamos cabo de vassoura e galão de água de 5 litros. Dois terços voltaram quando reabri. Tarde demais para treinar força eu nunca vi.",
+       "texto": ""
+      }
+     ],
+     "hashtags": [
+      "treinodeforca",
+      "depoisdos40",
+      "ribeiraopreto"
+     ],
+     "padrao_inspirador": "",
+     "por_que": "",
+     "viral_origem": {
+      "id": "17869910190643911",
+      "nicho": "nutricao",
+      "emprestado": true,
+      "formato": "imagem-unica",
+      "capa": {
+       "layout": "objeto",
+       "posicao_texto": "centro",
+       "tamanho_texto": "medio",
+       "caixa_alta": false,
+       "destaque": "nenhum",
+       "fundo": "claro",
+       "elementos": [
+        "papel pautado",
+        "escrita manual"
+       ],
+       "palavras": 10
+      },
+      "numero": "10,4x o normal do perfil",
+      "miniatura": "nutricao/17869910190643911.webp",
+      "publicado_em": "2026-09-29T16:11:14+00:00",
+      "motivo": "Uma frase curta desmonta a ideia de que já é tarde: tarde demais pra treinar força eu nunca vi, e o lugar certo faz o corpo responder.",
+      "dna": {
+       "versao": 1,
+       "quadro": "1:1",
+       "identidade": {
+        "cores": {
+         "fundo": "#d9e2ec",
+         "texto": "#1c3574",
+         "destaque": "#1c3574",
+         "apoio": "#0d3b66"
+        },
+        "tom_fundo": "claro",
+        "cores_fortes": 1,
+        "fonte_titulo": {
+         "estilo": "manuscrita",
+         "peso": "regular"
+        },
+        "fonte_corpo": {
+         "estilo": "manuscrita",
+         "peso": "regular"
+        },
+        "textura": "foto"
+       },
+       "moldura": {
+        "cabecalho": "nenhum",
+        "rodape": "nenhum",
+        "seta_deslize": false,
+        "numeracao": false,
+        "borda": "nenhuma"
+       },
+       "motivo_recorrente": null,
+       "laminas": [
+        {
+         "n": 1,
+         "papel": "capa",
+         "composicao": "texto-sobre-foto",
+         "texto": {
+          "posicao": "centro",
+          "alinhamento": "esquerda",
+          "tamanho_titulo": "grande",
+          "palavras_titulo": 12,
+          "palavras_corpo": 0,
+          "caixa_alta": false,
+          "grifo": "nenhum",
+          "onde_grifo": ""
+         },
+         "imagem": {
+          "tipo": "documento",
+          "quem": "ninguem",
+          "enquadramento": "detalhe",
+          "ocupa": "cheia",
+          "descricao": "folha de bloco pautada segurada em primeiro plano com frase à mão, fundo desfocado com estante de livros azuis."
+         },
+         "proporcao": "equilibrado",
+         "fundo": "claro",
+         "texto_tom": "escuro",
+         "funcao": "quebra um mito comum da profissão com uma reflexão humanizada escrita à mão",
+         "texto_visivel": "Nutricionista não é só para pessoas que querem emagrecer. Nutricionista é para pessoas..."
+        }
+       ],
+       "ritmo": "lâmina única em foto de bilhete manuscrito quebrando mito da profissão",
+       "exige": []
+      },
+      "apoio": [
+       {
+        "id": "17898443385387202",
+        "nicho": "nutricao",
+        "numero": "3,6x o normal do perfil",
+        "miniatura": "nutricao/17898443385387202.webp",
+        "confirma": "abre do mesmo jeito, mesmas 1 lâminas"
+       }
+      ]
+     },
+     "autor": {
+      "nome": "Luciana Moraes Vidal",
+      "arroba": "",
+      "selo": false,
+      "foto": "r2:qualidade/r14/amostra-v1/r14-5121f4d56c-autor.jpg"
+     }
+    },
+    "brand": {
+     "nome": "Estúdio Passo Firme",
+     "dominio": "sem-site.social.ai/estudio-passo-firme-1e0fi1",
+     "url": "https://sem-site.social.ai/estudio-passo-firme-1e0fi1",
+     "logo": null,
+     "handles": {},
+     "paleta": {
+      "primaria": "#2F5D50",
+      "secundaria": "#E8DCC8",
+      "destaque": "#C8553D",
+      "fundo": "#f7f6f2",
+      "texto": "#16130f"
+     },
+     "fontes": {
+      "titulo": "Inter",
+      "corpo": "Inter"
+     }
+    }
+   },
+   "viral_receita": {
+    "texto_gancho": "Nutricionista não é só para pessoas que querem emagrecer. Nutricionista é para pessoas...",
+    "mecanismo": "Afirmação escrita à mão que desconstrói a visão limitada sobre o serviço e humaniza a profissão em uma só frase.",
+    "laminas": [
+     {
+      "funcao": "Desfaz o rótulo limitante do trabalho e reposiciona o valor humano do serviço",
+      "texto": "Nutricionista não é só para pessoas que querem emagrecer. Nutricionista é para pessoas...",
+      "ponte": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "r14-09bcc4f105",
+   "tipo": "post",
+   "nicho": "pets",
+   "marca": "Pata Mansa Creche e Banho",
+   "rede": "instagram",
+   "formato": "carrossel",
+   "post": {
+    "gancho": "Seu cão \"tem frescura\"?",
+    "slides": [
+     {
+      "titulo": "Seu cão \"tem frescura\"?",
+      "texto": "O pânico da Pipoca na creche tinha outro motivo."
+     },
+     {
+      "titulo": "Pipoca, 4 anos",
+      "texto": "A shih tzu da Marilene tinha pânico de creche. O motivo era o ambiente.",
+      "visual": {
+       "tipo": "grifo",
+       "trecho": "pânico de creche"
+      }
+     },
+     {
+      "titulo": "Avaliação calma",
+      "texto": "Dia de avaliação só com cachorro calmo."
+     },
+     {
+      "titulo": "Marque avaliação",
+      "texto": "Ela puxa a coleira."
+     }
+    ],
+    "legenda": "Seu cão \"tem frescura\"? A Pipoca, uma shih tzu de 4 anos, tinha pânico de creche.\n\nQuando o cachorro trava na porta, o tutor costuma achar que é frescura. Com a Pipoca, a gente começou com um dia de avaliação só com cachorro calmo.\n\nNo segundo mês, ela já puxava a coleira na porta.\n\nHoje eu mando para a Marilene, tutora dela, a foto da Pipoca dormindo de barriga pra cima.\n\nSe o seu cachorro tem medo de creche, marque a avaliação pelo direct.\n\n#creche #cachorro #cuiaba",
+    "hashtags": [
+     "creche",
+     "cachorro",
+     "cuiaba"
+    ]
+   },
+   "arte": {
+    "origem": "ia",
+    "post": {
+     "id": "r14-09bcc4f105",
+     "rede_principal": "instagram",
+     "formato": "carrossel",
+     "template": "capa-gancho",
+     "gancho": "Seu cão \"tem frescura\"?",
+     "slides": [
+      {
+       "titulo": "Seu cão \"tem frescura\"?",
+       "texto": "O pânico da Pipoca na creche tinha outro motivo."
+      },
+      {
+       "titulo": "Pipoca, 4 anos",
+       "texto": "A shih tzu da Marilene tinha pânico de creche. O motivo era o ambiente.",
+       "visual": {
+        "tipo": "grifo",
+        "trecho": "pânico de creche"
+       }
+      },
+      {
+       "titulo": "Avaliação calma",
+       "texto": "Dia de avaliação só com cachorro calmo."
+      },
+      {
+       "titulo": "Marque avaliação",
+       "texto": "Ela puxa a coleira."
+      }
+     ],
+     "hashtags": [
+      "creche",
+      "cachorro",
+      "cuiaba"
+     ],
+     "padrao_inspirador": "",
+     "por_que": "",
+     "destaque": "tem frescura",
+     "viral_origem": {
+      "id": "18098777996007970",
+      "nicho": "pets",
+      "emprestado": false,
+      "formato": "carrossel",
+      "capa": {
+       "layout": "foto-metade",
+       "posicao_texto": "topo",
+       "tamanho_texto": "grande",
+       "caixa_alta": false,
+       "destaque": "nenhum",
+       "fundo": "claro",
+       "elementos": [
+        "fotos comparativas",
+        "seta tracejada"
+       ],
+       "palavras": 8
+      },
+      "numero": "10,9x o normal do perfil",
+      "miniatura": "pets/18098777996007970.webp",
+      "publicado_em": "2026-03-30T23:33:43+00:00",
+      "motivo": "Abre com um comportamento que parece birra e vira explicação: a Pipoca, que tinha pânico de creche, hoje puxa a coleira na porta. Tira a culpa do tutor.",
+      "dna": {
+       "versao": 1,
+       "quadro": "1:1",
+       "identidade": {
+        "cores": {
+         "fundo": "#f7f7f7",
+         "texto": "#1c1b1f",
+         "destaque": "#f5b722",
+         "apoio": null
+        },
+        "tom_fundo": "claro",
+        "cores_fortes": 2,
+        "fonte_titulo": {
+         "estilo": "manuscrita",
+         "peso": "negrito"
+        },
+        "fonte_corpo": {
+         "estilo": "sans-grotesca",
+         "peso": "regular"
+        },
+        "textura": "lisa"
+       },
+       "moldura": {
+        "cabecalho": "nenhum",
+        "rodape": "nenhum",
+        "seta_deslize": false,
+        "numeracao": false,
+        "borda": "nenhuma"
+       },
+       "motivo_recorrente": "Marca d'água grande com o arroba do autor no centro da lâmina",
+       "laminas": [
+        {
+         "n": 1,
+         "papel": "capa",
+         "composicao": "colagem",
+         "texto": {
+          "posicao": "topo",
+          "alinhamento": "centro",
+          "tamanho_titulo": "grande",
+          "palavras_titulo": 2,
+          "palavras_corpo": 16,
+          "caixa_alta": false,
+          "grifo": "nenhum",
+          "onde_grifo": ""
+         },
+         "imagem": {
+          "tipo": "objeto",
+          "quem": "ninguem",
+          "enquadramento": "detalhe",
+          "ocupa": "cheia",
+          "descricao": "Dois potes de ração comparados no topo e gato comendo na base com linha pontilhada demonstrando incômodo no bigode"
+         },
+         "proporcao": "equilibrado",
+         "fundo": "claro",
+         "texto_tom": "escuro",
+         "funcao": "Apresenta o meme visual do pote cheio versus vazio e entrega o motivo comportamental na capa",
+         "texto_visivel": "Lógica Felina. CHEIO / \"VAZIO\". O que ninguém te contou: Difícil de alcançar, Incomoda os bigodes (Sensibilidade nos bigodes). Orlando Neto Médico Veterinário."
+        },
+        {
+         "n": 2,
+         "papel": "miolo",
+         "composicao": "colagem",
+         "texto": {
+          "posicao": "topo",
+          "alinhamento": "centro",
+          "tamanho_titulo": "medio",
+          "palavras_titulo": 2,
+          "palavras_corpo": 9,
+          "caixa_alta": false,
+          "grifo": "nenhum",
+          "onde_grifo": ""
+         },
+         "imagem": {
+          "tipo": "ilustracao",
+          "quem": "personagem",
+          "enquadramento": "detalhe",
+          "ocupa": "cheia",
+          "descricao": "Fotos de dois potes azuis no topo e desenho à mão de gato comendo com linhas vermelhas pontilhadas indicando o ângulo da visão e bigodes"
+         },
+         "proporcao": "equilibrado",
+         "fundo": "claro",
+         "texto_tom": "escuro",
+         "funcao": "Reforça a explicação técnica através de desenho didático e ilustração anatômica",
+         "texto_visivel": "Lógica Felina. Cheio / Vazio. Explicação: Difícil de alcançar; Incômodo para os bigodes."
+        },
+        {
+         "n": 3,
+         "papel": "fecho",
+         "composicao": "lista",
+         "texto": {
+          "posicao": "topo",
+          "alinhamento": "centro",
+          "tamanho_titulo": "enorme",
+          "palavras_titulo": 2,
+          "palavras_corpo": 4,
+          "caixa_alta": true,
+          "grifo": "sublinhado",
+          "onde_grifo": "o resultado"
+         },
+         "imagem": {
+          "tipo": "ilustracao",
+          "quem": "ninguem",
+          "enquadramento": null,
+          "ocupa": "metade",
+          "descricao": "Ícones coloridos de redes sociais correspondentes a curtir, comentar, salvar e compartilhar, com logo do perfil na base"
+         },
+         "proporcao": "mais-texto",
+         "fundo": "claro",
+         "texto_tom": "escuro",
+         "funcao": "Fecha com chamada para engajamento em formato de lista ilustrada",
+         "texto_visivel": "E AGORA? Curta, Comente, Salve, Compartilhe. ON"
+        }
+       ],
+       "ritmo": "Capa com montagem fotográfica e explicação, lâmina 2 ilustrada à mão com o mesmo esquema, fecho com lista de CTA e ícones coloridos",
+       "exige": []
+      },
+      "apoio": [
+       {
+        "id": "18110210222041839",
+        "nicho": "psicologia",
+        "numero": "7,1x o normal do perfil",
+        "miniatura": "psicologia/18110210222041839.webp",
+        "confirma": "abre do mesmo jeito"
+       },
+       {
+        "id": "18102583265276006",
+        "nicho": "marketing-agencias",
+        "numero": "44,2x o normal do perfil",
+        "miniatura": "marketing-agencias/18102583265276006.webp",
+        "confirma": "mesma capa (foto e texto lado a lado)"
+       },
+       {
+        "id": "17907172587506893",
+        "nicho": "advocacia",
+        "numero": "6,8x o normal do perfil",
+        "miniatura": "advocacia/17907172587506893.webp",
+        "confirma": "mesma capa (foto e texto lado a lado)"
+       }
+      ]
+     },
+     "autor": {
+      "nome": "Jéssica Arruda Campos",
+      "arroba": "",
+      "selo": false,
+      "foto": "r2:qualidade/r14/amostra-v1/r14-09bcc4f105-autor.jpg"
+     },
+     "fotos_laminas": {
+      "1": "r2:qualidade/r14/amostra-v1/r14-09bcc4f105-l1.jpg",
+      "2": "r2:qualidade/r14/amostra-v1/r14-09bcc4f105-l2.jpg"
+     }
+    },
+    "brand": {
+     "nome": "Pata Mansa Creche e Banho",
+     "dominio": "sem-site.social.ai/pata-mansa-creche-e-banho-64umj8",
+     "url": "https://sem-site.social.ai/pata-mansa-creche-e-banho-64umj8",
+     "logo": null,
+     "handles": {},
+     "paleta": {
+      "primaria": "#2F6F5E",
+      "secundaria": "#F2B84B",
+      "destaque": "#FBF6EC",
+      "fundo": "#f7f6f2",
+      "texto": "#16130f"
+     },
+     "fontes": {
+      "titulo": "Inter",
+      "corpo": "Inter"
+     }
+    }
+   },
+   "viral_receita": {
+    "texto_gancho": "Lógica Felina CHEIO \"VAZIO\" O que ninguém te contou:",
+    "mecanismo": "comportamento comum e irritante do cliente ou pet explicado por uma limitação física real que ninguém percebe.",
+    "laminas": [
+     {
+      "funcao": "mostra o paradoxo visual do hábito do animal e resume os dois motivos biológicos",
+      "texto": "Lógica Felina, prato cheio versus prato vazio, difícil de alcançar e incomoda os bigodes",
+      "ponte": "desliza para ver a versão em desenho esquemático"
+     },
+     {
+      "funcao": "reforça o conceito com ilustração esquemática mostrando o toque do bigode na borda",
+      "texto": "Explicação em desenho: difícil de alcançar e incômodo para os bigodes",
+      "ponte": "leva para o encerramento do post"
+     },
+     {
+      "funcao": "pedido padrão de interação com ícones de cada ação",
+      "texto": "E agora? Curta, comente, salve e compartilhe",
+      "ponte": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "r14-7f562f2394",
+   "tipo": "post",
+   "nicho": "imobiliario",
+   "marca": "Casa Certa Maceió Imóveis",
+   "rede": "instagram",
+   "formato": "carrossel",
+   "post": {
+    "gancho": "Já achou o apartamento dos sonhos e está pronto para fechar?",
+    "slides": [
+     {
+      "titulo": "Já achou o apartamento dos sonhos e está pronto para fechar?",
+      "texto": ""
+     },
+     {
+      "titulo": "Antes de fechar, achei uma penhora na matrícula.",
+      "texto": "Ela ficou brava comigo na hora."
+     },
+     {
+      "titulo": "Três meses depois, ela comprou outro.",
+      "texto": "Com papel limpo, e agradeceu."
+     },
+     {
+      "titulo": "Hoje ela me indica para todo mundo.",
+      "texto": "Contei o problema antes de contar a vantagem."
+     },
+     {
+      "titulo": "Me segue aqui no Instagram para aprender a conferir a papelada antes de você se apaixonar por um imóvel.",
+      "texto": ""
+     }
+    ],
+    "legenda": "Já achou o apartamento dos sonhos e está pronto para fechar?\n\nEm 2019, minha cliente estava exatamente aí. Antes de ela assinar, achei uma penhora na matrícula. Ela ficou brava comigo na hora.\n\nTrês meses depois comprou outro apartamento, com papel limpo, e agradeceu. Hoje me indica para todo mundo.\n\nSe quiser saber o que observar antes de se apaixonar por um imóvel, me segue aqui.",
+    "hashtags": []
+   },
+   "arte": {
+    "origem": "ia",
+    "post": {
+     "id": "r14-7f562f2394",
+     "rede_principal": "instagram",
+     "formato": "carrossel",
+     "template": "capa-gancho",
+     "gancho": "Já achou o apartamento dos sonhos e está pronto para fechar?",
+     "slides": [
+      {
+       "titulo": "Já achou o apartamento dos sonhos e está pronto para fechar?",
+       "texto": ""
+      },
+      {
+       "titulo": "Antes de fechar, achei uma penhora na matrícula.",
+       "texto": "Ela ficou brava comigo na hora."
+      },
+      {
+       "titulo": "Três meses depois, ela comprou outro.",
+       "texto": "Com papel limpo, e agradeceu."
+      },
+      {
+       "titulo": "Hoje ela me indica para todo mundo.",
+       "texto": "Contei o problema antes de contar a vantagem."
+      },
+      {
+       "titulo": "Me segue aqui no Instagram para aprender a conferir a papelada antes de você se apaixonar por um imóvel.",
+       "texto": ""
+      }
+     ],
+     "hashtags": [],
+     "padrao_inspirador": "",
+     "por_que": "",
+     "viral_origem": {
+      "id": "18106165172198545",
+      "nicho": "fintech",
+      "emprestado": true,
+      "formato": "print-tweet",
+      "capa": {
+       "layout": "print",
+       "posicao_texto": "centro",
+       "tamanho_texto": "medio",
+       "caixa_alta": false,
+       "destaque": "nenhum",
+       "fundo": "escuro",
+       "elementos": [
+        "print de tweet"
+       ],
+       "palavras": 9
+      },
+      "numero": "3,9x o normal do perfil",
+      "miniatura": "fintech/18106165172198545.webp",
+      "publicado_em": "2026-09-26T13:24:28+00:00",
+      "dna": {
+       "versao": 1,
+       "quadro": "4:5",
+       "identidade": {
+        "cores": {
+         "fundo": "#000000",
+         "texto": "#ffffff",
+         "destaque": "#ffffff",
+         "apoio": "#71767b"
+        },
+        "tom_fundo": "escuro",
+        "cores_fortes": 1,
+        "fonte_titulo": {
+         "estilo": "sistema-rede",
+         "peso": "regular"
+        },
+        "fonte_corpo": {
+         "estilo": "sistema-rede",
+         "peso": "regular"
+        },
+        "textura": "lisa"
+       },
+       "moldura": {
+        "cabecalho": "perfil",
+        "rodape": "nenhum",
+        "seta_deslize": false,
+        "numeracao": false,
+        "borda": "nenhuma"
+       },
+       "motivo_recorrente": null,
+       "laminas": [
+        {
+         "n": 1,
+         "papel": "capa",
+         "composicao": "print-post",
+         "texto": {
+          "posicao": "centro",
+          "alinhamento": "esquerda",
+          "tamanho_titulo": "medio",
+          "palavras_titulo": 9,
+          "palavras_corpo": 0,
+          "caixa_alta": false,
+          "grifo": "nenhum",
+          "onde_grifo": ""
+         },
+         "imagem": {
+          "tipo": "print",
+          "quem": "criador",
+          "enquadramento": "close-rosto",
+          "ocupa": "pequena",
+          "descricao": "Foto de perfil redonda do criador usando boné branco, no cabeçalho do tweet."
+         },
+         "proporcao": "mais-texto",
+         "fundo": "escuro",
+         "texto_tom": "claro",
+         "funcao": "provoca com pergunta irônica no formato de tweet sobre tema polêmico recente",
+         "texto_visivel": "FAVELADO INVESTIDOR @faveladoinvest X.com Perder a renda do mês dói né influencer de tigrinho?"
+        }
+       ],
+       "ritmo": "imagem única em formato de tweet centralizado sobre fundo preto sólido",
+       "exige": []
+      }
+     },
+     "autor": {
+      "nome": "Simone Rangel Tenório",
+      "arroba": "",
+      "selo": false,
+      "foto": "r2:qualidade/r14/amostra-v1/r14-7f562f2394-autor.jpg"
+     }
+    },
+    "brand": {
+     "nome": "Casa Certa Maceió Imóveis",
+     "dominio": "sem-site.social.ai/casa-certa-maceio-imoveis-10m5k9",
+     "url": "https://sem-site.social.ai/casa-certa-maceio-imoveis-10m5k9",
+     "logo": null,
+     "handles": {},
+     "paleta": {
+      "primaria": "#1F6F78",
+      "secundaria": "#F2E8DA",
+      "destaque": "#D9822B",
+      "fundo": "#f7f6f2",
+      "texto": "#16130f"
+     },
+     "fontes": {
+      "titulo": "Inter",
+      "corpo": "Inter"
+     }
+    }
+   },
+   "viral_receita": {
+    "texto_gancho": "Perder a renda do mês dói né influencer de tigrinho?",
+    "mecanismo": "Uma provocação curta em formato de print que ataca o vilão óbvio do nicho e gera sensação de vingança moral.",
+    "laminas": [
+     {
+      "funcao": "atacar frontalmente uma figura ou conduta repudiada pelo público com ironia direta",
+      "texto": "Perder a renda do mês dói né influencer de tigrinho?",
+      "ponte": ""
+     }
+    ]
+   }
+  }
+ ],
+ "fontes": {
+  "r14-6423e6df92": {
+   "origem": "r14-amostra:saas-b2b:kit:viral:18353224621214629",
+   "forca": 7,
+   "controle": false
+  },
+  "r14-b281c7749c": {
+   "origem": "r14-amostra:saas-b2b:kit:viral:18102650740988534",
+   "forca": 7,
+   "controle": false
+  },
+  "r14-343de0f90a": {
+   "origem": "r14-amostra:saas-b2b:kit:reels:17927334048388031",
+   "forca": 7,
+   "controle": false
+  },
+  "r14-b77d13fee1": {
+   "origem": "r14-amostra:fintech:kit:viral:18167724121412551",
+   "forca": 7,
+   "controle": false
+  },
+  "r14-852a4ee421": {
+   "origem": "r14-amostra:ecommerce-dtc:kit:viral:18102583265276006",
+   "forca": 7,
+   "controle": false
+  },
+  "r14-624182d638": {
+   "origem": "r14-amostra:marketing-agencias:kit:viral:18088364426644973",
+   "forca": 7,
+   "controle": false
+  },
+  "r14-57ad9b0765": {
+   "origem": "r14-amostra:psicologia:viral:17885783076486812",
+   "forca": 7,
+   "controle": false
+  },
+  "r14-5121f4d56c": {
+   "origem": "r14-amostra:fitness:viral:17869910190643911",
+   "forca": 7,
+   "controle": false
+  },
+  "r14-09bcc4f105": {
+   "origem": "r14-amostra:pets:viral:18098777996007970",
+   "forca": 7,
+   "controle": false
+  },
+  "r14-7f562f2394": {
+   "origem": "r14-amostra:imobiliario:viral:18106165172198545",
+   "forca": 7,
+   "controle": false
+  }
+ }
+}

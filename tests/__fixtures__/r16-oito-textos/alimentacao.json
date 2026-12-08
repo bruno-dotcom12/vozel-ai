@@ -1,0 +1,479 @@
+{
+ "nicho": "alimentacao",
+ "kit": false,
+ "analise": {
+  "id": "cpLZtJPk",
+  "url": "https://sem-site.social.ai/padaria-e-confeitaria-pao-de-casa-joinvi-1k54qj",
+  "nicho": "alimentacao",
+  "resumo_negocio": "Pão de Casa: pão quente saindo do forno a cada hora, no bairro Anita Garibaldi Público: Moradores e trabalhadores de Anita Garibaldi e entorno, famílias e pequenas empresas que encomendam bolos e lanches",
+  "publico": "Moradores e trabalhadores de Anita Garibaldi e entorno, famílias e pequenas empresas que encomendam bolos e lanches",
+  "tom_de_voz": "Direto, caloroso e simples, de quem conversa com o freguês do outro lado do balcão. Frases curtas, sem emoji, sem regionalismo e sem palavras como gourmet ou inovador.",
+  "posicionamento": "Pão de Casa: pão quente saindo do forno a cada hora, no bairro Anita Garibaldi",
+  "pilares": [
+   {
+    "nome": "Problema do cliente",
+    "descricao": "Posts que nomeiam a dor que o produto resolve, com exemplos do dia a dia de quem compra."
+   },
+   {
+    "nome": "Bastidor e opinião",
+    "descricao": "O que o time aprende construindo a empresa, contado em primeira pessoa e com posição clara."
+   },
+   {
+    "nome": "Prova e resultado",
+    "descricao": "Casos, números e relatos reais, só quando existirem e estiverem autorizados."
+   }
+  ],
+  "diagnostico": [
+   {
+    "titulo": "Ainda não sabemos o que já funcionou com o seu público",
+    "texto": "Registre curtidas, comentários e alcance dos posts publicados. O próximo lote aprende com isso."
+   },
+   {
+    "titulo": "Horários ainda são hipótese",
+    "texto": "Sem dados da sua audiência, os horários do calendário são pontos de partida para teste. Revise depois de 2 semanas."
+   },
+   {
+    "titulo": "Mais contexto deixa a pauta mais parecida com você",
+    "texto": "Adicione o @ das redes e grave 1 minuto contando sobre a empresa."
+   }
+  ],
+  "estrategia": [
+   {
+    "rede": "instagram",
+    "frequencia_semanal": 1,
+    "foco": "Rede do plano: posts do calendário abaixo, com horários para testar."
+   }
+  ],
+  "posts": [
+   {
+    "id": "cpLZtJPk-p1",
+    "rede_principal": "instagram",
+    "formato": "carrossel",
+    "template": "capa-gancho",
+    "hashtags": [
+     "padariadebairro",
+     "paodefermentacaonatural",
+     "joinville"
+    ],
+    "padrao_inspirador": "carrossel--promessa",
+    "por_que": "Abre com uma conta que parece contraditória e só fecha no fim, usando o mecanismo do carrossel de promessa e o fecho em frase forte.",
+    "trilho": "founder",
+    "estrategia_assunto": "O pão mais barato custa mais, porque metade dele vai para o lixo.",
+    "chamada_tipo": "direct",
+    "autor": {
+     "nome": "Sebastião Kuhnen",
+     "arroba": "",
+     "selo": false
+    },
+    "molde_gancho": "[Número verdadeiro] a mais. Você paga menos.",
+    "leitor": "cliente_final",
+    "arquetipo": "confronto",
+    "forma": "frase_sobre_foto",
+    "assunto": "Conta do pão",
+    "pedido_kit": {
+     "fotos": 3,
+     "numero": false,
+     "para": "a próxima pauta",
+     "texto": "Mande 3 fotos reais desta semana (o trabalho, o produto ou o lugar): com elas, a próxima pauta usa foto sua no lugar de ilustração."
+    },
+    "objetivo": "gerar_clientes",
+    "enderecamento": {
+     "objetivo": "gerar_clientes",
+     "publico": "morador do Anita Garibaldi que faz as compras da casa e leva pão do mercado para economizar",
+     "gatilho_identificacao": "jogar no lixo, no dia seguinte, metade do pão borrachudo que comprou",
+     "acao_esperada": "chamar no direct para entender como funciona a assinatura de pães entregue na porta antes das 7h"
+    },
+    "formato_motor": "carrossel",
+    "origem_tema": "founder",
+    "padrao_referencia": {
+     "nome": "Carrossel com gancho de promessa",
+     "fonte_url": ""
+    },
+    "chamada_final": "Se o pão da sua casa vai para o lixo toda semana, me chama no direct que eu te explico como funciona a assinatura entregue na sua porta antes das 7h.",
+    "precisa_revisao": [
+     "Mande 3 fotos reais desta semana (o trabalho, o produto ou o lugar): com elas, a próxima pauta usa foto sua no lugar de ilustração.",
+     "Confira se você disse isso com essa força: \"o pao inteiro\". Se não, troque pelas suas palavras."
+    ],
+    "padrao_viral": {
+     "nome": "Frase de impacto sobre foto de fundo, fecho de história em carrossel",
+     "origem": "biblioteca"
+    },
+    "destaque": "Você paga menos",
+    "direcao_capa": {
+     "cena": "Candid phone photo: a woman in her 40s at a Brazilian kitchen counter, looking at a half-eaten loaf of supermarket bread with a doubtful face. Light: soft morning window light. Camera: chest height, slightly from the side.",
+     "estilo": "fotografia"
+    },
+    "gatilho_salvar": "dado_surpreendente",
+    "gatilho_compartilhar": "mande_para_quem",
+    "por_que_este": {
+     "frase": "Faz a conta do pão que vai para o lixo e dá a quem lê um argumento pronto para mostrar a quem compra no mercado."
+    },
+    "principio_aplicado": null,
+    "pode_lista": true,
+    "virais_ref": [
+     "saas-b2b-14",
+     "saas-b2b-31",
+     "saas-b2b-50"
+    ],
+    "gancho": "Meu pão custa 20% a mais\nVocê paga menos por ele",
+    "slides": [
+     {
+      "titulo": "Meu pão custa 20% a mais\nVocê paga menos por ele",
+      "texto": "A conta fecha no último slide",
+      "cena": "Candid phone photo: a woman in her 40s at a Brazilian kitchen counter, looking at a half-eaten loaf of supermarket bread with a doubtful face. Light: soft morning window light. Camera: chest height, slightly from the side."
+     },
+     {
+      "titulo": "Terça de manhã, a lixeira cheia",
+      "texto": "O pão barato do mercado amanhece borrachudo, e metade vai para o lixo.",
+      "cena": "Candid phone photo: hands of a man throwing stale sliced bread into a kitchen trash bin in a Brazilian home. Light: cool ceiling light in the early morning. Camera: from above, over the shoulder."
+     },
+     {
+      "titulo": "O que você pagou pelo pão",
+      "texto": "Você pagou o pão inteiro e comeu só metade.",
+      "cena": "Candid phone photo: a family breakfast table in a modest Brazilian kitchen, a half-finished bag of bread pushed to the side. Light: pale morning light from a window. Camera: chest height."
+     },
+     {
+      "titulo": "Por que o pão endurece",
+      "texto": "A massa que descansa o tempo certo segura a umidade, e a apressada endurece logo.",
+      "cena": "Candid phone photo: a baker's floured hands resting a large dough ball in a bowl under a cloth, in a neighborhood bakery before dawn. Light: warm lamp light over the work table. Camera: from above, close.",
+      "papel": "causa",
+      "visual": {
+       "tipo": "grifo",
+       "trecho": "descansa o tempo certo"
+      }
+     },
+     {
+      "titulo": "O que muda na prática",
+      "texto": "Levar para casa um pão que dura três dias.",
+      "cena": "Candid phone photo: a fermented loaf sitting on a wooden board on a home kitchen counter, a hand cutting a slice. Light: afternoon window light. Camera: chest height.",
+      "visual": {
+       "tipo": "numero",
+       "destaque": "3 dias",
+       "legenda": "Três dias de duração do pão fermentado fora da geladeira"
+      }
+     },
+     {
+      "titulo": "O que muda na prática",
+      "texto": "Assim não sobram dois que viram lixo.",
+      "cena": "Candid phone photo: a fermented loaf sitting on a wooden board on a home kitchen counter, a hand cutting a slice. Light: afternoon window light. Camera: chest height.",
+      "continua": true
+     },
+     {
+      "titulo": "Esta é a conta para guardar",
+      "texto": "O pão 20% mais caro que você come inteiro sai mais barato que o pão pela metade.",
+      "cena": "Candid phone photo: a baker in an apron handing a paper bag of warm bread across a bakery counter to a neighbor, with bread shelves behind. Light: warm light from the oven area. Camera: chest height, from the customer's side.",
+      "visual": {
+       "tipo": "checklist",
+       "itens": [
+        "Pão do mercado: metade vai para o lixo",
+        "Pão fermentado: dura três dias",
+        "Paga uns 20% a mais",
+        "Come o pão até o último pedaço"
+       ]
+      }
+     },
+     {
+      "titulo": "Antes das 7h, na sua porta",
+      "texto": "Se o pão da sua casa vai para o lixo toda semana, me chama no direct e eu te explico a assinatura entregue na sua porta antes das 7h.",
+      "cena": "Candid phone photo: a paper bag of bread left at a front door of a Brazilian house at dawn, with a street in soft blue light. Light: early morning sky light. Camera: low, at the doorstep."
+     }
+    ],
+    "legendas": {
+     "instagram": "Meu pão custa 20% a mais. Você paga menos por ele.\n\nEu sei que todo mundo fala que o meu pão é mais caro que o do mercado, e é verdade, uns 20% a mais. Só que o pão do mercado amanhece borrachudo e metade vai para o lixo, enquanto o meu fermentado dura três dias fora da geladeira.\n\nIsso acontece porque a massa descansada segura a umidade. Quem corta o descanso para produzir mais rápido vende outro produto com o nome de pão.\n\nA conta é simples: o pão 20% mais caro que você come inteiro sai mais barato que o pão pela metade.\n\nSe o pão da sua casa vai para o lixo toda semana, me chama no direct e eu te explico a assinatura entregue na sua porta antes das 7h.\n\n#padariadebairro #paodefermentacaonatural #joinville",
+     "linkedin": "Meu pão custa 20% a mais. Você paga menos por ele.\n\nEu sei que todo mundo fala que o meu pão é mais caro que o do mercado, e é verdade, uns 20% a mais. Só que o pão do mercado amanhece borrachudo e metade vai para o lixo, enquanto o meu fermentado dura três dias fora da geladeira.\n\nIsso acontece porque a massa descansada segura a umidade. Quem corta o descanso para produzir mais rápido vende outro produto com o nome de pão.\n\nA conta é simples: o pão 20% mais caro que você come inteiro sai mais barato que o pão pela metade.\n\nSe o pão da sua casa vai para o lixo toda semana, me chama no direct que eu te explico como funciona a assinatura entregue na sua porta antes das 7h. Se quem faz as compras aí defende o pão do mercado, manda este post para essa pessoa.",
+     "x": "Meu pão custa 20% a mais. Você paga menos por ele.",
+     "facebook": "Meu pão custa 20% a mais. Você paga menos por ele.\n\nEu sei que todo mundo fala que o meu pão é mais caro que o do mercado, e é verdade, uns 20% a mais. Só que o pão do mercado amanhece borrachudo e metade vai para o lixo, enquanto o meu fermentado dura três dias fora da geladeira.\n\nIsso acontece porque a massa descansada segura a umidade. Quem corta o descanso para produzir mais rápido vende outro produto com o nome de pão."
+    },
+    "origem_numeros": [
+     {
+      "numero": "20%",
+      "fonte": "memoria",
+      "trecho": "que o meu pão é mais caro que o do mercado. É verdade, uns 20% a mais. Só que o do mercado você joga metade fora no dia seguinte, o meu fermentado dura três"
+     },
+     {
+      "numero": "metade",
+      "fonte": "memoria",
+      "trecho": "É verdade, uns 20% a mais. Só que o do mercado você joga metade fora no dia seguinte, o meu fermentado dura três dias fora da geladeira."
+     },
+     {
+      "numero": "3 dias",
+      "fonte": "memoria",
+      "trecho": "A padaria tem 14 funcionários, 3 deles aqui desde 2010. Faço questão de dizer o tempo de casa de cada um no balcão. Tem gente aqui há 15 anos."
+     },
+     {
+      "numero": "7h",
+      "fonte": "memoria",
+      "trecho": "só boca a boca e um cartaz na porta. A entrega vai antes das 7h, terça, quinta e sábado."
+     }
+    ],
+    "origem_caso": {
+     "memoria_id": "alimentacao-m11",
+     "trecho": "Todo mundo fala que o meu pão é mais caro que o do mercado. É verdade, uns 20% a mais. Só que o do mercado você joga metade fora no dia seguinte, o meu fermentado dura três dias fora da geladeira."
+    },
+    "cirurgia": {
+     "laminas": [
+      3,
+      6
+     ],
+     "legenda": true,
+     "gatilhos": [
+      "voz_ia",
+      "H11"
+     ],
+     "nota_antes": 46,
+     "dolares": 0.027,
+     "trocou": false,
+     "nota_depois": 41,
+     "abertos": [
+      "voz_ia",
+      "H11"
+     ],
+     "motivos_abertos": [
+      "voz_ia: \"Quem corta o descanso para produzir mais rápido vende outro produto com o nome de pão.\" \"Esta é a conta para guardar\"",
+      "H11: A lâmina 4 explica a causa em frase de manual ('A massa que descansa o tempo certo segura a umidade') e não soa como gente falando."
+     ]
+    },
+    "avaliacao": {
+     "nota": 46,
+     "criterios": {
+      "gancho": 13,
+      "compartilhavel": 7,
+      "utilidade": 8,
+      "historia": 3,
+      "imagem": 11,
+      "voz": 1,
+      "chamada": 3
+     },
+     "descontos": [
+      {
+       "criterio": "gancho",
+       "pontos": 12,
+       "motivo": "A capa é um paradoxo de preço, mas não faz sentir a dor do desperdício; só a lâmina 2 (lixeira) pega o emocional."
+      },
+      {
+       "criterio": "compartilhavel",
+       "pontos": 13,
+       "motivo": "Não dá para pensar em alguém específico para quem mandar; o post é uma conta, não uma cena que o amigo vive. A emoção é fraca: é uma conta de padaria, sem humor nem ironia forte o bastante para alguém mostrar a outra pessoa."
+      },
+      {
+       "criterio": "utilidade",
+       "pontos": 7,
+       "motivo": "O post vira anúncio: a lâmina 7 faz a conta de venda e a 8 empurra a assinatura; pouco conteúdo para quem só segue."
+      },
+      {
+       "criterio": "historia",
+       "pontos": 8,
+       "motivo": "Não há virada de uma pessoa; a lixeira cheia da lâmina 2 vira argumento de preço, sem alguém que muda algo. A lâmina 6 é 'continua a lâmina anterior' com frase solta, e a 3 repete a 2 em vez de puxar a próxima."
+      },
+      {
+       "criterio": "historia",
+       "pontos": 4,
+       "motivo": "O corpo passa do teto (12 palavras em prosa, 25 em lista) nas lâminas 2, 4 e 8 (13, 15 e 29 palavras): divida a lâmina em vez de encher."
+      },
+      {
+       "criterio": "imagem",
+       "pontos": 4,
+       "motivo": "Com título, texto e lista por lâmina, parece modelo de aula e não foto de perfil grande com uma frase de impacto."
+      },
+      {
+       "criterio": "voz",
+       "pontos": 4,
+       "motivo": "\"Quem corta o descanso para produzir mais rápido vende outro produto com o nome de pão.\" Não há diálogo, citação nem exagero; é tudo explicação em terceira pessoa, sem fala de gente."
+      },
+      {
+       "criterio": "chamada",
+       "pontos": 2,
+       "motivo": "O convite 'me chama no direct e eu te explico' é genérico e não nasce de uma cena; nada de mandar para alguém ou salvar com motivo."
+      }
+     ],
+     "zerado": false,
+     "portao": [
+      {
+       "regra": "voz_ia",
+       "motivo": "\"Quem corta o descanso para produzir mais rápido vende outro produto com o nome de pão.\" \"Esta é a conta para guardar\""
+      }
+     ],
+     "voltas": 0,
+     "aviso": "Nota 46 de 100. Não sai como está: \"Quem corta o descanso para produzir mais rápido vende outro produto com o nome de pão.\" \"Esta é a conta para guardar\". O que ficou fraco: mandaria para alguém (Não dá para pensar em alguém específico para quem mandar; o post é uma conta, não uma cena que o amigo vive. A emoção é fraca: é uma conta de padaria, sem humor nem ironia forte o bastante para alguém mostrar a outra pessoa); gancho (A capa é um paradoxo de preço, mas não faz sentir a dor do desperdício; só a lâmina 2 (lixeira) pega o emocional); história (Não há virada de uma pessoa; a lixeira cheia da lâmina 2 vira argumento de preço, sem alguém que muda algo. A lâmina 6 é 'continua a lâmina anterior' com frase solta, e a 3 repete a 2 em vez de puxar a próxima)."
+    },
+    "memoria_usada": [
+     "alimentacao-m11",
+     "alimentacao-m9"
+    ],
+    "revisao": [
+     {
+      "texto": "Mande 3 fotos reais desta semana (o trabalho, o produto ou o lugar): com elas, a próxima pauta usa foto sua no lugar de ilustração.",
+      "nivel": "sugestao"
+     },
+     {
+      "texto": "Confira se você disse isso com essa força: \"o pao inteiro\". Se não, troque pelas suas palavras.",
+      "nivel": "sugestao"
+     }
+    ],
+    "estilo_visual": "foto_ia_realista",
+    "veio_de": [
+     {
+      "tipo": "cadastro",
+      "rotulo": "o que você contou no cadastro",
+      "item": {
+       "aba": "memoria",
+       "ancora": "memoria-alimentacao-m11"
+      }
+     }
+    ]
+   }
+  ],
+  "calendario": [
+   {
+    "data": "2026-10-13",
+    "dia_semana": "terça",
+    "horario": "07:30",
+    "rede": "instagram",
+    "post_id": "cpLZtJPk-p1",
+    "fonte": "teste"
+   }
+  ],
+  "brand": {
+   "url": "https://sem-site.social.ai/padaria-e-confeitaria-pao-de-casa-joinvi-1k54qj",
+   "dominio": "sem-site.social.ai/padaria-e-confeitaria-pao-de-casa-joinvi-1k54qj",
+   "nome": "Padaria e Confeitaria Pão de Casa Joinville",
+   "title": "Pão de Casa: pão quente saindo do forno a cada hora, no bairro Anita Garibaldi",
+   "description": "Padaria e confeitaria de bairro em Joinville, com fermentação natural, bolos por encomenda e café da manhã completo. Tudo feito aqui, todo dia, desde 2009.",
+   "og": {
+    "title": "Pão de Casa: pão quente saindo do forno a cada hora, no bairro Anita Garibaldi",
+    "description": "Padaria e confeitaria de bairro em Joinville, com fermentação natural, bolos por encomenda e café da manhã completo. Tudo feito aqui, todo dia, desde 2009.",
+    "image": null
+   },
+   "favicon": null,
+   "appleTouchIcon": null,
+   "logo": null,
+   "themeColor": null,
+   "headings": {
+    "h1": [
+     "Pão de Casa: pão quente saindo do forno a cada hora, no bairro Anita Garibaldi"
+    ],
+    "h2": [
+     "Nosso pão",
+     "Bolos e encomendas",
+     "Café da manhã e almoço executivo",
+     "Entrega no bairro",
+     "Quem faz",
+     "Como chegar"
+    ]
+   },
+   "paragrafos": [
+    "A Pão de Casa abriu em 2009, numa esquina do bairro Anita Garibaldi, com um forno de lastro usado e duas bancadas. Hoje somos 14 pessoas, mas o pão continua sendo feito do mesmo jeito: massa descansada de um dia para o outro e forno aceso às 4h30 da manhã.",
+    "Fazemos pão francês, pão de fermentação natural, pão de leite, cuca de banana e de farofa, sonhos e uma linha de salgados assados. Não usamos mistura pronta. A farinha vem de um moinho do interior de Santa Catarina e o fermento natural tem mais de dez anos de vida aqui na casa.",
+    "Os bolos por encomenda (aniversário, batizado, reunião de empresa) são feitos com 3 dias de antecedência. Você escolhe o recheio, a gente combina o tamanho pelo número de pessoas e entrega ou deixa embalado no balcão. Aceitamos pedido por WhatsApp, de segunda a sábado.",
+    "Servimos café da manhã de 6h às 10h e almoço executivo de segunda a sexta, com prato do dia, suco e sobremesa por um valor fechado. Muita gente da oficina, da escola e do posto de saúde aqui perto almoça com a gente toda semana.",
+    "Entregamos num raio de 4 km da padaria, com pedido mínimo e taxa fixa. Quem tem assinatura semanal de pães recebe na porta antes das 7h, às terças, quintas e sábados.",
+    "A cada hora cheia sai uma fornada. Se você chegar às 15h, o pão está quente. Se quiser garantir uma fornada específica, é só avisar o balcão.",
+    "\"Compro o pão de fermentação natural toda sexta e o bolo de cenoura com chocolate dos aniversários da minha família. Nunca atrasou uma encomenda e o seu Sebastião ainda lembra do meu nome.\" Cláudia, cliente desde 2014."
+   ],
+   "redesEncontradas": {},
+   "handles": {},
+   "paleta": {
+    "primaria": "#8B5A2B",
+    "secundaria": "#F5E6C8",
+    "destaque": "#3E2A1A",
+    "fundo": "#f7f6f2",
+    "texto": "#16130f",
+    "todas": []
+   },
+   "fontes": {
+    "titulo": "Inter",
+    "corpo": "Inter",
+    "encontradas": [],
+    "sugeridas": true
+   },
+   "avisos": [],
+   "lidoEm": "2026-10-06T17:05:33.950Z",
+   "sem_site": true,
+   "identidade": {
+    "versao": 2,
+    "origem": "gerada",
+    "paleta": {
+     "primaria": "#8b5a2b",
+     "secundaria": "#f5e6c8",
+     "destaque": "#3e2a1a"
+    },
+    "fonte_titulo": "Montserrat",
+    "assinatura": "canto",
+    "chamada": "CONTINUA →",
+    "base": "claro",
+    "capa": "escuro",
+    "acento": "primaria",
+    "grifo": "caixa_invertida",
+    "composicao": "foto_atras",
+    "alinhamento": "centro",
+    "arquetipo": "minimal",
+    "referencias": [
+     "ig-18029066054896709",
+     "ig-17903759124660502",
+     "ig-18292921681174835"
+    ]
+   }
+  },
+  "origem": "ia",
+  "provedor": "claude:claude-sonnet-5-5",
+  "avisos": [
+   "Mande uma foto real do seu produto: um formato que está rendendo no seu nicho mostra o produto na mão.",
+   "Confira se a assinatura segue com entrega antes das 7h, às terças, quintas e sábados, antes de publicar.",
+   "A tabela de horários é um teste: veja em duas semanas se manhã ou fim de tarde rende mais.",
+   "Sem fotos suas guardadas, a capa sai ilustrativa. Uma foto real do forno ou do pão ajuda muito."
+  ],
+  "criadoEm": "2026-10-06T17:07:03.399Z",
+  "contexto_inferido": {
+   "nicho": "Alimentação: padaria e confeitaria de ba",
+   "publico": "Moradores e trabalhadores de Anita Garibaldi e entorno, famílias e pequenas empresas que encomendam bolos e lanches",
+   "tom_resumo": "Direto, caloroso e simples, de quem conversa com o freguês do outro lado do balcão. Frases curtas, sem emoji, sem regionalismo e sem palavras como gourmet ou inovador.",
+   "objetivos": [
+    "gerar_clientes",
+    "comunidade"
+   ],
+   "confianca": "alta"
+  },
+  "por_rede": [],
+  "comentario_frequencia": "Sem frequência definida, 1 post por semana no Instagram é um ritmo possível para quem faz pão de madrugada. Se sobrar fôlego, suba para 2 e compare os resultados.",
+  "o_que_aprendi": "Ainda não há posts aprovados ou recusados, então este lote parte do que você contou: o preço do pão, a fermentação e a rotina da madrugada. A voz segue o seu jeito de falar, curta e de balcão.",
+  "perfil_alvo": "ambos",
+  "sem_site": true
+ },
+ "usd": 0.2805,
+ "ms": 89556,
+ "log": [
+  "[ia] embeddings voyage-4 tokens=640 1072ms",
+  "[analyze] escrita humana: 7 referências, 2 concorrentes",
+  "[analyze] emprestados: 6 de 13 com a mesma linguagem",
+  "[analyze] sem_viral_origem: 1 de 1 posts sem viral com receita (alimentacao)",
+  "[analyze] plano de chamadas (recomendado): 1 direct",
+  "[ia] aquecer claude-sonnet-5-5 entrada=5 saida=0 cache_leitura=28683 cache_escrita=11361 1022ms",
+  "[ia] gerar claude-sonnet-5-5 entrada=3412 saida=56 1809ms",
+  "[analyze] casamento: 0 de 1 vagas pela IA, 1 sem modelo",
+  "[ia] gerar claude-opus-5-5 entrada=8261 saida=1876 cache_leitura=5629 23801ms",
+  "[ia] avaliador-ganchos claude-sonnet-5-5 entrada=606 saida=450 cache_leitura=4386 4511ms",
+  "[analyze] ciclo: ganchos pelo avaliador em 1 de 1 vagas (p1 confronto 20/25)",
+  "[analyze] estrategia p1: {\"objetivo\":\"Fazer desejar o pão de fermentação natural e desmontar a ideia de que padaria de bairro sai mais cara.\",\"leitor\":\"Morador do Anita Garibaldi que compra pão no mercado para economizar.\",\"sente\":\"Raiva de jogar no lixo, no dia seguinte, metade do pão borrachudo que comprou.\",\"assunto\":\"O pão mais barato custa mais, porque metade dele vai para o lixo.\",\"forma\":\"nenhum:\",\"forma_copiavel\":0,\"formato\":\"carrossel\",\"gancho\":\"Meu pão custa 20% a mais. Você paga menos por ele.\",\"fora\":[\"O primeiro mês com pouca venda e a vontade de fechar.\",\"O forno que quebrou em 2016.\"],\"venda\":\"O pão de fermentação natural da Pão de Casa dura três dias e não vai para o lixo.\"}",
+  "[analyze] estrategista: 1 de 1 vagas em 28.3s (forma: 0 do radar, 0 de concorrente, 1 sem; 0 fio)",
+  "[ia] resto-geral claude-sonnet-5-5 entrada=388 saida=638 cache_leitura=40044 5741ms",
+  "[ia] post-1 claude-sonnet-5-5 entrada=6326 saida=2468 cache_leitura=40044 17075ms",
+  "[ia] gerar-ao-vivo claude-haiku-4-5-20251001 entrada=1729 saida=160 1686ms",
+  "[analyze] português (post 1): 2 correções",
+  "[ia] gerar gemini-3.8-flash entrada=3157 saida=160 3243ms",
+  "[analyze] escrita por IA: cpLZtJPk-p1 contradicao",
+  "[ia] gerar claude-sonnet-5-5 entrada=4730 saida=1094 6377ms",
+  "[ia] gerar claude-sonnet-5-5 entrada=4271 saida=1368 7549ms",
+  "[analyze] portão: cpLZtJPk-p1 lamina-longa,frase-longa,chamada-dupla,ritmo-de-ia",
+  "[analyze] portão (post 1): 1 posts reprovados, 1 limpos na reescrita",
+  "[ia] gerar-ao-vivo claude-haiku-4-5-20251001 entrada=1699 saida=67 961ms",
+  "[analyze] visual: cpLZtJPk-p1 passo-solto,comparacao-sem-caso",
+  "[ia] avaliador-post claude-sonnet-5-5 entrada=1752 saida=1284 cache_leitura=4571 cache_escrita=1832 8953ms",
+  "[ia] gerar claude-sonnet-5-5 entrada=2161 saida=457 3579ms",
+  "[ia] avaliador-post claude-sonnet-5-5 entrada=1709 saida=1343 cache_leitura=6403 9559ms",
+  "[analyze] ciclo (post 1): cpLZtJPk-p1 nota 46 > 41 (0 voltas, 22.1 s, US$ 0.0488)",
+  "[analyze] costura: cpLZtJPk-p1 frases 17->19, palavras por frase 9.7->8.7, ligadas 0.41->0.32",
+  "[analyze] post 1 checado aos 89.4s",
+  "[analyze] lote em paralelo: 1 posts em 89s",
+  "[analyze] etapas: referências do nicho 1.7s US$0.0000 | contexto 0.0s US$0.0000 | casamento empresa x viral 1.8s US$0.0074 | estrategista do lote 28.3s US$0.0794 | tiques (post 1) 0.0s US$0.0000 | português (post 1) 1.7s US$0.0025 | portão (post 1) 17.4s US$0.0456 | português depois do portão (post 1) 1.0s US$0.0020 | ciclo (post 1) 22.1s US$0.0489 | escrita e checagem dos posts 59.3s US$0.1595 | tiques do lote 0.0s US$0.0000 | fotos e origens 0.0s US$0.0000 | checagens 0.0s US$0.0000 | total 89.5s"
+ ]
+}

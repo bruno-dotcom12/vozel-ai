@@ -1,0 +1,22 @@
+{
+ "escolhidos": [
+  {
+   "id": "r17-81da900329",
+   "nicho": "pets",
+   "formato": "carrossel",
+   "fio": false
+  },
+  {
+   "id": "r17-7ffc6f84aa",
+   "nicho": "saas-b2b",
+   "formato": "roteiro",
+   "fio": false
+  },
+  {
+   "id": "r17-b8cf6a860d",
+   "nicho": "fitness",
+   "formato": "carrossel",
+   "fio": true
+  }
+ ]
+}

@@ -1,0 +1,323 @@
+{
+ "versao": "gabarito-notas-v1",
+ "gerado_em": "2026-10-07",
+ "quem": "Bruno",
+ "gerado_por": "scripts/r17-gabarito.ts (Ocre, R17)",
+ "particao": {
+  "regra": "30% de teste por estrato (ouro ou inferido x balde x origem_post), por post, ordenado pelo sha1 de semente|post_id; piso de 6 posts no teste para postaria e jogaria de ouro",
+  "teste_pct": 0.3,
+  "semente": "r17-gabarito-v1",
+  "treino": 213,
+  "teste": 97
+ },
+ "notas": [
+  {
+   "id": "radar-r15-f7a5ac0381",
+   "post_id": "r15-f7a5ac0381",
+   "nicho": "imobiliario",
+   "formato": "carrossel",
+   "balde": "jogaria",
+   "nota": 1,
+   "frase": "horrivel, muito texto sem imagem",
+   "laminas": [],
+   "referencia_design": false,
+   "fonte": "radar",
+   "rodada": "r15",
+   "origem_post": "motor",
+   "rotulo_origem": "tabela-aprovada",
+   "rotulo_certeza": "alta",
+   "parte": "teste",
+   "post": {
+    "tipo": "carrossel",
+    "gancho": "Achou um apê barato direto com o dono? Calma antes do pix.",
+    "laminas": [
+     {
+      "n": 1,
+      "titulo": "Achou um apê barato direto com o dono? Calma antes do pix."
+     },
+     {
+      "n": 2,
+      "titulo": "Preço muito abaixo da região pede desconfiança",
+      "texto": "Dá vontade de fechar logo, mas barato demais para o bairro é o primeiro aviso."
+     }
+    ],
+    "legenda": "Achou um apê barato direto com o dono? Calma antes do pix. A empolgação é grande e o medo de",
+    "chamada_final": "Pegue no link da bio o checklist de documentos e confira o apartamento antes de pagar o sinal.",
+    "texto": "Lâmina 1 Achou um apê barato direto com o dono? Calma antes do pix. Lâmina 2 Preço muito abaixo da região pede desconfiança Dá vontade de fechar logo, mas barato demais para o bairro é o primeiro aviso. Lâmina 3 Pode comprar direto, sim Só",
+    "palavras": 45
+   },
+   "id_item": "r15-f7a5ac0381",
+   "cartao": 79,
+   "usuario": null,
+   "permalink": null,
+   "multiplo": null,
+   "motivos": [],
+   "serve_de_referencia": "não (peça do motor)",
+   "amostra": "data/qualidade/r15/amostra",
+   "pauta_arquivo": "data/qualidade/r15/amostra/pautas/imobiliario.json",
+   "pauta_post_id": "sj9K1Vb6-p4"
+  },
+  {
+   "id": "radar-r15-70657226ef",
+   "post_id": "r15-70657226ef",
+   "nicho": "fintech",
+   "formato": "print-tweet",
+   "balde": "postaria",
+   "nota": 8,
+   "frase": "porque ataca muita gente no mesmo cenário, mudaria apenas para colocar o nicho no post alem de contar um historia com o carrossel de tweet",
+   "laminas": [],
+   "referencia_design": false,
+   "fonte": "radar",
+   "rodada": "r15",
+   "origem_post": "motor",
+   "rotulo_origem": "marcado",
+   "rotulo_certeza": "alta",
+   "parte": "teste",
+   "post": {
+    "tipo": "print-tweet",
+    "gancho": "Sua planilha funcionava. Até você ter vinte clientes.",
+    "laminas": [
+     {
+      "n": 1,
+      "texto": "Sua planilha funcionava. Até você ter vinte clientes."
+     }
+    ],
+    "legenda": "Sua planilha funcionava. Até você ter vinte clientes. Planilha é ótima para quem tem dez clientes. Passou de vinte, ela",
+    "chamada_final": "Quantas abas tem a sua planilha de quem te deve hoje?",
+    "texto": "Lâmina 1 Sua planilha funcionava. Até você ter vinte clientes. Legenda Sua planilha funcionava. Até você ter vinte clientes. Planilha é ótima para quem tem dez clientes. Passou de vinte, ela vira um problema que ninguém assume, porque cada pagamento que chega pede uma conferência",
+    "palavras": 45
+   },
+   "id_item": "r15-70657226ef",
+   "cartao": 4,
+   "usuario": null,
+   "permalink": null,
+   "multiplo": null,
+   "motivos": [
+    "Gancho forte",
+    "Foto real"
+   ],
+   "serve_de_referencia": null,
+   "amostra": "data/qualidade/r15/amostra",
+   "pauta_arquivo": "data/qualidade/r15/amostra/pautas/fintech.json",
+   "pauta_post_id": "WzFyMqYU-p3"
+  },
+  {
+   "id": "radar-ig-17996340618041342",
+   "post_id": "ig-17996340618041342",
+   "nicho": "servicos-locais",
+   "formato": "imagem",
+   "balde": "postaria",
+   "nota": 8,
+   "frase": "porque ataca um sentimento mutuo de muitas pessoas que tem esse cargo de corretor",
+   "laminas": [],
+   "referencia_design": true,
+   "fonte": "radar",
+   "rodada": "radar",
+   "origem_post": "instagram",
+   "rotulo_origem": "marcado",
+   "rotulo_certeza": "alta",
+   "parte": "treino",
+   "post": {
+    "tipo": "imagem",
+    "gancho": null,
+    "laminas": [
+     {
+      "n": 1,
+      "texto": "Deus me livre trabalhar de\nsegunda a sexta. Muito melhor ser\ncorretor de imóveis e ter liberdade\npara trabalhar até no domingo."
+     }
+    ],
+    "legenda": "A tão sonhada liberdade de horário do corretor: você pode escolher trabalhar de manhã, de tarde, de noite… ou nos",
+    "chamada_final": null,
+    "texto": "Lâmina 1 Deus me livre trabalhar de segunda a sexta. Muito melhor ser corretor de imóveis e ter liberdade para trabalhar até no domingo. Legenda A tão sonhada liberdade de horário do corretor: você pode escolher trabalhar de manhã, de tarde, de noite… ou nos",
+    "palavras": 45
+   },
+   "id_item": "ig-17996340618041342",
+   "cartao": 1,
+   "usuario": "altemirrochacv",
+   "permalink": "https://www.instagram.com/p/Dd_qfSbukDq/",
+   "multiplo": 11.68,
+   "motivos": [
+    "Gancho forte",
+    "Foto real",
+    "Grifo bom"
+   ],
+   "serve_de_referencia": null
+  },
+  {
+   "id": "r16-texto-r16-f25dba32de",
+   "post_id": "r16-f25dba32de",
+   "vaga": 1,
+   "nicho": "pets",
+   "formato": "carrossel",
+   "balde": "jogaria",
+   "frase": "muito IA, esta sem gancho humanizada e provocante, nao conta hitoria de forma fluida, a pessoa fica confusa ao ler para saber oq esta acontecendo",
+   "laminas": [],
+   "referencia_design": false,
+   "fonte": "r16-texto",
+   "rodada": "r16-texto",
+   "origem_post": "motor",
+   "rotulo_origem": "inferido",
+   "rotulo_certeza": "media",
+   "rotulo_porque": "Ele leu o texto sem imagem e mandou as frases no chat sem marcar balde; o Maestro inferiu o balde da frase (jogaria só com crítica, editaria com ressalva, postaria com elogio).",
+   "parte": "teste",
+   "post": {
+    "tipo": "carrossel",
+    "gancho": "Busco meu cachorro e ele dorme no carro: feliz ou exausto?",
+    "laminas": [
+     {
+      "n": 1,
+      "titulo": "Busco meu cachorro e ele dorme no carro",
+      "texto": "Feliz ou exausto?\nO pátio explica"
+     },
+     {
+      "n": 2,
+      "titulo": "O Thor mordeu no terceiro dia",
+      "texto": "Pátio cheio, brincadeira agitada no calor, e ele mordeu de leve outro cachorro."
+     }
+    ],
+    "legenda": "Busco meu cachorro e ele dorme no carro: feliz ou exausto? O Thor, um labrador, mordeu de leve outro cachorro",
+    "chamada_final": "Se você tem medo de briga, me chama no direct para eu explicar como é o dia de avaliação do",
+    "texto": "Lâmina 1 Busco meu cachorro e ele dorme no carro Feliz ou exausto? O pátio explica Lâmina 2 O Thor mordeu no terceiro dia Pátio cheio, brincadeira agitada no calor, e ele mordeu de leve outro cachorro. Lâmina 3 Fiquei olhando e vi o que",
+    "palavras": 45
+   },
+   "id_item": "r16-f25dba32de",
+   "amostra": "data/qualidade/r16/amostra",
+   "pauta_arquivo": "data/qualidade/r16/amostra/pautas-v1/pets.json",
+   "pauta_post_id": "7WjCGEDu-p1"
+  },
+  {
+   "id": "sintetica-sem-texto",
+   "post_id": "sintetica-sem-texto",
+   "nicho": "imobiliario",
+   "formato": "carrossel",
+   "balde": "jogaria",
+   "nota": 1,
+   "frase": "horrivel, muito texto sem imagem",
+   "laminas": [],
+   "referencia_design": false,
+   "fonte": "radar",
+   "rodada": "r15",
+   "origem_post": "motor",
+   "rotulo_origem": "tabela-aprovada",
+   "rotulo_certeza": "alta",
+   "parte": "teste",
+   "post": {
+    "tipo": "carrossel",
+    "gancho": "Achou um apê barato direto com o dono? Calma antes do pix.",
+    "laminas": [
+     {
+      "n": 1,
+      "titulo": "Achou um apê barato direto com o dono? Calma antes do pix."
+     },
+     {
+      "n": 2,
+      "titulo": "Preço muito abaixo da região pede desconfiança",
+      "texto": "Dá vontade de fechar logo, mas barato demais para o bairro é o primeiro aviso."
+     }
+    ],
+    "legenda": "Achou um apê barato direto com o dono? Calma antes do pix. A empolgação é grande e o medo de",
+    "chamada_final": "Pegue no link da bio o checklist de documentos e confira o apartamento antes de pagar o sinal.",
+    "texto": "",
+    "palavras": 45
+   },
+   "id_item": "r15-f7a5ac0381",
+   "cartao": 79,
+   "usuario": null,
+   "permalink": null,
+   "multiplo": null,
+   "motivos": [],
+   "serve_de_referencia": "não (peça do motor)",
+   "amostra": "data/qualidade/r15/amostra",
+   "pauta_arquivo": "data/qualidade/r15/amostra/pautas/imobiliario.json",
+   "pauta_post_id": "sj9K1Vb6-p4"
+  },
+  {
+   "id": "sintetica-jogaria-fora",
+   "post_id": "sintetica-jogaria-fora",
+   "nicho": "fintech",
+   "formato": "print-tweet",
+   "balde": "jogaria fora",
+   "nota": 8,
+   "frase": "porque ataca muita gente no mesmo cenário, mudaria apenas para colocar o nicho no post alem de contar um historia com o carrossel de tweet",
+   "laminas": [],
+   "referencia_design": false,
+   "fonte": "radar",
+   "rodada": "r15",
+   "origem_post": "motor",
+   "rotulo_origem": "marcado",
+   "rotulo_certeza": "alta",
+   "parte": "teste",
+   "post": {
+    "tipo": "print-tweet",
+    "gancho": "Sua planilha funcionava. Até você ter vinte clientes.",
+    "laminas": [
+     {
+      "n": 1,
+      "texto": "Sua planilha funcionava. Até você ter vinte clientes."
+     }
+    ],
+    "legenda": "Sua planilha funcionava. Até você ter vinte clientes. Planilha é ótima para quem tem dez clientes. Passou de vinte, ela",
+    "chamada_final": "Quantas abas tem a sua planilha de quem te deve hoje?",
+    "texto": "Lâmina 1 Sua planilha funcionava. Até você ter vinte clientes. Legenda Sua planilha funcionava. Até você ter vinte clientes. Planilha é ótima para quem tem dez clientes. Passou de vinte, ela vira um problema que ninguém assume, porque cada pagamento que chega pede uma conferência",
+    "palavras": 45
+   },
+   "id_item": "r15-70657226ef",
+   "cartao": 4,
+   "usuario": null,
+   "permalink": null,
+   "multiplo": null,
+   "motivos": [
+    "Gancho forte",
+    "Foto real"
+   ],
+   "serve_de_referencia": null,
+   "amostra": "data/qualidade/r15/amostra",
+   "pauta_arquivo": "data/qualidade/r15/amostra/pautas/fintech.json",
+   "pauta_post_id": "WzFyMqYU-p3"
+  },
+  {
+   "id": "sintetica-balde-estranho",
+   "post_id": "sintetica-balde-estranho",
+   "nicho": "fintech",
+   "formato": "print-tweet",
+   "balde": "talvez",
+   "nota": 8,
+   "frase": "porque ataca muita gente no mesmo cenário, mudaria apenas para colocar o nicho no post alem de contar um historia com o carrossel de tweet",
+   "laminas": [],
+   "referencia_design": false,
+   "fonte": "radar",
+   "rodada": "r15",
+   "origem_post": "motor",
+   "rotulo_origem": "marcado",
+   "rotulo_certeza": "alta",
+   "parte": "teste",
+   "post": {
+    "tipo": "print-tweet",
+    "gancho": "Sua planilha funcionava. Até você ter vinte clientes.",
+    "laminas": [
+     {
+      "n": 1,
+      "texto": "Sua planilha funcionava. Até você ter vinte clientes."
+     }
+    ],
+    "legenda": "Sua planilha funcionava. Até você ter vinte clientes. Planilha é ótima para quem tem dez clientes. Passou de vinte, ela",
+    "chamada_final": "Quantas abas tem a sua planilha de quem te deve hoje?",
+    "texto": "Lâmina 1 Sua planilha funcionava. Até você ter vinte clientes. Legenda Sua planilha funcionava. Até você ter vinte clientes. Planilha é ótima para quem tem dez clientes. Passou de vinte, ela vira um problema que ninguém assume, porque cada pagamento que chega pede uma conferência",
+    "palavras": 45
+   },
+   "id_item": "r15-70657226ef",
+   "cartao": 4,
+   "usuario": null,
+   "permalink": null,
+   "multiplo": null,
+   "motivos": [
+    "Gancho forte",
+    "Foto real"
+   ],
+   "serve_de_referencia": null,
+   "amostra": "data/qualidade/r15/amostra",
+   "pauta_arquivo": "data/qualidade/r15/amostra/pautas/fintech.json",
+   "pauta_post_id": "WzFyMqYU-p3"
+  }
+ ]
+}

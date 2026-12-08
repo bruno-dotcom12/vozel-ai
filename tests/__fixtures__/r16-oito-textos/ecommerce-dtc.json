@@ -1,0 +1,443 @@
+{
+ "nicho": "ecommerce-dtc",
+ "kit": true,
+ "analise": {
+  "id": "9U2pmD03",
+  "url": "https://sem-site.social.ai/erva-cuia-1yu4qc",
+  "nicho": "ecommerce-dtc",
+  "resumo_negocio": "Erva-mate de pequenos produtores gaúchos, direto na sua casa Público: Gaúchos que moram fora do Sul e pessoas de outras regiões que querem começar a tomar chimarrão com erva fresca e de qualidade",
+  "publico": "Gaúchos que moram fora do Sul e pessoas de outras regiões que querem começar a tomar chimarrão com erva fresca e de qualidade",
+  "tom_de_voz": "Conversa de balcão: frases curtas, simples, com humor leve e sem enfeite, em português neutro, sem regionalismo e sem emoji",
+  "posicionamento": "Erva-mate de pequenos produtores gaúchos, direto na sua casa",
+  "pilares": [
+   {
+    "nome": "Problema do cliente",
+    "descricao": "Posts que nomeiam a dor que o produto resolve, com exemplos do dia a dia de quem compra."
+   },
+   {
+    "nome": "Bastidor e opinião",
+    "descricao": "O que o time aprende construindo a empresa, contado em primeira pessoa e com posição clara."
+   },
+   {
+    "nome": "Prova e resultado",
+    "descricao": "Casos, números e relatos reais, só quando existirem e estiverem autorizados."
+   }
+  ],
+  "diagnostico": [
+   {
+    "titulo": "Ainda não sabemos o que já funcionou com o seu público",
+    "texto": "Registre curtidas, comentários e alcance dos posts publicados. O próximo lote aprende com isso."
+   },
+   {
+    "titulo": "Horários ainda são hipótese",
+    "texto": "Sem dados da sua audiência, os horários do calendário são pontos de partida para teste. Revise depois de 2 semanas."
+   },
+   {
+    "titulo": "Mais contexto deixa a pauta mais parecida com você",
+    "texto": "Adicione o @ das redes e grave 1 minuto contando sobre a empresa."
+   }
+  ],
+  "estrategia": [
+   {
+    "rede": "instagram",
+    "frequencia_semanal": 1,
+    "foco": "Rede do plano: posts do calendário abaixo, com horários para testar."
+   }
+  ],
+  "posts": [
+   {
+    "id": "9U2pmD03-p1",
+    "rede_principal": "instagram",
+    "formato": "carrossel",
+    "template": "capa-gancho",
+    "gancho": "Primeiro gole de mate, careta, e a frase: não é pra mim",
+    "slides": [
+     {
+      "titulo": "Primeiro gole de mate, careta, e a frase: não é pra mim",
+      "texto": "",
+      "cena": "Candid phone photo: a young man in a living room in a southern Brazilian city apartment, wincing after sipping from a gourd with a metal straw, seen from the side. Light: soft window light in the afternoon. Camera: chest height."
+     },
+     {
+      "titulo": "O Seu Nelson mandou um kit de presente",
+      "texto": "Era pro filho, em Curitiba, que nunca tinha tomado mate.",
+      "cena": "Candid phone photo: an older man's hands closing a cardboard gift box on a wooden kitchen table in a small house in Caxias do Sul. Light: warm lamp light from the ceiling. Camera: from above.",
+      "visual": {
+       "tipo": "grifo",
+       "trecho": "nunca tinha tomado mate"
+      }
+     },
+     {
+      "titulo": "O filho me escreveu no WhatsApp",
+      "texto": "Queria saber por que a erva queimava na boca.",
+      "cena": "Candid phone photo: a young man in an apartment kitchen in Curitiba, grimacing and touching his lips next to a gourd of mate. Light: cool ceiling light. Camera: over the shoulder.",
+      "visual": {
+       "tipo": "grifo",
+       "trecho": "queimava na boca"
+      }
+     },
+     {
+      "titulo": "A água estava fervendo",
+      "texto": "Eu vi a cena: chaleira apitando, água direto na cuia, e a erva cozinhou\nO gole sai amargo e quente demais.",
+      "cena": "Candid phone photo: a kettle with steam pouring boiling water into a gourd of yerba mate on a home kitchen counter. Light: daylight from a side window. Camera: chest height.",
+      "papel": "causa"
+     },
+     {
+      "titulo": "O que eu faço desde então",
+      "texto": "Tiro a água do fogo quando chega perto dos 75 graus, e só então sirvo a cuia.",
+      "cena": "Candid phone photo: hands pouring warm water from a thermos into a red gourd with a metal straw on a wooden table. Light: warm morning window light. Camera: from above.",
+      "visual": {
+       "tipo": "checklist",
+       "itens": [
+        "Água a 75 graus",
+        "Tirar antes de ferver",
+        "Nunca da chaleira apitando"
+       ]
+      }
+     },
+     {
+      "titulo": "Três semanas depois, ele assinou",
+      "texto": "Muita gente achou que não gostava de mate porque tomou erva velha, amarga, com gosto de papelão.",
+      "cena": "Candid phone photo: a young man smiling while sipping mate on a balcony of an apartment in Curitiba, seen from the side. Light: late afternoon sun. Camera: chest height.",
+      "visual": {
+       "tipo": "comparacao",
+       "antes": "Erva velha, gosto de papelão",
+       "depois": "Erva fresca, água a 75 graus"
+      }
+     },
+     {
+      "titulo": "",
+      "texto": "Se você nunca tomou ou desistiu no primeiro gole, me chama no direct que eu te mostro qual kit serve para começar.",
+      "cena": "Candid phone photo: hands filling a red gourd with fresh yerba mate on a wooden table, bag of mate beside it without any text. Light: warm window light. Camera: from above."
+     }
+    ],
+    "legendas": {
+     "instagram": "Primeiro gole de mate, careta, e a frase: não é pra mim.\n\nO Seu Nelson, de Caxias, deu um kit de presente ao filho que mora em Curitiba e nunca tinha tomado mate. O filho me escreveu no WhatsApp perguntando por que a erva queimava na boca.\n\nEra água fervendo. Expliquei os 75 graus, e três semanas depois ele assinou a mensal.\n\nErva muda muito de uma para outra, pelo frescor e pela secagem, e muita gente acha que não gosta de chimarrão porque só tomou erva velha, com gosto de papelão.\n\nPra valer, o que eu faço desde então é tirar a água do fogo antes de ferver, perto dos 75 graus.\n\nSe você nunca tomou ou desistiu no primeiro gole, me chama no direct que eu te mostro qual kit serve para começar.\n\n#chimarrao #erva #mate",
+     "linkedin": "Primeiro gole de mate, careta, e a frase: não é pra mim.\n\nO Seu Nelson, de Caxias, deu um kit de presente ao filho que mora em Curitiba e nunca tinha tomado mate. O filho me escreveu no WhatsApp perguntando por que a erva queimava na boca.\n\nEra água fervendo. Expliquei os 75 graus, e três semanas depois ele assinou a mensal.\n\nErva muda muito de uma para outra, pelo frescor e pela secagem, e muita gente acha que não gosta de chimarrão porque só tomou erva velha, com gosto de papelão.\n\nPra valer, o que eu faço desde então é tirar a água do fogo antes de ferver, perto dos 75 graus.\n\nSe você nunca tomou ou desistiu no primeiro gole, me chama no direct que eu te mostro qual kit serve para começar.",
+     "x": "Primeiro gole de mate, careta, e a frase: não é pra mim.\n\nO Seu Nelson, de Caxias, deu um kit de presente ao filho que mora em Curitiba e nunca tinha tomado mate. O filho me escreveu no WhatsApp perguntando por que a erva queimava na boca.",
+     "facebook": "Primeiro gole de mate, careta, e a frase: não é pra mim.\n\nO Seu Nelson, de Caxias, deu um kit de presente ao filho que mora em Curitiba e nunca tinha tomado mate. O filho me escreveu no WhatsApp perguntando por que a erva queimava na boca.\n\nEra água fervendo. Expliquei os 75 graus, e três semanas depois ele assinou a mensal.\n\nErva muda muito de uma para outra, pelo frescor e pela secagem, e muita gente acha que não gosta de chimarrão porque só tomou erva velha, com gosto de papelão."
+    },
+    "hashtags": [
+     "chimarrao",
+     "erva",
+     "mate"
+    ],
+    "padrao_inspirador": "carrossel--curiosidade",
+    "por_que": "Mostra que a careta do primeiro gole tinha causa e dá a temperatura certa para guardar e mandar ao amigo gaúcho.",
+    "trilho": "founder",
+    "estrategia_assunto": "O primeiro chimarrão que queima a boca não prova que você não gosta de mate.",
+    "chamada_tipo": "direct",
+    "autor": {
+     "nome": "Argemiro Sandri Bittencourt",
+     "arroba": "",
+     "selo": false
+    },
+    "molde_gancho": "Cena reconhecível em primeira pessoa, frase curta, pedido de mandar no fim",
+    "leitor": "cliente_final",
+    "arquetipo": "historia",
+    "forma": "serie_de_tweets_com_foto",
+    "assunto": "Primeiro chimarrão",
+    "objetivo": "gerar_clientes",
+    "enderecamento": {
+     "objetivo": "gerar_clientes",
+     "publico": "quem mora fora do Sul, ganhou ou provou chimarrão uma vez, achou amargo e quente demais e concluiu que mate não é para ele",
+     "gatilho_identificacao": "tomar o primeiro gole, fazer careta, sentir a boca queimar e o gosto de papelão, e desistir",
+     "acao_esperada": "chamar no direct para ver qual kit serve para começar"
+    },
+    "formato_motor": "carrossel",
+    "origem_tema": "founder",
+    "padrao_referencia": {
+     "nome": "Carrossel com gancho de curiosidade",
+     "fonte_url": ""
+    },
+    "chamada_final": "Se você nunca tomou ou desistiu no primeiro gole, me chama no direct que eu te mostro qual kit serve para começar.",
+    "precisa_revisao": [],
+    "padrao_viral": {
+     "nome": "História em série de tweets com foto",
+     "origem": "biblioteca"
+    },
+    "destaque": "não é pra mim",
+    "direcao_capa": {
+     "cena": "A young man in a living room wincing after sipping mate from a gourd with a metal straw, candid phone photo, natural window light",
+     "estilo": "fotografia"
+    },
+    "gatilho_salvar": "referencia",
+    "gatilho_compartilhar": "mande_para_quem",
+    "principio_aplicado": null,
+    "pode_lista": true,
+    "virais_ref": [
+     "18088364426644973",
+     "18004263317991230",
+     "18110797412111641",
+     "saas-b2b-30",
+     "saas-b2b-41",
+     "fintech-33"
+    ],
+    "origem_numeros": [
+     {
+      "numero": "75",
+      "fonte": "memoria",
+      "trecho": "que a erva queimava na boca: era água fervendo. Expliquei os 75 graus e, três semanas depois, ele assinou."
+     }
+    ],
+    "origem_caso": {
+     "memoria_id": "ecommerce-dtc-m5",
+     "trecho": "O Seu Nelson, de Caxias, comprou um kit de presente pro filho que mora em Curitiba e nunca tinha tomado mate. O filho me escreveu no WhatsApp perguntando por que a erva queimava na boca. Era água fervendo. Expliquei os 75 graus. Três semanas depois ele assinou a mensal."
+    },
+    "cirurgia": {
+     "laminas": [
+      3,
+      4,
+      5
+     ],
+     "legenda": true,
+     "gatilhos": [
+      "voz_ia",
+      "H11",
+      "causa-longa"
+     ],
+     "nota_antes": 48,
+     "dolares": 0.0273,
+     "trocou": false,
+     "nota_depois": 55,
+     "abertos": [
+      "voz_ia",
+      "H11"
+     ],
+     "motivos_abertos": [
+      "voz_ia: \"Muita gente achou que não gostava de mate porque tomou erva velha, amarga, com gosto de papelão.\" \"O que eu faço desde então\" e \"Eu vi a cena: chaleira apitando, água direto na cuia, e a erva cozinhou\" explicam tudo como relatório.",
+      "H11: Duas causas ficam misturadas (água fervendo na lâmina 4 e erva velha na lâmina 6) sem dizer qual foi a do filho, e as lâminas 4 e 6 soam como explicação longa."
+     ]
+    },
+    "avaliacao": {
+     "nota": 48,
+     "criterios": {
+      "gancho": 6,
+      "compartilhavel": 13,
+      "utilidade": 5,
+      "historia": 4,
+      "imagem": 14,
+      "voz": 1,
+      "chamada": 5
+     },
+     "descontos": [
+      {
+       "criterio": "gancho",
+       "pontos": 19,
+       "motivo": "A capa descreve uma cena (careta, 'não é pra mim') sem tensão forte; é mais relato do que provocação. A capa já entrega o final do problema (não gostou do mate); falta um mistério que só se resolve deslizando."
+      },
+      {
+       "criterio": "compartilhavel",
+       "pontos": 7,
+       "motivo": "A história é simpática, mas sem emoção ou humor forte o bastante para alguém querer mostrar a outra pessoa."
+      },
+      {
+       "criterio": "utilidade",
+       "pontos": 10,
+       "motivo": "A lâmina 5 entrega os 75 graus, mas os demais passos da lista (tirar antes de ferver, nunca da chaleira) só repetem o texto, sem nada novo para copiar. Termina em venda de kit e assinatura, e a lâmina 7 é uma oferta direta; parece mais case de vendas do que conteúdo para quem segue."
+      },
+      {
+       "criterio": "historia",
+       "pontos": 5,
+       "motivo": "A lâmina 6 muda de assunto (erva velha, papelão) e mistura outra causa, e a lâmina 4 traz uma frase solta: 'a erva cozinhou O gole sai amargo'. Duas causas ficam misturadas (água fervendo na lâmina 4 e erva velha na lâmina 6) sem dizer qual foi a do filho, e as lâminas 4 e 6 soam como explicação longa."
+      },
+      {
+       "criterio": "historia",
+       "pontos": 3,
+       "motivo": "O corpo passa do teto (12 palavras em prosa, 25 em lista) nas lâminas 4, 6 e 7 (21, 17 e 22 palavras): divida a lâmina em vez de encher."
+      },
+      {
+       "criterio": "historia",
+       "pontos": 3,
+       "motivo": "A lista da lâmina 5 repete em tópicos o que o texto já tinha dito."
+      },
+      {
+       "criterio": "imagem",
+       "pontos": 1,
+       "motivo": "O avaliador tirou pontos sem dizer o motivo."
+      },
+      {
+       "criterio": "voz",
+       "pontos": 4,
+       "motivo": "\"Muita gente achou que não gostava de mate porque tomou erva velha, amarga, com gosto de papelão.\" Não há fala direta de ninguém; o filho 'me escreveu no WhatsApp' mas sem citar o que ele disse, e a única frase falada é a da capa."
+      }
+     ],
+     "zerado": false,
+     "portao": [
+      {
+       "regra": "voz_ia",
+       "motivo": "\"Muita gente achou que não gostava de mate porque tomou erva velha, amarga, com gosto de papelão.\" \"O que eu faço desde então\" e \"Eu vi a cena: chaleira apitando, água direto na cuia, e a erva cozinhou\" explicam tudo como relatório."
+      }
+     ],
+     "voltas": 0,
+     "aviso": "Nota 48 de 100. Não sai como está: \"Muita gente achou que não gostava de mate porque tomou erva velha, amarga, com gosto de papelão.\" \"O que eu faço desde então\" e \"Eu vi a cena: chaleira apitando, água direto na cuia, e a erva cozinhou\" explicam tudo como relatório. O que ficou fraco: gancho (A capa descreve uma cena (careta, 'não é pra mim') sem tensão forte; é mais relato do que provocação. A capa já entrega o final do problema (não gostou do mate); falta um mistério que só se resolve deslizando); história (A lâmina 6 muda de assunto (erva velha, papelão) e mistura outra causa, e a lâmina 4 traz uma frase solta: 'a erva cozinhou O gole sai amargo'. Duas causas ficam misturadas (água fervendo na lâmina 4 e erva velha na lâmina 6) sem dizer qual foi a do filho, e as lâminas 4 e 6 soam como explicação longa); salvaria (A lâmina 5 entrega os 75 graus, mas os demais passos da lista (tirar antes de ferver, nunca da chaleira) só repetem o texto, sem nada novo para copiar. Termina em venda de kit e assinatura, e a lâmina 7 é uma oferta direta; parece mais case de vendas do que conteúdo para quem segue)."
+    },
+    "por_que_este": {
+     "frase": "Mostra que a careta do primeiro gole tinha causa e dá a temperatura certa para guardar e mandar ao amigo gaúcho.",
+     "prova": "Deu certo em 4 posts de 2 perfis diferentes de E-commerce / DTC nos últimos 90 dias, em média 15,2x o normal de cada perfil."
+    },
+    "memoria_usada": [
+     "ecommerce-dtc-m5",
+     "ecommerce-dtc-m6"
+    ],
+    "revisao": [],
+    "estilo_visual": "foto_ia_realista",
+    "veio_de": [
+     {
+      "tipo": "cadastro",
+      "rotulo": "o que você contou no cadastro",
+      "item": {
+       "aba": "memoria",
+       "ancora": "memoria-ecommerce-dtc-m5"
+      }
+     }
+    ]
+   }
+  ],
+  "calendario": [
+   {
+    "data": "2026-10-08",
+    "dia_semana": "quinta",
+    "horario": "19:00",
+    "rede": "instagram",
+    "post_id": "9U2pmD03-p1",
+    "fonte": "teste"
+   }
+  ],
+  "brand": {
+   "url": "https://sem-site.social.ai/erva-cuia-1yu4qc",
+   "dominio": "sem-site.social.ai/erva-cuia-1yu4qc",
+   "nome": "Erva & Cuia",
+   "title": "Erva-mate de pequenos produtores gaúchos, direto na sua casa",
+   "description": "Vendemos erva-mate, cuias e bombas selecionadas de produtores do Rio Grande do Sul. Moemos, embalamos e despachamos de Porto Alegre toda semana, com a data de moagem impressa no pacote.",
+   "og": {
+    "title": "Erva-mate de pequenos produtores gaúchos, direto na sua casa",
+    "description": "Vendemos erva-mate, cuias e bombas selecionadas de produtores do Rio Grande do Sul. Moemos, embalamos e despachamos de Porto Alegre toda semana, com a data de moagem impressa no pacote.",
+    "image": null
+   },
+   "favicon": null,
+   "appleTouchIcon": null,
+   "logo": null,
+   "themeColor": null,
+   "headings": {
+    "h1": [
+     "Erva-mate de pequenos produtores gaúchos, direto na sua casa"
+    ],
+    "h2": [
+     "Nossas ervas",
+     "Kits para começar",
+     "Assinatura mensal",
+     "De onde vem",
+     "Perguntas frequentes",
+     "Fale com a gente"
+    ]
+   },
+   "paragrafos": [
+    "A Erva & Cuia nasceu em Porto Alegre para resolver um problema simples: achar erva-mate boa fora do Sul não é fácil, e muita gente do Sul também compra no automático, sem saber de onde vem o que está tomando. A gente compra direto de pequenos produtores do Rio Grande do Sul e entrega na sua porta.",
+    "Trabalhamos com sete produtores, entre o Alto Uruguai, o Vale do Taquari e a Serra. Visitamos cada propriedade pelo menos uma vez por ano. Quem planta, quem seca e quem mói tem nome e sobrenome aqui no site, na página De onde vem.",
+    "Cada pacote sai com a data de moagem impressa. A erva perde aroma com o tempo, então a gente só despacha o que foi moído nos últimos 45 dias. Se o pacote chegar fora disso, a gente troca.",
+    "Para quem está começando, o Kit Primeira Roda traz um pacote de erva suave, uma cuia de porongo curada, uma bomba de inox e um guia de uma página explicando como curar a cuia e montar o mate sem queimar a erva. Não precisa entender nada para começar.",
+    "Na assinatura mensal você escolhe a erva, o tamanho do pacote e a frequência. Dá para pular um mês, trocar de erva ou cancelar direto pelo site, sem ligar para ninguém e sem justificar.",
+    "Atendemos pelo WhatsApp, e quem responde são o Osvaldo e a Daiane, que estão aqui desde o primeiro ano. Se a erva ficou amarga demais, a gente ajuda a ajustar a temperatura da água e a quantidade antes de você desistir.",
+    "\"Mudei para Florianópolis e achei que ia ficar sem a erva da minha infância. Chegou em quatro dias, com cheiro de recém-moída. Já estou na terceira assinatura.\" Letícia, cliente desde 2024."
+   ],
+   "redesEncontradas": {},
+   "handles": {},
+   "paleta": {
+    "primaria": "#2F4A2B",
+    "secundaria": "#C8A24A",
+    "destaque": "#F3EBDD",
+    "fundo": "#f7f6f2",
+    "texto": "#16130f",
+    "todas": []
+   },
+   "fontes": {
+    "titulo": "Inter",
+    "corpo": "Inter",
+    "encontradas": [],
+    "sugeridas": true
+   },
+   "avisos": [],
+   "lidoEm": "2026-10-06T16:59:05.716Z",
+   "sem_site": true,
+   "identidade": {
+    "versao": 2,
+    "origem": "gerada",
+    "paleta": {
+     "primaria": "#2f4a2b",
+     "secundaria": "#c8a24a",
+     "destaque": "#f3ebdd"
+    },
+    "fonte_titulo": "Oswald",
+    "assinatura": "numero",
+    "chamada": "TEM MAIS →",
+    "base": "claro",
+    "capa": "secundaria",
+    "acento": "primaria",
+    "grifo": "palavra_cor",
+    "composicao": "foto_atras",
+    "alinhamento": "centro",
+    "arquetipo": "editorial",
+    "referencias": [
+     "ig-18016986599869145",
+     "ig-18109003340044032",
+     "ig-17903188086577035"
+    ]
+   }
+  },
+  "origem": "ia",
+  "provedor": "claude:claude-sonnet-5-5",
+  "avisos": [
+   "Sem dados de audiência, o horário de quinta às 19:00 é um teste: compare com outro horário nas próximas semanas.",
+   "A conta do Instagram ainda não está informada, então não há posts anteriores para eu comparar com o novo.",
+   "Você tem três fotos guardadas, e vale conferir se alguma combina com a capa antes de publicar."
+  ],
+  "criadoEm": "2026-10-06T17:00:18.714Z",
+  "contexto_inferido": {
+   "nicho": "E-commerce de erva-mate, cuias e bombas",
+   "publico": "Gaúchos que moram fora do Sul e pessoas de outras regiões que querem começar a tomar chimarrão com erva fresca e de qualidade",
+   "tom_resumo": "Conversa de balcão: frases curtas, simples, com humor leve e sem enfeite, em português neutro, sem regionalismo e sem emoji",
+   "objetivos": [
+    "gerar_clientes",
+    "autoridade_founder"
+   ],
+   "confianca": "alta"
+  },
+  "por_rede": [],
+  "comentario_frequencia": "Você não definiu uma frequência. Com 1 post na semana o ritmo é leve para quem cuida de tudo sozinho, mas é pouco para testar horário e formato. Se der, suba para 2 posts por semana.",
+  "perfil_alvo": "ambos",
+  "sem_site": true
+ },
+ "usd": 0.2609,
+ "ms": 73324,
+ "log": [
+  "[ia] embeddings voyage-4 tokens=974 640ms",
+  "[radar] 4 virais fora como referência (R1 a R3)",
+  "[analyze] escrita humana: 6 referências, 2 concorrentes",
+  "[analyze] emprestados: 0 de 15 com a mesma linguagem",
+  "[analyze] plano de chamadas (recomendado): 1 direct",
+  "[ia] aquecer claude-sonnet-5-5 entrada=5 saida=0 cache_leitura=28683 cache_escrita=10791 2550ms",
+  "[ia] gerar claude-sonnet-5-5 entrada=4503 saida=226 3152ms",
+  "[analyze] casamento: 1 de 1 vagas pela IA, 1 com recusa, 1 com o fato trocado",
+  "[ia] gerar claude-opus-5-5 entrada=10592 saida=1959 cache_leitura=5629 18853ms",
+  "[ia] avaliador-ganchos claude-sonnet-5-5 entrada=626 saida=402 cache_leitura=4386 3958ms",
+  "[analyze] ciclo: ganchos pelo avaliador em 1 de 1 vagas (p1 cena_do_grupo 20/25)",
+  "[analyze] estrategia p1: {\"objetivo\":\"Fazer quem acha que não gosta de chimarrão desejar provar erva fresca e chamar no direct.\",\"leitor\":\"Quem não é do Sul, ganhou ou provou chimarrão uma vez e achou amargo e quente demais.\",\"sente\":\"Acha que mate não é para ele, porque queimou a boca e ficou um gosto de papelão.\",\"assunto\":\"O primeiro chimarrão que queima a boca não prova que você não gosta de mate.\",\"forma\":\"concorrente:conc:ervamatesantiago:2\",\"forma_copiavel\":8,\"formato\":\"carrossel\",\"gancho\":\"Primeiro gole de mate, careta, e a frase: não é pra mim.\",\"fora\":[\"Pacote parado três semanas na transportadora\",\"Cuias mofadas e quase quebrar em 2022\",\"Estoque jogado fora\"],\"venda\":\"A Erva & Cuia manda erva fresca, com a data de moagem no pacote, e ensina quem está começando.\"}",
+  "[analyze] estrategista: 1 de 1 vagas em 22.8s (forma: 0 do radar, 1 de concorrente, 0 sem; 0 fio)",
+  "[ia] resto-geral claude-sonnet-5-5 entrada=393 saida=576 cache_leitura=39474 5022ms",
+  "[ia] post-1 claude-sonnet-5-5 entrada=6505 saida=2268 cache_leitura=39474 15487ms",
+  "[ia] gerar-ao-vivo claude-haiku-4-5-20251001 entrada=1601 saida=93 1186ms",
+  "[ia] gerar gemini-3.8-flash entrada=3073 saida=6 2082ms",
+  "[ia] gerar claude-sonnet-5-5 entrada=4652 saida=1029 6155ms",
+  "[analyze] portão: 9U2pmD03-p1 cta-no-meio,lamina-longa,ritmo-de-ia,causa-longa",
+  "[analyze] portão (post 1): 1 posts reprovados, 1 limpos na reescrita",
+  "[analyze] visual: 9U2pmD03-p1 passo-solto",
+  "[ia] avaliador-post claude-sonnet-5-5 entrada=1687 saida=1289 cache_leitura=6403 8583ms",
+  "[ia] gerar claude-sonnet-5-5 entrada=2724 saida=518 3780ms",
+  "[ia] avaliador-post claude-sonnet-5-5 entrada=1515 saida=1237 cache_leitura=6403 11194ms",
+  "[analyze] ciclo (post 1): 9U2pmD03-p1 nota 48 > 55 (0 voltas, 23.6 s, US$ 0.0448)",
+  "[analyze] costura: 9U2pmD03-p1 frases 15->14, palavras por frase 10.4->10.6, ligadas 0.53->0.57",
+  "[analyze] post 1 checado aos 73.0s",
+  "[analyze] lote em paralelo: 1 posts em 73s",
+  "[analyze] etapas: referências do nicho 1.3s US$0.0001 | contexto 0.0s US$0.0000 | casamento empresa x viral 3.2s US$0.0113 | estrategista do lote 22.8s US$0.0899 | tiques (post 1) 0.0s US$0.0000 | português (post 1) 1.2s US$0.0021 | portão (post 1) 8.4s US$0.0219 | ciclo (post 1) 23.6s US$0.0449 | escrita e checagem dos posts 48.8s US$0.1269 | tiques do lote 0.0s US$0.0000 | fotos e origens 0.0s US$0.0000 | checagens 0.1s US$0.0000 | total 73.1s"
+ ]
+}

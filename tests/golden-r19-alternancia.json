@@ -1,0 +1,20 @@
+{
+ "pauta_sem_historico": "051cd3247e0638de43a5716c54cff558d392a1a8715dc8a34cf8722b458243f9",
+ "pauta_com_historico": "5a99fd8ac073d6aaa1691febf281d35d9d52c416ec8e0ce8133a707fee0be1d5",
+ "pauta_sem_virais": "2ce9aba04bf788a6daf39c2d0e7718b210811348dd2c8e004a628fea20fdba9a",
+ "pedido_sem_historico": "1cdff23ed69f68f88088e250cef14055c6c399c075bf53fade9926d0ad986d03",
+ "pedido_com_historico": "4a1d6d498d6f49c038c05a63b7d550a4b01c96b103f4405cefa0487051394375",
+ "sistema": "01fb6e6479209f19505604a83909d3c9b41248a692d1ad4a647cc5af7b434985",
+ "pedido_do_estrategista_com_regras": "57d6fc4bfd9dd85041badf3ad207677ec46ff2ddf075a08e4b885461a343eb41",
+ "pedido_do_post_com_regras": "3dec7e79bf574362ae10b8f2aeecde54fbb449457c9702f2264b212b5c50e901",
+ "pedido_do_roteiro_com_regras": "f44923ddde32003ff0c8d3f4531b5170a748121f4c9571de51a9226e04ca99a3",
+ "sistema_da_chamada": "01fb6e6479209f19505604a83909d3c9b41248a692d1ad4a647cc5af7b434985",
+ "sistema_da_chamada_com_alternancia": "e2a13ef83e93bf5132dd3b93f32c9085750cec16cbe3e139e02ba3963528227e",
+ "bloco_da_estrategia_do_post": "959aa5040fa306b4d0fe28efceb4dd5411920726a2116ce485be361317d77577",
+ "bloco_da_estrategia_do_roteiro": "144f93578328e34dcdea4b0d521c61a76d8e9a6d4e340b6a9e634183d2c6b911",
+ "blocos_das_formas": "4e37642da3c08473bea0dc05b66d4ad531c4a7f92388115b9bac26e1a16e377f",
+ "portao_do_termo": "210e130878aabaf46f1fe72749a263f9eb71c6a262b80f13882ed08d472c0ecd",
+ "bloco_do_fio": "d5d12fe4350f54949a156a3280a13d8ab53f051ee54af77c9da7fd37ef70f011",
+ "portao_do_fio": "893ed5941c102b85a2e7a26e471449b97293c542f04492d5b3aeff8da139e0c1",
+ "marcas_de_ritmo": "94015fc0ae183c331551926bc349e17539c7a8961d80e4b2f5be39bff54b5ddb"
+}

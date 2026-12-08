@@ -1,0 +1,148 @@
+{
+ "nicho": "pets",
+ "empresa": {
+  "nome": "Pata Mansa Creche e Banho",
+  "cidade": "Cuiabá",
+  "titulo_site": "Pata Mansa: creche, hotelzinho e banho para cachorro que é tratado como gente",
+  "descricao_site": "Creche, hotelzinho e banho e tosa em Cuiabá, com grupos pequenos separados por porte e temperamento. Seu cachorro passa o dia brincando, descansa de verdade e você recebe foto e relatório no fim do dia.",
+  "secoes_site": [
+   "Como funciona a creche",
+   "Hotelzinho para viagens e feriados",
+   "Banho e tosa com hora marcada",
+   "Nossa equipe",
+   "Quem já deixou o cachorro com a gente",
+   "Agende uma visita"
+  ],
+  "paragrafos_site": [
+   "A Pata Mansa é uma creche e hotelzinho para cães no bairro Jardim das Américas, em Cuiabá. Funcionamos de segunda a sábado, das 7h às 19h, e temos vaga para cães de todos os portes, separados em grupos pequenos.",
+   "Antes de começar, todo cachorro faz um dia de avaliação. A gente observa como ele se comporta com outros cães, se tem medo de barulho, se guarda comida ou brinquedo. Com isso montamos o grupo certo para ele.",
+   "Nossa rotina tem hora de brincar, hora de água fresca, hora de cochilo em cama separada e hora de passeio no pátio gramado. Cuiabá é quente, então de 11h às 15h as brincadeiras acontecem na área coberta com ventilação e piso fresco.",
+   "No hotelzinho, cada hóspede tem baia própria com cama, e os passeios acontecem em duplas compatíveis. Você recebe foto e vídeo todo dia e pode ligar quando quiser. Exigimos carteira de vacinação em dia, vermífugo e proteção contra pulga e carrapato.",
+   "O banho e tosa é feito com hora marcada, um cachorro por vez por tosadora, sem fila e sem cachorro esperando preso na gaiola. Trabalhamos com produtos adequados para o tipo de pelo e para pele sensível.",
+   "\"Minha Pipoca tinha pânico de creche. No segundo mês ela já puxava a coleira na porta da Pata Mansa. A Jéssica me manda foto dela dormindo de barriga pra cima.\" Marilene, tutora da Pipoca, um shih tzu de 4 anos.",
+   "Quer conhecer o espaço? Marque uma visita pelo WhatsApp, traga seu cachorro para um dia de avaliação e veja como é a rotina por dentro antes de decidir."
+  ],
+  "paleta": [
+   "#2F6F5E",
+   "#F2B84B",
+   "#FBF6EC"
+  ]
+ },
+ "founder": {
+  "nome": "Jéssica Arruda Campos",
+  "idade": 30,
+  "genero": "feminino",
+  "aparencia": "Brazilian woman, 30, warm brown skin, dark wavy shoulder-length hair usually tied back, light natural makeup, wears a green polo shirt with a small paw logo and jeans at work, friendly confident smile",
+  "fala_onboarding": "Oi, eu sou a Jéssica, tenho 30 anos e sou dona da Pata Mansa, aqui em Cuiabá. A gente é creche, hotelzinho e banho e tosa pra cachorro. Eu comecei em 2021, depois de trabalhar quatro anos como auxiliar em pet shop grande. Lá eu via cachorro sofrendo, preso o dia inteiro, e tutor sem saber de nada. Montei a Pata Mansa num terreno alugado com um pátio e duas baias, e hoje a gente tem 11 pessoas na equipe e cerca de 60 cachorros por dia na creche. O nosso diferencial é o grupo pequeno: no máximo 8 cachorros por monitor, separados por porte e temperamento. Meu cliente é gente que trabalha o dia todo, que tem cachorro em apartamento e sente culpa por deixar ele sozinho. O que mais pesa pra eles é a confiança, né, entregar o cachorro na mão de outra pessoa. Por isso eu mando foto e relatório todo dia. Eu quero falar mais sobre isso nas redes, mostrar os bastidores, mostrar que cuidar de cachorro é trabalho sério, e atrair mais tutor que valorize isso."
+ },
+ "publico_alvo": "Tutores de cachorro em Cuiabá, entre 25 e 45 anos, que trabalham fora, moram em apartamento ou casa pequena e querem um lugar de confiança para deixar o cão.",
+ "objetivos": [
+  "gerar_clientes",
+  "autoridade_founder"
+ ],
+ "perfil_alvo": "ambos",
+ "tom_de_voz": {
+  "formal_descontraido": 0.8,
+  "tecnico_simples": 0.75,
+  "serio_humor": 0.6,
+  "cauteloso_provocador": 0.4
+ },
+ "conhecimento": {
+  "problema_cliente": "O tutor trabalha o dia todo, o cachorro fica sozinho, destrói a casa, late sem parar e o tutor sente culpa. Na hora de viajar, não sabe em quem confiar.",
+  "objecao_cliente": "Tenho medo do meu cachorro brigar, se estressar ou ser maltratado quando eu não estiver olhando. E acho caro.",
+  "diferencial": "Grupos de no máximo 8 cachorros por monitor, separados por porte e temperamento, com dia de avaliação antes de começar e relatório com foto todo dia.",
+  "crenca_contraria": "Creche boa sabe a hora de separar e de dizer não pra um cachorro que ainda não está pronto. Juntar mais cachorro brincando não melhora nada.",
+  "historia": "Em 2022, um labrador chamado Thor chegou na creche e, no terceiro dia, mordeu de leve outro cachorro. A equipe achou que ele era agressivo e queria tirar ele do grupo. A Jéssica observou e percebeu que ele só se estressava quando a brincadeira ficava agitada demais, perto do horário de calor. Ela mudou o Thor pra um grupo menor e mais calmo, com pausa antes do meio-dia. Ele nunca mais mordeu ninguém e hoje é o mascote da creche.",
+  "caso_com_numero": "Uma tutora que recebia reclamação do condomínio por latidos levou o cachorro para a creche três vezes por semana. Em dois meses, as reclamações pararam e ela reduziu para duas vezes por semana, porque o cachorro chegava em casa cansado."
+ },
+ "entendimento": {
+  "negocio": "A Pata Mansa é uma creche, hotelzinho e banho e tosa para cães em Cuiabá. Trabalha com grupos pequenos separados por porte e temperamento, com relatório diário para o tutor.",
+  "segmento": "Serviços para pets, creche e hospedagem canina",
+  "publico": "Tutores de cachorro que trabalham fora e buscam um lugar confiável para deixar o cão"
+ },
+ "pilares": [
+  "Bastidores da rotina na creche",
+  "Comportamento canino explicado de forma simples",
+  "Cuidados com cachorro no calor de Cuiabá",
+  "Confiança entre tutor e quem cuida"
+ ],
+ "memoria": [
+  {
+   "tipo": "historia",
+   "texto": "Eu abri a Pata Mansa em 2021 num terreno alugado, com um pátio, duas baias e um ventilador emprestado. No primeiro mês eu tinha 4 cachorros. Eu mesma limpava, brincava, tosava e atendia o WhatsApp. Dormi muita noite no sofá da recepção quando tinha hóspede velhinho."
+  },
+  {
+   "tipo": "historia",
+   "texto": "O Thor, um labrador, mordeu de leve outro cachorro no terceiro dia. Todo mundo queria tirar ele. Eu fiquei olhando e vi que ele só se estressava com a brincadeira agitada no calor. Mudei ele pra um grupo menor, com pausa antes do meio-dia. Nunca mais mordeu ninguém. Hoje é o mascote."
+  },
+  {
+   "tipo": "historia",
+   "texto": "Teve um feriado de Carnaval em que lotamos o hotelzinho e uma tutora ligou chorando, no meio da viagem, porque não aguentava de saudade da Luna. Mandei vídeo da Luna dormindo na caminha e ela relaxou na hora. Dali em diante criei o relatório diário com foto."
+  },
+  {
+   "tipo": "historia",
+   "texto": "Em 2023 uma tempestade derrubou a energia da creche num sábado à tarde, com 40 cachorros lá. Não tinha ventilador, estava um calor absurdo. A equipe levou todo mundo pro pátio com mangueira e baldes de água. Ninguém passou mal. Depois disso comprei um gerador."
+  },
+  {
+   "tipo": "cliente",
+   "texto": "A Marilene tem a Pipoca, uma shih tzu de 4 anos que tinha pânico de creche. Fizemos dia de avaliação só com cachorro calmo. No segundo mês a Pipoca já puxava a coleira na porta. Hoje eu mando foto dela dormindo de barriga pra cima e a Marilene chora."
+  },
+  {
+   "tipo": "cliente",
+   "texto": "O Wagner levava o Bidu, um vira-lata de 2 anos, e recebia reclamação do condomínio por latido. Colocou três vezes por semana na creche. Em dois meses as reclamações pararam e ele reduziu pra duas vezes, porque o Bidu chegava em casa exausto."
+  },
+  {
+   "tipo": "cliente",
+   "texto": "A Dona Alzira deixa o Pingo, um poodle de 13 anos, no hotelzinho quando viaja pra visitar a filha. Ele tem artrose, então eu deixo baia no térreo, cama mais alta e passeio curtinho. Ela me liga todo dia e eu mando vídeo dele comendo."
+  },
+  {
+   "tipo": "opiniao",
+   "texto": "Creche boa sabe a hora de separar e de dizer não pra um cachorro que ainda não está pronto. Juntar mais cachorro brincando não melhora nada. Cachorro cansado e estressado não está feliz."
+  },
+  {
+   "tipo": "opiniao",
+   "texto": "Eu não aceito cachorro sem vacina em dia, nem pedindo por favor. Isso protege todo mundo que está lá dentro. Quem se importa de verdade entende."
+  },
+  {
+   "tipo": "prova",
+   "texto": "Desde 2021 a gente nunca teve cachorro fugindo da creche. Dupla porta no portão, cerca alta e conferência de coleira na chegada e na saída. Parece exagero até o dia em que evita um susto."
+  },
+  {
+   "tipo": "objecao",
+   "texto": "Todo mundo pergunta se vai ter briga. Eu respondo: grupo de no máximo 8 por monitor, separado por porte e temperamento, e dia de avaliação antes. Briga acontece em lugar que mistura todo mundo sem olhar. Aqui a gente olha."
+  },
+  {
+   "tipo": "frase",
+   "texto": "Cachorro vive bem com rotina e alguém prestando atenção nele. Brinquedo caro nem entra."
+  },
+  {
+   "tipo": "bastidor",
+   "texto": "Às 6h40 eu chego, ligo os ventiladores, lavo o pátio com mangueira pra esfriar o chão e confiro as baias. Às 7h abre o portão e vem a fila de rabo abanando. É o melhor horário do dia, juro."
+  },
+  {
+   "tipo": "dado",
+   "texto": "Hoje a Pata Mansa tem 11 pessoas na equipe, recebe cerca de 60 cachorros por dia na creche e mais de 80% dos tutores voltam depois do primeiro mês. A maioria chegou por indicação de outro tutor."
+  }
+ ],
+ "estilo": {
+  "tom": "Calorosa e direta, fala como quem está no pátio com o cachorro no colo, explicando sem enrolar.",
+  "palavras_que_usa": [
+   "tutor",
+   "o bichinho",
+   "pátio",
+   "no calor daqui",
+   "cachorro cansado é cachorro feliz",
+   "juro",
+   "né",
+   "a gente"
+  ],
+  "palavras_proibidas": [
+   "pet lovers",
+   "melhor amigo do homem",
+   "fofura",
+   "pet shop de luxo"
+  ],
+  "tamanho_frase": "curta",
+  "emojis": false
+ }
+}

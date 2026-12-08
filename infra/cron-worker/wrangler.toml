@@ -1,0 +1,22 @@
+# Cron da pauta de domingo (Rodada 5). A Vercel Hobby não aceita cron mais frequente que diário, então quem dispara é
+# este Worker da Cloudflare (plano gratuito). Horário em UTC; na Cloudflare os dias vão de 1 (domingo) a 7 (sábado),
+# por isso SUN,MON e não 0,1: de 10 em 10 minutos no domingo e na segunda (a segunda em UTC cobre o domingo à noite
+# em Brasília). A rota confere se é domingo em Brasília e a hora de cada conta.
+# Rodada 6: "17 * * * *" (de hora em hora, no minuto 17) chama o radar do nicho e os números dos posts publicados.
+# Rodada 7: o mesmo gatilho manda à Zernio os Reels agendados que chegaram à véspera (/api/cron/reels-agendados).
+# Rodada 8: "*/10 * * * *" (de 10 em 10 minutos, todo dia) chama a caixa de entrada (/api/cron/caixa): manda as
+# respostas que venceram a espera, classifica o que ficou sem classe e lê a contagem de comentários do LinkedIn. O mesmo
+# gatilho chama os avisos (/api/cron/avisos): segundo aviso da primeira hora, reunião de sexta e perfis-alvo.
+name = "vozel-cron-pauta-domingo"
+main = "index.js"
+compatibility_date = "2026-09-29"
+# Só cron: sem endereço público (workers.dev), ninguém chama o Worker por fora.
+workers_dev = false
+
+[triggers]
+crons = ["*/10 * * * SUN,MON", "17 * * * *", "*/10 * * * *"]
+
+[vars]
+APP_URL = "https://social-ai-beige.vercel.app"
+
+# O segredo não fica aqui: wrangler secret put CRON_SECRET (o mesmo valor do CRON_SECRET da Vercel).

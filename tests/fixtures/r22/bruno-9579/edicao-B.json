@@ -1,0 +1,90 @@
+{
+ "versao": 1,
+ "trechos": [
+  {
+   "ini_ms": 0,
+   "fim_ms": 6540
+  },
+  {
+   "ini_ms": 6860,
+   "fim_ms": 12580
+  },
+  {
+   "ini_ms": 13780,
+   "fim_ms": 20880
+  },
+  {
+   "ini_ms": 20980,
+   "fim_ms": 25520
+  },
+  {
+   "ini_ms": 27460,
+   "fim_ms": 30500
+  },
+  {
+   "ini_ms": 31080,
+   "fim_ms": 43500
+  },
+  {
+   "ini_ms": 44440,
+   "fim_ms": 48760
+  },
+  {
+   "ini_ms": 49180,
+   "fim_ms": 50520
+  }
+ ],
+ "gancho_tela": {
+  "texto": "",
+  "ini_ms": 0,
+  "fim_ms": 3000,
+  "sugestoes": [
+   {
+    "nome": "Gancho de erro comum",
+    "modelo": "O erro que [público] mais comete com [tema] (e como evitar)"
+   },
+   {
+    "nome": "Gancho de pergunta",
+    "modelo": "Por que [situação que o público vive] ainda [problema]?"
+   },
+   {
+    "nome": "Gancho de história pessoal",
+    "modelo": "Em [momento], eu [erro ou virada]. Foi assim que [aprendizado]."
+   }
+  ]
+ },
+ "legenda": {
+  "estilo": "destaque",
+  "cor_destaque": "#7C3AED",
+  "fonte": "Montserrat",
+  "palavras_por_bloco": 3,
+  "correcoes": []
+ },
+ "duracao_alvo_s": 45,
+ "capa": {
+  "quadro_ms": 500,
+  "texto": ""
+ },
+ "aparar": {
+  "inicio_ms": 0,
+  "fim_ms": 50520
+ },
+ "estilo_edicao": {
+  "id": "mentor-firme",
+  "origem": "padrao",
+  "por_que": "Estilo padrão: mentor firme.",
+  "ritmo": "normal",
+  "movimento": "suave",
+  "legenda_tamanho": "normal",
+  "legenda_janela_ms": 1400,
+  "palavra_chave": true,
+  "gancho": {
+   "fonte": "DM Serif Display",
+   "posicao": "topo",
+   "fundo": "caixa",
+   "tom": "claro",
+   "caixa_alta": false,
+   "grifo": "cor"
+  }
+ }
+}

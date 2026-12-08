@@ -1,0 +1,485 @@
+{
+ "versao": "formas-aprovadas-v1",
+ "feito_em": "2026-10-05",
+ "por": "Maestro",
+ "como_usar": "Estas são as formas dos posts que o Bruno elogiou nas avaliações (cartões e frases dele). O motor copia a FORMA (estrutura, ritmo, design, tipo de gancho e de chamada), nunca o assunto nem as frases do exemplo. O assunto, os fatos e a voz vêm da marca; o viral do próprio nicho continua dando o tema e a linguagem.",
+ "formas": [
+  {
+   "id": "cena_do_grupo_meme",
+   "nome": "Cena do grupo em meme",
+   "formato": [
+    "carrossel",
+    "imagem"
+   ],
+   "arquetipos": [
+    "cena_do_grupo"
+   ],
+   "estrutura": "Uma situação que todo mundo de um grupo do público da marca já viveu, em forma de meme: 'quando X' ou um diálogo curto em cima, a reação ou a verdade embaixo. No carrossel, cada lâmina é uma situação diferente do mesmo grupo, com uma imagem cada, até 14 palavras. A graça vem do exagero e da ironia que só quem é do grupo entende.",
+   "gancho": "A primeira situação já é a cena: o grupo se reconhece na primeira linha (o cargo, a fase, a frase que todo cliente diz).",
+   "chamada": "Compartilhar com o colega do mesmo grupo, nomeado ('manda para o colega que...').",
+   "design": "Foto ou imagem por lâmina ligada à situação, texto curto em cima, letra grande; tom leve.",
+   "cuidados": "Sempre servindo ao contexto da marca e ao que ela quer passar (Bruno, cartões 15 e 44). Humor sem humilhar o cliente da marca.",
+   "exemplos": [
+    {
+     "cartao": 80,
+     "perfil": "cambruzzifelipe",
+     "nicho": "pets",
+     "balde": "postaria",
+     "frase_do_bruno": "gosto, gancho forte da imagem inicial, historia boa com poucas frases",
+     "laminas": [
+      "ser vet e ouvir:  doutor, é só uma perguntinha rapidinha",
+      "quando falam: \"mas vet não trabalha por amor?\"  o boleto rindo da minha cara",
+      "é só dar uma olhadinha\"  diagnóstico: segue precisando de consulta",
+      "tutor: \"começou ontem\"  o cachorro ouvindo essa fakenews",
+      "tutor: \"foi do nada\"  o cachorro com 2 anos de sinais:",
+      "tutor: 'ele não faz nada\"  o cachorro:"
+     ]
+    },
+    {
+     "cartao": 15,
+     "perfil": "eletricaeletronica",
+     "nicho": "industria",
+     "balde": "postaria",
+     "frase_do_bruno": "gosto, pega algo nichaod e transforma isso em conteúdo engraçado so cuidado de sempre lembrar de pegar o contexto da marca e oq ele quer passar para as pessoas",
+     "laminas": [
+      "- Professor, eu não tenho protoboard!  - Você é estudante de engenharia. Se vira!"
+     ]
+    },
+    {
+     "cartao": 81,
+     "perfil": "marketingsemgravata",
+     "nicho": "marketing-agencias",
+     "balde": "postaria",
+     "frase_do_bruno": "bom, usa comedia",
+     "laminas": [
+      "\"Estudar Português pra quê? Eu vou fazer Publicidade!\"  TEM LUGAR MELHOR PARA VOCÊ EXPRESSAR SUA ARTE? NÃO! RABISQUE O ÔNIBUS!  FETRANSPOR Mobilidade com Qualid"
+     ]
+    },
+    {
+     "cartao": 1,
+     "perfil": "altemirrochacv",
+     "nicho": "servicos-locais",
+     "balde": "postaria",
+     "frase_do_bruno": "porque ataca um sentimento mutuo de muitas pessoas que tem esse cargo de corretor",
+     "laminas": [
+      "Deus me livre trabalhar de segunda a sexta. Muito melhor ser corretor de imóveis e ter liberdade para trabalhar até no domingo."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "frase_sobre_foto",
+   "nome": "Frase de impacto sobre foto de fundo",
+   "formato": [
+    "imagem",
+    "carrossel"
+   ],
+   "arquetipos": [
+    "confronto",
+    "erro_comum",
+    "cena_do_grupo"
+   ],
+   "estrutura": "Uma frase curta e forte sobre uma foto de fundo inteira (sem moldura, sem transparência que apague a foto). Melhor ainda quando a frase é o fecho de uma história curta em carrossel: as lâminas contam, a última crava a frase.",
+   "gancho": "Frase de até 12 palavras que provoca ou vira uma crença do grupo.",
+   "chamada": "Compartilhar com quem precisa ouvir a frase, ou a chamada do plano.",
+   "design": "Foto atrás do texto, véu só na base, grifo na palavra que vira o sentido.",
+   "cuidados": "A frase solta vale pouco ('citação muito simples, não viraliza', cartão 47); precisa da história ou da foto que dê peso (50, 90).",
+   "exemplos": [
+    {
+     "cartao": 90,
+     "perfil": "nasaladadiretora",
+     "nicho": "edtech",
+     "balde": "editaria",
+     "frase_do_bruno": "gosto, gancho forte, colocaria um carrossel para contar historia mas gosto de imagem ao fundo e frase imapcatente",
+     "laminas": [
+      "Se você não gosta de crianças, pelo amor de Deus, vá procurar outra profissão! Elas não escolheram precisar de você!"
+     ]
+    },
+    {
+     "cartao": 74,
+     "perfil": "designersbrasileiros",
+     "nicho": "marketing-agencias",
+     "balde": "editaria",
+     "frase_do_bruno": "temporal mas design bontijnho essa fonte com imagem atras, da para copiar para outros tipos de post",
+     "laminas": [
+      "DESIGN AWARD 2025  Brasil bate recorde no iF Design Award 2025 com 84 prêmios  LEIA A MATÉRIA COMPLETA EM DESIGNERSBRASILEIROS.COM.BR"
+     ]
+    },
+    {
+     "cartao": 21,
+     "perfil": "janguiediniz",
+     "nicho": "servicos-locais",
+     "balde": "postaria",
+     "frase_do_bruno": "gosto, pega um pouco emocial, bom post",
+     "laminas": [
+      "A sorte tem raízes invísiveis.  ESTUDO TENTATIVA E ERRO DISCIPLINA PLANEJAMENTO PERSEVERANÇA CONHECIMENTO"
+     ]
+    },
+    {
+     "cartao": 50,
+     "perfil": "joaoappolinario",
+     "nicho": "servicos-locais",
+     "balde": "editaria",
+     "frase_do_bruno": "gosto, algo mais gancho polemico, depende da pessoa mas poderia contar uma historia e no final essa frase mas relativamente bom",
+     "laminas": [
+      "Fingir que entendeu custa mais caro do que perguntar."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "serie_de_tweets_com_foto",
+   "nome": "História em série de tweets com foto",
+   "formato": [
+    "carrossel",
+    "print-tweet"
+   ],
+   "arquetipos": [
+    "historia",
+    "cena_do_grupo",
+    "numero"
+   ],
+   "estrutura": "Uma história contada em tweets, um por lâmina, cada um com foto (de perfil real da pessoa e uma imagem da cena). Cada tweet é uma batida curta; tem fala de gente (diálogo, áudio, citação) e a virada no meio.",
+   "gancho": "O primeiro tweet abre a tensão em até 20 palavras, sem entregar o fim.",
+   "chamada": "Compartilhar ou a chamada do plano, no último tweet.",
+   "design": "Card de tweet legível, letra grande, foto atrás ou anexada; sem logo do X, sem 'IA' no perfil.",
+   "cuidados": "Bruno: 'sempre levar esse tipo de referência para posts estilo tweet' (57). Pôr o nicho no post (4).",
+   "exemplos": [
+    {
+     "cartao": 57,
+     "perfil": "rafagoncalvesoficial",
+     "nicho": "advocacia",
+     "balde": "postaria",
+     "frase_do_bruno": "gosto, conta historia com tweet com imagens ( sempre levar esse tipo de referencia para posts estilo tweet )",
+     "laminas": [
+      "“Ninguém senta numa cadeira que está ocupada.” Ele faltou à apresentação do filho. Mas apareceu para reclamar de quem foi.",
+      "Na quinta-feira, Lucas mandou um áudio: “Pai, minha apresentação é às sete. Você vai?” Na sexta, perguntou à mãe três vezes se ele já estava chegando.",
+      "Daniel tinha saído mais cedo do trabalho. Sabia qual era a música: Lucas ensaiara na sala a semana inteira.",
+      "O pai viu a foto e mandou mensagem para a mãe: “Você está colocando outro homem no meu lugar?”",
+      "Daniel estava lá em outras ocasiões também. Na tarefa que Lucas não entendia. No treino em que ele ficou no banco.",
+      "Talvez você seja a mãe que já ouviu: “Esse homem quer tomar meu lugar.” Enquanto isso, era você quem lembrava o horário."
+     ]
+    },
+    {
+     "cartao": 83,
+     "perfil": "angelini.psi",
+     "nicho": "healthtech",
+     "balde": "incerto",
+     "frase_do_bruno": "gosto desse estilo de tweet com foto atras",
+     "laminas": [
+      "\"Eu morreria por você\" Ok, mas você faria terapia por mim?",
+      "\"Eu morreria por você\" Ok, mas você aprenderia a se comunicar melhor por mim?",
+      "\"Eu morreria por você\" Ok, mas você faria mudanças no seu comportamento por mim?",
+      "\"Eu morreria por você\" Ok, mas você pararia de fugir de conflitos por mim?"
+     ]
+    },
+    {
+     "cartao": 42,
+     "perfil": "thiago.nigro",
+     "nicho": "fintech",
+     "balde": "postaria",
+     "frase_do_bruno": "gosto, tweet com história e pega emocional do dinheiro",
+     "laminas": [
+      "O que dava pra comprar com R$ 50 em 2000 x 2026?",
+      "Pão Francês: 2000: R$ 50 = 1.000 unidades 2026: R$ 50 = 50 unidades",
+      "Café: 2000: R$ 50 = 19 unidades 2026: R$ 50 = 2 unidades",
+      "Arroz: 2000: R$ 50 = 15 unidades 2026: R$ 50 = 7 unidades",
+      "Açúcar: 2000: R$ 50 = 71 unidades 2026: R$ 50 = 11 unidades",
+      "Leite Ninho: 2000: R$ 50 = 16 unidades 2026: R$ 50 = 2 unidades"
+     ]
+    },
+    {
+     "cartao": 4,
+     "perfil": "Cobra Fácil Pagamentos",
+     "nicho": "fintech",
+     "balde": "postaria",
+     "frase_do_bruno": "porque ataca muita gente no mesmo cenário, mudaria apenas para colocar o nicho no post alem de contar um historia com o carrossel de tweet",
+     "laminas": [
+      "Sua planilha funcionava. Até você ter vinte clientes."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "passo_a_passo_com_imagem",
+   "nome": "Passo a passo com a coisa pronta e imagem",
+   "formato": [
+    "carrossel"
+   ],
+   "arquetipos": [
+    "erro_comum",
+    "numero",
+    "cena_do_grupo"
+   ],
+   "estrutura": "Cada lâmina entrega um passo que a pessoa copia e usa hoje (a frase exata, o valor, o site, a letra, o exercício), com a imagem daquilo. Uma dor do leitor no meio para não ficar estático.",
+   "gancho": "Promessa concreta para um grupo ('Como dividir um salário de R$ 1.600', 'Se você tem entre 25 e 30, comece a fazer isso').",
+   "chamada": "Salvar (o post é o material).",
+   "design": "Número ou título grande por passo, uma imagem por passo, pouco texto.",
+   "cuidados": "Conselho abstrato com rótulos de aula ('DICA 1', 'EVITE', 'USE') é o que ele chamou de feito por IA (56). Números só das fontes da marca.",
+   "exemplos": [
+    {
+     "cartao": 70,
+     "perfil": "geracaoinvestidora_",
+     "nicho": "financas-pessoais",
+     "balde": "editaria",
+     "frase_do_bruno": "gosto, passo a passo com imagens, melhoria essa fonte para uma mais cool  mas com alta taxa de salvamento",
+     "laminas": [
+      "Como dividir um salário de R$1.600,00!",
+      "R$560,00 você ajuda com os gastos de casa",
+      "R$320,00 com alimentação do dia a dia",
+      "R$160,00 com transporte do dia a dia",
+      "R$160,00 com lazer e qualidade de vida",
+      "R$400,00 você pode poupar"
+     ]
+    },
+    {
+     "cartao": 19,
+     "perfil": "microlinsbrasil.oficial",
+     "nicho": "franquias",
+     "balde": "postaria",
+     "frase_do_bruno": "gosto do tipo passo a passo ( alta taxa de salvamento ), gosto do design tb",
+     "laminas": [
+      "Como encontrar vagas de trabalho home office",
+      "1 Comece pelos sites certos Você provavelmente já conhece o LinkedIn Mas tem outros sites que podem esconder boas oportunidades: Remotar Indeed Radar Home Offic",
+      "2 E sim: dá pra encontrar vaga no Instagram Na aba Explorar, pesquise por: vaga home office trabalho remoto vaga + sua profissão Só confira sempre se a vaga e a"
+     ]
+    },
+    {
+     "cartao": 29,
+     "perfil": "janelasabertas",
+     "nicho": "turismo",
+     "balde": "postaria",
+     "frase_do_bruno": "gosto porque envolve historia, fotos legais, passo a passo e impacto cultural forte",
+     "laminas": [
+      "12 FREVOS PRA APRENDER ANTES DO CARNAVAL (ainda dá tempo!) @janelasabertas",
+      "HINO DO ELEFANTE DE OLINDA Ao som dos clarins de Momo O povo aclama com todo ardor...",
+      "VOLTEI, RECIFE Voltei, Recife foi a saudade que me trouxe pelo braço...",
+      "MADEIRA QUE CUPIM NÃO RÓI Madeira do Rosarinho Vem à cidade sua fama mostrar...",
+      "OH! BELA Você diz que ela é bela, Ela é bela, sim, senhor...",
+      "ÚLTIMO REGRESSO Falam tanto que meu bloco está Dando adeus pra nunca mais sair..."
+     ]
+    },
+    {
+     "cartao": 38,
+     "perfil": "eurekka",
+     "nicho": "healthtech",
+     "balde": "editaria",
+     "frase_do_bruno": "gosto do passo a passo, colocaria mais imagens e fonte mais facil de ser lida mas bom post",
+     "laminas": [
+      "Frases para se posicionar no trabalho SEM CRIAR CONFLITO",
+      "Quando pedem algo fora do seu horário. Uma mensagem chega à noite... ANTES: Pode mandar... AGORA: Hoje não consigo olhar, tá? Amanhã...",
+      "Quando interrompem você numa reunião. Você começa a apresentar uma ideia... ANTES: Pode falar... AGORA: Só vou concluir esse ponto e...",
+      "Quando colocam uma urgência em você de última hora. Alguém pede algo para agora... ANTES: Tudo bem, dou um jeito. AGORA: Para fazer isso bem...",
+      "Quando esperam resposta imediata a qualquer hora. A pessoa cobra retorno... ANTES: Desculpa a demora... AGORA: Vi sua mensagem. Retorno com atenção...",
+      "Quando confundem limite com falta de comprometimento. Você recusa uma demanda... ANTES: Tá bem, dou um jeito... AGORA: Levar meu trabalho a sério..."
+     ]
+    },
+    {
+     "cartao": 54,
+     "perfil": "sairdovermelho",
+     "nicho": "fintech",
+     "balde": "postaria",
+     "frase_do_bruno": "gosto, gancho bom, gatilho curiosidade, fotos boas",
+     "laminas": [
+      "HOJE TENHO 82 ANOS, SE VOCÊ TEM ENTRE 25-30 COMECE A FAZER ISSO ANTES QUE SEJA TARDE DEMAIS:",
+      "1 ANOTA TUDO QUE GASTA. Por 30 dias. Tudo mesmo: Cafezinho, Uber, Delivery, Streaming. Você só descobre para onde seu dinheiro vai quando anota e vê. App, cader",
+      "2 PAGA VOCÊ PRIMEIRO. Todo mês, antes de pagar qualquer conta, separa 10% do salário pra você. Ganha R$ 3.000? R$ 300 pra você. Esse dinheiro é sagrado. Não mex",
+      "3 TEM UMA META CLARA. Não é 'quero juntar dinheiro'. É assim: 'Quero R$ 10.000 em 2 anos'. META VAGA = resultado vago. META CLARA = você sabe o que fazer todo d",
+      "4 EVITA DÍVIDA A TODO CUSTO. Dívida é o oposto da riqueza. Você trabalha não pra ganhar dinheiro, mas pra pagar juros. Cartão parcelado? Financiamento sem preci",
+      "5 INVESTE TODO MÊS. Nem que seja R$ 50. Nem que seja R$ 100. Não espera 'sobrar'. NUNCA sobra. Todo mês, na mesma data, coloca um valor. O importante é a CONSIS"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lista_de_identificacao",
+   "nome": "Lista em que o leitor se reconhece",
+   "formato": [
+    "carrossel"
+   ],
+   "arquetipos": [
+    "cena_do_grupo",
+    "confronto"
+   ],
+   "estrutura": "Uma lista de traços, gostos ou atitudes do grupo ('coisas que eu acho chique', 'contradições que você pode ter'), um item por lâmina, cada item curto e com imagem; o leitor vai marcando 'sou eu'.",
+   "gancho": "O título da lista, curto, que já nomeia o grupo ou o gosto.",
+   "chamada": "Pergunta de identificação na legenda ('qual desses é você?') mais o compartilhar.",
+   "design": "Item curto em letra grande, foto por item, cores bonitas da marca.",
+   "cuidados": "Muito texto derruba (86); um item por lâmina.",
+   "exemplos": [
+    {
+     "cartao": 37,
+     "perfil": "casabeterraba",
+     "nicho": "ecommerce-dtc",
+     "balde": "postaria",
+     "frase_do_bruno": "gosto, conta historia, gancho forte para a pessoa arrastar pro lado",
+     "laminas": [
+      "coisas que eu acho muito chique",
+      "acho chique comprar produtos feitos artesanalmente",
+      "Beterraba PRODUTO ARTESANAL FEITO NO BRASIL  acho chique comprar o enxoval aqui no Brasil"
+     ]
+    },
+    {
+     "cartao": 86,
+     "perfil": "angelini.psi",
+     "nicho": "healthtech",
+     "balde": "postaria",
+     "frase_do_bruno": "gosto, so tomar cuidado com muito texto mas cores bonitas",
+     "laminas": [
+      "5 supostas contradições de traços de personalidade (que você pode ter) que geram confusão",
+      "1 Ser uma pessoa gentil, mas não ser uma pessoa dócil.",
+      "Pois ser gentil não significa ser obediente ou inofensiva.",
+      "2 Ser uma pessoa carente e também ser uma pessoa independente.",
+      "Pois ser independente não significa não gostar de ser cuidada ou de atenção.",
+      "3 Ser uma pessoa que sente muita raiva, mas ser pouquíssima reativa."
+     ]
+    },
+    {
+     "cartao": 16,
+     "perfil": "cachorroverde",
+     "nicho": "pets",
+     "balde": "editaria",
+     "frase_do_bruno": "gosto, mudaria a fonte e colocaria a foto menos transparente atras nos posts",
+     "laminas": [
+      "coisas que eu ACHO CHIQUE na medicina veterinária",
+      "Colegas que indicam um alimento comercial, seja ele ração ou dieta natural, com base na leitura atenta da composição e não somente no marketing bem feito da mar",
+      "Quem compreende e transmite ao cliente que a presença de lama biliar discreta em uma vesícula biliar sem inflamação é algo não preocupante e que em geral não pr",
+      "Quem solicita dosagem de vitamina D pela metodologia mais confiável que temos disponível no mercado brasileiro, que é a PMI (Solid Phase Paramagnetic Microparti",
+      "Colega que, ao prescrever uma dieta hipoalergênica, explica que os petiscos oferecidos no dia a dia também precisam ser hipoalergênicos.",
+      "Quem, ao recomendar uma ração, orienta sobre quanto servir em gramas por dia levando em conta o peso, o grau de atividade física, a idade e o índice de escore c"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "curiosidade_com_dado",
+   "nome": "Curiosidade que espanta, com dado das fontes",
+   "formato": [
+    "carrossel"
+   ],
+   "arquetipos": [
+    "numero",
+    "historia"
+   ],
+   "estrutura": "Um fato surpreendente sobre o mundo do leitor (o país, a profissão, o produto), aberto como curiosidade e explicado em poucas lâminas com fotos boas; pode ser contado pela história do próprio autor.",
+   "gancho": "O fato em uma frase que abre curiosidade, sem entregar a explicação.",
+   "chamada": "Compartilhar ou a chamada do plano.",
+   "design": "Fotos de alta qualidade, título grande, grifo no número.",
+   "cuidados": "O dado vem das fontes da marca (número sem origem zera). Novidade que espanta qualquer um, nunca notícia com prazo (seção 8).",
+   "exemplos": [
+    {
+     "cartao": 49,
+     "perfil": "lojaintegrada",
+     "nicho": "ecommerce-dtc",
+     "balde": "postaria",
+     "frase_do_bruno": "gosto bastante, gancho forte de curiosidade e imagens boas e fontes boas e historia boa",
+     "laminas": [
+      "Só um país no mundo consome mais perfume que o Brasil.",
+      "Aqui, perfume faz parte do banho, todo dia.  Em boa parte do mundo, perfume é reservado para ocasião especial. Por aqui, ele entra na rotina diária de cuidado p",
+      "Cinquenta bilhões de reais por ano.  O mercado de perfumaria movimenta cerca de R$ 50 bilhões por ano no Brasil, e a projeção passa de R$ 70 bilhões até 2030. É"
+     ]
+    },
+    {
+     "cartao": 24,
+     "perfil": "mauricioarruda",
+     "nicho": "arquitetura",
+     "balde": "postaria",
+     "frase_do_bruno": "gosto, fala algo novo e faz design  bonitos com isso",
+     "laminas": [
+      "A COR DO ANO DA CORAL DE 2027 É PEDRA NATURAL",
+      "MAS A MINHA HISTÓRIA COM ELA, COMEÇOU LÁ EM 2018...",
+      "NESSE ANO, USEI ELA PARA PINTAR UMA SALA TODA EM UM EPISÓDIO DO DECORA.",
+      "SIM, EU TAMBÉM USEI ELA NA CASA DO SÍTIO!",
+      "DURANTE A REFORMA, USEI JANELAS DE DEMOLIÇÃO",
+      "E RESOLVI MANTER A MESMA COR NELAS, ADIVINHA QUAL ERA..."
+     ]
+    },
+    {
+     "cartao": 88,
+     "perfil": "olhardigital",
+     "nicho": "ia-dev",
+     "balde": "editaria",
+     "frase_do_bruno": "gosto, muito texto ent diminuiria mas conta algo interessante e com Imagens de alta qualidade",
+     "laminas": [
+      "COMPUTADOR QUÂNTICO DA IBM FAZ EM 19 SEGUNDOS TAREFA DE 110 ANOS  Imagem: Audio und werbung/Shutterstock",
+      "O processador quântico Nighthawk r2, da IBM, realizou em 19 segundos uma tarefa computacional que pesquisadores estimam que levaria cerca de 110 anos em um supe",
+      "DDOS ATTEMPT MALWARE BURST ATTACK ATTEMPT  ATTEMPT INTERCEPTED: ENTANGLEMENT DEFENSE  IN-CLASSICAL SERVER  O cálculo indicou que reproduzir as 1 milhão de amost"
+     ]
+    },
+    {
+     "cartao": 42,
+     "perfil": "thiago.nigro",
+     "nicho": "fintech",
+     "balde": "postaria",
+     "frase_do_bruno": "gosto, tweet com história e pega emocional do dinheiro",
+     "laminas": [
+      "O que dava pra comprar com R$ 50 em 2000 x 2026?",
+      "Pão Francês: 2000: R$ 50 = 1.000 unidades 2026: R$ 50 = 50 unidades",
+      "Café: 2000: R$ 50 = 19 unidades 2026: R$ 50 = 2 unidades",
+      "Arroz: 2000: R$ 50 = 15 unidades 2026: R$ 50 = 7 unidades",
+      "Açúcar: 2000: R$ 50 = 71 unidades 2026: R$ 50 = 11 unidades",
+      "Leite Ninho: 2000: R$ 50 = 16 unidades 2026: R$ 50 = 2 unidades"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "emocao_em_serie",
+   "nome": "Emoção em série, uma frase por lâmina",
+   "formato": [
+    "carrossel"
+   ],
+   "arquetipos": [
+    "historia",
+    "cena_do_grupo"
+   ],
+   "estrutura": "Um profissional conta o que viveu numa série de lâminas curtas que repetem a mesma abertura ('Medo de...', 'Eu morreria por você / Ok, mas...'), uma ideia por lâmina, imagem em todas, e a lição no fim.",
+   "gancho": "A primeira frase põe o leitor dentro do sentimento.",
+   "chamada": "Compartilhar com quem precisa, ou a chamada do plano.",
+   "design": "Imagem em todas as lâminas, letra grande, frase no meio.",
+   "cuidados": "É o oposto da história explicada em detalhe (a Dona Lourdes, cartão 6): sugerir, não relatar.",
+   "exemplos": [
+    {
+     "cartao": 11,
+     "perfil": "daniel.lagoborges",
+     "nicho": "fisioterapia",
+     "balde": "postaria",
+     "frase_do_bruno": "gosto do tipo, gancho forte, so a formatado que esta errada mas esta bom, imagens em todos, ganchos fortes em todos",
+     "laminas": [
+      "Depois de trabalhar no hospital, descobri novos medos.",
+      "Medo de um infarto ou AVC mudar toda a minha vida em poucos minutos.",
+      "Medo de estar consciente, cercado por quem amo, mas sem conseguir dizer o que estou sentindo.",
+      "Medo de precisar de ajuda para aquilo que hoje faço sem perceber, respirar, falar, comer ou caminhar.",
+      "Medo de olhar para quem amo e não reconhecer a história que construímos juntos.",
+      "No hospital, entendi que independência não é um detalhe. Respirar sem ajuda... Desde então, tento não chamar de rotina aquilo que, na verdade, é um privilégio."
+     ]
+    },
+    {
+     "cartao": 83,
+     "perfil": "angelini.psi",
+     "nicho": "healthtech",
+     "balde": "incerto",
+     "frase_do_bruno": "gosto desse estilo de tweet com foto atras",
+     "laminas": [
+      "\"Eu morreria por você\" Ok, mas você faria terapia por mim?",
+      "\"Eu morreria por você\" Ok, mas você aprenderia a se comunicar melhor por mim?",
+      "\"Eu morreria por você\" Ok, mas você faria mudanças no seu comportamento por mim?",
+      "\"Eu morreria por você\" Ok, mas você pararia de fugir de conflitos por mim?"
+     ]
+    },
+    {
+     "cartao": 14,
+     "perfil": "stjnoticias",
+     "nicho": "advocacia",
+     "balde": "postaria",
+     "frase_do_bruno": "gosto, ensina algo, pega emocional das pessoas",
+     "laminas": [
+      "NÃO É O PAPAI!? Enquanto estava vivo, meu pai registrou uma criança, mesmo não sendo sua filha biológica. Eu posso contestar essa paternidade? NÃO!",
+      "#stj PATERNIDADE REGISTRADA, SÓ O PAI PODE CONTESTAR! Só o pai que consta no registro de nascimento que pode propor a ação negatória de paternidade...",
+      "Conhece alguém nessa situação? Então, encaminha esse carrossel pra ela. STJ SUPERIOR TRIBUNAL DE JUSTIÇA"
+     ]
+    }
+   ]
+  }
+ ]
+}

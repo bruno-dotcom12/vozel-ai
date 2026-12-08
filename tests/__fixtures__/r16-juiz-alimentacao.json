@@ -1,0 +1,191 @@
+{
+ "de": "data/qualidade/r16/juiz/progresso.json (notas, r16-959d833882), juiz às cegas de 06/10 (pago, US$ 0,05)",
+ "nicho": "alimentacao",
+ "respostas": [
+  {
+   "id": "G2",
+   "r": "sim",
+   "motivo": ""
+  },
+  {
+   "id": "G5",
+   "r": "nao_sei",
+   "motivo": ""
+  },
+  {
+   "id": "G6",
+   "r": "sim",
+   "motivo": ""
+  },
+  {
+   "id": "G4",
+   "r": "nao_sei",
+   "motivo": ""
+  },
+  {
+   "id": "C1",
+   "r": "sim",
+   "motivo": ""
+  },
+  {
+   "id": "C2",
+   "r": "sim",
+   "motivo": ""
+  },
+  {
+   "id": "C3",
+   "r": "nao",
+   "motivo": "Lâminas 2 a 7: o tom é de argumento de venda, sem humor nem emoção forte o bastante para alguém mandar o post; faltou uma fala ou cena mais carregada."
+  },
+  {
+   "id": "K3",
+   "r": "nao",
+   "motivo": "Lâmina 4: a fala \"Comprei ontem e já tá borrachudo\" ajuda, mas não diz o que a pessoa perde nem mostra que o padeiro conhece essa dor; o resto é só conta de dinheiro."
+  },
+  {
+   "id": "U1",
+   "r": "nao",
+   "motivo": "Lâmina 7: a lista de três perguntas é um conselho genérico, sem número ou frase pronta que valha guardar."
+  },
+  {
+   "id": "U6",
+   "r": "nao_sei",
+   "motivo": ""
+  },
+  {
+   "id": "H5",
+   "r": "nao",
+   "motivo": "Lâminas 5 a 8 viram argumento de venda do fermentado e terminam em oferta de entrega; é mais folheto que conteúdo para quem segue."
+  },
+  {
+   "id": "H1",
+   "r": "sim",
+   "motivo": ""
+  },
+  {
+   "id": "H2",
+   "r": "nao",
+   "motivo": "Lâmina 3: a virada é só argumento de preço, sem algo que dá errado e muda para alguém."
+  },
+  {
+   "id": "H4",
+   "r": "nao",
+   "motivo": "Lâminas 4 e 5: salta da cena do cliente com pão borrachudo para a explicação da massa sem ponte, e a lâmina 6 repete a 5."
+  },
+  {
+   "id": "H11",
+   "r": "nao",
+   "motivo": "Lâmina 5: a causa (massa que não descansa seca rápido) é dita como manual, e não explica por que o pão do mercado fica borrachudo."
+  },
+  {
+   "id": "H10",
+   "r": "nao",
+   "motivo": "Lâminas 3, 5 e 8 passam do teto de palavras e juntam duas ideias numa lâmina."
+  },
+  {
+   "id": "K1",
+   "r": "nao",
+   "motivo": "\"A fermentação natural é o pão que cresce devagar, com fermento caseiro.\" explica o termo de forma confusa, e na lâmina 1 não se sabe quem fala, só na 2."
+  },
+  {
+   "id": "K2",
+   "r": "nao",
+   "motivo": "Duas causas misturadas: o pão do mercado vai fora e \"a que fermenta no tempo certo segura a umidade\"; ainda entra o argumento de preço e a conta do lixo."
+  },
+  {
+   "id": "K4",
+   "r": "nao",
+   "motivo": "\"Você abre o saco e vê o pão já borrachudo\" salta da lâmina 3, onde o padeiro fala, para o cliente, sem ponte."
+  },
+  {
+   "id": "K5",
+   "r": "nao",
+   "motivo": "\"É verdade, uns 20% a mais\" e \"Meu fermentado dura\": quem conta só aparece como padeiro na imagem da lâmina 2, e o texto de capa não diz quem fala."
+  },
+  {
+   "id": "H7",
+   "r": "sim",
+   "motivo": ""
+  },
+  {
+   "id": "H8",
+   "r": "sim",
+   "motivo": ""
+  },
+  {
+   "id": "H12",
+   "r": "nao",
+   "motivo": ""
+  },
+  {
+   "id": "F5",
+   "r": "sim",
+   "motivo": ""
+  },
+  {
+   "id": "I1",
+   "r": "sim",
+   "motivo": ""
+  },
+  {
+   "id": "I2",
+   "r": "sim",
+   "motivo": ""
+  },
+  {
+   "id": "I5",
+   "r": "nao",
+   "motivo": "A lâmina 8 é só texto sobre fundo marrom, sem foto, e fecha o carrossel sem imagem."
+  },
+  {
+   "id": "D3",
+   "r": "sim",
+   "motivo": ""
+  },
+  {
+   "id": "D8",
+   "r": "sim",
+   "motivo": ""
+  },
+  {
+   "id": "D9",
+   "r": "nao",
+   "motivo": "Lâminas 5 e 6: o texto fica longo e a composição lembra modelo de carrossel, longe de uma frase de impacto sobre a foto."
+  },
+  {
+   "id": "V1",
+   "r": "sim",
+   "motivo": "\"Massa que não descansa seca rápido, e a que fermenta no tempo certo segura a umidade por três dias.\""
+  },
+  {
+   "id": "V2",
+   "r": "sim",
+   "motivo": ""
+  },
+  {
+   "id": "V3",
+   "r": "sim",
+   "motivo": ""
+  },
+  {
+   "id": "V5",
+   "r": "sim",
+   "motivo": "\"Antes de achar o pão caro, conte quanto dele vai pro lixo na semana.\" e o título \"Massa que não descansa\" soam como esqueleto de aula, e a lista na lâmina 7 repete o texto."
+  },
+  {
+   "id": "U4",
+   "r": "nao",
+   "motivo": "Lâmina 8: o convite é para chamar no direct, sem pedir para mandar a alguém nem salvar."
+  },
+  {
+   "id": "U7",
+   "r": "sim",
+   "motivo": ""
+  }
+ ],
+ "portao_no_juiz": [
+  "voz_ia",
+  "texto_confuso",
+  "texto_confuso"
+ ]
+}

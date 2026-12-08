@@ -1,0 +1,3609 @@
+[
+  {
+    "id": "emocao-alta-excitacao",
+    "principio": "Emoção de alta ativação espalha, emoção de baixa ativação trava",
+    "fonte": {
+      "autores": "Jonah Berger; Katherine L. Milkman",
+      "ano": 2012,
+      "titulo": "What Makes Online Content Viral?",
+      "veiculo": "Journal of Marketing Research",
+      "url": "https://journals.sagepub.com/doi/10.1509/jmr.10.0353",
+      "tipo": "peer_reviewed"
+    },
+    "achado": "Em quase 7 mil matérias do New York Times, subir um desvio padrão de admiração (awe) aumentou em cerca de 30% a chance de entrar na lista de mais compartilhadas; raiva, 34%; ansiedade, 21%. Tristeza, emoção de baixa ativação, reduziu a chance em cerca de 16%. Conteúdo positivo foi, em média, mais compartilhado que negativo.",
+    "mecanismo": "Emoções que ativam o corpo (espanto, indignação, empolgação, ansiedade) empurram para a ação, e compartilhar é uma ação. Emoções que desaceleram (tristeza, contentamento calmo) levam à passividade.",
+    "como_aplicar_post": "Escolher a emoção-alvo antes de escrever. Na capa, provocar espanto (número surpreendente, virada inesperada) ou indignação legítima com um problema do setor, nunca melancolia. Em carrossel, o slide final deve fechar em empolgação ou admiração, não em lamento.",
+    "quando_funciona": "Conteúdo editorial e de opinião, bastidores com resultado surpreendente, histórias de virada. Funciona bem em Instagram e Facebook, onde a decisão de compartilhar é rápida.",
+    "quando_nao_funciona": "O mecanismo fisiológico (Berger 2011, Psychological Science) vem de um experimento pequeno de laboratório e ainda não tem replicação robusta; o achado de campo com as matérias do NYT segue de pé. Usar raiva ou ansiedade de forma fabricada corrói confiança e, em saúde e finanças, pode ser antiético. Ativação sem utilidade gera alcance sem valor para a marca.",
+    "forca_evidencia": "alta",
+    "verificado": true,
+    "camada": "ciencia",
+    "fontes_extras": [
+      {
+        "autores": "Jonah Berger; Katherine Milkman (estudo base)",
+        "ano": 2013,
+        "titulo": "Contagious: Why Things Catch On (base empírica: What Makes Online Content Viral?, Journal of Marketing Research, 2012)",
+        "veiculo": "Simon & Schuster",
+        "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1528077",
+        "tipo": "livro",
+        "ideia": "Analisando artigos do New York Times, conteúdo que provoca emoções de alta ativação (admiração, raiva, ansiedade) foi mais compartilhado; tristeza, emoção de baixa ativação, reduziu o compartilhamento. Conteúdo positivo, em média, viralizou mais que negativo."
+      }
+    ],
+    "aplicacoes_extras": [
+      "Dar ao post uma emoção dominante e ativadora: admiração (um resultado improvável e verdadeiro), indignação construtiva contra um problema do setor, ou ansiedade útil seguida de solução. Evitar tom morno ou melancólico na capa. Em carrossel, a emoção abre e a utilidade fecha."
+    ],
+    "etiquetas": {
+      "redes": [
+        "instagram",
+        "linkedin"
+      ],
+      "formatos": [
+        "carrossel",
+        "estatico",
+        "documento_linkedin",
+        "texto_linkedin"
+      ],
+      "objetivos": [
+        "compartilhar",
+        "alcance"
+      ],
+      "parte": [
+        "capa",
+        "tom"
+      ],
+      "consciencia": [],
+      "evitar_em": [
+        "medicina",
+        "psicologia",
+        "nutricao",
+        "financas-pessoais",
+        "maternidade-infantil"
+      ]
+    },
+    "instrucao_motor": "Na capa, provoque espanto com um número ou uma virada surpreendente e verdadeira, e feche o último slide em empolgação ou admiração, nunca em tristeza ou lamento.",
+    "tipo_regra": "escrita"
+  },
+  {
+    "id": "utilidade-pratica",
+    "principio": "Utilidade prática é motor de compartilhamento",
+    "fonte": {
+      "autores": "Jonah Berger; Katherine L. Milkman",
+      "ano": 2012,
+      "titulo": "What Makes Online Content Viral?",
+      "veiculo": "Journal of Marketing Research",
+      "url": "https://journals.sagepub.com/doi/10.1509/jmr.10.0353",
+      "tipo": "peer_reviewed"
+    },
+    "achado": "No mesmo conjunto de quase 7 mil matérias, um desvio padrão a mais de utilidade prática aumentou em cerca de 30% a chance de o texto entrar entre os mais enviados por e-mail (interesse ficou perto de 25% e surpresa perto de 14%), efeito comparável ao das emoções fortes.",
+    "mecanismo": "Quem compartilha algo útil ajuda o outro e, ao mesmo tempo, parece competente e generoso. É um presente social barato.",
+    "como_aplicar_post": "Transformar a ideia em algo aplicável: checklist, passo a passo, modelo, erro comum e correção. No carrossel, cada slide entrega um item utilizável. Na legenda, CTA de salvar ou mandar para alguém que precisa. A capa promete o ganho concreto (o que a pessoa vai conseguir fazer).",
+    "quando_funciona": "B2B, LinkedIn, educação de mercado, serviços profissionais, pequenas empresas que vendem conhecimento técnico. Formato carrossel é o veículo natural.",
+    "quando_nao_funciona": "Dicas genéricas que todo mundo já viu não contam como utilidade. Se o conteúdo útil não tem nenhuma emoção ou novidade, tende a ser salvo mas pouco espalhado.",
+    "forca_evidencia": "alta",
+    "verificado": true,
+    "camada": "ciencia",
+    "fontes_extras": [
+      {
+        "autores": "Jonah Berger",
+        "ano": 2013,
+        "titulo": "Contagious: Why Things Catch On",
+        "veiculo": "Simon & Schuster",
+        "url": "https://www.goodreads.com/en/book/show/15801967-contagious",
+        "tipo": "livro",
+        "ideia": "Informação útil, fácil de usar e condensada é repassada porque ajudar o outro é motivo forte de compartilhamento. Utilidade também apareceu como preditor de virais no estudo de Berger e Milkman."
+      }
+    ],
+    "aplicacoes_extras": [
+      "Formato carrossel salvável: checklist, passo a passo, modelo pronto, comparação de opções com números. Capa promete o resultado concreto e o número de itens; último slide resume tudo numa tela que vale print. CTA de salvar ou enviar para alguém."
+    ],
+    "etiquetas": {
+      "redes": [
+        "instagram",
+        "linkedin"
+      ],
+      "formatos": [
+        "carrossel",
+        "documento_linkedin",
+        "estatico"
+      ],
+      "objetivos": [
+        "salvar",
+        "compartilhar"
+      ],
+      "parte": [
+        "capa",
+        "estrutura",
+        "cta"
+      ],
+      "consciencia": [
+        "consciente_do_problema",
+        "consciente_da_solucao"
+      ],
+      "evitar_em": []
+    },
+    "instrucao_motor": "Prometa na capa um ganho concreto, faça cada slide entregar um item aplicável (passo, checklist, erro e correção) e peça na legenda para salvar ou enviar a quem precisa.",
+    "tipo_regra": "escrita"
+  },
+  {
+    "id": "negatividade-em-manchete",
+    "principio": "Palavras negativas na manchete aumentam cliques",
+    "fonte": {
+      "autores": "Claire E. Robertson; Nicolas Pröllochs; Kaoru Schwarzenegger; Philip Pärnamets; Jay J. Van Bavel; Stefan Feuerriegel",
+      "ano": 2023,
+      "titulo": "Negativity drives online news consumption",
+      "veiculo": "Nature Human Behaviour 7",
+      "url": "https://www.nature.com/articles/s41562-023-01538-4",
+      "tipo": "peer_reviewed"
+    },
+    "achado": "Em 22.743 testes A/B do Upworthy (cerca de 105 mil manchetes e 370 milhões de impressões), cada palavra negativa a mais elevou a taxa de clique em cerca de 2,3%; cada palavra positiva reduziu em cerca de 1%. Tristeza aumentou cliques e alegria reduziu.",
+    "mecanismo": "Viés de negatividade: ameaças e perdas capturam atenção com prioridade porque, evolutivamente, ignorá-las custava mais caro que ignorar ganhos.",
+    "como_aplicar_post": "Na capa, enquadrar pelo problema, pelo erro ou pela perda evitável (o erro que faz X perder clientes) em vez de pela promessa alegre. Uma ou duas palavras negativas bastam; o corpo do carrossel entrega a solução.",
+    "quando_funciona": "Ganchos de capa e primeira linha de legenda, sobretudo em temas de risco, prejuízo e erro de gestão.",
+    "quando_nao_funciona": "Uma reanálise de 2025 (Journal of Robustness Reports) confirmou o efeito das palavras negativas, mas não o de que palavras positivas reduzem cliques quando a positividade é medida pelo sentido. Clique não é confiança: negatividade constante associa a marca a medo. Evitar em saúde mental e temas sensíveis.",
+    "forca_evidencia": "alta",
+    "verificado": true,
+    "camada": "ciencia",
+    "etiquetas": {
+      "redes": [
+        "instagram",
+        "linkedin"
+      ],
+      "formatos": [
+        "carrossel",
+        "estatico",
+        "documento_linkedin",
+        "texto_linkedin"
+      ],
+      "objetivos": [
+        "alcance"
+      ],
+      "parte": [
+        "gancho",
+        "capa"
+      ],
+      "consciencia": [
+        "inconsciente",
+        "consciente_do_problema"
+      ],
+      "evitar_em": [
+        "medicina",
+        "psicologia",
+        "nutricao",
+        "estetica",
+        "maternidade-infantil",
+        "financas-pessoais"
+      ]
+    },
+    "instrucao_motor": "Na capa, enquadre pelo erro ou pela perda evitável usando no máximo duas palavras negativas, e entregue a solução no corpo do post.",
+    "tipo_regra": "escrita"
+  },
+  {
+    "id": "linguagem-de-manchete",
+    "principio": "O que realmente mexe no clique de um título",
+    "fonte": {
+      "autores": "Akshina Banerjee; Oleg Urminsky",
+      "ano": 2025,
+      "titulo": "The Language That Drives Engagement: A Systematic Large-scale Analysis of Headline Experiments",
+      "veiculo": "Marketing Science 44(3)",
+      "url": "https://pubsonline.informs.org/doi/10.1287/mksc.2021.0018",
+      "tipo": "peer_reviewed"
+    },
+    "achado": "Em mais de 32 mil testes A/B do Upworthy (538 milhões de impressões), aumentaram cliques: referência adiante (pronome sem resolução que cria curiosidade), números, palavras comuns, linguagem concreta e intensidade emocional. Reduziram cliques: perguntas, tom de tutorial, tratamento direto ao leitor (você, nós) e palavras positivas. Muitas previsões da literatura saíram na direção errada.",
+    "mecanismo": "O título funciona quando abre uma lacuna concreta e fácil de entender, sem parecer tarefa. Perguntas e tutoriais sinalizam esforço; o você direto pode soar como venda.",
+    "como_aplicar_post": "Na capa, preferir afirmação com número e elemento concreto a pergunta retórica. Usar referência adiante com moderação (isto, este erro). Evitar abrir com como fazer e com você precisa. Testar variações em vez de confiar em fórmulas.",
+    "quando_funciona": "Capas de carrossel e primeira linha de legenda, que funcionam como manchete no feed.",
+    "quando_nao_funciona": "Dados de um site de notícias com público dos EUA entre 2013 e 2015; o efeito em feed brasileiro de 2026 pode diferir. Os próprios autores alertam que a teoria prévia não previa bem as direções, então trate como hipótese a testar.",
+    "forca_evidencia": "alta",
+    "verificado": true,
+    "camada": "ciencia",
+    "etiquetas": {
+      "redes": [
+        "instagram",
+        "linkedin"
+      ],
+      "formatos": [
+        "carrossel",
+        "estatico",
+        "documento_linkedin",
+        "texto_linkedin"
+      ],
+      "objetivos": [
+        "alcance"
+      ],
+      "parte": [
+        "gancho",
+        "capa"
+      ],
+      "consciencia": [],
+      "evitar_em": []
+    },
+    "instrucao_motor": "Escreva a capa como afirmação com um número e um elemento concreto, sem pergunta retórica e sem abrir com \"como fazer\" ou \"você precisa\".",
+    "tipo_regra": "escrita"
+  },
+  {
+    "id": "curiosidade-na-dose-certa",
+    "principio": "Lacuna de curiosidade tem ponto ótimo",
+    "fonte": {
+      "autores": "Marianne Aubin Le Quéré; J. Nathan Matias",
+      "ano": 2025,
+      "titulo": "When curiosity gaps backfire: effects of headline concreteness on information selection decisions",
+      "veiculo": "Scientific Reports",
+      "url": "https://www.nature.com/articles/s41598-024-81575-9",
+      "tipo": "peer_reviewed"
+    },
+    "achado": "Em 8.977 testes A/B do Upworthy, ser mais concreto aumentou cliques em cerca de 5,5% quando as manchetes concorrentes eram vagas, mas reduziu em cerca de 9,9% quando as concorrentes já eram muito concretas. A relação é curvilínea.",
+    "mecanismo": "Se o título entrega tudo, não sobra motivo para clicar; se entrega pouco, não há base para curiosidade. O leitor compara com o que está ao redor no feed.",
+    "como_aplicar_post": "Calibrar a capa ao contexto do nicho: se o feed do setor está cheio de capas vagas e misteriosas, ganhar com especificidade (número, nome, resultado). Se está cheio de capas explicadíssimas, segurar uma peça da resposta para o slide 2.",
+    "quando_funciona": "Qualquer capa de carrossel; especialmente útil quando o radar de virais mostra o padrão dominante de capas do nicho.",
+    "quando_nao_funciona": "Lacuna exagerada vira isca de clique e frustra quem desliza; em LinkedIn, mistério demais lê como pouco profissional.",
+    "forca_evidencia": "media",
+    "verificado": true,
+    "camada": "ciencia",
+    "etiquetas": {
+      "redes": [
+        "instagram",
+        "linkedin"
+      ],
+      "formatos": [
+        "carrossel",
+        "estatico",
+        "documento_linkedin",
+        "texto_linkedin"
+      ],
+      "objetivos": [
+        "alcance"
+      ],
+      "parte": [
+        "gancho",
+        "capa"
+      ],
+      "consciencia": [],
+      "evitar_em": []
+    },
+    "instrucao_motor": "Na capa, dê contexto suficiente e um detalhe específico (número, nome ou resultado), mas guarde uma peça da resposta para o slide 2 ou para a linha seguinte.",
+    "tipo_regra": "escrita"
+  },
+  {
+    "id": "lacuna-de-informacao",
+    "principio": "Curiosidade nasce de uma lacuna percebida",
+    "fonte": {
+      "autores": "George Loewenstein",
+      "ano": 1994,
+      "titulo": "The psychology of curiosity: A review and reinterpretation",
+      "veiculo": "Psychological Bulletin",
+      "url": "https://www.deepdyve.com/lp/american-psychological-association/the-psychology-of-curiosity-a-review-and-reinterpretation-cYHOqWFlEo",
+      "tipo": "peer_reviewed"
+    },
+    "achado": "Revisão teórica que propõe que a curiosidade surge quando a atenção recai sobre uma lacuna entre o que se sabe e o que se quer saber, e que é preciso já saber um pouco para sentir curiosidade. Kang e colegas (2009, Psychological Science) mostraram depois que a curiosidade é máxima com incerteza moderada (correlação de 0,44) e que ela melhora a memória da resposta.",
+    "mecanismo": "A lacuna gera um desconforto parecido com fome, que só passa ao obter a informação. Sem algum conhecimento prévio a lacuna não é percebida.",
+    "como_aplicar_post": "Estrutura de carrossel em ciclo aberto: a capa planta uma pergunta implícita com contexto suficiente, os slides do meio aproximam, a resposta vem no fim. Dar ao leitor uma pista (meio caminho) aumenta a vontade de chegar ao final.",
+    "quando_funciona": "Carrosséis educativos, revelações de bastidor, quebra de mito do setor.",
+    "quando_nao_funciona": "É uma teoria, não uma medida de viralização. Se a resposta final decepciona, o leitor aprende a não confiar na próxima capa.",
+    "forca_evidencia": "media",
+    "verificado": true,
+    "camada": "ciencia",
+    "fontes_extras": [
+      {
+        "autores": "Chip Heath; Dan Heath",
+        "ano": 2007,
+        "titulo": "Made to Stick: Why Some Ideas Survive and Others Die",
+        "veiculo": "Random House",
+        "url": "https://www.goodreads.com/book/show/69242.Made_to_Stick",
+        "tipo": "livro",
+        "ideia": "Surpresa captura atenção e o interesse se mantém quando se abre uma lacuna de conhecimento que o leitor quer fechar (os autores se apoiam na teoria de lacuna de informação de George Loewenstein)."
+      }
+    ],
+    "aplicacoes_extras": [
+      "Capa que contradiz uma crença comum do nicho ou apresenta um resultado que não fecha à primeira vista. O slide 2 aprofunda a lacuna antes de resolver; a resposta vem no meio ou no fim, nunca na capa."
+    ],
+    "etiquetas": {
+      "redes": [
+        "instagram",
+        "linkedin"
+      ],
+      "formatos": [
+        "carrossel",
+        "documento_linkedin"
+      ],
+      "objetivos": [
+        "alcance"
+      ],
+      "parte": [
+        "capa",
+        "estrutura"
+      ],
+      "consciencia": [],
+      "evitar_em": []
+    },
+    "instrucao_motor": "Na capa, plante uma pergunta implícita com uma pista concreta, aproxime a resposta nos slides do meio e revele a resposta completa só no final.",
+    "tipo_regra": "escrita"
+  },
+  {
+    "id": "emocao-com-marca-integrada",
+    "principio": "Viralidade com valor: emoção com a marca no centro",
+    "fonte": {
+      "autores": "Ezgi Akpinar; Jonah Berger",
+      "ano": 2017,
+      "titulo": "Valuable Virality",
+      "veiculo": "Journal of Marketing Research",
+      "url": "https://journals.sagepub.com/doi/10.1509/jmr.13.0350",
+      "tipo": "peer_reviewed"
+    },
+    "achado": "Analisando centenas de anúncios reais e experimentos, apelos emocionais aumentaram compartilhamento, e apelos informativos melhoraram avaliação de marca e intenção de compra. Peças emocionais em que a marca é parte essencial da história conseguiram as duas coisas.",
+    "mecanismo": "Se a marca é enfeite, a emoção fica com a história e não com quem a contou. Se a marca é o motor da história, a lembrança e a atitude se transferem.",
+    "como_aplicar_post": "O produto, o método ou o founder precisam ser o ponto de virada da narrativa do carrossel, não um logo no último slide. Teste: se trocar a marca por outra, a história ainda funciona? Se sim, a integração está fraca.",
+    "quando_funciona": "Pequenas empresas e founders que precisam que o alcance vire venda ou lembrança.",
+    "quando_nao_funciona": "Viral desconectado do produto dá números de vaidade. Integração forçada demais vira anúncio e perde compartilhamento.",
+    "forca_evidencia": "alta",
+    "verificado": true,
+    "camada": "ciencia",
+    "etiquetas": {
+      "redes": [
+        "instagram",
+        "linkedin"
+      ],
+      "formatos": [
+        "carrossel",
+        "estatico",
+        "documento_linkedin",
+        "texto_linkedin"
+      ],
+      "objetivos": [
+        "gerar_clientes",
+        "autoridade"
+      ],
+      "parte": [
+        "estrutura"
+      ],
+      "consciencia": [
+        "consciente_da_solucao",
+        "consciente_do_produto"
+      ],
+      "evitar_em": []
+    },
+    "instrucao_motor": "Faça o produto, o método ou o founder ser o ponto de virada da história no meio do post, e não apenas um logo ou uma menção no último slide.",
+    "tipo_regra": "escrita"
+  },
+  {
+    "id": "emocao-vs-informacao-por-plataforma",
+    "principio": "Emoção espalha no feed social, informação rende relativamente mais no LinkedIn",
+    "fonte": {
+      "autores": "Gerard J. Tellis; Deborah J. MacInnis; Seshadri Tirunillai; Yanwei Zhang",
+      "ano": 2019,
+      "titulo": "What Drives Virality (Sharing) of Online Digital Content? The Critical Role of Information, Emotion, and Brand Prominence",
+      "veiculo": "Journal of Marketing",
+      "url": "https://journals.sagepub.com/doi/10.1177/0022242919841034",
+      "tipo": "peer_reviewed"
+    },
+    "achado": "Em anúncios em vídeo do YouTube, emoções positivas (diversão, empolgação, inspiração, ternura) aumentaram o compartilhamento. Informação funcionou melhor em produtos de alto risco. Marca muito proeminente e cedo reduziu compartilhamento. No LinkedIn, conteúdo informativo teve desempenho relativamente melhor do que nas redes gerais. A duração ótima dos vídeos ficou entre 1,2 e 1,7 minuto.",
+    "mecanismo": "Cada plataforma tem uma norma de identidade: no LinkedIn compartilhar é mostrar competência profissional; em redes pessoais é expressar sentimento.",
+    "como_aplicar_post": "No Instagram, priorizar o arco emocional e deixar a marca entrar tarde e com leveza. No LinkedIn, priorizar dado, aprendizado e argumento, com emoção como tempero. Em categorias de compra arriscada (B2B caro, imóveis), incluir informação concreta.",
+    "quando_funciona": "Decisão de tom por plataforma ao adaptar o mesmo tema para Instagram e LinkedIn.",
+    "quando_nao_funciona": "Estudo com vídeos; para estáticos é extrapolação. Marca escondida demais impede que o compartilhamento beneficie quem postou.",
+    "forca_evidencia": "alta",
+    "verificado": true,
+    "camada": "ciencia",
+    "etiquetas": {
+      "redes": [
+        "instagram",
+        "linkedin"
+      ],
+      "formatos": [
+        "carrossel",
+        "estatico",
+        "documento_linkedin",
+        "texto_linkedin"
+      ],
+      "objetivos": [
+        "alcance",
+        "autoridade"
+      ],
+      "parte": [
+        "tom"
+      ],
+      "consciencia": [],
+      "evitar_em": []
+    },
+    "instrucao_motor": "No Instagram, conduza o post por um arco emocional e deixe a marca entrar tarde; no LinkedIn, conduza por dado, aprendizado e argumento, com emoção apenas como tempero.",
+    "tipo_regra": "escrita"
+  },
+  {
+    "id": "personalidade-mais-informacao",
+    "principio": "Personalidade da marca puxa engajamento; oferta sozinha derruba",
+    "fonte": {
+      "autores": "Dokyun Lee; Kartik Hosanagar; Harikesh S. Nair",
+      "ano": 2018,
+      "titulo": "Advertising Content and Consumer Engagement on Social Media: Evidence from Facebook",
+      "veiculo": "Management Science 64(11)",
+      "url": "https://pubsonline.informs.org/doi/10.1287/mnsc.2017.2902",
+      "tipo": "peer_reviewed"
+    },
+    "achado": "Em 106.316 posts de 782 empresas no Facebook, conteúdo de personalidade (humor, emoção, conversa) aumentou curtidas, comentários e compartilhamentos. Preço e promoção isolados reduziram engajamento, mas elevaram cliques; combinados com personalidade, também engajaram.",
+    "mecanismo": "Pessoas interagem com quem parece gente; um anúncio puro é ignorado como ruído comercial.",
+    "como_aplicar_post": "Nunca publicar só a oferta. Embrulhar preço ou lançamento numa história, opinião ou piada do universo do cliente. Reservar o CTA de compra para o fim e manter uma proporção alta de posts de personalidade no calendário.",
+    "quando_funciona": "Pequenas empresas com produto e oferta; perfis de marca no Instagram e Facebook.",
+    "quando_nao_funciona": "Dados de Facebook de 2011 a 2012, antes do feed atual. Humor forçado ou fora do tom da marca pode irritar públicos B2B mais sérios.",
+    "forca_evidencia": "alta",
+    "verificado": true,
+    "camada": "ciencia",
+    "etiquetas": {
+      "redes": [
+        "instagram",
+        "linkedin"
+      ],
+      "formatos": [
+        "carrossel",
+        "estatico",
+        "texto_linkedin"
+      ],
+      "objetivos": [
+        "gerar_clientes"
+      ],
+      "parte": [
+        "tom",
+        "cta"
+      ],
+      "consciencia": [],
+      "evitar_em": []
+    },
+    "instrucao_motor": "Embrulhe qualquer preço ou oferta numa história, opinião ou piada do universo do cliente e deixe o pedido de compra apenas para a última linha.",
+    "tipo_regra": "escrita"
+  },
+  {
+    "id": "imagem-emocional-instagram",
+    "principio": "No Instagram, a emoção da imagem pesa mais que a informação",
+    "fonte": {
+      "autores": "Robert Rietveld; Willemijn van Dolen; Masoud Mazloom; Marcel Worring",
+      "ano": 2020,
+      "titulo": "What You Feel, Is What You Like: Influence of Message Appeals on Customer Engagement on Instagram",
+      "veiculo": "Journal of Interactive Marketing 49",
+      "url": "https://doi.org/10.1016/j.intmar.2019.06.003",
+      "tipo": "peer_reviewed"
+    },
+    "achado": "Em 46,9 mil posts de 59 marcas, imagens positivas de alta ativação e negativas de baixa ativação aumentaram curtidas e comentários. Apelos informativos em geral não aumentaram engajamento, exceto quando ligados diretamente à marca.",
+    "mecanismo": "No Instagram a decisão é visual e quase instantânea; a imagem dá o tom emocional antes de qualquer texto ser lido.",
+    "como_aplicar_post": "A capa do carrossel precisa carregar emoção visual (energia, contraste, expressão) e não só texto informativo. Informação vai para os slides internos.",
+    "quando_funciona": "Instagram, marcas de consumo, estáticos e capas de carrossel.",
+    "quando_nao_funciona": "Correlacional e com marcas grandes. Para B2B no LinkedIn a lógica muda (ver item de plataformas).",
+    "forca_evidencia": "media",
+    "verificado": true,
+    "camada": "ciencia",
+    "etiquetas": {
+      "redes": [
+        "instagram"
+      ],
+      "formatos": [
+        "carrossel",
+        "estatico"
+      ],
+      "objetivos": [
+        "alcance"
+      ],
+      "parte": [
+        "capa",
+        "visual"
+      ],
+      "consciencia": [],
+      "evitar_em": []
+    },
+    "instrucao_motor": "Na capa, use uma imagem com emoção visível (expressão, energia ou contraste forte) e leve a informação detalhada para os slides internos.",
+    "tipo_regra": "escrita"
+  },
+  {
+    "id": "qualidade-e-coerencia-visual",
+    "principio": "Imagem de qualidade aumenta engajamento; rosto depende da plataforma",
+    "fonte": {
+      "autores": "Yiyi Li; Ying Xie",
+      "ano": 2020,
+      "titulo": "Is a Picture Worth a Thousand Words? An Empirical Study of Image Content and Social Media Engagement",
+      "veiculo": "Journal of Marketing Research",
+      "url": "https://www.researchgate.net/publication/337333565_Is_a_Picture_Worth_a_Thousand_Words_An_Empirical_Study_of_Image_Content_and_Social_Media_Engagement",
+      "tipo": "peer_reviewed"
+    },
+    "achado": "Imagens profissionais de alta qualidade elevaram engajamento no Twitter e no Instagram. No Twitter, ter imagem aumentou retuítes em 119% a 213% conforme a categoria, e rostos elevaram engajamento; no Instagram, rostos e o encaixe entre texto e imagem não fizeram diferença.",
+    "mecanismo": "Qualidade visual sinaliza competência e torna o processamento fácil. Em plataformas saturadas de selfies, rosto deixa de ser diferencial.",
+    "como_aplicar_post": "Investir em acabamento visual (resolução, composição, contraste, tipografia legível). No LinkedIn e X, imagem coerente com o texto ajuda; no Instagram, a imagem precisa se sustentar sozinha.",
+    "quando_funciona": "Todos os formatos estáticos.",
+    "quando_nao_funciona": "Categorias analisadas foram viagens e SUVs; o efeito das cores mudou conforme o produto. Visual polido demais pode parecer anúncio em nichos que valorizam autenticidade.",
+    "forca_evidencia": "alta",
+    "verificado": true,
+    "camada": "ciencia",
+    "etiquetas": {
+      "redes": [
+        "instagram",
+        "linkedin"
+      ],
+      "formatos": [
+        "carrossel",
+        "estatico",
+        "documento_linkedin"
+      ],
+      "objetivos": [
+        "alcance"
+      ],
+      "parte": [
+        "visual"
+      ],
+      "consciencia": [],
+      "evitar_em": []
+    },
+    "instrucao_motor": "Use imagem em alta resolução, composição limpa e tipografia legível no celular, coerente com o texto e compreensível sem ler a legenda.",
+    "tipo_regra": "escrita"
+  },
+  {
+    "id": "rostos-humanos",
+    "principio": "Fotos com rosto recebem mais curtidas e comentários",
+    "fonte": {
+      "autores": "Saeideh Bakhshi; David A. Shamma; Eric Gilbert",
+      "ano": 2014,
+      "titulo": "Faces Engage Us: Photos with Faces Attract More Likes and Comments on Instagram",
+      "veiculo": "Proceedings of CHI 2014 (ACM)",
+      "url": "http://eegilbert.org/papers/chi14.faces.bakhshi.pdf",
+      "tipo": "peer_reviewed"
+    },
+    "achado": "Em 1 milhão de fotos do Instagram, imagens com rosto tiveram 38% mais chance de receber curtidas e 32% mais de receber comentários. Número de rostos, idade e gênero quase não importaram.",
+    "mecanismo": "O cérebro detecta rostos de forma prioritária e eles ativam a sensação de conexão social.",
+    "como_aplicar_post": "Para founders, usar o próprio rosto na capa ou no primeiro slide (expressão coerente com a emoção do post) em vez de só texto sobre fundo liso.",
+    "quando_funciona": "Marca pessoal de founder, prestadores de serviço, bastidores.",
+    "quando_nao_funciona": "Dados de 2013. Li e Xie (2020) não acharam efeito de rosto no Instagram, então o ganho pode ter diminuído com a saturação de selfies. Banco de imagem genérico com rosto não substitui o rosto real.",
+    "forca_evidencia": "media",
+    "verificado": true,
+    "camada": "ciencia",
+    "etiquetas": {
+      "redes": [
+        "instagram",
+        "linkedin"
+      ],
+      "formatos": [
+        "carrossel",
+        "estatico"
+      ],
+      "objetivos": [
+        "comentar",
+        "alcance"
+      ],
+      "parte": [
+        "capa",
+        "visual"
+      ],
+      "consciencia": [],
+      "evitar_em": []
+    },
+    "instrucao_motor": "Use o rosto real do founder na capa ou no primeiro slide, com expressão coerente com a emoção do post, em vez de texto sobre fundo liso.",
+    "tipo_regra": "escrita"
+  },
+  {
+    "id": "linguagem-moral-emocional",
+    "principio": "Palavras moral-emocionais aumentam compartilhamento",
+    "fonte": {
+      "autores": "William J. Brady; Steve Rathje; Laura K. Globig; Jay J. Van Bavel",
+      "ano": 2025,
+      "titulo": "Estimating the effect size of moral contagion in online networks: A pre-registered replication and meta-analysis",
+      "veiculo": "PNAS Nexus 4(11)",
+      "url": "https://academic.oup.com/pnasnexus/article/4/11/pgaf327/8285703",
+      "tipo": "peer_reviewed"
+    },
+    "achado": "Meta-análise e replicação pré-registrada com mais de 4,8 milhões de mensagens: cada palavra moral-emocional a mais (injustiça, vergonha, desonesto) eleva em cerca de 13% os compartilhamentos esperados. O estudo original de 2017 em PNAS falava em 20%.",
+    "mecanismo": "Conteúdo que toca certo e errado sinaliza a que grupo e valores a pessoa pertence; compartilhar vira declaração de identidade.",
+    "como_aplicar_post": "Nomear com clareza a injustiça ou o desrespeito que o cliente sofre no mercado (cobrança abusiva, promessa vazia do setor) e posicionar a marca do lado certo. Uma ou duas palavras com carga moral na capa ou na primeira linha.",
+    "quando_funciona": "Posts de posicionamento, crítica a práticas do setor, defesa do cliente.",
+    "quando_nao_funciona": "Efeito mais forte dentro de bolhas ideológicas; fora delas, pode polarizar. Política e religião ficam fora para marcas pequenas. Ver o item de saturação moral.",
+    "forca_evidencia": "alta",
+    "verificado": true,
+    "camada": "ciencia",
+    "etiquetas": {
+      "redes": [
+        "instagram",
+        "linkedin"
+      ],
+      "formatos": [
+        "carrossel",
+        "estatico",
+        "texto_linkedin"
+      ],
+      "objetivos": [
+        "compartilhar"
+      ],
+      "parte": [
+        "gancho",
+        "capa",
+        "tom"
+      ],
+      "consciencia": [
+        "consciente_do_problema"
+      ],
+      "evitar_em": [
+        "medicina",
+        "psicologia",
+        "nutricao",
+        "advocacia",
+        "financas-pessoais",
+        "maternidade-infantil"
+      ]
+    },
+    "instrucao_motor": "Na capa ou na primeira linha, nomeie com uma ou duas palavras de carga moral a injustiça concreta que o cliente sofre no mercado e posicione a marca contra ela.",
+    "tipo_regra": "escrita"
+  },
+  {
+    "id": "saturacao-moral",
+    "principio": "Moralismo demais derruba engajamento",
+    "fonte": {
+      "autores": "Carolina Candia; Mohammad Atari; Nour Kteily; Brian Uzzi",
+      "ano": 2026,
+      "titulo": "Saturation of moral language predicts lower content engagement on social media",
+      "veiculo": "Nature Human Behaviour",
+      "url": "https://www.nature.com/articles/s41562-026-02560-y",
+      "tipo": "peer_reviewed"
+    },
+    "achado": "Em mais de 1,6 milhão de posts (Twitter, Reddit, 8chan), relevância moral aumentou engajamento, mas a densidade de palavras morais tinha ponto ótimo perto de 0,30; abaixo e acima disso o engajamento caiu mais de duas vezes.",
+    "mecanismo": "Um toque moral dá peso; um texto todo de sermão cansa e soa como pregação.",
+    "como_aplicar_post": "Usar o argumento moral como faísca, não como texto inteiro. Uma frase de indignação legítima, o resto em fatos, exemplos e solução.",
+    "quando_funciona": "Posts opinativos de founder, crítica de mercado.",
+    "quando_nao_funciona": "Estudo muito recente (2026), ainda sem replicação. Medida de densidade por dicionário pode não transferir direto para português.",
+    "forca_evidencia": "media",
+    "verificado": true,
+    "camada": "ciencia",
+    "etiquetas": {
+      "redes": [
+        "instagram",
+        "linkedin"
+      ],
+      "formatos": [
+        "carrossel",
+        "estatico",
+        "documento_linkedin",
+        "texto_linkedin"
+      ],
+      "objetivos": [
+        "compartilhar"
+      ],
+      "parte": [
+        "tom"
+      ],
+      "consciencia": [],
+      "evitar_em": []
+    },
+    "instrucao_motor": "Limite a indignação a uma única frase do post e preencha todo o restante com fatos, exemplos e solução.",
+    "tipo_regra": "guarda"
+  },
+  {
+    "id": "grupo-externo",
+    "principio": "Falar do grupo rival engaja muito, e cobra caro",
+    "fonte": {
+      "autores": "Steve Rathje; Jay J. Van Bavel; Sander van der Linden",
+      "ano": 2021,
+      "titulo": "Out-group animosity drives engagement on social media",
+      "veiculo": "PNAS 118(26)",
+      "url": "https://www.pnas.org/doi/10.1073/pnas.2024292118",
+      "tipo": "peer_reviewed"
+    },
+    "achado": "Em 2,7 milhões de posts de veículos e políticos dos EUA no Facebook e Twitter, cada termo sobre o grupo político rival aumentou em 67% a chance de compartilhamento, efeito cerca de 4,8 vezes maior que linguagem negativa e 6,7 vezes maior que moral-emocional. Gerou sobretudo reação de raiva.",
+    "mecanismo": "Nós contra eles reforça identidade de grupo e dá ao leitor uma forma barata de se afirmar.",
+    "como_aplicar_post": "Versão segura para marcas: contrastar com uma prática ou um vilão abstrato (a planilha que ninguém atualiza, a agência que some depois do contrato), nunca com pessoas ou grupos sociais. Usar com parcimônia.",
+    "quando_funciona": "Posicionamento contra o status quo do setor, conteúdo contrarian no LinkedIn.",
+    "quando_nao_funciona": "Contexto político americano. Atacar concorrentes nominalmente ou grupos de pessoas atrai haters, risco jurídico e afasta clientes. O engajamento vem de raiva, que não necessariamente vira confiança.",
+    "forca_evidencia": "alta",
+    "verificado": true,
+    "camada": "ciencia",
+    "etiquetas": {
+      "redes": [
+        "instagram",
+        "linkedin"
+      ],
+      "formatos": [
+        "carrossel",
+        "estatico",
+        "texto_linkedin"
+      ],
+      "objetivos": [
+        "comentar",
+        "compartilhar"
+      ],
+      "parte": [
+        "gancho",
+        "tom"
+      ],
+      "consciencia": [],
+      "evitar_em": [
+        "medicina",
+        "odontologia",
+        "psicologia",
+        "nutricao",
+        "fisioterapia",
+        "advocacia",
+        "contabilidade"
+      ]
+    },
+    "instrucao_motor": "Crie contraste com uma prática ruim ou um vilão abstrato do setor, como a planilha que ninguém atualiza, nunca com pessoas, concorrentes nomeados ou grupos sociais.",
+    "tipo_regra": "escrita"
+  },
+  {
+    "id": "controversia-moderada",
+    "principio": "Controvérsia moderada gera mais conversa que alta ou baixa",
+    "fonte": {
+      "autores": "Zoey Chen; Jonah Berger",
+      "ano": 2013,
+      "titulo": "When, Why, and How Controversy Causes Conversation",
+      "veiculo": "Journal of Consumer Research 40(3)",
+      "url": "https://academic.oup.com/jcr/article-abstract/40/3/580/2379779",
+      "tipo": "peer_reviewed"
+    },
+    "achado": "Em análise de comentários de notícias e experimentos, a relação entre controvérsia e conversa foi em U invertido: assuntos moderadamente controversos geraram mais discussão. Anonimato e conversar entre amigos ampliaram o efeito.",
+    "mecanismo": "Controvérsia aumenta interesse, mas também o desconforto de se expor; acima de certo nível o medo de se queimar vence.",
+    "como_aplicar_post": "Escolher opiniões que dividem o setor (o comercial deve ou não ter meta diária?) e não temas tabus. Pedir posição nos comentários com algo fácil de responder.",
+    "quando_funciona": "Posts de opinião de founder, enquetes em legenda, LinkedIn.",
+    "quando_nao_funciona": "Em público e com nome real, a tolerância a controvérsia é menor. Política, religião e gênero ficam fora do ponto ótimo para marcas pequenas.",
+    "forca_evidencia": "media",
+    "verificado": true,
+    "camada": "ciencia",
+    "etiquetas": {
+      "redes": [
+        "instagram",
+        "linkedin"
+      ],
+      "formatos": [
+        "carrossel",
+        "estatico",
+        "texto_linkedin"
+      ],
+      "objetivos": [
+        "comentar"
+      ],
+      "parte": [
+        "pauta",
+        "gancho",
+        "cta"
+      ],
+      "consciencia": [],
+      "evitar_em": [
+        "medicina",
+        "psicologia",
+        "nutricao",
+        "financas-pessoais",
+        "maternidade-infantil"
+      ]
+    },
+    "instrucao_motor": "Defenda uma opinião que divide profissionais do setor, sem tocar em tema tabu, e termine pedindo que o leitor escolha um lado com uma resposta de poucas palavras.",
+    "tipo_regra": "escrita"
+  },
+  {
+    "id": "funcoes-do-compartilhamento",
+    "principio": "As pessoas compartilham para si mesmas",
+    "fonte": {
+      "autores": "Jonah Berger",
+      "ano": 2014,
+      "titulo": "Word of mouth and interpersonal communication: A review and directions for future research",
+      "veiculo": "Journal of Consumer Psychology",
+      "url": "https://doi.org/10.1016/j.jcps.2014.05.002",
+      "tipo": "peer_reviewed"
+    },
+    "achado": "Revisão que organiza o boca a boca em cinco funções: gestão de impressão, regulação emocional, busca de informação, vínculo social e persuasão. O autor argumenta que os motivos são majoritariamente voltados a quem compartilha. Berger e Heath (2007) mostraram que, em domínios ligados à identidade, as pessoas evitam escolhas que comuniquem identidades indesejadas.",
+    "mecanismo": "Compartilhar é uma forma de dizer quem eu sou. O conteúdo é veículo da autoimagem.",
+    "como_aplicar_post": "Antes de publicar, perguntar: quem compartilhar isso parece o quê? Esperto, atualizado, bem-humorado, aliado do cliente? Desenhar frases que o leitor gostaria de ter dito (frase-tese no slide final, pronta para print).",
+    "quando_funciona": "Todos os nichos; especialmente LinkedIn, onde a sinalização profissional domina.",
+    "quando_nao_funciona": "Revisão conceitual, não mede viralização diretamente. Conteúdo que faz quem compartilha parecer mal (vulnerável demais, polêmico demais) tende a ser consumido mas não repassado.",
+    "forca_evidencia": "media",
+    "verificado": true,
+    "camada": "ciencia",
+    "fontes_extras": [
+      {
+        "autores": "Jonah Berger",
+        "ano": 2013,
+        "titulo": "Contagious: Why Things Catch On",
+        "veiculo": "Simon & Schuster",
+        "url": "https://www.goodreads.com/en/book/show/15801967-contagious",
+        "tipo": "livro",
+        "ideia": "Compartilhar é também um ato de apresentação de si. Conteúdo que faz quem compartilha parecer informado, esperto, por dentro ou generoso circula mais do que conteúdo que só informa."
+      }
+    ],
+    "aplicacoes_extras": [
+      "Escrever o gancho de capa como algo que o leitor vai querer ter dito primeiro: um dado de bastidor do setor, um erro que só quem opera conhece, uma leitura contraintuitiva. Na legenda, terminar com uma frase que o seguidor possa usar ao marcar alguém (ex.: 'manda pro sócio que ainda faz X')."
+    ],
+    "etiquetas": {
+      "redes": [
+        "instagram",
+        "linkedin"
+      ],
+      "formatos": [
+        "carrossel",
+        "estatico",
+        "documento_linkedin",
+        "texto_linkedin"
+      ],
+      "objetivos": [
+        "compartilhar"
+      ],
+      "parte": [
+        "estrutura"
+      ],
+      "consciencia": [],
+      "evitar_em": []
+    },
+    "instrucao_motor": "Feche o último slide ou a última linha com uma frase-tese curta e citável, que o leitor gostaria de ter dito e possa printar sozinha.",
+    "tipo_regra": "escrita"
+  },
+  {
+    "id": "publico-amplo-vs-direto",
+    "principio": "Para muitos, autoimagem; para um, utilidade",
+    "fonte": {
+      "autores": "Alixandra Barasch; Jonah Berger",
+      "ano": 2014,
+      "titulo": "Broadcasting and Narrowcasting: How Audience Size Affects What People Share",
+      "veiculo": "Journal of Marketing Research",
+      "url": "https://faculty.wharton.upenn.edu/wp-content/uploads/2014/05/Barasch-Berger-2014,-JMR_1.pdf",
+      "tipo": "peer_reviewed"
+    },
+    "achado": "Em seis experimentos, falar para muitas pessoas fez os participantes evitarem conteúdo que os fizesse parecer mal; falar para uma pessoa deslocou o foco para o que é útil a ela.",
+    "mecanismo": "Diante de plateia grande, a atenção volta para a própria imagem; diante de uma pessoa, para as necessidades dela.",
+    "como_aplicar_post": "Separar dois CTAs: para compartilhar no story ou repostar, oferecer conteúdo que faz a pessoa parecer bem (insight, frase forte). Para envio por DM, CTA do tipo manda para aquele sócio que precisa disso, com conteúdo prático.",
+    "quando_funciona": "Instagram (envios por DM são sinal relevante), WhatsApp, LinkedIn.",
+    "quando_nao_funciona": "Experimentos de laboratório; o tamanho do efeito em métricas reais de plataforma não foi medido.",
+    "forca_evidencia": "media",
+    "verificado": true,
+    "camada": "ciencia",
+    "etiquetas": {
+      "redes": [
+        "instagram",
+        "linkedin"
+      ],
+      "formatos": [
+        "carrossel",
+        "estatico"
+      ],
+      "objetivos": [
+        "compartilhar"
+      ],
+      "parte": [
+        "cta"
+      ],
+      "consciencia": [],
+      "evitar_em": []
+    },
+    "instrucao_motor": "Escolha um único CTA: para repost, ofereça um insight que faz o leitor parecer bem; para envio por mensagem, peça \"manda para o sócio que precisa disso\" com conteúdo prático.",
+    "tipo_regra": "escrita"
+  },
+  {
+    "id": "falar-de-si",
+    "principio": "Falar de si é recompensador e o público adora se ver",
+    "fonte": {
+      "autores": "Diana I. Tamir; Jason P. Mitchell",
+      "ano": 2012,
+      "titulo": "Disclosing information about the self is intrinsically rewarding",
+      "veiculo": "PNAS",
+      "url": "https://www.pnas.org/doi/10.1073/pnas.1202129109",
+      "tipo": "peer_reviewed"
+    },
+    "achado": "Pessoas dedicam cerca de 30% a 40% da fala a contar das próprias experiências. Em experimentos com ressonância, falar de si ativou regiões de recompensa, e os participantes abriram mão de dinheiro para responder sobre si mesmos.",
+    "mecanismo": "Autorrevelação ativa o sistema dopaminérgico de forma parecida com outras recompensas primárias.",
+    "como_aplicar_post": "Abrir espaço para o leitor falar de si: perguntas na legenda sobre a experiência dele, carrosséis de identificação (você é desse tipo se...), e convite para comentar o próprio caso. Para o founder, relatos em primeira pessoa geram proximidade.",
+    "quando_funciona": "Comentários, enquetes, conteúdo de identificação e marca pessoal.",
+    "quando_nao_funciona": "O estudo mede recompensa de falar de si, não engajamento em rede. Autopromoção do founder sem valor para o leitor não aproveita esse efeito; o prazer é de quem fala.",
+    "forca_evidencia": "media",
+    "verificado": true,
+    "camada": "ciencia",
+    "etiquetas": {
+      "redes": [
+        "instagram",
+        "linkedin"
+      ],
+      "formatos": [
+        "carrossel",
+        "estatico",
+        "texto_linkedin"
+      ],
+      "objetivos": [
+        "comentar"
+      ],
+      "parte": [
+        "legenda",
+        "cta"
+      ],
+      "consciencia": [],
+      "evitar_em": [
+        "medicina",
+        "psicologia"
+      ]
+    },
+    "instrucao_motor": "Termine a legenda com uma pergunta específica sobre a experiência do leitor, que ele consiga responder contando o próprio caso em uma ou duas frases.",
+    "tipo_regra": "escrita"
+  },
+  {
+    "id": "transporte-narrativo",
+    "principio": "Histórias transportam e persuadem",
+    "fonte": {
+      "autores": "Tom van Laer; Ko de Ruyter; Luca M. Visconti; Martin Wetzels",
+      "ano": 2014,
+      "titulo": "The Extended Transportation-Imagery Model: A Meta-Analysis of the Antecedents and Consequences of Consumers' Narrative Transportation",
+      "veiculo": "Journal of Consumer Research",
+      "url": "https://openaccess.city.ac.uk/id/eprint/6755/",
+      "tipo": "peer_reviewed"
+    },
+    "achado": "Meta-análise de 132 tamanhos de efeito em 76 artigos confirma que ser transportado para uma história muda crenças e atitudes, e que personagens identificáveis, enredo imaginável e verossimilhança aumentam o transporte. O trabalho original de Green e Brock (2000, JPSP) mostrou que o efeito persiste mesmo quando a história é rotulada como ficção.",
+    "mecanismo": "Imerso na história, o leitor contra-argumenta menos e vive a experiência por empatia, então a conclusão parece dele.",
+    "como_aplicar_post": "Carrossel narrativo: personagem concreto (o cliente, o founder), cena específica, conflito, virada e lição. Detalhes sensoriais e números reais para dar verossimilhança. A tese vem no fim, como consequência da história.",
+    "quando_funciona": "Cases de cliente, jornada do founder, bastidores, LinkedIn e Instagram.",
+    "quando_nao_funciona": "História longa demais num estático perde o leitor. História inventada apresentada como real é antiética e destrói confiança se descoberta.",
+    "forca_evidencia": "alta",
+    "verificado": true,
+    "camada": "ciencia",
+    "fontes_extras": [
+      {
+        "autores": "Jonah Berger",
+        "ano": 2013,
+        "titulo": "Contagious: Why Things Catch On",
+        "veiculo": "Simon & Schuster",
+        "url": "https://brandgenetics.com/human-thinking/contagious-why-things-catch-on-speed-summary/",
+        "tipo": "livro",
+        "ideia": "As pessoas repassam histórias, não argumentos. A ideia da marca precisa estar embutida na história de modo que não dê para contá-la sem mencionar a mensagem."
+      },
+      {
+        "autores": "Donald Miller",
+        "ano": 2017,
+        "titulo": "Building a StoryBrand: Clarify Your Message So Customers Will Listen",
+        "veiculo": "HarperCollins Leadership",
+        "url": "https://www.goodreads.com/book/show/34460583-building-a-storybrand",
+        "tipo": "livro",
+        "ideia": "Mensagens ficam mais claras quando seguem um enredo: um personagem com desejo, um problema, um guia com empatia e competência, um plano simples, um chamado à ação, o risco de fracasso e a imagem do sucesso."
+      }
+    ],
+    "aplicacoes_extras": [
+      "Carrossel em arco narrativo: situação, tensão, virada, lição. O aprendizado ou a oferta deve ser a virada da história, não um apêndice no último slide.",
+      "Carrossel no arco: slide 1 o desejo ou problema do cliente, depois o custo de não agir, o guia (a empresa) com empatia e prova, plano em 3 passos, CTA único e direto, imagem do depois. Evitar posts em que a empresa fala só de si."
+    ],
+    "etiquetas": {
+      "redes": [
+        "instagram",
+        "linkedin"
+      ],
+      "formatos": [
+        "carrossel",
+        "texto_linkedin",
+        "documento_linkedin"
+      ],
+      "objetivos": [
+        "autoridade",
+        "gerar_clientes"
+      ],
+      "parte": [
+        "estrutura"
+      ],
+      "consciencia": [],
+      "evitar_em": [
+        "medicina",
+        "psicologia"
+      ]
+    },
+    "instrucao_motor": "Conte uma história com personagem real, cena específica, conflito, virada e lição, usando um número ou detalhe concreto, e deixe a tese para o final como consequência.",
+    "tipo_regra": "escrita"
+  },
+  {
+    "id": "volatilidade-emocional",
+    "principio": "Alternar emoções prende mais que tom constante",
+    "fonte": {
+      "autores": "Jonah Berger; Yoon Duk Kim; Robert Meyer",
+      "ano": 2021,
+      "titulo": "What Makes Content Engaging? How Emotional Dynamics Shape Success",
+      "veiculo": "Journal of Consumer Research 48(2)",
+      "url": "https://academic.oup.com/jcr/article-abstract/48/2/235/6146928",
+      "tipo": "peer_reviewed"
+    },
+    "achado": "Em mais de 4 mil filmes e mais de 30 mil artigos online, conteúdos com mais oscilação emocional entre trechos tiveram notas maiores e leitura mais longa; experimentos reordenando cenas confirmaram o efeito, explicado por maior estimulação.",
+    "mecanismo": "Variação mantém o sistema de atenção acordado; tom uniforme gera habituação.",
+    "como_aplicar_post": "Desenhar o carrossel em ondas: problema (tensão), alívio parcial, novo obstáculo, solução, fechamento positivo. Evitar dez slides no mesmo registro.",
+    "quando_funciona": "Carrosséis longos e legendas extensas no LinkedIn.",
+    "quando_nao_funciona": "Num post estático de uma única imagem há pouco espaço para oscilação. Mudanças bruscas sem lógica confundem.",
+    "forca_evidencia": "media",
+    "verificado": true,
+    "camada": "ciencia",
+    "etiquetas": {
+      "redes": [
+        "instagram",
+        "linkedin"
+      ],
+      "formatos": [
+        "carrossel",
+        "documento_linkedin"
+      ],
+      "objetivos": [
+        "alcance"
+      ],
+      "parte": [
+        "estrutura",
+        "tom"
+      ],
+      "consciencia": [],
+      "evitar_em": []
+    },
+    "instrucao_motor": "Alterne o tom ao longo dos slides: tensão do problema, alívio parcial, novo obstáculo, solução e fechamento positivo, sem manter o mesmo registro do início ao fim.",
+    "tipo_regra": "escrita"
+  },
+  {
+    "id": "pico-e-final",
+    "principio": "O pico e o final definem a lembrança",
+    "fonte": {
+      "autores": "Alaybek et al. (inclui Reeshad S. Dalal)",
+      "ano": 2022,
+      "titulo": "All's well that ends (and peaks) well? A meta-analysis of the peak-end rule and duration neglect",
+      "veiculo": "Organizational Behavior and Human Decision Processes 170",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0749597822000334",
+      "tipo": "peer_reviewed"
+    },
+    "achado": "Meta-análise com 174 tamanhos de efeito: o pico e o final de uma experiência pesam muito na avaliação retrospectiva (r cerca de 0,58), mais que o começo ou o pior momento, e a duração quase não importa. Base clássica: Kahneman e colegas (1993).",
+    "mecanismo": "A memória resume experiências por instantâneos marcantes, não pela média.",
+    "como_aplicar_post": "Garantir no carrossel um slide de pico (o dado mais chocante ou a virada) e terminar forte: frase-tese memorável, resultado ou recompensa, nunca um slide fraco de obrigado por ler. O CTA vem colado ao pico ou ao final forte.",
+    "quando_funciona": "Carrosséis e legendas longas, sequências de slides.",
+    "quando_nao_funciona": "Os estudos medem avaliação de experiências (dor, trabalho, eventos), não posts; a aplicação a carrossel é extrapolação razoável, não teste direto.",
+    "forca_evidencia": "media",
+    "verificado": true,
+    "camada": "ciencia",
+    "etiquetas": {
+      "redes": [
+        "instagram",
+        "linkedin"
+      ],
+      "formatos": [
+        "carrossel",
+        "documento_linkedin",
+        "texto_linkedin"
+      ],
+      "objetivos": [
+        "salvar",
+        "compartilhar"
+      ],
+      "parte": [
+        "estrutura",
+        "cta"
+      ],
+      "consciencia": [],
+      "evitar_em": []
+    },
+    "instrucao_motor": "Inclua um slide de pico com o dado mais forte ou a virada, termine com uma frase-tese memorável em vez de agradecimento e coloque o CTA logo após esse final.",
+    "tipo_regra": "escrita"
+  },
+  {
+    "id": "facilidade-de-processamento",
+    "principio": "Texto fácil de ler segura a atenção",
+    "fonte": {
+      "autores": "Jonah Berger; Wendy W. Moe; David A. Schweidel",
+      "ano": 2023,
+      "titulo": "What Holds Attention? Linguistic Drivers of Engagement",
+      "veiculo": "Journal of Marketing",
+      "url": "https://journals.sagepub.com/doi/10.1177/00222429231152880",
+      "tipo": "peer_reviewed"
+    },
+    "achado": "Em mais de 600 mil sessões de leitura de cerca de 35 mil textos, linguagem mais fácil de processar e emoções como ansiedade, empolgação e esperança mantiveram as pessoas lendo; tristeza fez parar. Pancer e colegas (2019, Journal of Consumer Psychology) acharam que posts mais legíveis recebem mais curtidas, comentários e compartilhamentos.",
+    "mecanismo": "Cada frase difícil é um ponto de saída; fluência gera sensação positiva que se transfere ao conteúdo.",
+    "como_aplicar_post": "Frases curtas, palavras comuns, uma ideia por slide, hierarquia visual clara. Em carrossel, poucas palavras por slide e fonte grande. Na legenda, parágrafos curtos.",
+    "quando_funciona": "Todos os formatos; crítico em carrossel lido no celular.",
+    "quando_nao_funciona": "Simplificar demais pode soar raso para públicos técnicos. Atrair o clique e segurar a leitura são coisas diferentes: a capa pode precisar de outra lógica.",
+    "forca_evidencia": "alta",
+    "verificado": true,
+    "camada": "ciencia",
+    "fontes_extras": [
+      {
+        "autores": "Daniel Kahneman",
+        "ano": 2011,
+        "titulo": "Thinking, Fast and Slow",
+        "veiculo": "Farrar, Straus and Giroux",
+        "url": "https://en.wikipedia.org/wiki/Thinking,_Fast_and_Slow",
+        "tipo": "livro",
+        "ideia": "Kahneman: texto fácil de processar parece mais verdadeiro e mais familiar."
+      }
+    ],
+    "etiquetas": {
+      "redes": [
+        "instagram",
+        "linkedin"
+      ],
+      "formatos": [
+        "carrossel",
+        "estatico",
+        "documento_linkedin",
+        "texto_linkedin"
+      ],
+      "objetivos": [
+        "alcance"
+      ],
+      "parte": [
+        "estrutura",
+        "visual",
+        "legenda"
+      ],
+      "consciencia": [],
+      "evitar_em": []
+    },
+    "instrucao_motor": "Use frases curtas e palavras comuns, uma ideia e poucas palavras por slide em fonte grande, e parágrafos de no máximo duas linhas na legenda.",
+    "tipo_regra": "escrita"
+  },
+  {
+    "id": "prova-social",
+    "principio": "Sinal inicial de aprovação puxa mais aprovação",
+    "fonte": {
+      "autores": "Lev Muchnik; Sinan Aral; Sean J. Taylor",
+      "ano": 2013,
+      "titulo": "Social Influence Bias: A Randomized Experiment",
+      "veiculo": "Science",
+      "url": "https://www.science.org/doi/10.1126/science.1240466",
+      "tipo": "peer_reviewed"
+    },
+    "achado": "Experimento aleatorizado num site de notícias: dar um voto positivo inicial a comentários aumentou a nota final em cerca de 25%; votos negativos iniciais foram corrigidos pelos usuários e não tiveram efeito líquido. Salganik, Dodds e Watts (2006, Science, 14.341 participantes) mostraram que influência social torna o sucesso mais desigual e menos previsível.",
+    "mecanismo": "Sinais de que outros aprovaram reduzem a incerteza e fazem as pessoas mudarem a própria avaliação para cima.",
+    "como_aplicar_post": "Mostrar prova social real no conteúdo (número de clientes, depoimento, print de resultado). Estimular as primeiras interações (responder rápido aos primeiros comentários). Aceitar que viral é em parte sorte e publicar com volume e constância em vez de apostar tudo num post.",
+    "quando_funciona": "Lançamentos, posts com depoimentos, perfis em crescimento.",
+    "quando_nao_funciona": "Prova social falsa ou comprada é antiética e detectável. Efeitos de norma descritiva nem sempre replicam: a réplica alemã do estudo das toalhas de hotel (PLOS ONE 2014) não confirmou a vantagem da norma social.",
+    "forca_evidencia": "alta",
+    "verificado": true,
+    "camada": "ciencia",
+    "fontes_extras": [
+      {
+        "autores": "Robert B. Cialdini",
+        "ano": 2021,
+        "titulo": "Influence, New and Expanded: The Psychology of Persuasion (original 1984)",
+        "veiculo": "Harper Business",
+        "url": "https://www.amazon.com/Influence-New-Expanded-Psychology-Persuasion/dp/0062937650",
+        "tipo": "livro",
+        "ideia": "Na incerteza, as pessoas decidem observando o comportamento dos outros, sobretudo de quem se parece com elas. A edição de 2021 acrescenta o princípio da unidade: identidade compartilhada ('somos do mesmo grupo') amplifica a influência."
+      }
+    ],
+    "aplicacoes_extras": [
+      "Mostrar clientes parecidos com o leitor (mesmo porte, cidade, setor) em vez de números abstratos. Depoimento com nome, rosto e contexto. Falar de 'nós, donos de pequena empresa' quando o founder é de fato do grupo."
+    ],
+    "etiquetas": {
+      "redes": [
+        "instagram",
+        "linkedin"
+      ],
+      "formatos": [
+        "carrossel",
+        "estatico",
+        "texto_linkedin"
+      ],
+      "objetivos": [
+        "gerar_clientes"
+      ],
+      "parte": [
+        "estrutura",
+        "visual"
+      ],
+      "consciencia": [
+        "consciente_da_solucao",
+        "consciente_do_produto",
+        "muito_consciente"
+      ],
+      "evitar_em": [
+        "medicina",
+        "odontologia",
+        "estetica",
+        "nutricao",
+        "psicologia",
+        "fisioterapia",
+        "advocacia"
+      ]
+    },
+    "instrucao_motor": "Inclua uma prova social real e verificável, como número de clientes atendidos, depoimento com nome ou print de resultado, sem inventar nem arredondar dados.",
+    "tipo_regra": "escrita"
+  },
+  {
+    "id": "lideranca-de-pensamento-b2b",
+    "principio": "No B2B, conteúdo que desafia premissas abre portas",
+    "fonte": {
+      "autores": "Edelman; LinkedIn",
+      "ano": 2025,
+      "titulo": "2025 B2B Thought Leadership Impact Report: Invisible Influence",
+      "veiculo": "Relatório Edelman-LinkedIn (pesquisa com 1.934 executivos)",
+      "url": "https://www.edelman.com/sites/g/files/aatuss191/files/2025-07/2025%20Edelman-LinkedIn%20B2B%20Thought%20Leadership%20Impact%20Report_FINAL.pdf",
+      "tipo": "relatorio"
+    },
+    "achado": "Segundo a pesquisa, 71% dos decisores ocultos confiam mais em thought leadership que em material de marketing, 86% preferem ideias que desafiam premissas a ideias que validam o que já pensam, 65% preferem tom humano e informal e 57% preferem conclusões rápidas a abordagens acadêmicas.",
+    "mecanismo": "Desafiar uma premissa prova capacidade de pensar e cria a lacuna de curiosidade; tom humano reduz a sensação de venda.",
+    "como_aplicar_post": "No LinkedIn, abrir com uma tese contrária ao consenso do setor, sustentar com dado ou caso, fechar com conclusão prática em uma frase. Escrever como pessoa, não como empresa.",
+    "quando_funciona": "LinkedIn, founders B2B, serviços profissionais, SaaS.",
+    "quando_nao_funciona": "Relatório encomendado por quem vende a plataforma, não revisado por pares, com autodeclaração dos respondentes. Contrarian sem fundamento queima credibilidade.",
+    "forca_evidencia": "baixa",
+    "verificado": true,
+    "camada": "ciencia",
+    "etiquetas": {
+      "redes": [
+        "linkedin"
+      ],
+      "formatos": [
+        "texto_linkedin",
+        "documento_linkedin"
+      ],
+      "objetivos": [
+        "autoridade",
+        "gerar_clientes"
+      ],
+      "parte": [
+        "gancho",
+        "estrutura",
+        "tom"
+      ],
+      "consciencia": [],
+      "evitar_em": []
+    },
+    "instrucao_motor": "Abra com uma tese contrária ao consenso do setor, sustente com um dado ou caso concreto e feche com uma conclusão prática em uma frase, escrita em primeira pessoa.",
+    "tipo_regra": "escrita"
+  },
+  {
+    "id": "berger-gatilhos",
+    "principio": "Gatilhos do cotidiano mantêm a ideia na cabeça",
+    "fonte": {
+      "autores": "Jonah Berger",
+      "ano": 2013,
+      "titulo": "Contagious: Why Things Catch On",
+      "veiculo": "Simon & Schuster",
+      "url": "https://brandgenetics.com/human-thinking/contagious-why-things-catch-on-speed-summary/",
+      "tipo": "livro"
+    },
+    "achado": "Ideias ligadas a estímulos frequentes do ambiente (um dia da semana, um momento do trabalho, um objeto) são lembradas e comentadas com mais frequência do que ideias sem âncora.",
+    "mecanismo": "Memória associativa: o estímulo recorrente ativa a ideia ligada a ele, gerando lembrança e conversa contínuas, não só um pico no lançamento.",
+    "como_aplicar_post": "Amarrar séries de conteúdo a momentos recorrentes do público ('fechamento do mês', 'segunda de manhã', 'antes da reunião com investidor'). Usar o gatilho literal na capa para que o post volte à mente quando o momento acontecer de novo.",
+    "quando_funciona": "Quando o gatilho é frequente e realmente faz parte da rotina do público alvo. Séries editoriais fixas se beneficiam muito.",
+    "quando_nao_funciona": "Gatilhos raros ou forçados não geram lembrança. Ligar a marca a um estímulo negativo pode associá-la a algo ruim.",
+    "forca_evidencia": "media",
+    "verificado": true,
+    "camada": "classicos",
+    "etiquetas": {
+      "redes": [
+        "instagram",
+        "linkedin"
+      ],
+      "formatos": [
+        "carrossel",
+        "estatico",
+        "texto_linkedin"
+      ],
+      "objetivos": [
+        "alcance"
+      ],
+      "parte": [
+        "capa",
+        "pauta"
+      ],
+      "consciencia": [],
+      "evitar_em": []
+    },
+    "instrucao_motor": "Cite na capa um momento recorrente da rotina do público, como o fechamento do mês ou a segunda de manhã, para que o post volte à mente nesse momento.",
+    "tipo_regra": "escrita"
+  },
+  {
+    "id": "heath-simples-nucleo",
+    "principio": "Simples: achar o núcleo e cortar o resto",
+    "fonte": {
+      "autores": "Chip Heath; Dan Heath",
+      "ano": 2007,
+      "titulo": "Made to Stick: Why Some Ideas Survive and Others Die",
+      "veiculo": "Random House",
+      "url": "https://en.wikipedia.org/wiki/Made_to_Stick",
+      "tipo": "livro"
+    },
+    "achado": "Ideias que grudam têm um núcleo único e priorizado, compacto como um provérbio. Simples aqui não é raso, é a mensagem mais importante destilada.",
+    "mecanismo": "Atenção e memória de trabalho são limitadas; uma ideia central clara é processada, lembrada e repetida. Muitas mensagens competem entre si e nenhuma fica.",
+    "como_aplicar_post": "Antes de escrever, definir em uma frase a única coisa que o leitor deve levar. Um post, uma ideia. A capa enuncia o núcleo; cada slide do carrossel serve a ele, e o que não serve sai.",
+    "quando_funciona": "Sempre que há risco de o founder querer dizer tudo de uma vez (produto, missão, prêmios).",
+    "quando_nao_funciona": "Simplificar demais temas técnicos pode soar condescendente ou impreciso para público especialista.",
+    "forca_evidencia": "media",
+    "verificado": true,
+    "camada": "classicos",
+    "etiquetas": {
+      "redes": [
+        "instagram",
+        "linkedin"
+      ],
+      "formatos": [
+        "carrossel",
+        "estatico",
+        "documento_linkedin",
+        "texto_linkedin"
+      ],
+      "objetivos": [
+        "compartilhar"
+      ],
+      "parte": [
+        "capa",
+        "estrutura"
+      ],
+      "consciencia": [],
+      "evitar_em": []
+    },
+    "instrucao_motor": "Defina a única ideia que o leitor deve levar, enuncie essa ideia na capa e corte todo slide ou parágrafo que não sirva a ela.",
+    "tipo_regra": "escrita"
+  },
+  {
+    "id": "heath-concreto",
+    "principio": "Concreto: imagens sensoriais vencem abstrações",
+    "fonte": {
+      "autores": "Chip Heath; Dan Heath",
+      "ano": 2007,
+      "titulo": "Made to Stick: Why Some Ideas Survive and Others Die",
+      "veiculo": "Random House",
+      "url": "https://www.goodreads.com/book/show/69242.Made_to_Stick",
+      "tipo": "livro"
+    },
+    "achado": "Ideias descritas com pessoas, objetos, ações e números palpáveis são entendidas e lembradas muito melhor do que conceitos abstratos como 'eficiência' ou 'inovação'.",
+    "mecanismo": "O concreto ativa mais ganchos de memória (visuais, sensoriais) e garante que todos entendam a mesma coisa.",
+    "como_aplicar_post": "Trocar o substantivo abstrato por uma cena: em vez de 'melhore seu atendimento', 'o cliente que esperou 3 dias por um orçamento'. Usar foto ou ilustração da situação real, não metáfora genérica de banco de imagem.",
+    "quando_funciona": "Em praticamente todo copy; especialmente para serviços B2B que tendem ao jargão.",
+    "quando_nao_funciona": "Excesso de detalhes irrelevantes dilui o núcleo; exemplo concreto muito específico pode afastar quem não se reconhece nele.",
+    "forca_evidencia": "media",
+    "verificado": true,
+    "camada": "classicos",
+    "etiquetas": {
+      "redes": [
+        "instagram",
+        "linkedin"
+      ],
+      "formatos": [
+        "carrossel",
+        "estatico",
+        "documento_linkedin",
+        "texto_linkedin"
+      ],
+      "objetivos": [
+        "compartilhar"
+      ],
+      "parte": [
+        "gancho",
+        "estrutura",
+        "visual"
+      ],
+      "consciencia": [],
+      "evitar_em": []
+    },
+    "instrucao_motor": "Troque cada conceito abstrato por uma cena concreta do cliente, com pessoa, tempo ou valor, como \"o cliente que esperou 3 dias por um orçamento\".",
+    "tipo_regra": "escrita"
+  },
+  {
+    "id": "heath-credivel",
+    "principio": "Credível: detalhes verificáveis e números em escala humana",
+    "fonte": {
+      "autores": "Chip Heath; Dan Heath",
+      "ano": 2007,
+      "titulo": "Made to Stick: Why Some Ideas Survive and Others Die",
+      "veiculo": "Random House",
+      "url": "https://www.goodreads.com/book/show/69242.Made_to_Stick",
+      "tipo": "livro"
+    },
+    "achado": "Credibilidade não precisa vir só de autoridade externa: detalhes vívidos, estatísticas traduzidas para a escala do leitor e credenciais testáveis pelo próprio público aumentam a crença.",
+    "mecanismo": "Detalhe específico sinaliza que quem fala conhece o assunto de perto; uma prova que o leitor pode checar sozinho remove a necessidade de confiar.",
+    "como_aplicar_post": "Traduzir números grandes para o dia a dia do público ('R$ 40 mil por ano é um funcionário a mais'). Mostrar print, planilha ou antes e depois real. Propor um teste que o leitor faz em 5 minutos.",
+    "quando_funciona": "Afirmações ousadas, temas com ceticismo alto, marcas novas sem reputação.",
+    "quando_nao_funciona": "Dados inventados ou arredondados demais são percebidos e destroem a confiança; prints de faturamento podem soar ostentação.",
+    "forca_evidencia": "media",
+    "verificado": true,
+    "camada": "classicos",
+    "etiquetas": {
+      "redes": [
+        "instagram",
+        "linkedin"
+      ],
+      "formatos": [
+        "carrossel",
+        "estatico",
+        "documento_linkedin",
+        "texto_linkedin"
+      ],
+      "objetivos": [
+        "autoridade",
+        "gerar_clientes"
+      ],
+      "parte": [
+        "estrutura"
+      ],
+      "consciencia": [
+        "consciente_da_solucao",
+        "consciente_do_produto"
+      ],
+      "evitar_em": [
+        "medicina",
+        "odontologia",
+        "estetica",
+        "nutricao",
+        "financas-pessoais",
+        "fintech"
+      ]
+    },
+    "instrucao_motor": "Traduza ao menos um número grande para a escala do dia a dia do leitor e inclua um detalhe verificável ou um teste que ele consiga fazer em 5 minutos.",
+    "tipo_regra": "escrita"
+  },
+  {
+    "id": "heath-maldicao-conhecimento",
+    "principio": "Maldição do conhecimento: o especialista esquece o que é não saber",
+    "fonte": {
+      "autores": "Chip Heath; Dan Heath",
+      "ano": 2007,
+      "titulo": "Made to Stick: Why Some Ideas Survive and Others Die",
+      "veiculo": "Random House",
+      "url": "https://law.temple.edu/aer/2021/03/02/brain-lessons-tappers-and-the-curse-of-knowledge/",
+      "tipo": "livro"
+    },
+    "achado": "Quem domina um assunto superestima o quanto os outros entendem. No experimento de Elizabeth Newton citado no livro, quem batucava músicas previa que metade dos ouvintes acertaria; quase ninguém acertou.",
+    "mecanismo": "Depois que se sabe algo, é difícil simular a mente de quem não sabe; o autor preenche lacunas sem perceber e escreve abstrato e cheio de jargão.",
+    "como_aplicar_post": "Revisar cada post com a pergunta: um cliente que nunca ouviu falar da empresa entende a capa em 2 segundos? Eliminar siglas e termos internos, definir o problema nas palavras do cliente, não do founder.",
+    "quando_funciona": "Especialmente útil para founders técnicos, SaaS, serviços profissionais.",
+    "quando_nao_funciona": "Em conteúdo para pares especialistas, explicar o óbvio demais reduz autoridade; calibrar pelo público alvo real.",
+    "forca_evidencia": "alta",
+    "verificado": true,
+    "camada": "classicos",
+    "etiquetas": {
+      "redes": [
+        "instagram",
+        "linkedin"
+      ],
+      "formatos": [
+        "carrossel",
+        "estatico",
+        "documento_linkedin",
+        "texto_linkedin"
+      ],
+      "objetivos": [
+        "alcance"
+      ],
+      "parte": [
+        "capa",
+        "tom"
+      ],
+      "consciencia": [],
+      "evitar_em": []
+    },
+    "instrucao_motor": "Elimine siglas e termos internos e descreva o problema nas palavras do cliente, de modo que alguém que não conhece a empresa entenda a capa em 2 segundos.",
+    "tipo_regra": "guarda"
+  },
+  {
+    "id": "cialdini-reciprocidade",
+    "principio": "Reciprocidade: dar primeiro gera vontade de retribuir",
+    "fonte": {
+      "autores": "Robert B. Cialdini",
+      "ano": 2021,
+      "titulo": "Influence, New and Expanded: The Psychology of Persuasion (original 1984)",
+      "veiculo": "Harper Business",
+      "url": "https://www.harpercollins.ca/9780063097797/influence-new-and-expanded/",
+      "tipo": "livro"
+    },
+    "achado": "Pessoas se sentem obrigadas a devolver favores. O efeito é maior quando o que se dá é significativo, inesperado e personalizado.",
+    "mecanismo": "Norma social universal de troca; receber algo valioso sem pedir cria uma dívida psicológica e simpatia.",
+    "como_aplicar_post": "Entregar o melhor conhecimento de graça no carrossel, completo, sem esconder a parte útil atrás de 'chama no direct'. O pedido (seguir, agendar, comprar) vem só depois da entrega e de forma proporcional.",
+    "quando_funciona": "Conteúdo educativo de alto valor, modelos e ferramentas prontos, diagnósticos gratuitos.",
+    "quando_nao_funciona": "Brinde percebido como isca manipulativa gera rejeição; pedir algo grande logo após um favor pequeno quebra a norma.",
+    "forca_evidencia": "alta",
+    "verificado": true,
+    "camada": "classicos",
+    "fontes_extras": [
+      {
+        "autores": "Alex Hormozi",
+        "ano": 2023,
+        "titulo": "$100M Leads",
+        "veiculo": "Livro e podcast The Game",
+        "url": "https://manassaloi.com/booksummaries/2025/07/27/million-leads-hormozi.html",
+        "tipo": "livro",
+        "ideia": "A regra é entregar valor de graça até o público pedir para comprar, com proporção de vários conteúdos de valor para cada pedido (referência de 3 a 4 para 1 em mídias maduras, mais doação em plataformas em crescimento). Lema: \"Give away the secrets, sell the implementation.\""
+      }
+    ],
+    "aplicacoes_extras": [
+      "Planejar o calendário com no máximo 1 post de oferta para cada 4 ou mais de valor. Nos carrosséis de valor, ensinar o método inteiro; o CTA final aponta para o próximo passo de implementação (DM, diagnóstico, ferramenta) sem esconder conteúdo."
+    ],
+    "etiquetas": {
+      "redes": [
+        "instagram",
+        "linkedin"
+      ],
+      "formatos": [
+        "carrossel",
+        "documento_linkedin",
+        "texto_linkedin"
+      ],
+      "objetivos": [
+        "salvar",
+        "gerar_clientes"
+      ],
+      "parte": [
+        "estrutura",
+        "cta"
+      ],
+      "consciencia": [],
+      "evitar_em": []
+    },
+    "instrucao_motor": "Entregue o conteúdo útil completo dentro do post, sem esconder a parte principal atrás de \"chama no direct\", e faça qualquer pedido só depois da entrega.",
+    "tipo_regra": "escrita"
+  },
+  {
+    "id": "cialdini-autoridade",
+    "principio": "Autoridade: sinais de expertise legítima encurtam a decisão",
+    "fonte": {
+      "autores": "Robert B. Cialdini",
+      "ano": 2021,
+      "titulo": "Influence, New and Expanded: The Psychology of Persuasion (original 1984)",
+      "veiculo": "Harper Business",
+      "url": "https://www.amazon.com/Influence-New-Expanded-Psychology-Persuasion/dp/0062937650",
+      "tipo": "livro"
+    },
+    "achado": "Tendemos a seguir quem demonstra conhecimento ou credencial. Cialdini também mostra que admitir uma fraqueza antes de apresentar a força aumenta a confiança percebida.",
+    "mecanismo": "Delegar o julgamento a especialistas economiza esforço; reconhecer limitações sinaliza honestidade e torna os pontos fortes mais críveis.",
+    "como_aplicar_post": "Mostrar a credencial pela prática (anos operando, casos resolvidos, dados próprios) em vez de títulos vazios. Usar o formato 'o que não fazemos bem / o que fazemos melhor que todos'.",
+    "quando_funciona": "Serviços de confiança (saúde, finanças, jurídico, consultoria) e temas técnicos.",
+    "quando_nao_funciona": "Autoridade autoproclamada ('o maior especialista do Brasil') gera desconfiança; credencial irrelevante para o tema não convence.",
+    "forca_evidencia": "media",
+    "verificado": true,
+    "camada": "classicos",
+    "etiquetas": {
+      "redes": [
+        "instagram",
+        "linkedin"
+      ],
+      "formatos": [
+        "carrossel",
+        "estatico",
+        "documento_linkedin",
+        "texto_linkedin"
+      ],
+      "objetivos": [
+        "autoridade"
+      ],
+      "parte": [
+        "estrutura",
+        "tom"
+      ],
+      "consciencia": [],
+      "evitar_em": [
+        "medicina",
+        "odontologia",
+        "advocacia"
+      ]
+    },
+    "instrucao_motor": "Mostre a autoridade pela prática, citando anos de operação, casos resolvidos ou dado próprio, em vez de títulos ou adjetivos sobre si mesmo.",
+    "tipo_regra": "escrita"
+  },
+  {
+    "id": "cialdini-pre-suasao",
+    "principio": "Pré-suasão: o que é focal vira importante",
+    "fonte": {
+      "autores": "Robert B. Cialdini",
+      "ano": 2016,
+      "titulo": "Pre-Suasion: A Revolutionary Way to Influence and Persuade",
+      "veiculo": "Simon & Schuster",
+      "url": "https://www.amazon.com/Pre-Suasion-Revolutionary-Way-Influence-Persuade/dp/1501109790",
+      "tipo": "livro"
+    },
+    "achado": "O que se coloca em foco logo antes da mensagem muda como ela é recebida: aquilo em que a atenção está passa a parecer mais importante e mais causal. Elementos autorrelevantes, inacabados ou misteriosos prendem a atenção.",
+    "mecanismo": "Atenção é seletiva e o foco momentâneo ativa associações que preparam a decisão seguinte.",
+    "como_aplicar_post": "Abrir o carrossel colocando em foco o problema ou a pergunta certa antes de apresentar a solução ('você se considera um gestor organizado?'). Na capa, usar o leitor como sujeito (autorrelevância) e deixar algo inacabado que o próximo slide completa.",
+    "quando_funciona": "Posts que preparam uma oferta, conteúdos de reposicionamento, lançamentos.",
+    "quando_nao_funciona": "Vários estudos de priming citados nesse campo tiveram dificuldade de replicação; usar como orientação de enquadramento, não como efeito garantido. Preparação manipuladora destrói confiança, ponto que o próprio autor enfatiza.",
+    "forca_evidencia": "media",
+    "verificado": true,
+    "camada": "classicos",
+    "etiquetas": {
+      "redes": [
+        "instagram",
+        "linkedin"
+      ],
+      "formatos": [
+        "carrossel",
+        "documento_linkedin"
+      ],
+      "objetivos": [
+        "alcance",
+        "gerar_clientes"
+      ],
+      "parte": [
+        "gancho",
+        "capa"
+      ],
+      "consciencia": [],
+      "evitar_em": []
+    },
+    "instrucao_motor": "Na capa, faça do leitor o sujeito da frase e deixe algo inacabado que o slide 2 completa, colocando o problema em foco antes de apresentar a solução.",
+    "tipo_regra": "escrita"
+  },
+  {
+    "id": "schwartz-niveis-consciencia",
+    "principio": "Escreva para o nível de consciência do leitor",
+    "fonte": {
+      "autores": "Eugene M. Schwartz",
+      "ano": 1966,
+      "titulo": "Breakthrough Advertising",
+      "veiculo": "Prentice-Hall",
+      "url": "https://openlibrary.org/books/OL5983378M/Breakthrough_advertising",
+      "tipo": "livro"
+    },
+    "achado": "O público está em um de cinco estágios: inconsciente do problema, consciente do problema, consciente da solução, consciente do produto ou totalmente consciente. A abertura do anúncio muda conforme o estágio, e o texto canaliza um desejo que já existe em vez de criá-lo.",
+    "mecanismo": "Começar onde o leitor está gera reconhecimento imediato; falar de produto para quem nem sabe que tem o problema não conecta.",
+    "como_aplicar_post": "Definir o estágio antes do gancho. Público frio: capa sobre o sintoma ou a situação, sem citar produto. Consciente do problema: nomear a dor e prometer caminho. Consciente do produto: comparação, prova e oferta direta. Variar a mistura de posts no calendário por estágio.",
+    "quando_funciona": "Planejamento de calendário e de funil; especialmente útil em perfis pequenos com audiência mista.",
+    "quando_nao_funciona": "É um modelo de praticante de resposta direta, sem validação experimental publicada; os estágios são contínuos, não caixas exatas.",
+    "forca_evidencia": "baixa",
+    "verificado": true,
+    "camada": "classicos",
+    "etiquetas": {
+      "redes": [
+        "instagram",
+        "linkedin"
+      ],
+      "formatos": [
+        "carrossel",
+        "estatico",
+        "documento_linkedin",
+        "texto_linkedin"
+      ],
+      "objetivos": [
+        "gerar_clientes"
+      ],
+      "parte": [
+        "gancho",
+        "capa"
+      ],
+      "consciencia": [],
+      "evitar_em": []
+    },
+    "instrucao_motor": "Ajuste a capa ao estágio do público: para público frio fale do sintoma sem citar produto, para quem conhece a dor prometa um caminho, para quem conhece o produto traga comparação e oferta.",
+    "tipo_regra": "escrita"
+  },
+  {
+    "id": "schwartz-sofisticacao-mercado",
+    "principio": "Sofisticação de mercado: promessa saturada pede mecanismo novo",
+    "fonte": {
+      "autores": "Eugene M. Schwartz",
+      "ano": 1966,
+      "titulo": "Breakthrough Advertising",
+      "veiculo": "Prentice-Hall",
+      "url": "https://selzee.com/eugene-schwartz-5-levels-of-awareness",
+      "tipo": "livro"
+    },
+    "achado": "Quanto mais um público já ouviu promessas parecidas, menos a promessa direta funciona. Em mercados saturados é preciso ampliar a promessa, explicar um mecanismo novo ou trocar para identificação com o leitor.",
+    "mecanismo": "Habituação: a mesma afirmação repetida por muitos concorrentes perde novidade e credibilidade; um 'como' novo devolve a atenção.",
+    "como_aplicar_post": "Em nichos saturados (marketing, produtividade, emagrecimento), não abrir com 'aumente suas vendas'. Abrir com o mecanismo específico ('o roteiro de 3 perguntas que usamos no orçamento') ou com a identidade do leitor ('para quem já testou tráfego pago e se frustrou').",
+    "quando_funciona": "Categorias com muitos concorrentes falando a mesma coisa nas redes.",
+    "quando_nao_funciona": "Em mercados novos, rodeios e mecanismos complexos atrapalham; ali a promessa simples e direta ainda funciona. Evidência de praticante.",
+    "forca_evidencia": "baixa",
+    "verificado": true,
+    "camada": "classicos",
+    "etiquetas": {
+      "redes": [
+        "instagram",
+        "linkedin"
+      ],
+      "formatos": [
+        "carrossel",
+        "estatico",
+        "documento_linkedin",
+        "texto_linkedin"
+      ],
+      "objetivos": [
+        "alcance",
+        "gerar_clientes"
+      ],
+      "parte": [
+        "gancho",
+        "capa"
+      ],
+      "consciencia": [
+        "consciente_da_solucao",
+        "consciente_do_produto"
+      ],
+      "evitar_em": []
+    },
+    "instrucao_motor": "Não abra com promessa genérica como \"aumente suas vendas\"; abra com o mecanismo específico ou com a identidade de quem já tentou as soluções comuns e se frustrou.",
+    "tipo_regra": "escrita"
+  },
+  {
+    "id": "ogilvy-titulo-carrega-o-anuncio",
+    "principio": "O título faz a maior parte do trabalho",
+    "fonte": {
+      "autores": "David Ogilvy",
+      "ano": 1983,
+      "titulo": "Ogilvy on Advertising",
+      "veiculo": "Crown Publishers",
+      "url": "https://www.tandfonline.com/doi/abs/10.1080/00913367.1983.10672865",
+      "tipo": "livro"
+    },
+    "achado": "Segundo dados de leitura que Ogilvy cita, muito mais gente lê o título do que o corpo do texto, cerca de cinco vezes. Títulos que prometem benefício, trazem notícia e são específicos vencem os criativos e vagos.",
+    "mecanismo": "A maioria decide em segundos se continua; se o título não seleciona o público e promete algo, o resto não é lido.",
+    "como_aplicar_post": "Tratar a capa do carrossel e a primeira linha da legenda como o título: gastar nelas a maior parte do esforço, escrever várias versões, preferir benefício concreto e informação nova a jogos de palavras.",
+    "quando_funciona": "Feed com rolagem rápida, onde a capa é a única coisa vista pela maioria.",
+    "quando_nao_funciona": "Os números vêm de leitura de mídia impressa do século XX; a proporção exata não se transfere, só a lógica. Trocadilho pode funcionar em marcas com tom estabelecido.",
+    "forca_evidencia": "baixa",
+    "verificado": true,
+    "camada": "classicos",
+    "etiquetas": {
+      "redes": [
+        "instagram",
+        "linkedin"
+      ],
+      "formatos": [
+        "carrossel",
+        "estatico",
+        "documento_linkedin",
+        "texto_linkedin"
+      ],
+      "objetivos": [
+        "alcance"
+      ],
+      "parte": [
+        "capa",
+        "gancho",
+        "legenda"
+      ],
+      "consciencia": [],
+      "evitar_em": []
+    },
+    "instrucao_motor": "Escreva a capa e a primeira linha da legenda com um benefício concreto ou uma informação nova, sem trocadilho, e gere várias versões antes de escolher a final.",
+    "tipo_regra": "escrita"
+  },
+  {
+    "id": "hopkins-especificidade",
+    "principio": "Especificidade: números exatos convencem, generalidades escorregam",
+    "fonte": {
+      "autores": "Claude C. Hopkins",
+      "ano": 1923,
+      "titulo": "Scientific Advertising",
+      "veiculo": "edição original de 1923, hoje em domínio público",
+      "url": "https://en.wikipedia.org/wiki/Scientific_Advertising",
+      "tipo": "livro"
+    },
+    "achado": "Hopkins defendia que afirmações vagas são ignoradas, enquanto fatos e números precisos são levados a sério. Também pregava medir tudo e tratar o anúncio como vendedor impresso, com testes de versões.",
+    "mecanismo": "Um número exato parece medido, não inventado; generalidades soam como exagero de propaganda e são descontadas pelo leitor.",
+    "como_aplicar_post": "Na capa e nos slides, trocar 'muito mais rápido' por '37% menos tempo' e 'vários clientes' por '214 clientes'.Testar duas capas do mesmo conteúdo e manter a que vencer.",
+    "quando_funciona": "Resultados, comparações, prazos, preços, processos.",
+    "quando_nao_funciona": "Número falso ou não comprovável é risco jurídico e de reputação; precisão excessiva em tema emocional pode esfriar o texto.",
+    "forca_evidencia": "baixa",
+    "verificado": true,
+    "camada": "classicos",
+    "etiquetas": {
+      "redes": [
+        "instagram",
+        "linkedin"
+      ],
+      "formatos": [
+        "carrossel",
+        "estatico",
+        "documento_linkedin",
+        "texto_linkedin"
+      ],
+      "objetivos": [
+        "autoridade"
+      ],
+      "parte": [
+        "capa",
+        "estrutura"
+      ],
+      "consciencia": [],
+      "evitar_em": []
+    },
+    "instrucao_motor": "Troque toda expressão vaga por número exato, como \"37% menos tempo\" no lugar de \"muito mais rápido\", usando apenas dados reais do cliente.",
+    "tipo_regra": "escrita"
+  },
+  {
+    "id": "caples-titulos-testados",
+    "principio": "Títulos testados: interesse próprio primeiro, depois novidade e curiosidade",
+    "fonte": {
+      "autores": "John Caples",
+      "ano": 1932,
+      "titulo": "Tested Advertising Methods",
+      "veiculo": "Harper & Brothers (1a edição, 1932)",
+      "url": "https://en.wikipedia.org/wiki/John_Caples",
+      "tipo": "livro"
+    },
+    "achado": "A partir de testes de cupom de resposta direta, Caples concluiu que os títulos mais fortes apelam ao interesse próprio do leitor, depois à novidade; curiosidade sozinha costuma perder, mas combinada com benefício funciona.",
+    "mecanismo": "O leitor pergunta 'o que eu ganho com isso'; curiosidade sem promessa atrai os curiosos, não os compradores.",
+    "como_aplicar_post": "Capa que combina benefício e curiosidade ('Como cortamos 2 dias do fechamento sem contratar ninguém'). Formatos clássicos dele seguem úteis: 'Como...', 'Por que...', 'Você comete estes erros em...?'. Rodar variações de capa e aprender com os dados.",
+    "quando_funciona": "Posts com objetivo de clique, salvamento ou lead.",
+    "quando_nao_funciona": "Os testes são de mídia impressa e mala direta; plataformas atuais recompensam outros sinais (retenção, compartilhamento). Fórmula repetida demais vira clichê no nicho.",
+    "forca_evidencia": "baixa",
+    "verificado": true,
+    "camada": "classicos",
+    "etiquetas": {
+      "redes": [
+        "instagram",
+        "linkedin"
+      ],
+      "formatos": [
+        "carrossel",
+        "estatico",
+        "documento_linkedin",
+        "texto_linkedin"
+      ],
+      "objetivos": [
+        "alcance"
+      ],
+      "parte": [
+        "capa",
+        "gancho"
+      ],
+      "consciencia": [],
+      "evitar_em": []
+    },
+    "instrucao_motor": "Na capa, combine um benefício de interesse próprio do leitor com um elemento de curiosidade, como \"Como cortamos 2 dias do fechamento sem contratar ninguém\".",
+    "tipo_regra": "escrita"
+  },
+  {
+    "id": "sugarman-escorregador",
+    "principio": "Escorregador: cada frase existe para fazer ler a próxima",
+    "fonte": {
+      "autores": "Joseph Sugarman",
+      "ano": 2007,
+      "titulo": "The Adweek Copywriting Handbook",
+      "veiculo": "John Wiley & Sons",
+      "url": "https://www.wiley.com/en-us/shop/general-introductory-business-management/the-adweek-copywriting-handbook-the-ultimate-guide-to-writing-powerful-advertising-and-marketing-copy-from-one-of-america's-top-copywriters-p-9780470051245",
+      "tipo": "livro"
+    },
+    "achado": "O título só precisa fazer ler a primeira frase, que só precisa fazer ler a segunda. Frases iniciais curtas e 'sementes de curiosidade' no fim dos blocos mantêm o leitor descendo.",
+    "mecanismo": "Baixo atrito inicial e pequenos ganchos sucessivos aproveitam o compromisso crescente: quanto mais a pessoa lê, mais tende a terminar.",
+    "como_aplicar_post": "No carrossel, cada slide termina puxando o próximo (pergunta aberta, 'mas tem um detalhe', número do passo seguinte). Na legenda, primeira linha curtíssima antes do 'mais', frases curtas no início.",
+    "quando_funciona": "Carrosséis longos e legendas do LinkedIn, onde a retenção pelos slides pesa.",
+    "quando_nao_funciona": "Ganchos artificiais em todo slide cansam e soam manipulação. Evidência de praticante de resposta direta, não de experimento controlado.",
+    "forca_evidencia": "baixa",
+    "verificado": true,
+    "camada": "classicos",
+    "etiquetas": {
+      "redes": [
+        "instagram",
+        "linkedin"
+      ],
+      "formatos": [
+        "carrossel",
+        "estatico",
+        "documento_linkedin",
+        "texto_linkedin"
+      ],
+      "objetivos": [
+        "alcance"
+      ],
+      "parte": [
+        "estrutura",
+        "legenda"
+      ],
+      "consciencia": [],
+      "evitar_em": []
+    },
+    "instrucao_motor": "Termine cada slide com algo que puxe o próximo (pergunta aberta, \"mas tem um detalhe\" ou o número do passo seguinte) e deixe a primeira linha da legenda curtíssima.",
+    "tipo_regra": "escrita"
+  },
+  {
+    "id": "halbert-multidao-faminta",
+    "principio": "Multidão faminta: público com fome vale mais que copy brilhante",
+    "fonte": {
+      "autores": "Gary C. Halbert",
+      "ano": 2013,
+      "titulo": "The Boron Letters (cartas escritas em 1984)",
+      "veiculo": "edição independente organizada por Bond Halbert (CreateSpace)",
+      "url": "https://www.thegaryhalbertletter.com/newsletters/direct_marketing_to_a_starving_crowd.htm",
+      "tipo": "livro"
+    },
+    "achado": "A maior vantagem de quem vende não é produto, preço ou texto, mas um público que já quer muito aquilo. Escolher o público certo vem antes de escrever.",
+    "mecanismo": "Copy canaliza demanda existente; com desejo alto, até mensagens medianas convertem, e sem ele nada converte.",
+    "como_aplicar_post": "Antes do gancho, escolher o recorte de público com dor ativa e urgente (ex.: 'dono de restaurante que acabou de perder o gerente'). Escrever a capa para esse recorte específico, mesmo que reduza o alcance bruto.",
+    "quando_funciona": "Perfis de negócio que precisam de cliente, não só de seguidor; nichos com dor clara.",
+    "quando_nao_funciona": "Recorte estreito demais limita crescimento de audiência; opinião de praticante, sem teste formal. A analogia original se refere a mala direta, não a algoritmos.",
+    "forca_evidencia": "baixa",
+    "verificado": true,
+    "camada": "classicos",
+    "etiquetas": {
+      "redes": [
+        "instagram",
+        "linkedin"
+      ],
+      "formatos": [
+        "carrossel",
+        "estatico",
+        "documento_linkedin",
+        "texto_linkedin"
+      ],
+      "objetivos": [
+        "gerar_clientes"
+      ],
+      "parte": [
+        "capa",
+        "pauta"
+      ],
+      "consciencia": [
+        "consciente_do_problema"
+      ],
+      "evitar_em": []
+    },
+    "instrucao_motor": "Escreva a capa para um recorte de público com dor ativa e urgente, nomeando a situação dele, como \"dono de restaurante que acabou de perder o gerente\".",
+    "tipo_regra": "escrita"
+  },
+  {
+    "id": "kahneman-facilidade-e-perda",
+    "principio": "Aversão à perda: perder pesa mais que ganhar",
+    "fonte": {
+      "autores": "Daniel Kahneman",
+      "ano": 2011,
+      "titulo": "Thinking, Fast and Slow",
+      "veiculo": "Farrar, Straus and Giroux",
+      "url": "https://en.wikipedia.org/wiki/Thinking,_Fast_and_Slow",
+      "tipo": "livro"
+    },
+    "achado": "O que é fácil de ler e familiar tende a parecer mais verdadeiro (facilidade cognitiva, efeito de verdade pela repetição). E perdas pesam mais do que ganhos equivalentes, então o enquadramento muda a decisão.",
+    "mecanismo": "O sistema rápido usa a fluência como pista de verdade e familiaridade; a assimetria de perdas é um traço robusto da tomada de decisão.",
+    "como_aplicar_post": "Fonte grande e legível, alto contraste, uma ideia por slide, palavras comuns. Repetir a tese central com as mesmas palavras ao longo da série. Testar enquadrar o problema como o que o leitor está perdendo hoje ('R$ 3 mil por mês saem pelo ralo') contra o que ganharia.",
+    "quando_funciona": "Mensagens que precisam ser entendidas e aceitas em segundos no feed.",
+    "quando_nao_funciona": "O capítulo de priming do livro tem baixa replicabilidade, admitida pelo autor; usar só as partes robustas. Medo de perda exagerado soa alarmista. Fluência também faz acreditar em erros, o que traz responsabilidade ética. A direção do efeito é robusta, mas a magnitude é contestada (Gal e Rucker 2018). A parte de facilidade de leitura está no item de facilidade de processamento.",
+    "forca_evidencia": "media",
+    "verificado": true,
+    "camada": "classicos",
+    "etiquetas": {
+      "redes": [
+        "instagram",
+        "linkedin"
+      ],
+      "formatos": [
+        "carrossel",
+        "estatico",
+        "documento_linkedin",
+        "texto_linkedin"
+      ],
+      "objetivos": [
+        "gerar_clientes"
+      ],
+      "parte": [
+        "gancho",
+        "capa"
+      ],
+      "consciencia": [
+        "consciente_do_problema"
+      ],
+      "evitar_em": [
+        "medicina",
+        "odontologia",
+        "estetica",
+        "nutricao",
+        "psicologia",
+        "fisioterapia",
+        "farmacia",
+        "healthtech",
+        "financas-pessoais",
+        "fintech",
+        "seguros",
+        "maternidade-infantil"
+      ]
+    },
+    "instrucao_motor": "Enquadre o problema como o que o leitor está perdendo hoje, com um valor concreto e verdadeiro, como \"R$ 3 mil por mês saem pelo ralo\", em vez do que ganharia.",
+    "tipo_regra": "escrita"
+  },
+  {
+    "id": "sharp-ativos-distintivos",
+    "principio": "Ativos distintivos e consistência constroem lembrança de marca",
+    "fonte": {
+      "autores": "Byron Sharp",
+      "ano": 2010,
+      "titulo": "How Brands Grow: What Marketers Don't Know",
+      "veiculo": "Oxford University Press",
+      "url": "https://www.prasidpathak.com/writing/understanding-byron-sharp-how-brands-grow-for-startups",
+      "tipo": "livro"
+    },
+    "achado": "Marcas crescem ao ficar fáceis de lembrar e reconhecer para muita gente, o que depende de ativos distintivos (cores, formato, frase, personagem) repetidos com consistência, mais do que de mensagens persuasivas pontuais.",
+    "mecanismo": "Estruturas de memória se formam por exposição repetida a pistas consistentes; a pista reconhecível liga o conteúdo à marca mesmo em rolagem rápida.",
+    "como_aplicar_post": "Manter template visual fixo de capa (cor, tipografia, posição do logo ou do rosto do founder) e um bordão ou formato de série. A marca deve ser identificável na capa sem ler o nome.",
+    "quando_funciona": "Perfis que publicam com frequência e querem que o crescimento de seguidores vire lembrança de marca.",
+    "quando_nao_funciona": "Base empírica vem sobretudo de bens de consumo de massa (Ehrenberg-Bass); aplicação a nichos B2B pequenos é extrapolação. Template rígido demais pode cansar e reduzir o efeito de novidade.",
+    "forca_evidencia": "media",
+    "verificado": true,
+    "camada": "classicos",
+    "etiquetas": {
+      "redes": [
+        "instagram",
+        "linkedin"
+      ],
+      "formatos": [
+        "carrossel",
+        "estatico",
+        "documento_linkedin"
+      ],
+      "objetivos": [
+        "autoridade"
+      ],
+      "parte": [
+        "visual",
+        "capa"
+      ],
+      "consciencia": [],
+      "evitar_em": []
+    },
+    "instrucao_motor": "Aplique na capa o template fixo da marca, com a mesma cor, tipografia e posição do logo ou do rosto do founder, e o nome da série quando houver.",
+    "tipo_regra": "escrita"
+  },
+  {
+    "id": "godin-vaca-roxa",
+    "principio": "Vaca roxa: ser notável é a única forma de não ser ignorado",
+    "fonte": {
+      "autores": "Seth Godin",
+      "ano": 2003,
+      "titulo": "Purple Cow: Transform Your Business by Being Remarkable",
+      "veiculo": "Portfolio",
+      "url": "https://en.wikipedia.org/wiki/Purple_Cow:_Transform_Your_Business_by_Being_Remarkable",
+      "tipo": "livro"
+    },
+    "achado": "Com mercados saturados de anúncios, o que é seguro e correto fica invisível. Só o que vale a pena comentar, por ser diferente de verdade, gera boca a boca.",
+    "mecanismo": "Atenção é escassa e o cérebro filtra o previsível; o notável vira assunto e se espalha sozinho entre os primeiros adeptos.",
+    "como_aplicar_post": "Antes de publicar, perguntar se alguém comentaria isso com um colega. Preferir uma posição própria e defendida, um formato diferente do padrão do nicho ou um bastidor que concorrentes não mostram, a mais um post correto e genérico.",
+    "quando_funciona": "Nichos em que todos publicam o mesmo tipo de conteúdo; marcas pequenas que não podem comprar alcance.",
+    "quando_nao_funciona": "Opinião de praticante, sem teste formal. Ser diferente sem relevância para o público é só ruído; polêmica gratuita traz atenção mas não confiança.",
+    "forca_evidencia": "baixa",
+    "verificado": true,
+    "camada": "classicos",
+    "fontes_extras": [
+      {
+        "autores": "Jimmy Donaldson (MrBeast); leitura de Shaan Puri",
+        "ano": 2024,
+        "titulo": "How to Succeed in MrBeast Production / Lessons from MrBeast's leaked memo",
+        "veiculo": "PDF vazado e ensaio em shaanpuri.com",
+        "url": "https://www.shaanpuri.com/essays/mrbeast-leaked-memo",
+        "tipo": "documento",
+        "ideia": "O documento pede momentos que nenhum outro criador consegue fazer, como entregar uma casa de guindaste aos 30 segundos de vídeo. A diferenciação vem do que é exclusivo, não do acabamento."
+      }
+    ],
+    "aplicacoes_extras": [
+      "Todo carrossel de founder deve conter pelo menos um ativo que só aquela empresa tem: número interno, print de dashboard, bastidor de decisão, erro real com custo, depoimento de cliente identificado. Posicionar esse ativo cedo (slide 2 ou 3)."
+    ],
+    "etiquetas": {
+      "redes": [
+        "instagram",
+        "linkedin"
+      ],
+      "formatos": [
+        "carrossel",
+        "estatico",
+        "documento_linkedin",
+        "texto_linkedin"
+      ],
+      "objetivos": [
+        "compartilhar",
+        "alcance"
+      ],
+      "parte": [
+        "pauta",
+        "tom"
+      ],
+      "consciencia": [],
+      "evitar_em": []
+    },
+    "instrucao_motor": "Defenda uma posição própria ou mostre um bastidor que concorrentes não mostram, algo que o leitor comentaria com um colega, em vez de um conselho correto e genérico.",
+    "tipo_regra": "escrita"
+  },
+  {
+    "id": "mrbeast-capa-e-promessa-cumprida",
+    "principio": "A capa define a promessa e o conteúdo tem de cumpri-la",
+    "fonte": {
+      "autores": "Jimmy Donaldson (MrBeast)",
+      "ano": 2024,
+      "titulo": "How to Succeed in MrBeast Production (documento interno vazado)",
+      "veiculo": "PDF público, repercutido por Simon Willison e Shaan Puri",
+      "url": "https://simonwillison.net/2024/Sep/15/how-to-succeed-in-mrbeast-production/",
+      "tipo": "documento"
+    },
+    "achado": "O documento trata título e thumbnail como a primeira decisão da produção: tudo depois serve para entregar o que a capa prometeu. Se a pessoa sente que a capa enganou, abandona, e isso derruba a distribuição. Também pede enquadramento extremo e simples, como em \"The more extreme the better\".",
+    "mecanismo": "O clique é ganho pela expectativa criada na capa; a retenção depende de a expectativa ser confirmada logo. Promessa forte e não cumprida gera abandono, que o algoritmo lê como conteúdo ruim.",
+    "como_aplicar_post": "Escrever a capa do carrossel (ou a primeira linha do post estático) antes do miolo, com uma afirmação forte e concreta, e só depois montar slides que provem exatamente aquela promessa. Trocar formulações mornas por versões mais extremas e simples quando forem verdadeiras.",
+    "quando_funciona": "Quando o founder tem algo real para entregar que sustenta a capa (número, caso, método).",
+    "quando_nao_funciona": "Quando a capa exagera além do que o conteúdo entrega; no LinkedIn B2B, exagero caricato corrói credibilidade de founder.",
+    "forca_evidencia": "baixa",
+    "verificado": true,
+    "camada": "criadores",
+    "etiquetas": {
+      "redes": [
+        "instagram",
+        "linkedin"
+      ],
+      "formatos": [
+        "carrossel",
+        "estatico",
+        "documento_linkedin"
+      ],
+      "objetivos": [
+        "alcance"
+      ],
+      "parte": [
+        "capa",
+        "estrutura"
+      ],
+      "consciencia": [],
+      "evitar_em": [
+        "medicina",
+        "estetica",
+        "nutricao",
+        "financas-pessoais",
+        "fintech"
+      ]
+    },
+    "instrucao_motor": "Escreva primeiro uma capa com afirmação forte, simples e concreta, e faça cada slide seguinte provar exatamente essa promessa, sem desviar do que foi prometido.",
+    "tipo_regra": "escrita"
+  },
+  {
+    "id": "mrbeast-primeiros-segundos-mostrar-nao-contar",
+    "principio": "Provar a promessa cedo e depois mostrar em vez de explicar",
+    "fonte": {
+      "autores": "Jimmy Donaldson (MrBeast)",
+      "ano": 2024,
+      "titulo": "How to Succeed in MrBeast Production (documento interno vazado)",
+      "veiculo": "PDF público",
+      "url": "https://cdn.prod.website-files.com/6623b7720b009050313e701c/66ede69453b7bbadcd2f05a8_How-To-Succeed-At-MrBeast-Production%20(2).pdf",
+      "tipo": "documento"
+    },
+    "achado": "O primeiro minuto é descrito como o mais importante, porque concentra o abandono. Entre os minutos 1 e 3 a orientação é parar de dizer o que a pessoa vai ver e começar a mostrar; depois vêm cenas rápidas e simples.",
+    "mecanismo": "A queda de audiência é maior no início; quem passa pela confirmação inicial tende a ficar. Mostrar (prova) sustenta atenção melhor do que anunciar (promessa repetida).",
+    "como_aplicar_post": "No carrossel, o slide 2 já entrega a primeira prova ou o primeiro item útil, sem slide de introdução genérica. Do slide 3 em diante, cada slide mostra um exemplo, print, número ou passo, e não frases de transição.",
+    "quando_funciona": "Carrosséis de 5 a 10 slides em que o abandono entre slides é o principal risco.",
+    "quando_nao_funciona": "Posts estáticos de imagem única, em que não há sequência; ali o princípio se reduz a colocar a prova na própria imagem ou nas primeiras linhas da legenda.",
+    "forca_evidencia": "baixa",
+    "verificado": true,
+    "camada": "criadores",
+    "etiquetas": {
+      "redes": [
+        "instagram",
+        "linkedin"
+      ],
+      "formatos": [
+        "carrossel",
+        "documento_linkedin"
+      ],
+      "objetivos": [
+        "alcance"
+      ],
+      "parte": [
+        "estrutura"
+      ],
+      "consciencia": [],
+      "evitar_em": []
+    },
+    "instrucao_motor": "No slide 2, entregue já a primeira prova ou o primeiro item útil, e a partir do slide 3 mostre exemplo, print, número ou passo em cada slide, sem frases de transição.",
+    "tipo_regra": "escrita"
+  },
+  {
+    "id": "hormozi-gancho-retencao-recompensa",
+    "principio": "Gancho, retenção e recompensa",
+    "fonte": {
+      "autores": "Alex Hormozi",
+      "ano": 2023,
+      "titulo": "$100M Leads: How to Get Strangers to Want to Buy Your Stuff",
+      "veiculo": "Livro (Acquisition.com) e episódio do podcast The Game, Part 4: Post Free Content",
+      "url": "https://podscripts.co/podcasts/the-game-with-alex-hormozi/part-4-post-free-content-100m-leads-book",
+      "tipo": "livro"
+    },
+    "achado": "Todo conteúdo tem três tarefas: o gancho redireciona a atenção, a retenção planta perguntas não resolvidas (listas, passos, histórias) e a recompensa responde completamente essas perguntas.",
+    "mecanismo": "Perguntas abertas criam tensão que só se resolve consumindo até o fim; resolver de fato gera confiança e vontade de voltar.",
+    "como_aplicar_post": "Capa = gancho; slides intermediários numerados ou em sequência de passos (cada um abre a curiosidade para o próximo); slide final entrega a resposta completa ou a síntese aplicável, nunca um teaser para comprar.",
+    "quando_funciona": "Conteúdo educacional e de método, típico de founder que quer autoridade.",
+    "quando_nao_funciona": "Quando a recompensa é retida para forçar venda; o leitor percebe a isca e não volta.",
+    "forca_evidencia": "baixa",
+    "verificado": true,
+    "camada": "criadores",
+    "etiquetas": {
+      "redes": [
+        "instagram",
+        "linkedin"
+      ],
+      "formatos": [
+        "carrossel",
+        "documento_linkedin"
+      ],
+      "objetivos": [
+        "salvar"
+      ],
+      "parte": [
+        "capa",
+        "estrutura"
+      ],
+      "consciencia": [],
+      "evitar_em": []
+    },
+    "instrucao_motor": "Numere os slides intermediários como passos que abrem o próximo e faça o último slide entregar a resposta completa ou a síntese aplicável, nunca um teaser para comprar.",
+    "tipo_regra": "escrita"
+  },
+  {
+    "id": "hormozi-sete-componentes-do-gancho",
+    "principio": "Sete ingredientes de um gancho",
+    "fonte": {
+      "autores": "Alex Hormozi",
+      "ano": 2023,
+      "titulo": "$100M Leads",
+      "veiculo": "Livro; notas de Max Mednik e transcrição do podcast The Game",
+      "url": "https://www.maxmednik.com/blog/notes-on-100m-leads-by-alex-hormozi",
+      "tipo": "livro"
+    },
+    "achado": "Hormozi lista sete componentes que tornam um tema digno de atenção: recência, relevância, celebridade, proximidade, conflito, incomum e continuidade (história em andamento).",
+    "mecanismo": "Cada componente aumenta a saliência: o novo, o que me afeta, o conhecido, o perto, a tensão, o estranho e o que ainda não terminou capturam atenção mais do que o genérico.",
+    "como_aplicar_post": "Antes de escrever a capa, checar quantos componentes ela combina e buscar pelo menos dois. Ex.: proximidade (setor ou cidade do leitor) + conflito (opinião contrária ao consenso) ou recência (mudança desta semana) + relevância (efeito no caixa do leitor). Usar continuidade para séries numeradas.",
+    "quando_funciona": "Founders falando com nicho claro, onde relevância e proximidade são fáceis de acertar.",
+    "quando_nao_funciona": "Recência e celebridade sem ligação com a expertise do autor viram oportunismo e não geram autoridade.",
+    "forca_evidencia": "baixa",
+    "verificado": true,
+    "camada": "criadores",
+    "etiquetas": {
+      "redes": [
+        "instagram",
+        "linkedin"
+      ],
+      "formatos": [
+        "carrossel",
+        "estatico",
+        "documento_linkedin",
+        "texto_linkedin"
+      ],
+      "objetivos": [
+        "alcance"
+      ],
+      "parte": [
+        "gancho",
+        "capa"
+      ],
+      "consciencia": [],
+      "evitar_em": []
+    },
+    "instrucao_motor": "Combine na capa pelo menos dois ingredientes de gancho, como proximidade com o setor ou a cidade do leitor, conflito com o consenso, novidade recente ou efeito no caixa.",
+    "tipo_regra": "escrita"
+  },
+  {
+    "id": "kane-hook-point-tres-segundos",
+    "principio": "Valor legível em três segundos",
+    "fonte": {
+      "autores": "Brendan Kane",
+      "ano": 2020,
+      "titulo": "Hook Point: How to Stand Out in a 3-Second World",
+      "veiculo": "Livro (Waterside Productions)",
+      "url": "https://summaries.com/blog/hook-point",
+      "tipo": "livro"
+    },
+    "achado": "Kane sustenta que há três segundos ou menos para capturar atenção e que o hook point é a mensagem curta que comunica o que você é e provoca a reação de surpresa. Recomenda ângulo contrário ao consenso, o familiar com uma virada e testar mensagens continuamente.",
+    "mecanismo": "No feed a decisão de parar é quase automática; só uma mensagem imediatamente legível e com quebra de padrão interrompe a rolagem.",
+    "como_aplicar_post": "Capa com no máximo uma frase curta de gancho e um elemento visual dominante; testar a frase lendo em 3 segundos no celular. Preferir estrutura familiar com virada (ex.: um formato conhecido do nicho com conclusão inesperada).",
+    "quando_funciona": "Instagram e LinkedIn mobile, onde a capa compete com centenas de itens.",
+    "quando_nao_funciona": "Contrarianismo sem base vira polêmica vazia e cansa (o próprio Kane fala em desgaste do gancho por superexposição).",
+    "forca_evidencia": "baixa",
+    "verificado": true,
+    "camada": "criadores",
+    "etiquetas": {
+      "redes": [
+        "instagram",
+        "linkedin"
+      ],
+      "formatos": [
+        "carrossel",
+        "estatico"
+      ],
+      "objetivos": [
+        "alcance"
+      ],
+      "parte": [
+        "capa",
+        "visual"
+      ],
+      "consciencia": [],
+      "evitar_em": []
+    },
+    "instrucao_motor": "Limite a capa a uma frase curta de gancho e um elemento visual dominante, legível em 3 segundos na tela do celular.",
+    "tipo_regra": "escrita"
+  },
+  {
+    "id": "kane-testar-variacoes",
+    "principio": "Testar muitas variações e escalar a vencedora",
+    "fonte": {
+      "autores": "Brendan Kane",
+      "ano": 2018,
+      "titulo": "One Million Followers: How I Built a Massive Social Following in 30 Days",
+      "veiculo": "Livro (BenBella Books)",
+      "url": "https://www.befreed.ai/book/one-million-followers-by-brendan-kane",
+      "tipo": "livro"
+    },
+    "achado": "Kane relata ter testado mais de 5.000 variações de conteúdo para chegar a um milhão de seguidores em 30 dias, num ciclo de hipótese, teste e pivô. Atenção: as milhares de variações eram anúncios pagos no Facebook, de 100 a 300 por noite, com verba de mídia.",
+    "mecanismo": "O desempenho de um conteúdo é difícil de prever; variações baratas revelam o que o público responde e reduzem o custo de errar.",
+    "como_aplicar_post": "Para cada ideia, gerar de 3 a 5 capas alternativas (ângulos e componentes de gancho diferentes), publicar a mais forte e reaproveitar as outras semanas depois ou em outra rede; medir salvamentos e envios por alcance para decidir o que vira série. No orgânico o volume de teste é muito menor: testar 2 ou 3 capas do mesmo tema ao longo das semanas, não centenas.",
+    "quando_funciona": "Contas com volume mínimo de publicação para que os dados comparem algo.",
+    "quando_nao_funciona": "Parte dos testes de Kane usou mídia paga e arbitragem de países baratos; organicamente o ciclo é mais lento e os números dele não se transferem.",
+    "forca_evidencia": "baixa",
+    "verificado": true,
+    "camada": "criadores",
+    "etiquetas": {
+      "redes": [
+        "instagram",
+        "linkedin"
+      ],
+      "formatos": [
+        "carrossel",
+        "estatico",
+        "documento_linkedin",
+        "texto_linkedin"
+      ],
+      "objetivos": [
+        "alcance"
+      ],
+      "parte": [
+        "pauta",
+        "capa"
+      ],
+      "consciencia": [],
+      "evitar_em": []
+    },
+    "instrucao_motor": "Gere de 2 a 5 capas alternativas com ângulos diferentes para a mesma ideia, publique a mais forte e guarde as outras para testar em semanas seguintes ou em outra rede.",
+    "tipo_regra": "pauta"
+  },
+  {
+    "id": "kane-compartilhamento-acima-de-curtida",
+    "principio": "Desenhar para o compartilhamento, não para a curtida",
+    "fonte": {
+      "autores": "Brendan Kane",
+      "ano": 2018,
+      "titulo": "One Million Followers",
+      "veiculo": "Livro (BenBella Books)",
+      "url": "https://www.befreed.ai/book/one-million-followers-by-brendan-kane",
+      "tipo": "livro"
+    },
+    "achado": "Kane trata a compartilhabilidade como a métrica mais crítica para crescimento rápido, acima de curtidas, e diz que vender menos leva a vender mais.",
+    "mecanismo": "Compartilhar é um endosso que leva o conteúdo a pessoas fora da base, e os algoritmos interpretam o envio como sinal forte de valor.",
+    "como_aplicar_post": "Perguntar antes de publicar: para quem o leitor mandaria isto e por quê? Incluir no carrossel um slide-síntese autossuficiente (checklist, tabela, frase-tese) que funcione sozinho quando enviado, e um CTA de envio específico (\"mande para o sócio que...\").",
+    "quando_funciona": "Conteúdo que ajuda o leitor a parecer competente ou a resolver algo de um colega.",
+    "quando_nao_funciona": "Conteúdo de autopromoção direta, que ninguém envia a um amigo.",
+    "forca_evidencia": "baixa",
+    "verificado": true,
+    "camada": "criadores",
+    "etiquetas": {
+      "redes": [
+        "instagram",
+        "linkedin"
+      ],
+      "formatos": [
+        "carrossel",
+        "documento_linkedin"
+      ],
+      "objetivos": [
+        "compartilhar"
+      ],
+      "parte": [
+        "estrutura",
+        "cta"
+      ],
+      "consciencia": [],
+      "evitar_em": []
+    },
+    "instrucao_motor": "Inclua um slide-síntese autossuficiente (checklist, tabela ou frase-tese) que funcione sozinho quando enviado e um CTA de envio específico, como \"mande para o sócio que...\".",
+    "tipo_regra": "escrita"
+  },
+  {
+    "id": "galloway-embalagem-vale-mais",
+    "principio": "Embalagem (título e capa) multiplica o mesmo conteúdo",
+    "fonte": {
+      "autores": "Paddy Galloway, entrevistado por Jay Clouse",
+      "ano": 2024,
+      "titulo": "#209: Paddy Galloway, How he makes any niche go viral",
+      "veiculo": "Podcast Creator Science",
+      "url": "https://podcast.creatorscience.com/paddy-galloway-2/",
+      "tipo": "entrevista"
+    },
+    "achado": "Galloway afirma que um título 20% melhor pode render o dobro ou muito mais visualizações e recomenda thumbnails com no máximo três elementos de foco, compreensíveis num relance.",
+    "mecanismo": "A capa é o único pedaço visto por todos; pequenas melhoras na taxa de clique se compõem porque o algoritmo distribui mais o que é clicado.",
+    "como_aplicar_post": "Na capa do carrossel: no máximo três elementos (título, um visual, um detalhe de apoio), texto legível em miniatura no feed, contraste alto. Reservar tempo de produção para reescrever a capa várias vezes antes de mexer no design do miolo.",
+    "quando_funciona": "Carrosséis e posts estáticos onde a capa faz papel de thumbnail.",
+    "quando_nao_funciona": "Os números vêm de YouTube; no LinkedIn as primeiras linhas de texto pesam tanto quanto a imagem, então o princípio se aplica às duas.",
+    "forca_evidencia": "baixa",
+    "verificado": true,
+    "camada": "criadores",
+    "etiquetas": {
+      "redes": [
+        "instagram",
+        "linkedin"
+      ],
+      "formatos": [
+        "carrossel",
+        "estatico",
+        "documento_linkedin"
+      ],
+      "objetivos": [
+        "alcance"
+      ],
+      "parte": [
+        "capa",
+        "visual"
+      ],
+      "consciencia": [],
+      "evitar_em": []
+    },
+    "instrucao_motor": "Na capa, use no máximo três elementos (título, um visual e um detalhe de apoio), com texto legível em miniatura no feed e contraste alto.",
+    "tipo_regra": "escrita"
+  },
+  {
+    "id": "galloway-nucleo-casual-novo",
+    "principio": "Ideia que serve ao núcleo, ao casual e ao novo",
+    "fonte": {
+      "autores": "Paddy Galloway, entrevistado por Jay Clouse",
+      "ano": 2024,
+      "titulo": "#209: Paddy Galloway, How he makes any niche go viral",
+      "veiculo": "Podcast Creator Science",
+      "url": "https://podcast.creatorscience.com/paddy-galloway-2/",
+      "tipo": "entrevista"
+    },
+    "achado": "Galloway testa cada ideia perguntando se um espectador fiel, um casual e um novato clicariam e gostariam. Para nichos estreitos, sugere subir para a categoria mais ampla em que o tema se encaixa; vídeos de sucesso soam familiares, mas inesperados.",
+    "mecanismo": "Conteúdo só para iniciados limita o alcance ao público atual; conectar a expertise de nicho a um interesse amplo abre a distribuição para não seguidores sem perder os fiéis.",
+    "como_aplicar_post": "Na capa, nomear o problema em termos que um leigo entende (custo, tempo, erro comum) e reservar o jargão técnico para o miolo. Ex.: em vez de termo técnico do setor, a consequência de negócio que qualquer empresário reconhece.",
+    "quando_funciona": "Founders B2B de nichos técnicos que querem alcançar decisores fora da bolha.",
+    "quando_nao_funciona": "Quando a ampliação descola do que a empresa vende e atrai audiência que nunca será cliente.",
+    "forca_evidencia": "baixa",
+    "verificado": true,
+    "camada": "criadores",
+    "etiquetas": {
+      "redes": [
+        "instagram",
+        "linkedin"
+      ],
+      "formatos": [
+        "carrossel",
+        "estatico",
+        "documento_linkedin",
+        "texto_linkedin"
+      ],
+      "objetivos": [
+        "alcance"
+      ],
+      "parte": [
+        "capa",
+        "tom"
+      ],
+      "consciencia": [
+        "inconsciente",
+        "consciente_do_problema"
+      ],
+      "evitar_em": []
+    },
+    "instrucao_motor": "Na capa, nomeie o problema em termos que um leigo entende (custo, tempo ou erro comum) e deixe o termo técnico do setor apenas para o miolo.",
+    "tipo_regra": "escrita"
+  },
+  {
+    "id": "ship30-ensaio-atomico-uma-ideia",
+    "principio": "Uma ideia por peça, em formato de imagem",
+    "fonte": {
+      "autores": "Dickie Bush e Nicolas Cole (Ship 30 for 30)",
+      "ano": 2021,
+      "titulo": "How to Write An Atomic Essay: A Beginner's Guide",
+      "veiculo": "Blog Ship 30 for 30",
+      "url": "https://www.ship30for30.com/post/how-to-write-an-atomic-essay-a-beginners-guide",
+      "tipo": "post"
+    },
+    "achado": "O ensaio atômico é um texto de cerca de 250 palavras, com uma única ideia, publicado como imagem (screenshot). Serve para testar ideias com o público antes de investir em textos longos.",
+    "mecanismo": "Uma ideia só é fácil de entender, salvar e repassar; o formato imagem para a rolagem e ocupa a tela. Publicar curto e com frequência gera dados sobre o que ressoa.",
+    "como_aplicar_post": "Post estático tipo screenshot de texto: título com público e promessa, de 3 a 5 parágrafos curtos sobre uma única tese. Ideias que performam bem viram depois carrossel ou artigo.",
+    "quando_funciona": "Founders com boas opiniões e pouco tempo para design; LinkedIn e Instagram aceitam bem imagem de texto.",
+    "quando_nao_funciona": "Temas que exigem passo a passo visual ou comparação; aí carrossel é melhor.",
+    "forca_evidencia": "baixa",
+    "verificado": true,
+    "camada": "criadores",
+    "etiquetas": {
+      "redes": [
+        "instagram",
+        "linkedin"
+      ],
+      "formatos": [
+        "estatico",
+        "texto_linkedin"
+      ],
+      "objetivos": [
+        "autoridade"
+      ],
+      "parte": [
+        "estrutura"
+      ],
+      "consciencia": [],
+      "evitar_em": []
+    },
+    "instrucao_motor": "Escreva o post como texto em imagem: título com público e promessa, seguido de 3 a 5 parágrafos curtos defendendo uma única tese.",
+    "tipo_regra": "escrita"
+  },
+  {
+    "id": "cole-titulo-o-que-quem-promessa",
+    "principio": "Título com o quê, para quem e qual promessa",
+    "fonte": {
+      "autores": "Nicolas Cole",
+      "ano": 2020,
+      "titulo": "The Art and Business of Online Writing",
+      "veiculo": "Livro",
+      "url": "https://auresnotes.com/summary-the-art-and-business-of-online-writing-nicolas-cole/",
+      "tipo": "livro"
+    },
+    "achado": "Cole pede que o título e a abertura respondam do que se trata, para quem é e o que se promete. Elementos que reforçam títulos incluem números, valores em dinheiro, nomes conhecidos, chamadas de setor e histórias de sucesso. Ele defende que criatividade de verdade é clareza.",
+    "mecanismo": "O leitor decide em segundos se o conteúdo é para ele; tornar explícitos público e benefício reduz a incerteza e aumenta a autosseleção.",
+    "como_aplicar_post": "Validar toda capa contra três perguntas: o tema está claro, o público está nomeado (\"para donos de e-commerce\", \"founders B2B\") e a promessa é concreta (número, prazo, resultado)? Usar números específicos no lugar de vagos.",
+    "quando_funciona": "Conteúdo educacional e de autoridade.",
+    "quando_nao_funciona": "Posts de bastidor ou história pessoal, em que uma abertura narrativa pode funcionar melhor que um título explicativo.",
+    "forca_evidencia": "baixa",
+    "verificado": true,
+    "camada": "criadores",
+    "etiquetas": {
+      "redes": [
+        "instagram",
+        "linkedin"
+      ],
+      "formatos": [
+        "carrossel",
+        "estatico",
+        "documento_linkedin",
+        "texto_linkedin"
+      ],
+      "objetivos": [
+        "alcance"
+      ],
+      "parte": [
+        "capa"
+      ],
+      "consciencia": [],
+      "evitar_em": []
+    },
+    "instrucao_motor": "Garanta que a capa diga o tema, nomeie o público, como \"para donos de e-commerce\", e traga uma promessa concreta com número, prazo ou resultado.",
+    "tipo_regra": "escrita"
+  },
+  {
+    "id": "cole-categoria-especificidade",
+    "principio": "Ser específico para o público saber em que caixa te colocar",
+    "fonte": {
+      "autores": "Nicolas Cole",
+      "ano": 2020,
+      "titulo": "The Art and Business of Online Writing",
+      "veiculo": "Livro; notas de Christian Bager Bach Houmann",
+      "url": "https://bagerbach.com/books/the-art-and-business-of-online-writing/",
+      "tipo": "livro"
+    },
+    "achado": "Cole recomenda especificidade no começo para que o público entenda a categoria do autor, usar os dados de engajamento para escolher temas e dar quase todo o melhor conteúdo de graça.",
+    "mecanismo": "Seguidores seguem uma expectativa; um tema reconhecível torna cada post previsível em qualidade e acumula reputação no mesmo assunto.",
+    "como_aplicar_post": "Definir de 2 a 4 temas fixos por founder e recusar posts fora deles; repetir palavras-chave do tema na capa e na bio para que algoritmo e leitor associem o autor ao assunto.",
+    "quando_funciona": "Founder-led growth, em que a autoridade num problema específico vira demanda.",
+    "quando_nao_funciona": "Contas pessoais de lifestyle sem objetivo comercial.",
+    "forca_evidencia": "baixa",
+    "verificado": true,
+    "camada": "criadores",
+    "etiquetas": {
+      "redes": [
+        "instagram",
+        "linkedin"
+      ],
+      "formatos": [
+        "carrossel",
+        "estatico",
+        "documento_linkedin",
+        "texto_linkedin"
+      ],
+      "objetivos": [
+        "autoridade"
+      ],
+      "parte": [
+        "pauta"
+      ],
+      "consciencia": [],
+      "evitar_em": []
+    },
+    "instrucao_motor": "Escolha o tema do post entre os 2 a 4 temas fixos do founder e repita na capa as palavras-chave desse tema.",
+    "tipo_regra": "pauta"
+  },
+  {
+    "id": "welsh-matriz-temas-estilos",
+    "principio": "Matriz de temas por estilos para nunca faltar pauta",
+    "fonte": {
+      "autores": "Justin Welsh",
+      "ano": 2022,
+      "titulo": "Content Matrix (The LinkedIn Operating System)",
+      "veiculo": "Curso e posts no LinkedIn; descrição de Natasha Musa",
+      "url": "https://www.natashamusa.com/how-to-systemise-your-content-creation-using-justin-welshs-content-matrix/",
+      "tipo": "post"
+    },
+    "achado": "Welsh cruza temas do nicho com estilos fixos (observacional, acionável, motivacional, analítico, contrário, X versus Y, presente versus futuro, listas) para gerar dezenas de pautas. Construiu negócio solo que ele diz faturar milhões (autodeclarado) sobretudo via LinkedIn.",
+    "mecanismo": "Fixar o tema mantém a autoridade concentrada; variar o estilo evita repetição de formato e testa ângulos diferentes sobre o mesmo assunto.",
+    "como_aplicar_post": "Para cada founder, montar uma grade com 3 a 4 temas nas linhas e os 8 estilos nas colunas; o motor de IA escolhe uma célula diferente a cada post e evita repetir o mesmo estilo em sequência.",
+    "quando_funciona": "Publicação recorrente de founders com tema definido.",
+    "quando_nao_funciona": "Como gerador mecânico sem experiência real por trás, produz posts genéricos com cara de fórmula.",
+    "forca_evidencia": "baixa",
+    "verificado": false,
+    "camada": "criadores",
+    "etiquetas": {
+      "redes": [
+        "instagram",
+        "linkedin"
+      ],
+      "formatos": [
+        "carrossel",
+        "estatico",
+        "documento_linkedin",
+        "texto_linkedin"
+      ],
+      "objetivos": [
+        "alcance"
+      ],
+      "parte": [
+        "pauta"
+      ],
+      "consciencia": [],
+      "evitar_em": []
+    },
+    "instrucao_motor": "Escolha para o post uma combinação de tema e estilo diferente da usada no post anterior, sem repetir o mesmo estilo em sequência.",
+    "tipo_regra": "pauta"
+  },
+  {
+    "id": "welsh-trailer-antes-do-ver-mais",
+    "principio": "As primeiras linhas são o trailer antes do ver mais",
+    "fonte": {
+      "autores": "Justin Welsh",
+      "ano": 2023,
+      "titulo": "Posts sobre escrita no LinkedIn (estrutura trailer, miolo e CTA)",
+      "veiculo": "LinkedIn; compilado por Autoposting.ai",
+      "url": "https://autoposting.ai/blog/justin-welsh",
+      "tipo": "post"
+    },
+    "achado": "Welsh estrutura o post em três partes: um trailer que quebra a rolagem antes do corte do ver mais, um miolo escaneável que entrega a promessa e um fechamento que convida a comentar. A primeira linha para a rolagem e a segunda cria tensão.",
+    "mecanismo": "No LinkedIn e na legenda do Instagram, só as primeiras linhas aparecem; o clique em ver mais é um sinal de interesse e aumenta o tempo de leitura.",
+    "como_aplicar_post": "Em post estático e na legenda de carrossel: linha 1 com a afirmação ou número, linha 2 com o contraste ou a dúvida, corte antes de entregar a resposta. Miolo em frases curtas e espaçadas; fechar com uma pergunta específica, não genérica.",
+    "quando_funciona": "LinkedIn de texto mais imagem e legendas longas no Instagram.",
+    "quando_nao_funciona": "Perguntas genéricas no fim (\"o que você acha?\") rendem pouco; ganchos de suspense sem entrega viram clickbait.",
+    "forca_evidencia": "baixa",
+    "verificado": false,
+    "camada": "criadores",
+    "etiquetas": {
+      "redes": [
+        "instagram",
+        "linkedin"
+      ],
+      "formatos": [
+        "estatico",
+        "carrossel",
+        "texto_linkedin"
+      ],
+      "objetivos": [
+        "alcance"
+      ],
+      "parte": [
+        "legenda",
+        "gancho"
+      ],
+      "consciencia": [],
+      "evitar_em": []
+    },
+    "instrucao_motor": "Na primeira linha, faça uma afirmação ou traga um número; na segunda, um contraste ou dúvida; corte antes da resposta e feche com uma pergunta específica.",
+    "tipo_regra": "escrita"
+  },
+  {
+    "id": "garyvee-pilar-e-escuta",
+    "principio": "Um conteúdo pilar, muitas peças derivadas e a escuta decide a próxima rodada",
+    "fonte": {
+      "autores": "Gary Vaynerchuk",
+      "ano": 2018,
+      "titulo": "The GaryVee Content Model",
+      "veiculo": "PDF publicado em garyvaynerchuk.com",
+      "url": "https://s3.amazonaws.com/gv2016wp/wp-content/uploads/20180725172810/GV-Content-Model-1.pdf",
+      "tipo": "documento"
+    },
+    "achado": "O modelo parte de um conteúdo longo (palestra, vídeo, podcast), corta os melhores momentos em microconteúdos adaptados a cada rede, lê os comentários para ver o que ressoou e produz uma segunda rodada a partir disso. Uma palestra virou mais de 30 peças e 35 milhões de visualizações.",
+    "mecanismo": "Reaproveitar reduz o custo por peça; a escuta transforma a reação do público em pauta validada, aumentando a taxa de acerto da rodada seguinte.",
+    "como_aplicar_post": "Usar uma fonte longa do founder (aula, call gravada, artigo) como matéria-prima de vários carrosséis e posts estáticos; depois de publicar, ler comentários e salvamentos e transformar as dúvidas mais repetidas em novos carrosséis.",
+    "quando_funciona": "Founders que já falam muito (podcasts, palestras, reuniões de venda gravadas).",
+    "quando_nao_funciona": "Com cuidado: o volume de GaryVee depende de equipe; para pequenas empresas, priorizar qualidade das poucas peças sobre quantidade.",
+    "forca_evidencia": "baixa",
+    "verificado": true,
+    "camada": "criadores",
+    "etiquetas": {
+      "redes": [
+        "instagram",
+        "linkedin"
+      ],
+      "formatos": [
+        "carrossel",
+        "estatico",
+        "documento_linkedin",
+        "texto_linkedin"
+      ],
+      "objetivos": [
+        "alcance"
+      ],
+      "parte": [
+        "pauta"
+      ],
+      "consciencia": [],
+      "evitar_em": []
+    },
+    "instrucao_motor": "Derive o post de um conteúdo longo do founder (aula, call ou artigo) ou de uma dúvida repetida nos comentários dos posts anteriores.",
+    "tipo_regra": "pauta"
+  },
+  {
+    "id": "sobral-criativo-testado-e-nativo",
+    "principio": "Criativo nativo, com gancho e sempre em teste",
+    "fonte": {
+      "autores": "Pedro Sobral (Subido)",
+      "ano": 2024,
+      "titulo": "O guia definitivo para anunciar online em qualquer plataforma",
+      "veiculo": "Blog pedrosobral.com.br",
+      "url": "https://pedrosobral.com.br/blog/c/introducao-ao-trafego-pago/o-guia-definitivo-para-anunciar-online-em-qualquer-plataforma",
+      "tipo": "post"
+    },
+    "achado": "Sobral, referência brasileira em tráfego pago, orienta abrir com história, sacada contraintuitiva ou pergunta, rodar várias peças em paralelo para comparar e fazer o anúncio não parecer anúncio.",
+    "mecanismo": "Com segmentação cada vez mais automática, a própria peça decide quem para; peças que parecem conteúdo nativo não acionam a rejeição a propaganda.",
+    "como_aplicar_post": "Escrever posts de founder em tom de conversa, sem estética de anúncio (sem selo de oferta na capa); variar o tipo de gancho (história, contraintuitivo, pergunta) entre peças e usar os melhores orgânicos como base para impulsionamento.",
+    "quando_funciona": "Pequenas empresas brasileiras que combinam orgânico com um pouco de mídia paga.",
+    "quando_nao_funciona": "Princípio vem de tráfego pago; no orgânico puro o teste é mais lento e depende de volume. Data do post aproximada.",
+    "forca_evidencia": "baixa",
+    "verificado": true,
+    "camada": "criadores",
+    "etiquetas": {
+      "redes": [
+        "instagram",
+        "linkedin"
+      ],
+      "formatos": [
+        "carrossel",
+        "estatico",
+        "texto_linkedin"
+      ],
+      "objetivos": [
+        "alcance"
+      ],
+      "parte": [
+        "tom",
+        "visual"
+      ],
+      "consciencia": [],
+      "evitar_em": []
+    },
+    "instrucao_motor": "Escreva em tom de conversa do founder, sem estética de anúncio nem selo de oferta na capa, e use um tipo de gancho diferente do post anterior.",
+    "tipo_regra": "escrita"
+  },
+  {
+    "id": "ig-envios-e-curtidas-por-alcance",
+    "principio": "Envio por DM puxa alcance novo, curtida segura seguidor",
+    "rede": "instagram",
+    "fonte": {
+      "autores": "Adam Mosseri (Head do Instagram), reportado por Andrew Hutchinson",
+      "ano": 2025,
+      "titulo": "Instagram Shares Algorithm Insights To Inform Strategy",
+      "veiculo": "Social Media Today (vídeo de Mosseri)",
+      "url": "https://www.socialmediatoday.com/news/instagram-shares-algorithm-insights-2025/738034/",
+      "tipo": "declaracao"
+    },
+    "achado": "Mosseri apontou tempo de visualização, curtidas por alcance e envios por alcance como os três sinais mais importantes. Curtidas pesam um pouco mais para quem já segue; envios pesam um pouco mais para quem não segue. Comentários não entraram na lista.",
+    "mecanismo": "Mandar um post para alguém por DM é um voto forte de relevância fora da bolha do autor, então o sistema usa esse sinal para decidir se recomenda o conteúdo a não seguidores (Explore, Reels, sugestões no feed).",
+    "como_aplicar_post": "Escrever cada post pensando em uma pessoa específica para quem o leitor mandaria (sócio, colega, cliente). Incluir uma frase ou dado que dê vontade de encaminhar e, quando couber, um CTA explícito do tipo 'manda pra quem precisa ver isso'. Medir envios/alcance e curtidas/alcance, não curtidas brutas.",
+    "quando_funciona": "Conteúdo útil, específico ou identificável que resolve uma conversa entre duas pessoas (checklist, número surpreendente, situação típica do nicho).",
+    "quando_nao_funciona": "Posts institucionais ou autocentrados que ninguém tem motivo para encaminhar; CTA de envio forçado em post fraco não cria o sinal.",
+    "forca_evidencia": "alta",
+    "verificado": true,
+    "data_fonte": "2025-01",
+    "camada": "plataformas",
+    "etiquetas": {
+      "redes": [
+        "instagram"
+      ],
+      "formatos": [
+        "carrossel",
+        "estatico"
+      ],
+      "objetivos": [
+        "compartilhar",
+        "alcance"
+      ],
+      "parte": [
+        "estrutura",
+        "cta"
+      ],
+      "consciencia": [],
+      "evitar_em": []
+    },
+    "instrucao_motor": "Inclua uma frase ou dado que dê vontade de encaminhar a uma pessoa específica e um CTA explícito como \"manda pra quem precisa ver isso\".",
+    "tipo_regra": "escrita"
+  },
+  {
+    "id": "ig-tempo-de-visualizacao",
+    "principio": "Tempo gasto no post é sinal central",
+    "rede": "instagram",
+    "fonte": {
+      "autores": "Adam Mosseri; Instagram",
+      "ano": 2025,
+      "titulo": "Instagram Shares Algorithm Insights To Inform Strategy (e Instagram Ranking Explained, 2023)",
+      "veiculo": "Social Media Today; about.instagram.com",
+      "url": "https://www.socialmediatoday.com/news/instagram-shares-algorithm-insights-2025/738034/",
+      "tipo": "declaracao"
+    },
+    "achado": "Tempo de visualização foi citado por Mosseri como o primeiro dos três sinais principais em jan/2025. Já em 2023 o Instagram listava a probabilidade de passar alguns segundos no post como uma das cinco ações previstas mais importantes no feed.",
+    "mecanismo": "Tempo de permanência mede consumo real, mais difícil de falsificar que um toque em curtir; o sistema prevê quanto tempo cada pessoa vai passar em cada post e ordena por isso.",
+    "como_aplicar_post": "Em post estático, usar legenda com abertura forte e corpo que valha a leitura; em carrossel, distribuir uma ideia por slide com texto curto e progressão que obrigue a deslizar até o fim (lista numerada, antes e depois, passo a passo).",
+    "quando_funciona": "Conteúdo denso e escaneável, que recompensa quem para.",
+    "quando_nao_funciona": "Enchimento para alongar: slides vazios ou texto inflado aumentam abandono e passam sinal negativo.",
+    "forca_evidencia": "alta",
+    "verificado": true,
+    "data_fonte": "2025-01",
+    "camada": "plataformas",
+    "etiquetas": {
+      "redes": [
+        "instagram"
+      ],
+      "formatos": [
+        "carrossel",
+        "estatico"
+      ],
+      "objetivos": [
+        "alcance"
+      ],
+      "parte": [
+        "estrutura",
+        "legenda"
+      ],
+      "consciencia": [],
+      "evitar_em": []
+    },
+    "instrucao_motor": "Em carrossel, use uma ideia curta por slide em progressão numerada até o fim; em estático, escreva legenda com abertura forte e corpo que valha a leitura.",
+    "tipo_regra": "escrita"
+  },
+  {
+    "id": "ig-acoes-previstas-feed-explore",
+    "principio": "Cada superfície prevê ações diferentes",
+    "rede": "instagram",
+    "fonte": {
+      "autores": "Instagram (Adam Mosseri)",
+      "ano": 2023,
+      "titulo": "Instagram Ranking Explained",
+      "veiculo": "Instagram Blog (about.instagram.com)",
+      "url": "https://about.instagram.com/blog/announcements/instagram-ranking-explained",
+      "tipo": "oficial"
+    },
+    "achado": "No feed, as cinco ações previstas mais importantes são tempo no post, comentar, curtir, compartilhar e tocar na foto de perfil. No Explore, curtidas, salvamentos e compartilhamentos. Também conta quantas pessoas interagem e quão rápido.",
+    "mecanismo": "Não existe um algoritmo único: cada superfície tem seu modelo, e o feed favorece relação com quem você já interage, enquanto o Explore favorece conteúdo com sinal coletivo de valor (salvar, compartilhar).",
+    "como_aplicar_post": "Para seguidores, provocar conversa e visita ao perfil (pergunta concreta na legenda, assinatura clara de quem é o autor). Para alcance novo via Explore, priorizar conteúdo que mereça salvar e compartilhar (referência, framework, dado).",
+    "quando_funciona": "Quando o objetivo do post está definido antes (nutrir base ou buscar descoberta).",
+    "quando_nao_funciona": "Post que tenta servir a todas as superfícies ao mesmo tempo sem gatilho claro para nenhuma ação.",
+    "forca_evidencia": "alta",
+    "verificado": true,
+    "data_fonte": "2023-05",
+    "camada": "plataformas",
+    "etiquetas": {
+      "redes": [
+        "instagram"
+      ],
+      "formatos": [
+        "carrossel",
+        "estatico"
+      ],
+      "objetivos": [
+        "comentar",
+        "salvar"
+      ],
+      "parte": [
+        "cta",
+        "estrutura"
+      ],
+      "consciencia": [],
+      "evitar_em": []
+    },
+    "instrucao_motor": "Para seguidores, feche com uma pergunta concreta e assinatura clara do autor; para alcance novo, entregue referência, framework ou dado que mereça ser salvo.",
+    "tipo_regra": "escrita"
+  },
+  {
+    "id": "ig-carrossel-segunda-chance-e-musica",
+    "principio": "Carrossel ganha segunda exibição e pode ir para Reels com música",
+    "rede": "instagram",
+    "fonte": {
+      "autores": "Adam Mosseri, reportado por Andrew Hutchinson",
+      "ano": 2024,
+      "titulo": "IG Chief Recommends Posting Carousels To Improve Reach",
+      "veiculo": "Social Media Today",
+      "url": "https://www.socialmediatoday.com/news/ig-chief-recommends-posting-carousels-improve-reach/730232/",
+      "tipo": "declaracao"
+    },
+    "achado": "Mosseri disse que carrossel tende a ter mais alcance porque várias mídias geram mais interações e porque, se a pessoa não desliza, o Instagram costuma mostrar de novo já no segundo slide. Carrosséis aceitam até 20 quadros e os que têm música ficam elegíveis para a aba Reels.",
+    "mecanismo": "Mais mídias significam mais pontos de interação e mais tempo; a reexibição pelo segundo slide dá uma segunda tentativa de captura; música permite entrar no inventário de Reels, que tem mais distribuição a não seguidores.",
+    "como_aplicar_post": "Tratar o slide 2 como um segundo gancho autônomo (não só continuação do 1). Adicionar música do app a carrosséis quando o objetivo for descoberta. Preferir carrossel a imagem única quando o conteúdo tiver mais de uma ideia.",
+    "quando_funciona": "Conteúdo divisível em partes; contas que querem alcance além da base.",
+    "quando_nao_funciona": "Mensagem que cabe numa imagem só: esticar para carrossel gera abandono. Música aleatória sem relação com o tom pode destoar em marca B2B.",
+    "forca_evidencia": "alta",
+    "verificado": true,
+    "data_fonte": "2024-10",
+    "camada": "plataformas",
+    "etiquetas": {
+      "redes": [
+        "instagram"
+      ],
+      "formatos": [
+        "carrossel"
+      ],
+      "objetivos": [
+        "alcance"
+      ],
+      "parte": [
+        "estrutura"
+      ],
+      "consciencia": [],
+      "evitar_em": []
+    },
+    "instrucao_motor": "Escreva o slide 2 como um segundo gancho que funcione sozinho, sem depender da capa, porque ele pode ser a primeira imagem exibida.",
+    "tipo_regra": "escrita"
+  },
+  {
+    "id": "ig-originalidade",
+    "principio": "Original vence repost e agregador perde recomendação",
+    "rede": "instagram",
+    "fonte": {
+      "autores": "Instagram; reportado por TechCrunch (2024) e Social Media Today (2026)",
+      "ano": 2026,
+      "titulo": "Instagram updates algorithm to benefit original creators",
+      "veiculo": "Social Media Today; TechCrunch",
+      "url": "https://www.socialmediatoday.com/news/instagram-updates-algorithm-to-benefit-original-creators/819016/",
+      "tipo": "oficial"
+    },
+    "achado": "Em abr/2024 o Instagram passou a recomendar só a versão original quando o mesmo conteúdo aparece várias vezes e a tirar das recomendações contas que repostam sem criar ou melhorar. Em abr/2026 estendeu isso a fotos e carrosséis: conta cuja maioria dos posts em 30 dias é repost vira agregadora.",
+    "mecanismo": "A plataforma quer incentivar criadores e evitar que agregadores capturem distribuição de conteúdo alheio; originalidade vira critério de elegibilidade para recomendação, não só de ranking.",
+    "como_aplicar_post": "Nunca gerar post que seja reformatação de print, tweet ou carrossel de terceiros. Usar referências externas só como ponto de partida e acrescentar opinião, dado próprio ou caso da empresa. Marca d'água e crédito não bastam para contar como original.",
+    "quando_funciona": "Sempre; especialmente para contas pequenas que dependem de recomendação a não seguidores.",
+    "quando_nao_funciona": "Não é alavanca de alcance por si só; conteúdo original mas fraco continua sem distribuição.",
+    "forca_evidencia": "alta",
+    "verificado": true,
+    "data_fonte": "2026-04",
+    "camada": "plataformas",
+    "etiquetas": {
+      "redes": [
+        "instagram",
+        "linkedin"
+      ],
+      "formatos": [
+        "carrossel",
+        "estatico",
+        "documento_linkedin",
+        "texto_linkedin"
+      ],
+      "objetivos": [
+        "alcance"
+      ],
+      "parte": [
+        "pauta"
+      ],
+      "consciencia": [],
+      "evitar_em": []
+    },
+    "instrucao_motor": "Não reproduza print, tweet ou carrossel de terceiros; se usar referência externa, acrescente opinião, dado próprio ou caso da empresa.",
+    "tipo_regra": "guarda"
+  },
+  {
+    "id": "ig-trial-reels-teste",
+    "principio": "Testar com não seguidores antes de publicar para a base",
+    "rede": "instagram",
+    "fonte": {
+      "autores": "Instagram (Ashley Alexander, VP de produto), reportado por PetaPixel",
+      "ano": 2024,
+      "titulo": "Instagram Launches Trial Reels So You Can Test Content With Non-Followers",
+      "veiculo": "PetaPixel",
+      "url": "https://petapixel.com/2024/12/13/instagram-launches-trial-reels-so-you-can-test-content-with-non-followers/",
+      "tipo": "oficial"
+    },
+    "achado": "Trial Reels mostram o reel só para não seguidores; após 24h o criador vê visualizações, curtidas, comentários e compartilhamentos e decide se publica para a base, ou deixa o Instagram compartilhar automaticamente se for bem em até 72h.",
+    "mecanismo": "A plataforma reduz o medo de experimentar formatos novos e ganha dados de recepção em público frio, separando o teste da relação com a base.",
+    "como_aplicar_post": "Aplicação indireta para estáticos: o motor deve gerar variações de gancho e ângulo do mesmo tema e, quando o cliente tiver versão em vídeo, sugerir testar via Trial Reel antes de transformar o vencedor em carrossel ou post fixo.",
+    "quando_funciona": "Para validar temas e ganchos novos sem desgastar a base; contas profissionais elegíveis.",
+    "quando_nao_funciona": "Recurso exclusivo de Reels; não existe equivalente confirmado para carrossel ou foto.",
+    "forca_evidencia": "media",
+    "verificado": true,
+    "data_fonte": "2024-12",
+    "camada": "plataformas",
+    "etiquetas": {
+      "redes": [
+        "instagram"
+      ],
+      "formatos": [
+        "carrossel",
+        "estatico"
+      ],
+      "objetivos": [
+        "alcance"
+      ],
+      "parte": [
+        "pauta"
+      ],
+      "consciencia": [],
+      "evitar_em": []
+    },
+    "instrucao_motor": "Gere variações de gancho e ângulo do mesmo tema e, se houver versão em vídeo, sugira testá-la como Trial Reel antes de fixar o carrossel.",
+    "tipo_regra": "pauta"
+  },
+  {
+    "id": "ig-autenticidade-imperfeita",
+    "principio": "Real e imperfeito ganha valor com a enxurrada de IA",
+    "rede": "instagram",
+    "fonte": {
+      "autores": "Adam Mosseri, reportado por Nation Thailand e TechRadar",
+      "ano": 2026,
+      "titulo": "Instagram CEO: 2026 will favour raw, real human content",
+      "veiculo": "Nation Thailand (post de Mosseri no Threads/Instagram)",
+      "url": "https://www.nationthailand.com/news/general/40060637",
+      "tipo": "declaracao"
+    },
+    "achado": "No texto de fim de 2025, Mosseri previu que estética polida perde apelo porque IA a reproduz instantaneamente, e que a atenção vai para conteúdo que pareça cru, real e imperfeito. É previsão do chefe da plataforma, não regra de ranking documentada.",
+    "mecanismo": "Com conteúdo sintético abundante, sinais de origem humana (rosto, bastidor, voz própria) viram diferencial de confiança; a plataforma também investe em identificar procedência.",
+    "como_aplicar_post": "Para founders, preferir foto real do fundador, da equipe e da operação em vez de imagem genérica de banco ou gerada; escrever em primeira pessoa com detalhe concreto vivido. Usar design limpo, sem excesso de acabamento de agência.",
+    "quando_funciona": "Marcas pessoais e pequenas empresas, onde a pessoa por trás é o ativo.",
+    "quando_nao_funciona": "Categorias em que acabamento é parte da promessa (luxo, design); imperfeição não substitui conteúdo útil.",
+    "forca_evidencia": "baixa",
+    "verificado": true,
+    "data_fonte": "2026-01",
+    "camada": "plataformas",
+    "etiquetas": {
+      "redes": [
+        "instagram",
+        "linkedin"
+      ],
+      "formatos": [
+        "carrossel",
+        "estatico",
+        "texto_linkedin"
+      ],
+      "objetivos": [
+        "autoridade"
+      ],
+      "parte": [
+        "visual",
+        "tom"
+      ],
+      "consciencia": [],
+      "evitar_em": []
+    },
+    "instrucao_motor": "Use foto real do founder, da equipe ou da operação em vez de banco de imagem ou imagem gerada, e escreva em primeira pessoa com um detalhe concreto vivido.",
+    "tipo_regra": "escrita"
+  },
+  {
+    "id": "ig-formatos-socialinsider-2025",
+    "principio": "Carrossel lidera engajamento entre formatos de feed",
+    "rede": "instagram",
+    "fonte": {
+      "autores": "Socialinsider",
+      "ano": 2026,
+      "titulo": "2026 Instagram Organic Engagement Benchmarks",
+      "veiculo": "Socialinsider",
+      "url": "https://www.socialinsider.io/social-media-benchmarks/instagram",
+      "tipo": "relatorio_dados"
+    },
+    "achado": "Em 35 milhões de posts de 447 mil perfis de marca (2025), engajamento médio por alcance: carrossel 0,55%, Reels 0,52%, imagem 0,37%. Média geral caiu 24% no ano. Carrosséis lideram em salvamentos; Reels em comentários.",
+    "mecanismo": "Carrossel combina tempo de permanência, reexibição e valor de referência (salvar), sinais que o ranking valoriza; imagem única oferece um só ponto de contato.",
+    "como_aplicar_post": "Padrão do motor para conteúdo educativo de founder: carrossel. Reservar imagem única para anúncio, citação forte ou prova social que se entende num olhar.",
+    "quando_funciona": "Marcas e criadores com conteúdo de valor prático.",
+    "quando_nao_funciona": "Diferença entre carrossel e Reels é pequena no agregado; para descoberta pura Reels ainda alcança mais em outras bases.",
+    "forca_evidencia": "alta",
+    "verificado": true,
+    "data_fonte": "2026-02",
+    "camada": "plataformas",
+    "etiquetas": {
+      "redes": [
+        "instagram"
+      ],
+      "formatos": [
+        "carrossel",
+        "estatico"
+      ],
+      "objetivos": [
+        "salvar",
+        "comentar"
+      ],
+      "parte": [
+        "pauta"
+      ],
+      "consciencia": [],
+      "evitar_em": []
+    },
+    "instrucao_motor": "Escolha carrossel para conteúdo educativo e reserve imagem única para anúncio, citação forte ou prova social que se entende num olhar.",
+    "tipo_regra": "pauta"
+  },
+  {
+    "id": "ig-formatos-buffer-2026",
+    "principio": "Carrossel engaja mais por pessoa, Reels alcança mais",
+    "rede": "instagram",
+    "fonte": {
+      "autores": "Buffer",
+      "ano": 2026,
+      "titulo": "The State of Social Media Engagement in 2026: 52M+ Posts Analyzed",
+      "veiculo": "Buffer Resources",
+      "url": "https://buffer.com/resources/state-of-social-media-engagement-2026/",
+      "tipo": "relatorio_dados"
+    },
+    "achado": "Em base de mais de 52 milhões de posts em 10 redes (dados de 2025), no Instagram o engajamento foi 6,90% em carrossel, 4,44% em imagem e 3,31% em Reels; Reels tiveram cerca de 36% mais alcance que carrosséis. Engajamento no Instagram caiu 26% no ano.",
+    "mecanismo": "Reels são distribuídos mais a não seguidores (alcance amplo e menos qualificado), enquanto carrosséis chegam a um público mais propenso a interagir.",
+    "como_aplicar_post": "Usar carrossel para aprofundar relação e gerar salvamento e conversa; quando o objetivo for alcance novo, adicionar música ao carrossel ou combinar com Reels do mesmo tema.",
+    "quando_funciona": "Calendário misto em que cada formato tem papel definido.",
+    "quando_nao_funciona": "O Buffer calcula engajamento por alcance; números absolutos diferem dos do Socialinsider por base de contas e método, então só compare valores relativos dentro da mesma fonte. Em alcance puro, Reels ainda chega a 2,25 vezes o de imagem.",
+    "forca_evidencia": "alta",
+    "verificado": true,
+    "data_fonte": "2026-01",
+    "camada": "plataformas",
+    "etiquetas": {
+      "redes": [
+        "instagram"
+      ],
+      "formatos": [
+        "carrossel"
+      ],
+      "objetivos": [
+        "salvar",
+        "alcance"
+      ],
+      "parte": [
+        "pauta"
+      ],
+      "consciencia": [],
+      "evitar_em": []
+    },
+    "instrucao_motor": "Use carrossel quando o objetivo for salvamento e conversa, e acrescente música ou um Reels do mesmo tema quando o objetivo for alcance novo.",
+    "tipo_regra": "pauta"
+  },
+  {
+    "id": "ig-salvamentos-metricool",
+    "principio": "Carrossel gera salvamento; imagem única está em queda",
+    "rede": "instagram",
+    "fonte": {
+      "autores": "Metricool",
+      "ano": 2026,
+      "titulo": "Metricool's 2026 Instagram Study",
+      "veiculo": "Metricool (press release)",
+      "url": "https://metricool.com/press-release-instagram-study-2026/",
+      "tipo": "relatorio_dados"
+    },
+    "achado": "Em 24,3 milhões de posts de mais de 375 mil contas (jan-fev 2025 vs jan-fev 2026), carrosséis tiveram nove vezes mais salvamentos que imagem única. Imagem única perdeu cerca de 22% de alcance e 25% de interações no ano.",
+    "mecanismo": "Salvar sinaliza valor de referência futura, uma das ações que o Explore usa; imagem única tem menos motivo para ser guardada.",
+    "como_aplicar_post": "Desenhar carrossel como material de consulta: passo a passo, checklist, comparativo, glossário. Último slide com resumo que justifique salvar.",
+    "quando_funciona": "Conteúdo educativo e de referência.",
+    "quando_nao_funciona": "Opinião ou notícia efêmera raramente é salva, mesmo em carrossel.",
+    "forca_evidencia": "alta",
+    "verificado": true,
+    "data_fonte": "2026-06",
+    "camada": "plataformas",
+    "etiquetas": {
+      "redes": [
+        "instagram"
+      ],
+      "formatos": [
+        "carrossel"
+      ],
+      "objetivos": [
+        "salvar"
+      ],
+      "parte": [
+        "estrutura",
+        "cta"
+      ],
+      "consciencia": [],
+      "evitar_em": []
+    },
+    "instrucao_motor": "Monte o carrossel como material de consulta (passo a passo, checklist, comparativo ou glossário) e feche com um slide de resumo que justifique salvar.",
+    "tipo_regra": "escrita"
+  },
+  {
+    "id": "ig-brasil-carrossel-frequencia",
+    "principio": "No Brasil, carrossel compete com Reels e volume acelera crescimento",
+    "rede": "instagram",
+    "fonte": {
+      "autores": "HypeAuditor e Metricool, reportado por Propmark",
+      "ano": 2026,
+      "titulo": "Reels ou carrossel: qual gera mais engajamento no Instagram em 2026?",
+      "veiculo": "Propmark",
+      "url": "https://propmark.com.br/digital/reels-ou-carrossel-qual-gera-mais-engajamento-no-instagram-em-2026/",
+      "tipo": "relatorio_dados"
+    },
+    "achado": "Em 83 milhões de posts de 3,5 milhões de contas de criadores brasileiros (jun/2025 a jun/2026), carrosséis foram 14% a 27% dos posts e podem superar Reels em alcance e curtidas, sobretudo acima de 1 milhão de seguidores. Contas com 2 a 3 posts por semana cresceram 26%; com 10 ou mais, 93%.",
+    "mecanismo": "Mais publicações geram mais oportunidades de entrar em feed, Explore e Reels; carrossel ainda é sub-ofertado no Brasil frente a Reels, o que reduz concorrência no formato.",
+    "como_aplicar_post": "Para clientes brasileiros, manter carrossel como formato central e mirar no mínimo 3 a 5 posts por semana, sem sacrificar qualidade.",
+    "quando_funciona": "Criadores e marcas brasileiras com capacidade de produção constante.",
+    "quando_nao_funciona": "Dado de criadores, não de pequenas empresas; correlação entre volume e crescimento não prova causa (contas que crescem também postam mais). Fonte primária do HypeAuditor não foi lida diretamente.",
+    "forca_evidencia": "media",
+    "verificado": true,
+    "data_fonte": "2026-06",
+    "camada": "plataformas",
+    "etiquetas": {
+      "redes": [
+        "instagram"
+      ],
+      "formatos": [
+        "carrossel"
+      ],
+      "objetivos": [
+        "alcance"
+      ],
+      "parte": [
+        "pauta"
+      ],
+      "consciencia": [],
+      "evitar_em": []
+    },
+    "instrucao_motor": "Mantenha carrossel como formato central e planeje de 3 a 5 posts por semana para clientes brasileiros, sem baixar a qualidade.",
+    "tipo_regra": "pauta"
+  },
+  {
+    "id": "ig-frequencia-buffer",
+    "principio": "3 a 5 posts por semana dobram crescimento",
+    "rede": "instagram",
+    "fonte": {
+      "autores": "Buffer, reportado por Social Media Today",
+      "ano": 2025,
+      "titulo": "New Study Suggests That Posting More Often Is Key to IG Growth",
+      "veiculo": "Social Media Today",
+      "url": "https://www.socialmediatoday.com/news/study-shows-posting-more-instagram-leads-to-more-reach/757633/",
+      "tipo": "relatorio_dados"
+    },
+    "achado": "Em 2 milhões de posts de 100 mil contas, postar 3 a 5 vezes por semana mais que dobrou a taxa de crescimento de seguidores e deu cerca de 12% a mais de alcance por post; com 10 por semana, cerca de 24%.",
+    "mecanismo": "Mais posts geram mais entradas no sistema de recomendação e mais dados sobre o público, sem penalidade por volume quando a qualidade se mantém.",
+    "como_aplicar_post": "Planejar calendário base de 3 a 5 posts por semana por cliente; o motor deve gerar lote semanal com temas variados em vez de um post perfeito por semana.",
+    "quando_funciona": "Contas com conteúdo suficiente para manter qualidade.",
+    "quando_nao_funciona": "Volume com conteúdo repetitivo ou fraco derruba engajamento por alcance, que é o que o ranking mede.",
+    "forca_evidencia": "media",
+    "verificado": true,
+    "data_fonte": "2025-08",
+    "camada": "plataformas",
+    "etiquetas": {
+      "redes": [
+        "instagram"
+      ],
+      "formatos": [
+        "carrossel",
+        "estatico"
+      ],
+      "objetivos": [
+        "alcance"
+      ],
+      "parte": [
+        "pauta"
+      ],
+      "consciencia": [],
+      "evitar_em": []
+    },
+    "instrucao_motor": "Gere um lote semanal de 3 a 5 posts com temas variados em vez de um único post por semana.",
+    "tipo_regra": "pauta"
+  },
+  {
+    "id": "horario-dias-uteis",
+    "principio": "Dias úteis no meio da semana rendem mais",
+    "rede": "ambas",
+    "fonte": {
+      "autores": "Buffer",
+      "ano": 2026,
+      "titulo": "Best Time to Post on Instagram (9.6M posts) e Best Time to Post on LinkedIn (4.8M posts)",
+      "veiculo": "Buffer Resources",
+      "url": "https://buffer.com/resources/best-time-to-post-on-linkedin/",
+      "tipo": "relatorio_dados"
+    },
+    "achado": "Instagram (9,6 milhões de posts, 2024-2025): melhores horários quinta 9h, quarta 12h e quarta 18h; sexta e sábado são os piores. LinkedIn (4,8 milhões de posts, 2026): pico entre 15h e 20h em dias úteis, melhor slot quarta 16h; segunda e terça são os piores dias. Horários normalizados para o fuso local.",
+    "mecanismo": "A velocidade inicial de interação conta no ranking (o Instagram cita quão rápido as pessoas interagem), então publicar quando o público está ativo ajuda o post a passar no primeiro teste.",
+    "como_aplicar_post": "Sugerir agenda padrão: Instagram quarta e quinta (manhã, almoço ou início da noite); LinkedIn quarta a sexta à tarde. Ajustar depois com os dados de audiência do próprio cliente.",
+    "quando_funciona": "Como ponto de partida sem histórico do perfil.",
+    "quando_nao_funciona": "Médias globais, sem recorte Brasil; públicos de nicho (varejo, gastronomia) podem ter pico em fim de semana. Horário pesa muito menos que conteúdo.",
+    "forca_evidencia": "media",
+    "verificado": true,
+    "data_fonte": "2026-09",
+    "camada": "plataformas",
+    "etiquetas": {
+      "redes": [
+        "instagram",
+        "linkedin"
+      ],
+      "formatos": [
+        "carrossel",
+        "estatico",
+        "documento_linkedin",
+        "texto_linkedin"
+      ],
+      "objetivos": [
+        "alcance"
+      ],
+      "parte": [
+        "pauta"
+      ],
+      "consciencia": [],
+      "evitar_em": []
+    },
+    "instrucao_motor": "Agende Instagram para quarta ou quinta (manhã, almoço ou início da noite) e LinkedIn para quarta a sexta à tarde, ajustando depois pelos dados do cliente.",
+    "tipo_regra": "pauta"
+  },
+  {
+    "id": "li-dwell-time",
+    "principio": "No LinkedIn, tempo de leitura vale mais que clique",
+    "rede": "linkedin",
+    "fonte": {
+      "autores": "LinkedIn Engineering, reportado por Search Engine Journal",
+      "ano": 2020,
+      "titulo": "Understanding dwell time to improve LinkedIn feed ranking",
+      "veiculo": "LinkedIn Engineering Blog",
+      "url": "https://www.linkedin.com/blog/engineering/feed/understanding-feed-dwell-time",
+      "tipo": "oficial"
+    },
+    "achado": "O LinkedIn mede tempo no feed (a partir de metade do post visível) e tempo após o clique, porque clique e curtida são binários e não mostram se a pessoa consumiu. Artigo de pesquisa do LinkedIn de fev/2026 lista 'long dwell' entre as seis ações previstas pelo modelo de ranking.",
+    "mecanismo": "Permanência longa indica que o post entregou valor real, e o sistema usa isso para prever o que o membro vai consumir, não só clicar.",
+    "como_aplicar_post": "Texto com densidade de ideia: gancho na primeira linha, corpo com argumento e exemplos, quebras de parágrafo para leitura fluida. Em documento PDF, cada página deve render alguns segundos de leitura.",
+    "quando_funciona": "Posts de análise, história com lição, framework.",
+    "quando_nao_funciona": "Texto longo por si não basta: se a pessoa abandona cedo, o sinal é negativo. Limiares exatos não são públicos.",
+    "forca_evidencia": "alta",
+    "verificado": true,
+    "data_fonte": "2020-05",
+    "camada": "plataformas",
+    "etiquetas": {
+      "redes": [
+        "linkedin"
+      ],
+      "formatos": [
+        "texto_linkedin",
+        "documento_linkedin"
+      ],
+      "objetivos": [
+        "alcance",
+        "autoridade"
+      ],
+      "parte": [
+        "gancho",
+        "estrutura"
+      ],
+      "consciencia": [],
+      "evitar_em": []
+    },
+    "instrucao_motor": "Abra com o gancho na primeira linha e desenvolva o argumento com exemplos em parágrafos curtos; em documento, dê a cada página conteúdo para alguns segundos de leitura.",
+    "tipo_regra": "escrita"
+  },
+  {
+    "id": "li-conhecimento-e-conselho",
+    "principio": "LinkedIn premia conhecimento e conselho, não viralização",
+    "rede": "linkedin",
+    "fonte": {
+      "autores": "Dan Roth, Alice Xiong (LinkedIn), entrevista a Jason Feifer",
+      "ano": 2023,
+      "titulo": "LinkedIn Changed Its Algorithms. Here's How Your Posts Will Get More Attention Now",
+      "veiculo": "Entrepreneur",
+      "url": "https://www.entrepreneur.com/science-technology/linkedin-changed-its-algorithms-heres-how-your-posts/454728",
+      "tipo": "declaracao"
+    },
+    "achado": "O LinkedIn passou a mostrar mais posts de quem o membro segue e a distribuir além da rede conteúdo identificado como conhecimento e conselho. Critérios citados: relevância para uma comunidade, autor falando da própria área, comentários com discussão real e perspectiva pessoal. Roth disse que viralizar costuma ser sinal para investigar.",
+    "mecanismo": "A plataforma otimiza para utilidade profissional e para ligar o membro às poucas pessoas relevantes do seu setor, não para alcance máximo.",
+    "como_aplicar_post": "Cada post de founder deve ensinar algo do próprio domínio com experiência pessoal ('o que aprendi ao...'), voltado a um público específico. Evitar temas fora da área de autoridade do autor e iscas de engajamento.",
+    "quando_funciona": "Founders e especialistas falando de sua área.",
+    "quando_nao_funciona": "Conteúdo genérico motivacional, trends sem ligação com o tema do perfil.",
+    "forca_evidencia": "alta",
+    "verificado": true,
+    "data_fonte": "2023-06",
+    "camada": "plataformas",
+    "etiquetas": {
+      "redes": [
+        "linkedin"
+      ],
+      "formatos": [
+        "texto_linkedin",
+        "documento_linkedin"
+      ],
+      "objetivos": [
+        "autoridade"
+      ],
+      "parte": [
+        "pauta",
+        "tom"
+      ],
+      "consciencia": [],
+      "evitar_em": []
+    },
+    "instrucao_motor": "Ensine algo do domínio do founder a partir de experiência própria, no formato \"o que aprendi ao...\", para um público específico e sem iscas de curtida ou comentário.",
+    "tipo_regra": "escrita"
+  },
+  {
+    "id": "li-gancho-e-coerencia-de-autor",
+    "principio": "Gancho no topo e coerência entre headline e tema",
+    "rede": "linkedin",
+    "fonte": {
+      "autores": "Laura Lorenzetti (LinkedIn News), compilado por Buffer; Hristo Danchev (LinkedIn Engineering)",
+      "ano": 2026,
+      "titulo": "How LinkedIn's Algorithm Works in 2026, According to the LinkedIn Team; Engineering the next generation of LinkedIn's Feed",
+      "veiculo": "Buffer Resources; LinkedIn Engineering Blog",
+      "url": "https://buffer.com/resources/linkedin-algorithm/",
+      "tipo": "declaracao"
+    },
+    "achado": "Lorenzetti orienta pôr a parte mais interessante no topo e lembra que quem não conhece o autor compara nome e headline com o que ele diz.",
+    "mecanismo": "O modelo casa semanticamente o perfil do autor e o assunto do post com os interesses do leitor; coerência entre quem escreve e o que escreve facilita esse casamento e gera credibilidade humana.",
+    "como_aplicar_post": "Primeira linha com a promessa ou conclusão do post. Tema sempre alinhado à headline e ao setor do founder; termos do nicho escritos com clareza para o modelo entender o assunto.",
+    "quando_funciona": "Perfis com posicionamento claro e consistente.",
+    "quando_nao_funciona": "Perfis que mudam de assunto a cada post diluem o sinal; pesos de cada atributo não foram publicados.",
+    "forca_evidencia": "media",
+    "verificado": true,
+    "data_fonte": "2026-03",
+    "camada": "plataformas",
+    "nota_verificacao": "Detalhes do novo feed com LLM (mar/2026) retirados até conferir a fonte primária.",
+    "etiquetas": {
+      "redes": [
+        "linkedin"
+      ],
+      "formatos": [
+        "texto_linkedin",
+        "documento_linkedin"
+      ],
+      "objetivos": [
+        "autoridade",
+        "alcance"
+      ],
+      "parte": [
+        "gancho",
+        "pauta"
+      ],
+      "consciencia": [],
+      "evitar_em": []
+    },
+    "instrucao_motor": "Coloque a promessa ou a conclusão na primeira linha e mantenha o tema alinhado ao setor e à headline do founder, escrevendo os termos do nicho com clareza.",
+    "tipo_regra": "escrita"
+  },
+  {
+    "id": "li-links-externos",
+    "principio": "Link externo só depois de entregar valor no próprio post",
+    "rede": "linkedin",
+    "fonte": {
+      "autores": "Laura Lorenzetti (LinkedIn), via Buffer; Socialinsider",
+      "ano": 2026,
+      "titulo": "How LinkedIn's Algorithm Works in 2026; LinkedIn Organic Benchmarks 2026",
+      "veiculo": "Buffer Resources; Socialinsider",
+      "url": "https://buffer.com/resources/linkedin-algorithm/",
+      "tipo": "declaracao"
+    },
+    "achado": "O LinkedIn afirma que o algoritmo foca no valor do post e que link não é punido de propósito.Link teve o menor engajamento no Socialinsider (3,25%, abaixo de texto com 4,50%) e o penúltimo no Buffer (3,81%, acima só de texto com 3,18%). Números de 'penalidade de 60%' circulam sem fonte identificável.",
+    "mecanismo": "Mesmo sem penalidade explícita, link tira a pessoa da plataforma e reduz tempo de permanência e interação, sinais que o modelo usa.",
+    "como_aplicar_post": "Escrever o post completo e útil sem depender do link; link apenas como complemento opcional. Para gerar tráfego, preferir documento ou texto que entregue o conteúdo e convide a buscar mais.",
+    "quando_funciona": "Quando o post se sustenta sozinho e o link é aprofundamento.",
+    "quando_nao_funciona": "Post que é só chamada para clicar ('leia no blog').",
+    "forca_evidencia": "media",
+    "verificado": true,
+    "data_fonte": "2026-02",
+    "camada": "plataformas",
+    "etiquetas": {
+      "redes": [
+        "linkedin"
+      ],
+      "formatos": [
+        "texto_linkedin",
+        "documento_linkedin"
+      ],
+      "objetivos": [
+        "alcance"
+      ],
+      "parte": [
+        "legenda",
+        "cta"
+      ],
+      "consciencia": [],
+      "evitar_em": []
+    },
+    "instrucao_motor": "Entregue o conteúdo completo no próprio post sem depender de link; se houver link externo, coloque-o só no final, como complemento opcional.",
+    "tipo_regra": "guarda"
+  },
+  {
+    "id": "li-documento-pdf-lidera",
+    "principio": "Documento em PDF é o formato de maior engajamento",
+    "rede": "linkedin",
+    "fonte": {
+      "autores": "Socialinsider; Buffer",
+      "ano": 2026,
+      "titulo": "LinkedIn Organic Benchmarks 2026; The State of Social Media Engagement in 2026",
+      "veiculo": "Socialinsider; Buffer Resources",
+      "url": "https://www.socialinsider.io/social-media-benchmarks/linkedin",
+      "tipo": "relatorio_dados"
+    },
+    "achado": "Socialinsider (1,3 milhão de posts de 16,6 mil páginas, 2024-2025): documentos nativos 7,00% de engajamento, multi-imagem 6,45%, vídeo 6,00%, imagem 5,30%, texto 4,50%, links 3,25%. Buffer (dados de 2025): carrosséis 21,77% contra 7,35% de vídeo e 6,52% de imagem.",
+    "mecanismo": "Cada página exige ação de avançar e acumula tempo de permanência; o formato combina com a intenção de aprender que o LinkedIn diz priorizar.",
+    "como_aplicar_post": "Para conteúdo de método, framework ou dados, gerar documento PDF em formato retrato com uma ideia por página, mais texto de apoio que resuma a tese.",
+    "quando_funciona": "Conteúdo educativo de founders e empresas B2B.",
+    "quando_nao_funciona": "Opinião curta ou bastidor pessoal, que funcionam melhor em texto ou imagem real. Socialinsider mede páginas de empresa; perfis pessoais podem ter outra dinâmica.",
+    "forca_evidencia": "alta",
+    "verificado": true,
+    "data_fonte": "2026-02",
+    "camada": "plataformas",
+    "fontes_extras": [
+      {
+        "autores": "Richard van der Blom (Just Connecting)",
+        "ano": 2025,
+        "titulo": "LinkedIn Algorithm InSights Report 2025",
+        "veiculo": "Relatório pago; números via resumos de AuthoredUp, Mercer MacKay e Right Angle",
+        "url": "https://mercermackay.com/thinking/blog/a-leaders-guide-to-the-linkedin-algorithm-what-the-data-says/",
+        "tipo": "relatorio",
+        "ideia": "Os números variam entre resumos e não foram conferidos no original."
+      }
+    ],
+    "aplicacoes_extras": [
+      "No LinkedIn, priorizar carrossel em PDF de cerca de 8 a 10 slides com conteúdo de referência (checklist, framework, comparação) que dá vontade de salvar; incluir um slide final do tipo \"salve para consultar\"."
+    ],
+    "etiquetas": {
+      "redes": [
+        "linkedin"
+      ],
+      "formatos": [
+        "documento_linkedin"
+      ],
+      "objetivos": [
+        "salvar",
+        "autoridade"
+      ],
+      "parte": [
+        "pauta"
+      ],
+      "consciencia": [],
+      "evitar_em": []
+    },
+    "instrucao_motor": "Escolha documento PDF em formato retrato, com uma ideia por página, para conteúdo de método, framework ou dados, com texto de apoio que resuma a tese.",
+    "tipo_regra": "pauta"
+  },
+  {
+    "id": "li-tamanho-do-carrossel",
+    "principio": "Carrossel de 8 a 12 páginas equilibra alcance e conclusão",
+    "rede": "linkedin",
+    "fonte": {
+      "autores": "Richard van der Blom (Algorithm Insights 2025), via Mercer MacKay; Creator",
+      "ano": 2025,
+      "titulo": "Algorithm Insights Report 2025; LinkedIn Carousel Engagement Benchmarks 2026",
+      "veiculo": "Just Connecting (relatório pago); getcreator.io",
+      "url": "https://mercermackay.com/thinking/blog/a-leaders-guide-to-the-linkedin-algorithm-what-the-data-says/",
+      "tipo": "relatorio_dados"
+    },
+    "achado": "Van der Blom (1,8 milhão de posts) aponta 8 a 10 slides como melhor desempenho e queda para documentos com baixa conclusão. A Creator (8,4 mil documentos) indica 9 a 12 slides; carrosséis de 3 a 5 slides têm 92% a 96% de passagem até o fim e acima de 15 caem para 52% a 62%.",
+    "mecanismo": "Mais páginas acumulam tempo, mas abandono no meio passa sinal de baixa conclusão; o ponto ótimo fica entre profundidade e retenção.",
+    "como_aplicar_post": "Padrão do motor no LinkedIn: 8 a 10 páginas; capa com gancho, uma ideia por página, fechamento com resumo e CTA. No Instagram, usar o mesmo princípio de conclusão, sem número validado por plataforma.",
+    "quando_funciona": "Frameworks e listas com substância real para cada página.",
+    "quando_nao_funciona": "Números vêm de relatórios privados, verificados só por fontes secundárias; conteúdo curto não deve ser esticado para atingir a faixa.",
+    "forca_evidencia": "baixa",
+    "verificado": false,
+    "data_fonte": "2025-02",
+    "camada": "plataformas",
+    "etiquetas": {
+      "redes": [
+        "linkedin"
+      ],
+      "formatos": [
+        "documento_linkedin"
+      ],
+      "objetivos": [
+        "alcance"
+      ],
+      "parte": [
+        "estrutura"
+      ],
+      "consciencia": [],
+      "evitar_em": []
+    },
+    "instrucao_motor": "Monte o documento com 8 a 10 páginas: capa com gancho, uma ideia por página e fechamento com resumo e CTA.",
+    "tipo_regra": "escrita"
+  },
+  {
+    "id": "li-alcance-organico-em-queda",
+    "principio": "Alcance orgânico menor exige relevância e constância moderada",
+    "rede": "linkedin",
+    "fonte": {
+      "autores": "Richard van der Blom, reportado por WrittenlyHub",
+      "ano": 2025,
+      "titulo": "LinkedIn Engagement Down 50%: Algorithm Insights Report 2025",
+      "veiculo": "WrittenlyHub",
+      "url": "https://www.writtenlyhub.com/news/linkedin-engagement-down-50-algorithm-insights-report-2025",
+      "tipo": "relatorio_dados"
+    },
+    "achado": "Em 1,8 milhão de posts, van der Blom relatou visualizações orgânicas em queda de cerca de 50%, engajamento menos 25% e páginas de empresa alcançando em média 1,6% dos seguidores. Recomendação: 2 a 3 posts por semana, perfis pessoais acima de páginas, interação na primeira hora.",
+    "mecanismo": "O LinkedIn redirecionou distribuição para relevância por tópico e para perfis pessoais, reduzindo alcance amplo e de páginas institucionais.",
+    "como_aplicar_post": "Escrever para o perfil pessoal do founder, não para a página da empresa; cadência de 2 a 3 posts semanais no LinkedIn; sugerir ao cliente responder comentários logo após publicar.",
+    "quando_funciona": "Founders com perfil ativo e rede no setor.",
+    "quando_nao_funciona": "Relatório pago, números lidos via secundárias; cadência de 2 a 3 é recomendação do autor, não teste causal.",
+    "forca_evidencia": "media",
+    "verificado": false,
+    "data_fonte": "2025-02",
+    "camada": "plataformas",
+    "fontes_extras": [
+      {
+        "autores": "Richard van der Blom (Just Connecting)",
+        "ano": 2025,
+        "titulo": "LinkedIn Algorithm InSights Report 2025 e atualização de outubro de 2025",
+        "veiculo": "Relatório pago; números via Kara Redman e Right Angle",
+        "url": "https://newsletter.kararedman.com/p/i-binged-6-linkedin-algorithm-reports",
+        "tipo": "relatorio",
+        "ideia": "Resumos do relatório indicam frequência recomendada de 2 a 3 posts por semana, penalidade para quem posta todo dia e ganho de alcance para quem mantém o mesmo tema por 90 dias (citado como +27% de alcance). Repetir o mesmo formato em sequência também reduz desempenho. Não conferido no original. (dado de relatório pago, lido por resumos; força baixa)"
+      }
+    ],
+    "aplicacoes_extras": [
+      "Calendário de 2 a 3 posts semanais por founder, todos dentro dos temas fixos, alternando formatos (carrossel, imagem com texto, screenshot de texto). Organizar séries de 2 ou 3 posts sobre o mesmo assunto."
+    ],
+    "etiquetas": {
+      "redes": [
+        "linkedin"
+      ],
+      "formatos": [
+        "texto_linkedin",
+        "documento_linkedin"
+      ],
+      "objetivos": [
+        "alcance"
+      ],
+      "parte": [
+        "pauta"
+      ],
+      "consciencia": [],
+      "evitar_em": []
+    },
+    "instrucao_motor": "Publique no perfil pessoal do founder, não na página da empresa, com 2 a 3 posts por semana, e lembre o cliente de responder os comentários logo após publicar.",
+    "tipo_regra": "pauta"
+  }
+]

@@ -1,0 +1,490 @@
+{
+ "nicho": "imobiliario",
+ "kit": false,
+ "analise": {
+  "id": "9zxKth3i",
+  "url": "https://sem-site.social.ai/casa-certa-maceio-imoveis-10m5k9",
+  "nicho": "imobiliario",
+  "resumo_negocio": "Casa Certa Maceió: comprar, vender e alugar com calma e com papel em dia Público: Compradores de primeiro imóvel, famílias que querem trocar de casa e proprietários que querem alugar.",
+  "publico": "Compradores de primeiro imóvel, famílias que querem trocar de casa e proprietários que querem alugar.",
+  "tom_de_voz": "Conversa de corretora experiente: frases curtas, direta e acolhedora, em português neutro, sem prometer prazo nem valorização e contando o problema antes da vantagem.",
+  "posicionamento": "Casa Certa Maceió: comprar, vender e alugar com calma e com papel em dia",
+  "pilares": [
+   {
+    "nome": "Problema do cliente",
+    "descricao": "Posts que nomeiam a dor que o produto resolve, com exemplos do dia a dia de quem compra."
+   },
+   {
+    "nome": "Bastidor e opinião",
+    "descricao": "O que o time aprende construindo a empresa, contado em primeira pessoa e com posição clara."
+   },
+   {
+    "nome": "Prova e resultado",
+    "descricao": "Casos, números e relatos reais, só quando existirem e estiverem autorizados."
+   }
+  ],
+  "diagnostico": [
+   {
+    "titulo": "Ainda não sabemos o que já funcionou com o seu público",
+    "texto": "Registre curtidas, comentários e alcance dos posts publicados. O próximo lote aprende com isso."
+   },
+   {
+    "titulo": "Horários ainda são hipótese",
+    "texto": "Sem dados da sua audiência, os horários do calendário são pontos de partida para teste. Revise depois de 2 semanas."
+   },
+   {
+    "titulo": "Mais contexto deixa a pauta mais parecida com você",
+    "texto": "Adicione o @ das redes e grave 1 minuto contando sobre a empresa."
+   }
+  ],
+  "estrategia": [
+   {
+    "rede": "instagram",
+    "frequencia_semanal": 1,
+    "foco": "Rede do plano: posts do calendário abaixo, com horários para testar."
+   }
+  ],
+  "posts": [
+   {
+    "id": "9zxKth3i-p1",
+    "rede_principal": "instagram",
+    "formato": "carrossel",
+    "template": "capa-gancho",
+    "gancho": "Primeira visita, varanda linda, e o corretor já pergunta: fecha hoje?",
+    "slides": [
+     {
+      "titulo": "Primeira visita, varanda linda, e o corretor já pergunta: fecha hoje?",
+      "texto": "Uma cliente minha ouviu isso num apê na Jatiúca",
+      "cena": "Candid phone photo: a young woman seen from the side, standing on a sunny apartment balcony in Maceió looking at the sea view, a man in a shirt waiting behind her. Light: bright late-morning sun. Camera: chest height."
+     },
+     {
+      "titulo": "Ela se apaixonou e queria fechar",
+      "texto": "naquele mesmo dia, antes que alguém fosse mais rápido.",
+      "cena": "Candid phone photo: a woman's hands resting on a balcony railing, eyes on the view, couple's shoes at the doorway behind. Light: warm afternoon light through the window. Camera: over the shoulder.",
+      "visual": {
+       "tipo": "grifo",
+       "trecho": "queria fechar"
+      }
+     },
+     {
+      "titulo": "Eu pedi a matrícula atualizada",
+      "texto": "É a certidão do cartório que diz quem é o dono e que dívidas estão presas no imóvel.",
+      "cena": "Candid phone photo: a broker in her forties seen from behind, walking out of a notary office in downtown Maceió holding a folder against her chest. Light: harsh midday sun. Camera: from behind at shoulder height.",
+      "visual": {
+       "tipo": "passo",
+       "numero": 1,
+       "icone": "documento"
+      }
+     },
+     {
+      "titulo": "Tinha uma penhora que o vendedor não mencionou",
+      "texto": "O imóvel estava preso a uma dívida do dono na Justiça.",
+      "cena": "Candid phone photo: two women sitting at a small office table in a real estate agency, one leaning back with arms crossed and a frown, the other speaking calmly. Light: cold ceiling lamp. Camera: from the side.",
+      "visual": {
+       "tipo": "passo",
+       "numero": 2,
+       "icone": "alerta"
+      }
+     },
+     {
+      "titulo": "Penhora é dívida do dono",
+      "texto": "Se eu compro, posso herdar essa briga, e o imóvel pode ir a leilão.",
+      "cena": "Candid phone photo: a family keys hanging in the door lock of an old apartment building entrance, nobody in the frame. Light: dim stairwell light. Camera: close, hand height.",
+      "papel": "causa"
+     },
+     {
+      "titulo": "\"É esse, não posso perder\"",
+      "texto": "Ela pensava assim, e ficou brava comigo quando mostrei o documento.",
+      "cena": "Candid phone photo: a woman in her thirties sitting on a bus stop bench in Maceió, looking away upset with arms crossed. Light: overcast afternoon. Camera: from the side at eye level.",
+      "visual": {
+       "tipo": "comparacao",
+       "antes": "\"Alguém vai fechar antes de mim\"",
+       "depois": "Anos de economia presos numa dívida alheia"
+      }
+     },
+     {
+      "titulo": "Três meses depois ela comprou outro",
+      "texto": "Com papel limpo, e hoje manda indicação pra mim toda hora.",
+      "cena": "Candid phone photo: a woman receiving house keys from a hand at the door of a modest apartment, face partly turned away, smiling. Light: soft morning light from the stairwell window. Camera: chest height.",
+      "visual": {
+       "tipo": "checklist",
+       "itens": [
+        "Peça a matrícula atualizada",
+        "Procure dívida registrada",
+        "Só então fale em proposta"
+       ]
+      }
+     },
+     {
+      "titulo": "",
+      "texto": "Me chama no direct que eu te mostro como confiro a matrícula antes da proposta.",
+      "cena": "Candid phone photo: a broker in her forties seen from the side, unlocking an apartment door for a young couple behind her, in a Maceió building hallway. Light: warm hallway light. Camera: chest height."
+     }
+    ],
+    "legendas": {
+     "instagram": "Primeira visita, varanda linda, e o corretor já pergunta: fecha hoje?\n\nEm 2019, uma cliente minha se apaixonou por um apê na Jatiúca e queria fechar no mesmo dia.\n\nEu pedi a matrícula atualizada, que é a certidão do cartório com o dono e as dívidas do imóvel. Apareceu uma penhora que o vendedor não tinha mencionado, ou seja, uma dívida do dono na Justiça presa no apartamento.\n\nElá ficou brava comigo na hora. Três meses depois comprou outro, com papel limpo, e hoje me indica pra todo mundo.\n\nDesde 2022, todo cliente nosso recebe um checklist de documentos antes da proposta.\n\nSalve este roteiro: antes de qualquer proposta, peça a matrícula atualizada e procure dívida registrada.\n\nVai visitar um apê? Me chama no direct que eu te mostro como confiro a matrícula antes da proposta.\n\n#primeiroimovel #maceio #imoveis",
+     "linkedin": "Primeira visita, varanda linda, e o corretor já pergunta: fecha hoje?\n\nEm 2019, uma cliente minha se apaixonou por um apê na Jatiúca e queria fechar no mesmo dia.\n\nEu pedi a matrícula atualizada, que é a certidão do cartório com o dono e as dívidas do imóvel. Apareceu uma penhora que o vendedor não tinha mencionado, ou seja, uma dívida do dono na Justiça presa no apartamento.\n\nElá ficou brava comigo na hora. Três meses depois comprou outro, com papel limpo, e hoje me indica pra todo mundo.\n\nDesde 2022, todo cliente nosso recebe um checklist de documentos antes da proposta.\n\nSalve este roteiro: antes de qualquer proposta, peça a matrícula atualizada e procure dívida registrada.\n\nVai visitar um apê? Me chama no direct que eu te mostro como confiro a matrícula antes da proposta.",
+     "x": "Primeira visita, varanda linda, e o corretor já pergunta: fecha hoje?\n\nEm 2019, uma cliente minha se apaixonou por um apê na Jatiúca e queria fechar no mesmo dia.",
+     "facebook": "Primeira visita, varanda linda, e o corretor já pergunta: fecha hoje?\n\nEm 2019, uma cliente minha se apaixonou por um apê na Jatiúca e queria fechar no mesmo dia.\n\nEu pedi a matrícula atualizada, que é a certidão do cartório com o dono e as dívidas do imóvel. Apareceu uma penhora que o vendedor não tinha mencionado, ou seja, uma dívida do dono na Justiça presa no apartamento.\n\nElá ficou brava comigo na hora. Três meses depois comprou outro, com papel limpo, e hoje me indica pra todo mundo."
+    },
+    "hashtags": [
+     "primeiroimovel",
+     "maceio",
+     "imoveis"
+    ],
+    "padrao_inspirador": "carrossel--curiosidade",
+    "por_que": "Abre numa cena de visita que o comprador reconhece e esconde o motivo do papel até a penhora aparecer, como no padrão de curiosidade.",
+    "trilho": "founder",
+    "estrategia_assunto": "Apaixonar-se pelo imóvel antes de ver a matrícula atualizada é o erro mais caro da primeira compra.",
+    "fio_da_historia": "Uma cliente quase comprou um apê na Jatiúca com penhora porque se apaixonou antes de ver a matrícula atualizada.",
+    "termos": [
+     {
+      "termo": "matrícula atualizada",
+      "explicacao": "A certidão do cartório que conta a vida do imóvel: quem é o dono e que dívidas estão presas nele."
+     },
+     {
+      "termo": "penhora",
+      "explicacao": "O imóvel está preso a uma dívida do dono na Justiça e pode ir a leilão."
+     }
+    ],
+    "dor": {
+     "pensa": "É esse, não posso perder, alguém vai fechar antes de mim.",
+     "perde": "A entrada e anos de economia presos num imóvel com dívida de outra pessoa."
+    },
+    "chamada_tipo": "direct",
+    "autor": {
+     "nome": "Simone Rangel Tenório",
+     "arroba": "",
+     "selo": false
+    },
+    "molde_gancho": "cena + pergunta que abre o mistério do papel",
+    "leitor": "cliente_final",
+    "arquetipo": "cena_do_grupo",
+    "forma": "serie_de_tweets_com_foto",
+    "assunto": "Matrícula antes da proposta",
+    "pedido_kit": {
+     "fotos": 3,
+     "numero": false,
+     "para": "a próxima pauta",
+     "texto": "Mande 3 fotos reais desta semana (o trabalho, o produto ou o lugar): com elas, a próxima pauta usa foto sua no lugar de ilustração."
+    },
+    "objetivo": "autoridade_founder",
+    "enderecamento": {
+     "objetivo": "autoridade_founder",
+     "publico": "Casal ou pessoa que vai comprar o primeiro imóvel em Maceió e tem medo de golpe ou documento errado",
+     "gatilho_identificacao": "Pressa de fechar o apartamento dos sonhos e medo de descobrir um problema depois de assinar.",
+     "acao_esperada": "Chamar a Simone no direct para ver como ela confere a matrícula antes da proposta"
+    },
+    "formato_motor": "carrossel",
+    "origem_tema": "founder",
+    "padrao_referencia": {
+     "nome": "Carrossel com gancho de curiosidade",
+     "fonte_url": "https://www.instagram.com/p/DdryHHFD_te/"
+    },
+    "chamada_final": "Vai visitar um apê? Me chama no direct que eu te mostro como confiro a matrícula antes da proposta.",
+    "precisa_revisao": [
+     "Mande 3 fotos reais desta semana (o trabalho, o produto ou o lugar): com elas, a próxima pauta usa foto sua no lugar de ilustração."
+    ],
+    "padrao_viral": {
+     "nome": "Carrossel com gancho de curiosidade",
+     "origem": "biblioteca"
+    },
+    "destaque": "varanda linda",
+    "direcao_capa": {
+     "cena": "Candid phone photo: a young woman seen from the side on a sunny apartment balcony in Maceió looking at the sea view, a man in a shirt waiting behind her, no text visible.",
+     "estilo": "fotografia"
+    },
+    "gatilho_salvar": "checklist",
+    "gatilho_compartilhar": "mande_para_quem",
+    "por_que_este": {
+     "frase": "Conta o caso da penhora que você viveu e termina num passo que dá vontade de salvar e mandar pra quem vai comprar junto."
+    },
+    "principio_aplicado": null,
+    "pode_lista": true,
+    "virais_ref": [
+     "saas-b2b-30",
+     "saas-b2b-41",
+     "fintech-33"
+    ],
+    "origem_numeros": [
+     {
+      "numero": "2019",
+      "fonte": "memoria",
+      "trecho": "Em 2019 achei uma penhora na matrícula de um apartamento que minha cliente já queria fechar. Ela ficou brava comigo na hora. Três meses depois comprou outro,"
+     },
+     {
+      "numero": "2022",
+      "fonte": "memoria",
+      "trecho": "Desde 2022 todo cliente nosso recebe um checklist de documentos antes da proposta. Nos últimos dois anos, nenhuma venda que a gente intermediou travou por"
+     }
+    ],
+    "origem_caso": {
+     "memoria_id": "imobiliario-m2",
+     "trecho": "Em 2019 achei uma penhora na matrícula de um apartamento que minha cliente já queria fechar. Ela ficou brava comigo na hora. Três meses depois comprou outro, com papel limpo, e agradeceu. Hoje me indica pra todo mundo."
+    },
+    "cirurgia": {
+     "laminas": [
+      0,
+      2,
+      4,
+      6
+     ],
+     "legenda": true,
+     "gatilhos": [
+      "voz_ia",
+      "texto_confuso",
+      "H11",
+      "enumeracao-sem-verbo"
+     ],
+     "nota_antes": 60,
+     "dolares": 0.0372,
+     "trocou": false,
+     "nota_depois": 49,
+     "abertos": [
+      "voz_ia",
+      "texto_confuso",
+      "H11"
+     ],
+     "motivos_abertos": [
+      "voz_ia: \"É a certidão do cartório que diz quem é o dono e que dívidas estão presas no imóvel.\" \"Penhora é dívida do dono\" e \"Peça a matrícula atualizada; Procure dívida registrada; Só então fale em proposta\" funcionam como definição de aula e lista",
+      "texto_confuso: A lâmina 1 diz 'o corretor já pergunta: fecha hoje?', e fica confuso se esse corretor é quem narra ou outro; e quem conta não diz que é corretora antes da lâmina 3. O post tem dois fios: a lâmina 7 troca a história pela lista de passos, e '",
+      "H11: A lâmina 5 ('Penhora é dívida do dono. Se eu compro, posso herdar essa briga...') explica o mecanismo em tom de manual, e o vendedor que escondeu a penhora fica sem explicação."
+     ]
+    },
+    "avaliacao": {
+     "nota": 60,
+     "criterios": {
+      "gancho": 13,
+      "compartilhavel": 10,
+      "utilidade": 10,
+      "historia": 10,
+      "imagem": 11,
+      "voz": 3,
+      "chamada": 3
+     },
+     "descontos": [
+      {
+       "criterio": "gancho",
+       "pontos": 12,
+       "motivo": "A capa fala de um corretor que pergunta 'fecha hoje?', mas não deixa sentir o medo de perder dinheiro; a dor só aparece na lâmina 5 e 6. A frase mais forte, 'Anos de economia presos numa dívida alheia', está enterrada na arte da lâmina 6, e a capa não a usa nem fecha com ela."
+      },
+      {
+       "criterio": "compartilhavel",
+       "pontos": 10,
+       "motivo": "A emoção é morna: a lâmina 6 tem a cliente brava, mas falta uma fala ou um exagero que faça alguém mostrar o post a outra pessoa. Na lâmina 6, 'É esse, não posso perder' mostra o pensamento dela, mas não diz o que ela perde nem o que sentiu na hora; a corretora só conta que ela ficou brava."
+      },
+      {
+       "criterio": "utilidade",
+       "pontos": 5,
+       "motivo": "Os passos da lâmina 7 ('Peça a matrícula atualizada; Procure dívida registrada') são conselhos soltos e não dizem onde pedir a certidão nem o que procurar no papel."
+      },
+      {
+       "criterio": "historia",
+       "pontos": 5,
+       "motivo": "A lâmina 3 dá a matrícula como 'passo 1' e a 7 volta a listar passos, o que quebra a história; a lâmina 5 explica penhora em tom de aula antes de a lâmina 6 voltar à cena. A lâmina 5 ('Penhora é dívida do dono. Se eu compro, posso herdar essa briga...') explica o mecanismo em tom de manual, e o vendedor que escondeu a penhora fica sem explicação."
+      },
+      {
+       "criterio": "imagem",
+       "pontos": 4,
+       "motivo": "A lâmina 5 mostra chaves numa porta de prédio velho, que não é a penhora, e a 4 mostra duas mulheres numa mesa, sem o documento que o texto cita."
+      },
+      {
+       "criterio": "voz",
+       "pontos": 2,
+       "motivo": "\"É a certidão do cartório que diz quem é o dono e que dívidas estão presas no imóvel.\" \"Penhora é dívida do dono\" e \"Peça a matrícula atualizada; Procure dívida registrada; Só então fale em proposta\" funcionam como definição de aula e lista de dicas."
+      },
+      {
+       "criterio": "chamada",
+       "pontos": 2,
+       "motivo": "A lâmina 8 só pede o direct sem ligar à cena da cliente; 'mandar para alguém que vai visitar um apê' ficou só na legenda."
+      }
+     ],
+     "zerado": false,
+     "portao": [
+      {
+       "regra": "voz_ia",
+       "motivo": "\"É a certidão do cartório que diz quem é o dono e que dívidas estão presas no imóvel.\" \"Penhora é dívida do dono\" e \"Peça a matrícula atualizada; Procure dívida registrada; Só então fale em proposta\" funcionam como definição de aula e lista de dicas."
+      },
+      {
+       "regra": "texto_confuso",
+       "motivo": "A lâmina 1 diz 'o corretor já pergunta: fecha hoje?', e fica confuso se esse corretor é quem narra ou outro; e quem conta não diz que é corretora antes da lâmina 3. O post tem dois fios: a lâmina 7 troca a história pela lista de passos, e 'Três meses depois ela comprou outro' traz um segundo caso; o vendedor e o corretor da capa se misturam."
+      },
+      {
+       "regra": "texto_confuso",
+       "motivo": "As lâminas dão mais de uma causa («O vendedor não mencionou a penhora, uma dívida do dono na Justiça presa ao imóvel» e «A cliente tinha pressa por medo de que alguém fechasse antes dela»): fique com a do fio e tire a outra."
+      }
+     ],
+     "voltas": 0,
+     "aviso": "Nota 60 de 100. Não sai como está: \"É a certidão do cartório que diz quem é o dono e que dívidas estão presas no imóvel.\" \"Penhora é dívida do dono\" e \"Peça a matrícula atualizada; Procure dívida registrada; Só então fale em proposta\" funcionam como definição de aula e lista de dicas; A lâmina 1 diz 'o corretor já pergunta: fecha hoje?', e fica confuso se esse corretor é quem narra ou outro; e quem conta não diz que é corretora antes da lâmina 3. O post tem dois fios: a lâmina 7 troca a história pela lista de passos, e 'Três meses depois ela comprou outro' traz um segundo caso; o vendedor e o corretor da capa se misturam; As lâminas dão mais de uma causa («O vendedor não mencionou a penhora, uma dívida do dono na Justiça presa ao imóvel» e «A cliente tinha pressa por medo de que alguém fechasse antes dela»): fique com a do fio e tire a outra. O que ficou fraco: gancho (A capa fala de um corretor que pergunta 'fecha hoje?', mas não deixa sentir o medo de perder dinheiro; a dor só aparece na lâmina 5 e 6. A frase mais forte, 'Anos de economia presos numa dívida alheia', está enterrada na arte da lâmina 6, e a capa não a usa nem fecha com ela); mandaria para alguém (A emoção é morna: a lâmina 6 tem a cliente brava, mas falta uma fala ou um exagero que faça alguém mostrar o post a outra pessoa. Na lâmina 6, 'É esse, não posso perder' mostra o pensamento dela, mas não diz o que ela perde nem o que sentiu na hora; a corretora só conta que ela ficou brava); salvaria (Os passos da lâmina 7 ('Peça a matrícula atualizada; Procure dívida registrada') são conselhos soltos e não dizem onde pedir a certidão nem o que procurar no papel)."
+    },
+    "memoria_usada": [
+     "imobiliario-m2",
+     "imobiliario-m13"
+    ],
+    "revisao": [
+     {
+      "texto": "Mande 3 fotos reais desta semana (o trabalho, o produto ou o lugar): com elas, a próxima pauta usa foto sua no lugar de ilustração.",
+      "nivel": "sugestao"
+     }
+    ],
+    "estilo_visual": "foto_ia_realista",
+    "veio_de": [
+     {
+      "tipo": "cadastro",
+      "rotulo": "o que você contou no cadastro",
+      "item": {
+       "aba": "memoria",
+       "ancora": "memoria-imobiliario-m2"
+      }
+     }
+    ]
+   }
+  ],
+  "calendario": [
+   {
+    "data": "2026-10-08",
+    "dia_semana": "quinta",
+    "horario": "19:00",
+    "rede": "instagram",
+    "post_id": "9zxKth3i-p1",
+    "fonte": "teste"
+   }
+  ],
+  "brand": {
+   "url": "https://sem-site.social.ai/casa-certa-maceio-imoveis-10m5k9",
+   "dominio": "sem-site.social.ai/casa-certa-maceio-imoveis-10m5k9",
+   "nome": "Casa Certa Maceió Imóveis",
+   "title": "Casa Certa Maceió: comprar, vender e alugar com calma e com papel em dia",
+   "description": "Imobiliária pequena de Maceió, focada em famílias que compram o primeiro imóvel e em proprietários que querem alugar sem dor de cabeça. Acompanhamento do primeiro contato até a entrega das chaves.",
+   "og": {
+    "title": "Casa Certa Maceió: comprar, vender e alugar com calma e com papel em dia",
+    "description": "Imobiliária pequena de Maceió, focada em famílias que compram o primeiro imóvel e em proprietários que querem alugar sem dor de cabeça. Acompanhamento do primeiro contato até a entrega das chaves.",
+    "image": null
+   },
+   "favicon": null,
+   "appleTouchIcon": null,
+   "logo": null,
+   "themeColor": null,
+   "headings": {
+    "h1": [
+     "Casa Certa Maceió: comprar, vender e alugar com calma e com papel em dia"
+    ],
+    "h2": [
+     "Quem somos",
+     "Comprar",
+     "Vender",
+     "Alugar e administrar",
+     "Como trabalhamos",
+     "O que dizem nossos clientes"
+    ]
+   },
+   "paragrafos": [
+    "A Casa Certa nasceu em 2016, no Farol, com uma mesa, dois telefones e a ideia de que comprar um imóvel não precisa ser uma experiência de medo. Hoje somos uma equipe de sete pessoas atendendo Maceió e arredores, com foco em Jatiúca, Ponta Verde, Farol, Cruz das Almas e Cidade Universitária.",
+    "Atendemos quem está comprando o primeiro apartamento, quem quer trocar de imóvel por causa de filho ou trabalho, e quem tem uma casa ou sala para alugar e não quer perder fim de semana com inquilino. A gente também ajuda herdeiros que precisam vender um imóvel de família com inventário em andamento.",
+    "Antes de mostrar qualquer imóvel, conversamos com você sobre orçamento real, financiamento, entrada, documentação e o que você aceita ou não aceita abrir mão. Só depois a gente marca visita. Isso evita cinco visitas à toa num sábado e deixa a decisão mais tranquila.",
+    "Todo imóvel que entra no nosso portfólio passa por uma checagem: matrícula atualizada, certidões, situação de IPTU, condomínio e, quando é apartamento, a ata da última assembleia. Se alguma coisa não bate, a gente avisa você antes de qualquer proposta, mesmo que isso atrase a venda.",
+    "Não prometemos prazo de venda nem valorização do imóvel. Você sabe o que estamos fazendo, o que está pendente e quem é a pessoa responsável pelo seu processo. Você tem o WhatsApp direto da corretora, sem robô no meio.",
+    "Na administração de aluguel, cuidamos de vistoria de entrada e saída, cobrança, repasse e contato com inquilino. O proprietário recebe um relatório mensal simples, sem planilha complicada.",
+    "\"Eu tinha pavor de financiamento. A Simone sentou comigo, mostrou a simulação no papel e me explicou cada taxa. Fechei meu primeiro apartamento no Farol e entendi tudo que assinei.\" Viviane, cliente de 2025."
+   ],
+   "redesEncontradas": {},
+   "handles": {},
+   "paleta": {
+    "primaria": "#1F6F78",
+    "secundaria": "#F2E8DA",
+    "destaque": "#D9822B",
+    "fundo": "#f7f6f2",
+    "texto": "#16130f",
+    "todas": []
+   },
+   "fontes": {
+    "titulo": "Inter",
+    "corpo": "Inter",
+    "encontradas": [],
+    "sugeridas": true
+   },
+   "avisos": [],
+   "lidoEm": "2026-10-06T18:32:57.349Z",
+   "sem_site": true,
+   "identidade": {
+    "versao": 2,
+    "origem": "gerada",
+    "paleta": {
+     "primaria": "#1f6f78",
+     "secundaria": "#f2e8da",
+     "destaque": "#d9822b"
+    },
+    "fonte_titulo": "Archivo Black",
+    "assinatura": "numero",
+    "chamada": "ARRASTA →",
+    "base": "claro",
+    "capa": "papel",
+    "acento": "primaria",
+    "grifo": "caixa_invertida",
+    "composicao": "foto_atras",
+    "alinhamento": "esquerda",
+    "arquetipo": "foto_real",
+    "referencias": [
+     "ig-17933853861381305",
+     "ig-18101580458379401",
+     "ig-17885783076486812"
+    ]
+   }
+  },
+  "origem": "ia",
+  "provedor": "claude:claude-sonnet-5-5",
+  "avisos": [
+   "Você ainda não tem posts publicados nem dados de audiência, então o horário sugerido é um teste: compare noite e manhã por 2 semanas.",
+   "Seu Instagram ainda não está conectado, então a voz do post vem das suas falas e não de posts anteriores.",
+   "Sem fotos suas guardadas, a capa do post será ilustrativa."
+  ],
+  "criadoEm": "2026-10-06T18:34:27.262Z",
+  "contexto_inferido": {
+   "nicho": "Mercado imobiliário residencial em Macei",
+   "publico": "Compradores de primeiro imóvel, famílias que querem trocar de casa e proprietários que querem alugar.",
+   "tom_resumo": "Conversa de corretora experiente: frases curtas, direta e acolhedora, em português neutro, sem prometer prazo nem valorização e contando o problema antes da vantagem.",
+   "objetivos": [
+    "autoridade_founder",
+    "gerar_clientes"
+   ],
+   "confianca": "alta"
+  },
+  "por_rede": [],
+  "comentario_frequencia": "Um post por semana no Instagram é viável para quem cuida de tudo sozinha, mas fica curto para o objetivo de autoridade e clientes. Se der, vale somar 2 a 3 posts por semana. Ainda não há dados da sua audiência, então teste noite contra manhã nas próximas semanas.",
+  "perfil_alvo": "ambos",
+  "sem_site": true
+ },
+ "usd": 0.2879,
+ "ms": 90023,
+ "log": [
+  "[ia] embeddings voyage-4 tokens=2203 1638ms",
+  "[radar] 1 virais fora como referência (R1 a R3)",
+  "[analyze] escrita humana: 10 referências, 2 concorrentes",
+  "[analyze] emprestados: 3 de 11 com a mesma linguagem",
+  "[analyze] sem_viral_origem: 1 de 1 posts sem viral com receita (imobiliario)",
+  "[analyze] plano de chamadas (recomendado): 1 direct",
+  "[ia] gerar claude-sonnet-5-5 entrada=3236 saida=56 1810ms",
+  "[analyze] casamento: 0 de 1 vagas pela IA, 1 sem modelo",
+  "[ia] aquecer claude-sonnet-5-5 entrada=5 saida=0 cache_leitura=28913 cache_escrita=11691 2517ms",
+  "[ia] gerar claude-opus-5-5 entrada=8782 saida=2293 cache_leitura=6344 21594ms",
+  "[ia] avaliador-ganchos claude-sonnet-5-5 entrada=632 saida=437 cache_leitura=5624 4790ms",
+  "[analyze] ciclo: ganchos pelo avaliador em 1 de 1 vagas (p1 cena_do_grupo 20/25)",
+  "[analyze] estrategia p1: {\"objetivo\":\"Ganhar confiança e autoridade mostrando por que conferir a matrícula antes de se apaixonar pelo imóvel, e levar ao direct.\",\"leitor\":\"Quem vai comprar o primeiro imóvel em Maceió e tem medo de golpe ou documento errado.\",\"sente\":\"Pressa de fechar o apartamento dos sonhos e medo de descobrir um problema depois de assinar.\",\"assunto\":\"Apaixonar-se pelo imóvel antes de ver a matrícula atualizada é o erro mais caro da primeira compra.\",\"forma\":\"nenhum:\",\"forma_copiavel\":0,\"formato\":\"carrossel\",\"gancho\":\"Primeira visita, varanda linda, e o corretor já pergunta: fecha hoje?\",\"fora\":[\"A sócia que saiu e o aluguel de sala atrasado em 2020\",\"A venda perdida contada como prejuízo da imobiliária\"],\"venda\":\"A Casa Certa confere a matrícula e as certidões antes de qualquer proposta, para você não descobrir o problema depois de assinar.\"}",
+  "[analyze] estrategista: 1 de 1 vagas em 26.4s (forma: 0 do radar, 0 de concorrente, 1 sem; 0 fio)",
+  "[ia] resto-geral claude-sonnet-5-5 entrada=413 saida=567 cache_leitura=40604 5152ms",
+  "[ia] post-1 claude-sonnet-5-5 entrada=7358 saida=2516 cache_leitura=40604 17614ms",
+  "[ia] gerar-ao-vivo claude-haiku-4-5-20251001 entrada=1702 saida=58 1057ms",
+  "[ia] gerar gemini-3.8-flash entrada=3051 saida=6 1842ms",
+  "[ia] gerar claude-sonnet-5-5 entrada=5333 saida=1745 8733ms",
+  "[analyze] portão: 9zxKth3i-p1 texto-se-anuncia,gancho-pergunta-longa,lamina-longa,chamada-dupla,ritmo-de-ia,enumeracao-sem-verbo,post-longo",
+  "[analyze] portão (post 1): 1 posts reprovados, 1 limpos na reescrita",
+  "[ia] avaliador-post claude-sonnet-5-5 entrada=1815 saida=1779 cache_leitura=8970 12519ms",
+  "[ia] gerar claude-sonnet-5-5 entrada=3414 saida=758 5380ms",
+  "[ia] avaliador-post claude-sonnet-5-5 entrada=1777 saida=1745 cache_leitura=8970 13616ms",
+  "[analyze] ciclo (post 1): 9zxKth3i-p1 nota 60 > 49 (0 voltas, 31.5 s, US$ 0.0604)",
+  "[analyze] costura: 9zxKth3i-p1 frases 17->16, palavras por frase 9.5->9.7, ligadas 0.71->0.75",
+  "[analyze] post 1 checado aos 89.9s",
+  "[analyze] lote em paralelo: 1 posts em 90s",
+  "[analyze] etapas: referências do nicho 2.4s US$0.0001 | contexto 0.0s US$0.0000 | casamento empresa x viral 1.8s US$0.0070 | estrategista do lote 26.4s US$0.0903 | tiques (post 1) 0.0s US$0.0000 | português (post 1) 1.1s US$0.0020 | portão (post 1) 10.7s US$0.0304 | ciclo (post 1) 31.5s US$0.0604 | escrita e checagem dos posts 61.0s US$0.1555 | tiques do lote 0.0s US$0.0000 | fotos e origens 0.0s US$0.0000 | checagens 0.0s US$0.0000 | total 90.0s"
+ ]
+}

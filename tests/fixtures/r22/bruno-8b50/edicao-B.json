@@ -1,0 +1,56 @@
+{
+ "versao": 1,
+ "trechos": [
+  {
+   "ini_ms": 0,
+   "fim_ms": 14300
+  },
+  {
+   "ini_ms": 14740,
+   "fim_ms": 44155
+  },
+  {
+   "ini_ms": 44575,
+   "fim_ms": 59840
+  }
+ ],
+ "gancho_tela": {
+  "texto": "Tá agora eu vou fazer a minha coleção",
+  "ini_ms": 0,
+  "fim_ms": 3000
+ },
+ "legenda": {
+  "estilo": "destaque",
+  "cor_destaque": "#7C3AED",
+  "fonte": "Montserrat",
+  "palavras_por_bloco": 3,
+  "correcoes": []
+ },
+ "duracao_alvo_s": 45,
+ "capa": {
+  "quadro_ms": 500,
+  "texto": "Tá agora eu vou fazer a minha coleção"
+ },
+ "aparar": {
+  "inicio_ms": 0,
+  "fim_ms": 59840
+ },
+ "estilo_edicao": {
+  "id": "mentor-firme",
+  "origem": "padrao",
+  "por_que": "Estilo padrão: mentor firme.",
+  "ritmo": "normal",
+  "movimento": "suave",
+  "legenda_tamanho": "normal",
+  "legenda_janela_ms": 1400,
+  "palavra_chave": true,
+  "gancho": {
+   "fonte": "DM Serif Display",
+   "posicao": "topo",
+   "fundo": "caixa",
+   "tom": "claro",
+   "caixa_alta": false,
+   "grifo": "cor"
+  }
+ }
+}

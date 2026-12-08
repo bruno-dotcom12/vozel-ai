@@ -1,0 +1,443 @@
+{
+ "nicho": "fintech",
+ "kit": true,
+ "analise": {
+  "id": "yOk7xhI-",
+  "url": "https://sem-site.social.ai/cobra-facil-pagamentos-aw2lu3",
+  "nicho": "fintech",
+  "resumo_negocio": "Cobrança por Pix e boleto para quem vende no fiado e quer receber em dia Público: Donos de oficinas, escolas, clínicas de bairro, academias e distribuidoras no Nordeste, que vendem a prazo e cobram na mão",
+  "publico": "Donos de oficinas, escolas, clínicas de bairro, academias e distribuidoras no Nordeste, que vendem a prazo e cobram na mão",
+  "tom_de_voz": "Conversa de balcão: frases curtas, simples, com exemplo do dia a dia e humor leve, em português neutro, sem regionalismo e sem emoji.",
+  "posicionamento": "Cobrança por Pix e boleto para quem vende no fiado e quer receber em dia",
+  "pilares": [
+   {
+    "nome": "Problema do cliente",
+    "descricao": "Posts que nomeiam a dor que o produto resolve, com exemplos do dia a dia de quem compra."
+   },
+   {
+    "nome": "Bastidor e opinião",
+    "descricao": "O que o time aprende construindo a empresa, contado em primeira pessoa e com posição clara."
+   },
+   {
+    "nome": "Prova e resultado",
+    "descricao": "Casos, números e relatos reais, só quando existirem e estiverem autorizados."
+   }
+  ],
+  "diagnostico": [
+   {
+    "titulo": "Ainda não sabemos o que já funcionou com o seu público",
+    "texto": "Registre curtidas, comentários e alcance dos posts publicados. O próximo lote aprende com isso."
+   },
+   {
+    "titulo": "Horários ainda são hipótese",
+    "texto": "Sem dados da sua audiência, os horários do calendário são pontos de partida para teste. Revise depois de 2 semanas."
+   },
+   {
+    "titulo": "Mais contexto deixa a pauta mais parecida com você",
+    "texto": "Adicione o @ das redes e grave 1 minuto contando sobre a empresa."
+   }
+  ],
+  "estrategia": [
+   {
+    "rede": "instagram",
+    "frequencia_semanal": 1,
+    "foco": "Rede do plano: posts do calendário abaixo, com horários para testar."
+   }
+  ],
+  "posts": [
+   {
+    "id": "yOk7xhI--p1",
+    "rede_principal": "instagram",
+    "formato": "carrossel",
+    "template": "print-x",
+    "hashtags": [],
+    "padrao_inspirador": "print-tweet--polemica",
+    "por_que": "Abre com o caso real da Vânia e um número que gera curiosidade, e só resolve o mistério no fim, como o padrão de print de tweet que dá voz a uma opinião forte.",
+    "trilho": "founder",
+    "fio": true,
+    "estrategia_assunto": "A vergonha de cobrar faz o dono perder mais cliente do que a cobrança faz.",
+    "chamada_tipo": "direct",
+    "autor": {
+     "nome": "Rodrigo Albuquerque Teixeira",
+     "arroba": "",
+     "selo": false
+    },
+    "molde_gancho": "A [pessoa] tinha [número] de [problema]. Mudou uma coisa só.",
+    "leitor": "cliente_final",
+    "arquetipo": "historia",
+    "forma": "serie_de_tweets_com_foto",
+    "assunto": "Vergonha de cobrar",
+    "objetivo": "gerar_clientes",
+    "enderecamento": {
+     "objetivo": "gerar_clientes",
+     "publico": "dono de escola, oficina ou distribuidora no Nordeste que vende a prazo e cobra no caderninho",
+     "gatilho_identificacao": "Vergonha de mandar mensagem cobrando e medo de perder o cliente que atrasou.",
+     "acao_esperada": "Chamar o Rodrigo no direct para ver como seria o aviso antes do vencimento no negócio de quem lê."
+    },
+    "formato_motor": "print_de_tweet",
+    "origem_tema": "founder",
+    "padrao_referencia": {
+     "nome": "Print de tweet com gancho de polêmica",
+     "fonte_url": ""
+    },
+    "chamada_final": "Se cobrar ainda te dá vergonha, me chama no direct e eu te mostro como seria o aviso no seu negócio.",
+    "precisa_revisao": [
+     "Confirme com a Vânia que ela autoriza usar o nome e a história dela."
+    ],
+    "padrao_viral": {
+     "nome": "Print de tweet com gancho de polêmica",
+     "origem": "biblioteca"
+    },
+    "gatilho_salvar": "modelo_para_copiar",
+    "gatilho_compartilhar": "mande_para_quem",
+    "por_que_este": {
+     "frase": "Mostra o caso da Vânia e a frase pronta de aviso que o dono copia e usa hoje, e dá motivo para mandar ao sócio."
+    },
+    "principio_aplicado": null,
+    "virais_ref": [
+     "18106165172198545",
+     "17930193882408341",
+     "saas-b2b-09",
+     "ecommerce-dtc-56",
+     "healthtech-47"
+    ],
+    "gancho": "Quem tem escola e vive atrás de aluno que atrasa a mensalidade: uma mudança só ajudou",
+    "slides": [
+     {
+      "titulo": "",
+      "texto": "Quem tem escola e vive atrás de aluno que atrasa a mensalidade: uma mudança só ajudou",
+      "cena": "Candid phone photo: a woman in her 40s teaching English at a whiteboard seen from the side, empty desks in front. Light: afternoon window light. Camera: chest height from the back of the classroom."
+     },
+     {
+      "titulo": "",
+      "texto": "Ela tem uma escola de inglês em Boa Viagem\nCobrava no susto, e morria de vergonha de mandar mensagem."
+     },
+     {
+      "titulo": "",
+      "texto": "Ficava quatro horas por semana conferindo extrato, e o aluno atrasado seguia sem receber nem um aviso.",
+      "cena": "Candid phone photo: a woman's hands resting on a school reception counter next to a stack of notebooks, no screens or papers visible. Light: cool ceiling lamp. Camera: from above.",
+      "visual": {
+       "tipo": "grifo",
+       "trecho": "quatro horas por semana conferindo extrato"
+      }
+     },
+     {
+      "titulo": "",
+      "texto": "Aí ela passou a avisar três dias antes do vencimento\nEm quatro meses, os 14% viraram 8%."
+     },
+     {
+      "titulo": "",
+      "texto": "O aviso chega antes do esquecimento, quando pagar ainda é um favor fácil e a conversa não pesa.",
+      "cena": "Candid phone photo: a student in his 20s leaving a classroom with a backpack, mid-step, relaxed. Light: late afternoon sun through the door. Camera: chest height from the side.",
+      "papel": "causa"
+     },
+     {
+      "titulo": "",
+      "texto": "Segundo a Vânia, o melhor foi parar de ter vergonha de cobrar.",
+      "visual": {
+       "tipo": "grifo",
+       "trecho": "parar de ter vergonha de cobrar"
+      }
+     },
+     {
+      "titulo": "",
+      "texto": "Eu mando \"oi, sua mensalidade vence sexta\" três dias antes\nNos nossos números, isso derruba o atraso em cerca de um terço."
+     },
+     {
+      "titulo": "",
+      "texto": "Uma sexta-feira, a Vânia viu a mensalidade de um aluno vencer sem ninguém ter avisado, e foi aí que ela mudou.",
+      "cena": "Candid phone photo: a small shop counter in Recife with a wooden stool and a hand-written price board left blank, nobody there. Light: warm late afternoon from the street door. Camera: chest height."
+     }
+    ],
+    "legendas": {
+     "instagram": "Quase ninguém perde cliente por cobrar. Perde por deixar atrasar e cobrar de mau humor.\n\nA Vânia tem uma escola de inglês em Boa Viagem e passava quatro horas por semana conferindo extrato, com 14% dos alunos atrasados.\n\nQuando ela passou a avisar três dias antes do vencimento, o atraso caiu para 8% em quatro meses, e para ela o melhor foi parar de ter vergonha de cobrar.\n\nPara guardar, o aviso que funcionou:\n- Mandar três dias antes do vencimento\n- Usar uma frase curta, como \"oi, sua mensalidade vence sexta\"\n- Avisar antes de o aluno esquecer\n- Cobrar sem mau humor\n\nA Cobra Fácil manda esse aviso por WhatsApp, no tom que o dono escolhe. Se cobrar ainda te dá vergonha, me chama no direct e eu te mostro como seria o aviso no seu negócio.",
+     "linkedin": "Quase ninguém perde cliente por cobrar. Perde por deixar atrasar e cobrar de mau humor.\n\nA Vânia tem uma escola de inglês em Boa Viagem e passava quatro horas por semana conferindo extrato, com 14% dos alunos atrasados.\n\nQuando ela passou a avisar três dias antes do vencimento, a inadimplência caiu para 8% em quatro meses. Para ela, o melhor foi parar de ter vergonha de cobrar.\n\nA Cobra Fácil manda esse aviso por WhatsApp, no tom que o dono escolhe. Se cobrar ainda te dá vergonha, me chama no direct e eu te mostro como seria o aviso no seu negócio.",
+     "x": "A Vânia tinha 14% dos alunos atrasando. Mudou uma coisa só.\n\nA Vânia tem uma escola de inglês em Boa Viagem e passava quatro horas por semana conferindo extrato, com 14% dos alunos atrasados.",
+     "facebook": "Quase ninguém perde cliente por cobrar. Perde por deixar atrasar e cobrar de mau humor.\n\nA Vânia tem uma escola de inglês em Boa Viagem e passava quatro horas por semana conferindo extrato, com 14% dos alunos atrasados.\n\nQuando ela passou a avisar três dias antes do vencimento, a inadimplência caiu para 8% em quatro meses. Para ela, o melhor foi parar de ter vergonha de cobrar.\n\nA Cobra Fácil manda esse aviso por WhatsApp, no tom que o dono escolhe."
+    },
+    "origem_numeros": [
+     {
+      "numero": "14%",
+      "fonte": "memoria",
+      "trecho": "por semana conferindo extrato e a inadimplência estava em 14%. Passou a usar lembrete automático três dias antes do vencimento. Em quatro meses caiu para"
+     },
+     {
+      "numero": "8%",
+      "fonte": "memoria",
+      "trecho": "três dias antes do vencimento. Em quatro meses caiu para 8%. Ela diz que o melhor foi parar de ter vergonha de cobrar."
+     },
+     {
+      "numero": "um terço",
+      "fonte": "memoria",
+      "trecho": "três dias antes do vencimento reduz o atraso em torno de um terço, comparado a só cobrar depois que venceu. Lembrete depois do vencimento ajuda, mas o aviso"
+     }
+    ],
+    "origem_caso": {
+     "memoria_id": "fintech-m4",
+     "trecho": "A Vânia tem uma escola de inglês em Boa Viagem. Perdia quatro horas por semana conferindo extrato e a inadimplência estava em 14%. Passou a usar lembrete automático três dias antes do vencimento. Em quatro meses caiu para 8%. Ela diz que o melhor foi parar de ter vergonha de cobrar."
+    },
+    "cirurgia": {
+     "laminas": [
+      4,
+      5,
+      7
+     ],
+     "legenda": false,
+     "gatilhos": [
+      "voz_ia",
+      "U7",
+      "H11"
+     ],
+     "nota_antes": 33,
+     "dolares": 0.0269,
+     "trocou": false,
+     "nota_depois": 33,
+     "abertos": [
+      "voz_ia",
+      "H11"
+     ],
+     "motivos_abertos": [
+      "voz_ia: \"O aviso chega antes do esquecimento, quando pagar ainda é um favor fácil e a conversa não pesa.\" \"Segundo a Vânia, o melhor foi parar de ter vergonha de cobrar.\"",
+      "H11: A causa não é explicada com mecanismo claro, e o nome muda de Vânia para a mulher sem nome; a lâmina 5 soa como explicação de manual."
+     ]
+    },
+    "avaliacao": {
+     "nota": 33,
+     "criterios": {
+      "gancho": 6,
+      "compartilhavel": 13,
+      "utilidade": 5,
+      "historia": 1,
+      "imagem": 5,
+      "voz": 3,
+      "chamada": 0
+     },
+     "descontos": [
+      {
+       "criterio": "gancho",
+       "pontos": 19,
+       "motivo": "A capa é um título explicativo ('uma mudança só ajudou'), sem cena nem tensão que pare o dedo. A capa promete 'uma mudança' mas o texto já diz que o problema é atraso de mensalidade, e a lâmina 4 entrega a solução logo."
+      },
+      {
+       "criterio": "compartilhavel",
+       "pontos": 7,
+       "motivo": "A emoção é suave (vergonha de cobrar), sem humor nem frase que faça alguém querer mostrar a outro."
+      },
+      {
+       "criterio": "utilidade",
+       "pontos": 10,
+       "motivo": "O post não é de passos numerados; a frase pronta 'oi, sua mensalidade vence sexta' só aparece na lâmina 7 sem imagem. A lâmina 7 e a legenda soam como anúncio ('Nos nossos números', 'A Cobra Fácil manda...') em vez de conteúdo para quem segue."
+      },
+      {
+       "criterio": "historia",
+       "pontos": 8,
+       "motivo": "Não há conflito com virada clara: a vergonha vira aviso antecipado sem nenhum momento de tensão ou perda. A ordem quebra: a lâmina 8 volta para 'uma sexta-feira' como origem depois do resultado, e a lâmina 7 muda de voz para 'Eu mando', confundindo quem fala."
+      },
+      {
+       "criterio": "historia",
+       "pontos": 6,
+       "motivo": "O corpo passa do teto (12 palavras em prosa, 25 em lista) nas lâminas 1, 2, 3, 4, 5, 7 e 8 (16, 19, 17, 17, 18, 22 e 21 palavras): divida a lâmina em vez de encher."
+      },
+      {
+       "criterio": "imagem",
+       "pontos": 10,
+       "motivo": "A lâmina 8 mostra um balcão de loja vazio em Recife, que não é a escola nem a cena da mensalidade que venceu. Quatro das oito lâminas (2, 4, 6, 7) estão sem imagem."
+      },
+      {
+       "criterio": "voz",
+       "pontos": 2,
+       "motivo": "\"O aviso chega antes do esquecimento, quando pagar ainda é um favor fácil e a conversa não pesa.\" \"Segundo a Vânia, o melhor foi parar de ter vergonha de cobrar.\""
+      },
+      {
+       "criterio": "chamada",
+       "pontos": 5,
+       "motivo": "A última lâmina termina na história da sexta-feira sem convite; o convite ao direct só aparece na legenda. A lâmina 8 não chama para o produto; a Cobra Fácil só aparece na legenda."
+      }
+     ],
+     "zerado": false,
+     "portao": [
+      {
+       "regra": "voz_ia",
+       "motivo": "\"O aviso chega antes do esquecimento, quando pagar ainda é um favor fácil e a conversa não pesa.\" \"Segundo a Vânia, o melhor foi parar de ter vergonha de cobrar.\""
+      }
+     ],
+     "voltas": 0,
+     "aviso": "Nota 33 de 100. Não sai como está: \"O aviso chega antes do esquecimento, quando pagar ainda é um favor fácil e a conversa não pesa.\" \"Segundo a Vânia, o melhor foi parar de ter vergonha de cobrar.\". O que ficou fraco: gancho (A capa é um título explicativo ('uma mudança só ajudou'), sem cena nem tensão que pare o dedo. A capa promete 'uma mudança' mas o texto já diz que o problema é atraso de mensalidade, e a lâmina 4 entrega a solução logo); história (Não há conflito com virada clara: a vergonha vira aviso antecipado sem nenhum momento de tensão ou perda. A ordem quebra: a lâmina 8 volta para 'uma sexta-feira' como origem depois do resultado, e a lâmina 7 muda de voz para 'Eu mando', confundindo quem fala); salvaria (O post não é de passos numerados; a frase pronta 'oi, sua mensalidade vence sexta' só aparece na lâmina 7 sem imagem. A lâmina 7 e a legenda soam como anúncio ('Nos nossos números', 'A Cobra Fácil manda...') em vez de conteúdo para quem segue)."
+    },
+    "memoria_usada": [
+     "fintech-m4",
+     "fintech-m14",
+     "fintech-m7"
+    ],
+    "revisao": [
+     {
+      "texto": "Confirme com a Vânia que ela autoriza usar o nome e a história dela.",
+      "nivel": "sugestao"
+     }
+    ],
+    "estilo_visual": "foto_ia_realista",
+    "veio_de": [
+     {
+      "tipo": "cadastro",
+      "rotulo": "o que você contou no cadastro",
+      "item": {
+       "aba": "memoria",
+       "ancora": "memoria-fintech-m4"
+      }
+     }
+    ]
+   }
+  ],
+  "calendario": [
+   {
+    "data": "2026-10-13",
+    "dia_semana": "terça",
+    "horario": "19:00",
+    "rede": "instagram",
+    "post_id": "yOk7xhI--p1",
+    "fonte": "teste"
+   }
+  ],
+  "brand": {
+   "url": "https://sem-site.social.ai/cobra-facil-pagamentos-aw2lu3",
+   "dominio": "sem-site.social.ai/cobra-facil-pagamentos-aw2lu3",
+   "nome": "Cobra Fácil Pagamentos",
+   "title": "Cobrança por Pix e boleto para quem vende no fiado e quer receber em dia",
+   "description": "A Cobra Fácil organiza as cobranças do seu pequeno negócio em um só lugar: Pix, boleto e lembrete automático por WhatsApp. Feito para oficina, escola, clínica de bairro, distribuidora e quem mais vive de mensalidade e prazo.",
+   "og": {
+    "title": "Cobrança por Pix e boleto para quem vende no fiado e quer receber em dia",
+    "description": "A Cobra Fácil organiza as cobranças do seu pequeno negócio em um só lugar: Pix, boleto e lembrete automático por WhatsApp. Feito para oficina, escola, clínica de bairro, distribuidora e quem mais vive de mensalidade e prazo.",
+    "image": null
+   },
+   "favicon": null,
+   "appleTouchIcon": null,
+   "logo": null,
+   "themeColor": null,
+   "headings": {
+    "h1": [
+     "Cobrança por Pix e boleto para quem vende no fiado e quer receber em dia"
+    ],
+    "h2": [
+     "Como funciona",
+     "Para quem é",
+     "Lembrete que não constrange",
+     "Conciliação sem planilha",
+     "Quanto custa",
+     "Quem já usa"
+    ]
+   },
+   "paragrafos": [
+    "A Cobra Fácil nasceu no Recife para resolver um problema simples: o dono do negócio passa a sexta-feira inteira olhando extrato do banco para descobrir quem pagou e quem não pagou. Aqui você cadastra o cliente, define o valor e a data, e a gente cuida do resto.",
+    "Cada cobrança sai com Pix copia e cola, QR Code e boleto, tudo no mesmo link. O cliente escolhe como pagar e o pagamento é baixado sozinho no seu painel, sem você conferir nada na mão.",
+    "O lembrete vai por WhatsApp, no tom que você escolher. Tem o jeitinho amigável para quem atrasou um dia e o mais firme para quem já passou de uma semana. Nada de mensagem robótica que queima a relação com o cliente antigo.",
+    "Atendemos oficinas, escolas de idiomas, pequenas clínicas, academias, distribuidoras e prestadores de serviço recorrente. Se você manda cobrança todo mês para mais de 20 clientes, a Cobra Fácil foi feita para você.",
+    "Nosso diferencial é o suporte. Você fala com gente de Recife, por WhatsApp, em horário comercial e também no sábado de manhã, quando o comércio realmente trabalha. Não tem fila nem robô respondendo por nós.",
+    "Cobramos uma mensalidade fixa por faixa de clientes e uma taxa pequena por cobrança paga. Sem fidelidade: se não fizer sentido, você cancela quando quiser e leva seus dados embora em planilha.",
+    "\"Eu perdia umas quatro horas por semana conferindo extrato. Hoje abro o painel na segunda, vejo quem atrasou e mando o lembrete em dois cliques. Minha inadimplência caiu bastante.\" Vânia, dona de escola de inglês em Boa Viagem."
+   ],
+   "redesEncontradas": {},
+   "handles": {},
+   "paleta": {
+    "primaria": "#0B3C49",
+    "secundaria": "#F2A541",
+    "destaque": "#F7F3EA",
+    "fundo": "#f7f6f2",
+    "texto": "#16130f",
+    "todas": []
+   },
+   "fontes": {
+    "titulo": "Inter",
+    "corpo": "Inter",
+    "encontradas": [],
+    "sugeridas": true
+   },
+   "avisos": [],
+   "lidoEm": "2026-10-06T17:01:51.742Z",
+   "sem_site": true,
+   "identidade": {
+    "versao": 2,
+    "origem": "gerada",
+    "paleta": {
+     "primaria": "#0b3c49",
+     "secundaria": "#f2a541",
+     "destaque": "#f7f3ea"
+    },
+    "fonte_titulo": "Bebas Neue",
+    "assinatura": "canto",
+    "chamada": "ARRASTA →",
+    "base": "claro",
+    "capa": "secundaria",
+    "acento": "primaria",
+    "grifo": "palavra_cor",
+    "composicao": "foto_faixa",
+    "alinhamento": "esquerda",
+    "arquetipo": "foto_real",
+    "referencias": [
+     "ig-18109230944287914",
+     "ig-17930910528407429",
+     "ig-18095287592432466"
+    ]
+   }
+  },
+  "origem": "ia",
+  "provedor": "claude:claude-sonnet-5-5",
+  "avisos": [
+   "Mande uma foto sua de verdade (rosto, trabalhando ou falando): os posts que mais rendem no seu nicho agora mostram quem fala, e com ela a pauta pode seguir esse formato.",
+   "Antes de publicar, confirme com a Vânia a autorização para usar o nome dela.",
+   "O texto do seu site fala com médicos e clínicas, e o resto do material fala com oficina, escola e distribuidora. Vale ajustar o site para não confundir quem chega.",
+   "Seu Instagram e o da empresa ainda não estão conectados. Conectar ajuda a ler o que já funciona com o seu público nos próximos lotes."
+  ],
+  "criadoEm": "2026-10-06T17:03:31.850Z",
+  "contexto_inferido": {
+   "nicho": "fintech de cobrança para pequenos negóci",
+   "publico": "Donos de oficinas, escolas, clínicas de bairro, academias e distribuidoras no Nordeste, que vendem a prazo e cobram na mão",
+   "tom_resumo": "Conversa de balcão: frases curtas, simples, com exemplo do dia a dia e humor leve, em português neutro, sem regionalismo e sem emoji.",
+   "objetivos": [
+    "gerar_clientes",
+    "autoridade_founder"
+   ],
+   "confianca": "media"
+  },
+  "por_rede": [],
+  "comentario_frequencia": "Com 1 post no lote, a cadência fica leve para quem cuida de tudo sozinho. Para gerar clientes, vale chegar a 2 ou 3 posts por semana quando o ritmo permitir. O horário é um teste: compare noite de dia útil com manhã de sábado e veja qual rende mais.",
+  "perfil_alvo": "ambos",
+  "sem_site": true
+ },
+ "usd": 0.3089,
+ "ms": 100214,
+ "log": [
+  "[ia] embeddings voyage-4 tokens=1123 912ms",
+  "[radar] 2 virais fora como referência (R1 a R3)",
+  "[analyze] escrita humana: 5 referências, 2 concorrentes",
+  "[analyze] emprestados: 9 de 14 com a mesma linguagem",
+  "[analyze] plano de chamadas (recomendado): 1 direct",
+  "[ia] gerar claude-sonnet-5-5 entrada=3960 saida=215 2730ms",
+  "[analyze] casamento: 1 de 1 vagas pela IA, 1 com recusa",
+  "[ia] aquecer claude-sonnet-5-5 entrada=5 saida=0 cache_leitura=28683 cache_escrita=12533 3490ms",
+  "[ia] gerar claude-opus-5-5 entrada=8852 saida=2077 cache_leitura=5629 18587ms",
+  "[ia] avaliador-ganchos claude-sonnet-5-5 entrada=659 saida=398 cache_leitura=4386 4676ms",
+  "[analyze] ciclo: ganchos pelo avaliador em 1 de 1 vagas (p1 historia 18/25)",
+  "[analyze] estrategia p1: {\"objetivo\":\"Gerar clientes mostrando que dá para cobrar sem vergonha e sem perder o cliente.\",\"leitor\":\"Dono de oficina, escola ou distribuidora no Nordeste que vende a prazo e cobra no caderninho.\",\"sente\":\"Vergonha de mandar mensagem cobrando e medo de perder o cliente que atrasou.\",\"assunto\":\"A vergonha de cobrar faz o dono perder mais cliente do que a cobrança faz.\",\"forma\":\"concorrente:conc:meujota:2\",\"forma_copiavel\":8,\"formato\":\"fio\",\"gancho\":\"A Vânia tinha 14% de alunos atrasando. Mudou uma data só.\",\"fora\":[\"Queda do Pix em 2023 e a noite com mais de 300 cobranças em aberto.\",\"Lembrete com tom frio que quase fez uma academia cancelar.\"],\"venda\":\"A Cobra Fácil manda o aviso antes do vencimento por WhatsApp, no tom que o dono escolhe.\"}",
+  "[analyze] estrategista: 1 de 1 vagas em 23.3s (forma: 0 do radar, 1 de concorrente, 0 sem; 1 fio)",
+  "[ia] resto-geral claude-sonnet-5-5 entrada=402 saida=640 cache_leitura=41216 5879ms",
+  "[ia] post-1 claude-sonnet-5-5 entrada=7283 saida=1958 cache_leitura=41216 12659ms",
+  "[ia] gerar-ao-vivo claude-haiku-4-5-20251001 entrada=1390 saida=122 1361ms",
+  "[analyze] português (post 1): 2 correções",
+  "[ia] gerar gemini-3.8-flash entrada=2843 saida=10 1432ms",
+  "[ia] gerar claude-sonnet-5-5 entrada=4339 saida=2131 10958ms",
+  "[ia] avaliador-ganchos claude-sonnet-5-5 entrada=480 saida=173 cache_leitura=4386 2531ms",
+  "[ia] gerar claude-sonnet-5-5 entrada=4174 saida=1636 14241ms",
+  "[analyze] portão: yOk7xhI--p1 cta-no-meio,sem-item-salvavel,texto-se-anuncia,gancho-abre-pelo-nome,sigla-na-tela,ritmo-de-ia",
+  "[analyze] portão (post 1): 1 posts reprovados, 1 limpos na reescrita",
+  "[ia] gerar-ao-vivo claude-haiku-4-5-20251001 entrada=1495 saida=201 2013ms",
+  "[analyze] português depois do portão (post 1): 3 correções",
+  "[ia] avaliador-post claude-sonnet-5-5 entrada=1527 saida=1526 cache_leitura=4571 cache_escrita=2997 12421ms",
+  "[ia] gerar claude-sonnet-5-5 entrada=2477 saida=224 2445ms",
+  "[ia] avaliador-post claude-sonnet-5-5 entrada=1532 saida=1508 cache_leitura=7568 13538ms",
+  "[analyze] ciclo (post 1): yOk7xhI--p1 nota 33 > 33 (0 voltas, 28.4 s, US$ 0.0536)",
+  "[analyze] costura: yOk7xhI--p1 frases 14->12, palavras por frase 10.6->13.2, ligadas 0.57->0.67",
+  "[analyze] post 1 checado aos 100.1s",
+  "[analyze] lote em paralelo: 1 posts em 100s",
+  "[analyze] etapas: referências do nicho 2.4s US$0.0001 | contexto 0.0s US$0.0000 | casamento empresa x viral 2.7s US$0.0101 | estrategista do lote 23.3s US$0.0854 | tiques (post 1) 0.0s US$0.0000 | português (post 1) 1.4s US$0.0020 | portão (post 1) 29.5s US$0.0604 | português depois do portão (post 1) 2.0s US$0.0025 | ciclo (post 1) 28.4s US$0.0536 | escrita e checagem dos posts 74.3s US$0.1763 | tiques do lote 0.0s US$0.0000 | fotos e origens 0.0s US$0.0000 | checagens 0.1s US$0.0000 | total 100.2s"
+ ]
+}

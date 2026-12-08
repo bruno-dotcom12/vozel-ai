@@ -1,0 +1,24 @@
+{
+ "nicho": "saas-b2b",
+ "analise": {
+  "posts": [],
+  "roteiros": [
+   {
+    "id": "r-demo",
+    "forma": "passo_a_passo_com_imagem",
+    "gancho": "A tarde que sumia todo mês",
+    "cenas": [
+     {
+      "fala": "Todo mês eu perdia uma tarde para fechar a planilha.",
+      "tela": "pessoa olhando a planilha"
+     },
+     {
+      "fala": "Aí passei a conferir tudo num painel só.",
+      "tela": "painel com números"
+     }
+    ],
+    "legenda": "Fechar o mês sem perder a tarde."
+   }
+  ]
+ }
+}

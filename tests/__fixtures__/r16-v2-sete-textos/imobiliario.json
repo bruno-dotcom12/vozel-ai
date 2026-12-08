@@ -1,0 +1,302 @@
+{
+ "nicho": "imobiliario",
+ "congelado_de": "data/qualidade/r16/amostra/pautas/imobiliario.json (amostra v2, 06/10, posts[0])",
+ "analise": {
+  "posts": [
+   {
+    "id": "9zxKth3i-p1",
+    "rede_principal": "instagram",
+    "formato": "carrossel",
+    "template": "capa-gancho",
+    "gancho": "Primeira visita, varanda linda, e o corretor já pergunta: fecha hoje?",
+    "slides": [
+     {
+      "titulo": "Primeira visita, varanda linda, e o corretor já pergunta: fecha hoje?",
+      "texto": "Uma cliente minha ouviu isso num apê na Jatiúca",
+      "cena": "Candid phone photo: a young woman seen from the side, standing on a sunny apartment balcony in Maceió looking at the sea view, a man in a shirt waiting behind her. Light: bright late-morning sun. Camera: chest height."
+     },
+     {
+      "titulo": "Ela se apaixonou e queria fechar",
+      "texto": "naquele mesmo dia, antes que alguém fosse mais rápido.",
+      "cena": "Candid phone photo: a woman's hands resting on a balcony railing, eyes on the view, couple's shoes at the doorway behind. Light: warm afternoon light through the window. Camera: over the shoulder.",
+      "visual": {
+       "tipo": "grifo",
+       "trecho": "queria fechar"
+      }
+     },
+     {
+      "titulo": "Eu pedi a matrícula atualizada",
+      "texto": "É a certidão do cartório que diz quem é o dono e que dívidas estão presas no imóvel.",
+      "cena": "Candid phone photo: a broker in her forties seen from behind, walking out of a notary office in downtown Maceió holding a folder against her chest. Light: harsh midday sun. Camera: from behind at shoulder height.",
+      "visual": {
+       "tipo": "passo",
+       "numero": 1,
+       "icone": "documento"
+      }
+     },
+     {
+      "titulo": "Tinha uma penhora que o vendedor não mencionou",
+      "texto": "O imóvel estava preso a uma dívida do dono na Justiça.",
+      "cena": "Candid phone photo: two women sitting at a small office table in a real estate agency, one leaning back with arms crossed and a frown, the other speaking calmly. Light: cold ceiling lamp. Camera: from the side.",
+      "visual": {
+       "tipo": "passo",
+       "numero": 2,
+       "icone": "alerta"
+      }
+     },
+     {
+      "titulo": "Penhora é dívida do dono",
+      "texto": "Se eu compro, posso herdar essa briga, e o imóvel pode ir a leilão.",
+      "cena": "Candid phone photo: a family keys hanging in the door lock of an old apartment building entrance, nobody in the frame. Light: dim stairwell light. Camera: close, hand height.",
+      "papel": "causa"
+     },
+     {
+      "titulo": "\"É esse, não posso perder\"",
+      "texto": "Ela pensava assim, e ficou brava comigo quando mostrei o documento.",
+      "cena": "Candid phone photo: a woman in her thirties sitting on a bus stop bench in Maceió, looking away upset with arms crossed. Light: overcast afternoon. Camera: from the side at eye level.",
+      "visual": {
+       "tipo": "comparacao",
+       "antes": "\"Alguém vai fechar antes de mim\"",
+       "depois": "Anos de economia presos numa dívida alheia"
+      }
+     },
+     {
+      "titulo": "Três meses depois ela comprou outro",
+      "texto": "Com papel limpo, e hoje manda indicação pra mim toda hora.",
+      "cena": "Candid phone photo: a woman receiving house keys from a hand at the door of a modest apartment, face partly turned away, smiling. Light: soft morning light from the stairwell window. Camera: chest height.",
+      "visual": {
+       "tipo": "checklist",
+       "itens": [
+        "Peça a matrícula atualizada",
+        "Procure dívida registrada",
+        "Só então fale em proposta"
+       ]
+      }
+     },
+     {
+      "titulo": "",
+      "texto": "Me chama no direct que eu te mostro como confiro a matrícula antes da proposta.",
+      "cena": "Candid phone photo: a broker in her forties seen from the side, unlocking an apartment door for a young couple behind her, in a Maceió building hallway. Light: warm hallway light. Camera: chest height."
+     }
+    ],
+    "legendas": {
+     "instagram": "Primeira visita, varanda linda, e o corretor já pergunta: fecha hoje?\n\nEm 2019, uma cliente minha se apaixonou por um apê na Jatiúca e queria fechar no mesmo dia.\n\nEu pedi a matrícula atualizada, que é a certidão do cartório com o dono e as dívidas do imóvel. Apareceu uma penhora que o vendedor não tinha mencionado, ou seja, uma dívida do dono na Justiça presa no apartamento.\n\nElá ficou brava comigo na hora. Três meses depois comprou outro, com papel limpo, e hoje me indica pra todo mundo.\n\nDesde 2022, todo cliente nosso recebe um checklist de documentos antes da proposta.\n\nSalve este roteiro: antes de qualquer proposta, peça a matrícula atualizada e procure dívida registrada.\n\nVai visitar um apê? Me chama no direct que eu te mostro como confiro a matrícula antes da proposta.\n\n#primeiroimovel #maceio #imoveis",
+     "linkedin": "Primeira visita, varanda linda, e o corretor já pergunta: fecha hoje?\n\nEm 2019, uma cliente minha se apaixonou por um apê na Jatiúca e queria fechar no mesmo dia.\n\nEu pedi a matrícula atualizada, que é a certidão do cartório com o dono e as dívidas do imóvel. Apareceu uma penhora que o vendedor não tinha mencionado, ou seja, uma dívida do dono na Justiça presa no apartamento.\n\nElá ficou brava comigo na hora. Três meses depois comprou outro, com papel limpo, e hoje me indica pra todo mundo.\n\nDesde 2022, todo cliente nosso recebe um checklist de documentos antes da proposta.\n\nSalve este roteiro: antes de qualquer proposta, peça a matrícula atualizada e procure dívida registrada.\n\nVai visitar um apê? Me chama no direct que eu te mostro como confiro a matrícula antes da proposta.",
+     "x": "Primeira visita, varanda linda, e o corretor já pergunta: fecha hoje?\n\nEm 2019, uma cliente minha se apaixonou por um apê na Jatiúca e queria fechar no mesmo dia.",
+     "facebook": "Primeira visita, varanda linda, e o corretor já pergunta: fecha hoje?\n\nEm 2019, uma cliente minha se apaixonou por um apê na Jatiúca e queria fechar no mesmo dia.\n\nEu pedi a matrícula atualizada, que é a certidão do cartório com o dono e as dívidas do imóvel. Apareceu uma penhora que o vendedor não tinha mencionado, ou seja, uma dívida do dono na Justiça presa no apartamento.\n\nElá ficou brava comigo na hora. Três meses depois comprou outro, com papel limpo, e hoje me indica pra todo mundo."
+    },
+    "hashtags": [
+     "primeiroimovel",
+     "maceio",
+     "imoveis"
+    ],
+    "padrao_inspirador": "carrossel--curiosidade",
+    "por_que": "Abre numa cena de visita que o comprador reconhece e esconde o motivo do papel até a penhora aparecer, como no padrão de curiosidade.",
+    "trilho": "founder",
+    "estrategia_assunto": "Apaixonar-se pelo imóvel antes de ver a matrícula atualizada é o erro mais caro da primeira compra.",
+    "fio_da_historia": "Uma cliente quase comprou um apê na Jatiúca com penhora porque se apaixonou antes de ver a matrícula atualizada.",
+    "termos": [
+     {
+      "termo": "matrícula atualizada",
+      "explicacao": "A certidão do cartório que conta a vida do imóvel: quem é o dono e que dívidas estão presas nele."
+     },
+     {
+      "termo": "penhora",
+      "explicacao": "O imóvel está preso a uma dívida do dono na Justiça e pode ir a leilão."
+     }
+    ],
+    "dor": {
+     "pensa": "É esse, não posso perder, alguém vai fechar antes de mim.",
+     "perde": "A entrada e anos de economia presos num imóvel com dívida de outra pessoa."
+    },
+    "chamada_tipo": "direct",
+    "autor": {
+     "nome": "Simone Rangel Tenório",
+     "arroba": "",
+     "selo": false
+    },
+    "molde_gancho": "cena + pergunta que abre o mistério do papel",
+    "leitor": "cliente_final",
+    "arquetipo": "cena_do_grupo",
+    "forma": "serie_de_tweets_com_foto",
+    "assunto": "Matrícula antes da proposta",
+    "pedido_kit": {
+     "fotos": 3,
+     "numero": false,
+     "para": "a próxima pauta",
+     "texto": "Mande 3 fotos reais desta semana (o trabalho, o produto ou o lugar): com elas, a próxima pauta usa foto sua no lugar de ilustração."
+    },
+    "objetivo": "autoridade_founder",
+    "enderecamento": {
+     "objetivo": "autoridade_founder",
+     "publico": "Casal ou pessoa que vai comprar o primeiro imóvel em Maceió e tem medo de golpe ou documento errado",
+     "gatilho_identificacao": "Pressa de fechar o apartamento dos sonhos e medo de descobrir um problema depois de assinar.",
+     "acao_esperada": "Chamar a Simone no direct para ver como ela confere a matrícula antes da proposta"
+    },
+    "formato_motor": "carrossel",
+    "origem_tema": "founder",
+    "padrao_referencia": {
+     "nome": "Carrossel com gancho de curiosidade",
+     "fonte_url": "https://www.instagram.com/p/DdryHHFD_te/"
+    },
+    "chamada_final": "Vai visitar um apê? Me chama no direct que eu te mostro como confiro a matrícula antes da proposta.",
+    "precisa_revisao": [
+     "Mande 3 fotos reais desta semana (o trabalho, o produto ou o lugar): com elas, a próxima pauta usa foto sua no lugar de ilustração."
+    ],
+    "padrao_viral": {
+     "nome": "Carrossel com gancho de curiosidade",
+     "origem": "biblioteca"
+    },
+    "destaque": "varanda linda",
+    "direcao_capa": {
+     "cena": "Candid phone photo: a young woman seen from the side on a sunny apartment balcony in Maceió looking at the sea view, a man in a shirt waiting behind her, no text visible.",
+     "estilo": "fotografia"
+    },
+    "gatilho_salvar": "checklist",
+    "gatilho_compartilhar": "mande_para_quem",
+    "por_que_este": {
+     "frase": "Conta o caso da penhora que você viveu e termina num passo que dá vontade de salvar e mandar pra quem vai comprar junto."
+    },
+    "principio_aplicado": null,
+    "pode_lista": true,
+    "virais_ref": [
+     "saas-b2b-30",
+     "saas-b2b-41",
+     "fintech-33"
+    ],
+    "origem_numeros": [
+     {
+      "numero": "2019",
+      "fonte": "memoria",
+      "trecho": "Em 2019 achei uma penhora na matrícula de um apartamento que minha cliente já queria fechar. Ela ficou brava comigo na hora. Três meses depois comprou outro,"
+     },
+     {
+      "numero": "2022",
+      "fonte": "memoria",
+      "trecho": "Desde 2022 todo cliente nosso recebe um checklist de documentos antes da proposta. Nos últimos dois anos, nenhuma venda que a gente intermediou travou por"
+     }
+    ],
+    "origem_caso": {
+     "memoria_id": "imobiliario-m2",
+     "trecho": "Em 2019 achei uma penhora na matrícula de um apartamento que minha cliente já queria fechar. Ela ficou brava comigo na hora. Três meses depois comprou outro, com papel limpo, e agradeceu. Hoje me indica pra todo mundo."
+    },
+    "cirurgia": {
+     "laminas": [
+      0,
+      2,
+      4,
+      6
+     ],
+     "legenda": true,
+     "gatilhos": [
+      "voz_ia",
+      "texto_confuso",
+      "H11",
+      "enumeracao-sem-verbo"
+     ],
+     "nota_antes": 60,
+     "dolares": 0.0372,
+     "trocou": false,
+     "nota_depois": 49,
+     "abertos": [
+      "voz_ia",
+      "texto_confuso",
+      "H11"
+     ],
+     "motivos_abertos": [
+      "voz_ia: \"É a certidão do cartório que diz quem é o dono e que dívidas estão presas no imóvel.\" \"Penhora é dívida do dono\" e \"Peça a matrícula atualizada; Procure dívida registrada; Só então fale em proposta\" funcionam como definição de aula e lista",
+      "texto_confuso: A lâmina 1 diz 'o corretor já pergunta: fecha hoje?', e fica confuso se esse corretor é quem narra ou outro; e quem conta não diz que é corretora antes da lâmina 3. O post tem dois fios: a lâmina 7 troca a história pela lista de passos, e '",
+      "H11: A lâmina 5 ('Penhora é dívida do dono. Se eu compro, posso herdar essa briga...') explica o mecanismo em tom de manual, e o vendedor que escondeu a penhora fica sem explicação."
+     ]
+    },
+    "avaliacao": {
+     "nota": 60,
+     "criterios": {
+      "gancho": 13,
+      "compartilhavel": 10,
+      "utilidade": 10,
+      "historia": 10,
+      "imagem": 11,
+      "voz": 3,
+      "chamada": 3
+     },
+     "descontos": [
+      {
+       "criterio": "gancho",
+       "pontos": 12,
+       "motivo": "A capa fala de um corretor que pergunta 'fecha hoje?', mas não deixa sentir o medo de perder dinheiro; a dor só aparece na lâmina 5 e 6. A frase mais forte, 'Anos de economia presos numa dívida alheia', está enterrada na arte da lâmina 6, e a capa não a usa nem fecha com ela."
+      },
+      {
+       "criterio": "compartilhavel",
+       "pontos": 10,
+       "motivo": "A emoção é morna: a lâmina 6 tem a cliente brava, mas falta uma fala ou um exagero que faça alguém mostrar o post a outra pessoa. Na lâmina 6, 'É esse, não posso perder' mostra o pensamento dela, mas não diz o que ela perde nem o que sentiu na hora; a corretora só conta que ela ficou brava."
+      },
+      {
+       "criterio": "utilidade",
+       "pontos": 5,
+       "motivo": "Os passos da lâmina 7 ('Peça a matrícula atualizada; Procure dívida registrada') são conselhos soltos e não dizem onde pedir a certidão nem o que procurar no papel."
+      },
+      {
+       "criterio": "historia",
+       "pontos": 5,
+       "motivo": "A lâmina 3 dá a matrícula como 'passo 1' e a 7 volta a listar passos, o que quebra a história; a lâmina 5 explica penhora em tom de aula antes de a lâmina 6 voltar à cena. A lâmina 5 ('Penhora é dívida do dono. Se eu compro, posso herdar essa briga...') explica o mecanismo em tom de manual, e o vendedor que escondeu a penhora fica sem explicação."
+      },
+      {
+       "criterio": "imagem",
+       "pontos": 4,
+       "motivo": "A lâmina 5 mostra chaves numa porta de prédio velho, que não é a penhora, e a 4 mostra duas mulheres numa mesa, sem o documento que o texto cita."
+      },
+      {
+       "criterio": "voz",
+       "pontos": 2,
+       "motivo": "\"É a certidão do cartório que diz quem é o dono e que dívidas estão presas no imóvel.\" \"Penhora é dívida do dono\" e \"Peça a matrícula atualizada; Procure dívida registrada; Só então fale em proposta\" funcionam como definição de aula e lista de dicas."
+      },
+      {
+       "criterio": "chamada",
+       "pontos": 2,
+       "motivo": "A lâmina 8 só pede o direct sem ligar à cena da cliente; 'mandar para alguém que vai visitar um apê' ficou só na legenda."
+      }
+     ],
+     "zerado": false,
+     "portao": [
+      {
+       "regra": "voz_ia",
+       "motivo": "\"É a certidão do cartório que diz quem é o dono e que dívidas estão presas no imóvel.\" \"Penhora é dívida do dono\" e \"Peça a matrícula atualizada; Procure dívida registrada; Só então fale em proposta\" funcionam como definição de aula e lista de dicas."
+      },
+      {
+       "regra": "texto_confuso",
+       "motivo": "A lâmina 1 diz 'o corretor já pergunta: fecha hoje?', e fica confuso se esse corretor é quem narra ou outro; e quem conta não diz que é corretora antes da lâmina 3. O post tem dois fios: a lâmina 7 troca a história pela lista de passos, e 'Três meses depois ela comprou outro' traz um segundo caso; o vendedor e o corretor da capa se misturam."
+      },
+      {
+       "regra": "texto_confuso",
+       "motivo": "As lâminas dão mais de uma causa («O vendedor não mencionou a penhora, uma dívida do dono na Justiça presa ao imóvel» e «A cliente tinha pressa por medo de que alguém fechasse antes dela»): fique com a do fio e tire a outra."
+      }
+     ],
+     "voltas": 0,
+     "aviso": "Nota 60 de 100. Não sai como está: \"É a certidão do cartório que diz quem é o dono e que dívidas estão presas no imóvel.\" \"Penhora é dívida do dono\" e \"Peça a matrícula atualizada; Procure dívida registrada; Só então fale em proposta\" funcionam como definição de aula e lista de dicas; A lâmina 1 diz 'o corretor já pergunta: fecha hoje?', e fica confuso se esse corretor é quem narra ou outro; e quem conta não diz que é corretora antes da lâmina 3. O post tem dois fios: a lâmina 7 troca a história pela lista de passos, e 'Três meses depois ela comprou outro' traz um segundo caso; o vendedor e o corretor da capa se misturam; As lâminas dão mais de uma causa («O vendedor não mencionou a penhora, uma dívida do dono na Justiça presa ao imóvel» e «A cliente tinha pressa por medo de que alguém fechasse antes dela»): fique com a do fio e tire a outra. O que ficou fraco: gancho (A capa fala de um corretor que pergunta 'fecha hoje?', mas não deixa sentir o medo de perder dinheiro; a dor só aparece na lâmina 5 e 6. A frase mais forte, 'Anos de economia presos numa dívida alheia', está enterrada na arte da lâmina 6, e a capa não a usa nem fecha com ela); mandaria para alguém (A emoção é morna: a lâmina 6 tem a cliente brava, mas falta uma fala ou um exagero que faça alguém mostrar o post a outra pessoa. Na lâmina 6, 'É esse, não posso perder' mostra o pensamento dela, mas não diz o que ela perde nem o que sentiu na hora; a corretora só conta que ela ficou brava); salvaria (Os passos da lâmina 7 ('Peça a matrícula atualizada; Procure dívida registrada') são conselhos soltos e não dizem onde pedir a certidão nem o que procurar no papel)."
+    },
+    "memoria_usada": [
+     "imobiliario-m2",
+     "imobiliario-m13"
+    ],
+    "revisao": [
+     {
+      "texto": "Mande 3 fotos reais desta semana (o trabalho, o produto ou o lugar): com elas, a próxima pauta usa foto sua no lugar de ilustração.",
+      "nivel": "sugestao"
+     }
+    ],
+    "estilo_visual": "foto_ia_realista",
+    "veio_de": [
+     {
+      "tipo": "cadastro",
+      "rotulo": "o que você contou no cadastro",
+      "item": {
+       "aba": "memoria",
+       "ancora": "memoria-imobiliario-m2"
+      }
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,873 @@
+{
+ "descricao": "As 10 peças da amostra final da R15 (r15-038e0f9e) que a auditoria do prompt do Bruno avaliou: texto das lâminas como a arte desenhou, legenda, a descrição do que a imagem de cada lâmina mostra (lida das folhas, em slides[i].cena; lâmina sem cena é só texto) e a entrada do avaliador (fontes = os dados do founder fictício). ordem_humana: melhores erva, fitness, pets, imobiliário e Cobra Fácil print; piores agência, Conciliaí carrossel e Vânia. arquetipo: leitura da Prisma (as peças são de antes dos arquétipos).",
+ "origem": "data/qualidade/r15/amostra-notas-r15.json, data/qualidade/r15/amostra/folhas/, data/qualidade/founders-ficticios/",
+ "itens": [
+  {
+   "id": "r15-ab5cee9758",
+   "rotulo": "Conciliaí carrossel",
+   "marca": "Conciliaí",
+   "nicho": "saas-b2b",
+   "formato": "carrossel",
+   "ordem_humana": "pior",
+   "entrada": {
+    "fontes": [
+     "{\"nicho\": \"saas-b2b\", \"empresa\": {\"nome\": \"Conciliaí\", \"cidade\": \"Belo Horizonte\", \"titulo_site\": \"Conciliação financeira que fecha o mês sem planilha emendada\", \"descricao_site\": \"O Conciliaí cruza extrato bancário, maquininha e ERP e mostra o que não bate, com o motivo. Feito para distribuidoras e redes de varejo de médio porte que ainda fecham o caixa na mão.\", \"secoes_site\": [\"O problema do fechamento\", \"Como funciona\", \"Integrações\", \"Quem usa\", \"Planos\", \"Perguntas frequentes\"], \"paragrafos_site\": [\"O Conciliaí é um sistema de conciliação financeira para empresas que recebem por vários caminhos: Pix, cartão, boleto, transferência. Ele puxa os dados do banco, da adquirente e do seu ERP e mostra, linha por linha, o que bateu e o que ficou pendente.\", \"Feito para distribuidoras, redes de lojas e prestadores de serviço com 20 a 300 funcionários. Se o seu financeiro ainda passa os primeiros dez dias do mês montando planilha para descobrir uma diferença de R$ 312,40, a gente foi feito para você.\", \"Como funciona: você conecta as contas em cerca de uma tarde, a gente importa o histórico dos últimos 90 dias e já aponta as divergências. A partir daí, a conciliação roda todo dia de manhã e o time só olha as exceções.\", \"Nosso diferencial é explicar a diferença. Em vez de só dizer que faltam R$ 1.870, o sistema diz que o valor é uma taxa de antecipação cobrada em duas vendas de terça, e sugere o lançamento correto.\", \"Integramos com os principais bancos, as maquininhas mais usadas no Brasil e ERPs de mercado. Se o seu sistema não está na lista, a gente monta a integração por arquivo em até duas semanas.\", \"\\\"Antes eu e a Lari passávamos uns oito dias fechando o mês. Agora fecha na segunda semana e sobra tempo para olhar o fluxo de caixa de verdade.\\\" Josué, financeiro de uma distribuidora de bebidas em Contagem.\", \"Time pequeno, atendimento por WhatsApp com gente de verdade, e suporte em português que responde no mesmo dia útil.\"], \"paleta\": [\"#1F4B3F\", \"#F2B84B\", \"#F7F5EF\"]}, \"founder\": {\"nome\": \"Raquel Drummond Quintela\", \"idade\": 34, \"genero\": \"feminino\", \"fala_onboarding\": \"Oi, eu sou a Raquel, tenho 34 anos e sou de BH. Eu criei o Conciliaí há três anos. Antes eu trabalhava como analista financeira numa distribuidora de material de construção e passava os primeiros dez dias de todo mês caçando diferença de caixa. Era Pix que caía com nome errado, cartão com taxa que ninguém entendia, boleto pago em duplicidade. Um dia achei uma diferença de trezentos reais que me custou dois dias de trabalho e era uma taxa de antecipação. Naquele dia eu pensei que aquilo era um problema de software. Hoje a gente tem 41 clientes, quase todos em Minas e em São Paulo, e uma equipe de nove pessoas. Eu vendo para dono de empresa e para gerente financeiro. A dor é sempre igual: fechamento demorado e medo de erro. O que eu quero é falar mais disso no LinkedIn, mostrar bastidor, contar caso de cliente e atrair gente que sente essa dor. Também estou pensando em contratar uma pessoa de vendas no ano que vem. Não gosto de texto com cara de guru, gosto de falar das coisas como elas são.\"}, \"publico_alvo\": \"Donos e gerentes financeiros de distribuidoras, redes de varejo e prestadores de serviço de médio porte em Minas Gerais e São Paulo que ainda fecham o caixa em planilha.\", \"objetivos\": [\"autoridade_founder\", \"gerar_clientes\"], \"perfil_alvo\": \"ambos\", \"tom_de_voz\": {\"formal_descontraido\": 0.65, \"tecnico_simples\": 0.7, \"serio_humor\": 0.4, \"cauteloso_provocador\": 0.55}, \"conhecimento\": {\"problema_cliente\": \"O financeiro gasta de 8 a 10 dias por mês conciliando extrato, maquininha e ERP na mão, e mesmo assim sobra diferença que ninguém sabe explicar.\", \"objecao_cliente\": \"Já temos um ERP que faz isso, e não quero mexer em integração com banco, que dá dor de cabeça.\", \"diferencial\": \"O sistema não só aponta a diferença, ele explica a causa e sugere o lançamento correto. Implantação em uma tarde, sem trocar o ERP.\", \"crenca_contraria\": \"Contratar mais gente para o financeiro não resolve fechamento lento. Se três pessoas conciliam na mão, cinco vão conciliar na mão do mesmo jeito, só que mais caro.\", \"historia\": \"Em 2022, ainda como analista, Raquel passou dois dias achando uma diferença de R$ 312 que era uma taxa de antecipação de cartão cobrada em duas vendas. A chefe pediu para investigar porque o balancete não fechava. Ao terminar, ela escreveu num caderno: isso não deveria ser trabalho de gente. Seis meses depois, pediu demissão e montou o primeiro protótipo numa planilha com script, usando as próprias contas da empresa onde trabalhava, com autorização do dono. O dono virou o primeiro cliente pagante e ainda indicou dois colegas.\", \"caso_com_numero\": \"Uma distribuidora de bebidas de Contagem reduziu o fechamento mensal de 8 para 3 dias úteis nos primeiros dois meses de uso.\"}, \"entendimento\": {\"negocio\": \"O Conciliaí é um software de conciliação financeira que cruza extrato bancário, adquirentes e ERP e explica as divergências. Atende empresas de médio porte que recebem por vários meios de pagamento.\", \"segmento\": \"SaaS B2B financeiro, conciliação bancária e de cartões\", \"publico\": \"Donos de empresa e gerentes financeiros de distribuidoras, varejo e serviços com 20 a 300 funcionários\"}, \"pilares\": [\"Fechamento financeiro sem sofrimento\", \"Bastidores de construir SaaS em BH\", \"Casos reais de clientes\", \"Contratar e liderar time pequeno\"], \"memoria\": [{\"tipo\": \"historia\", \"texto\": \"Em 2022 eu passei dois dias procurando R$ 312 que faltavam no fechamento do mês. Era taxa de antecipação de cartão em duas vendas de terça. Naquela noite escrevi num caderno: isso não deveria ser trabalho de gente. Seis meses depois eu saí do emprego para montar o Conciliaí.\"}, {\"tipo\": \"historia\", \"texto\": \"O primeiro cliente do Conciliaí foi o dono da empresa onde eu trabalhava. Ele topou testar com as contas dele quando eu ainda tinha um script e uma planilha. Em dois meses ele indicou outros dois donos de distribuidora. Sem ele, eu teria desistido no quarto mês.\"}, {\"tipo\": \"historia\", \"texto\": \"Uma vez a gente integrou um banco regional e o arquivo de extrato vinha com data em formato diferente em cada agência. Passei uma madrugada com o Tiago, nosso dev, na videochamada, até achar o padrão. Às 3h da manhã a gente comemorou com pão de queijo requentado. Hoje essa integração roda sozinha.\"}, {\"tipo\": \"cliente\", \"texto\": \"O Josué é financeiro de uma distribuidora de bebidas em Contagem. Fechava o mês em 8 dias, com ele e a Lari virando madrugada em planilha. Depois que implantou o Conciliaí, caiu para 3 dias úteis. Ele me disse que agora sobra tempo para olhar fluxo de caixa de verdade.\"}, {\"tipo\": \"cliente\", \"texto\": \"A Solange é dona de uma rede de três óticas em Betim. Ela achava que perdia dinheiro com maquininha, mas não sabia onde. O sistema mostrou uma taxa de antecipação cobrada acima do contratado em 14 vendas. Ela renegociou com a adquirente e recuperou o valor do período.\"}, {\"tipo\": \"opiniao\", \"texto\": \"Contratar mais gente para o financeiro não resolve fechamento lento. Se o processo é manual, mais gente só deixa o processo manual mais caro. Primeiro arrume o fluxo, depois decida quantas pessoas precisa.\"}, {\"tipo\": \"opiniao\", \"texto\": \"Todo mundo acha que conciliação é coisa de contador. Eu vejo como coisa de dono que quer saber quanto dinheiro tem de verdade no caixa, hoje, sem esperar o dia 15.\"}, {\"tipo\": \"prova\", \"texto\": \"A gente tem 41 clientes ativos, nenhum cancelamento por causa de produto nos últimos 12 meses. Os que saíram foram por fechamento da empresa ou troca de ERP. Isso eu falo com tranquilidade, porque confiro todo mês.\"}, {\"tipo\": \"objecao\", \"texto\": \"Quando o cliente diz que já tem ERP, eu respondo que o ERP registra o que você lançou, não o que o banco recebeu. A conciliação é justamente a ponte entre os dois. Sem ela, você confia no seu próprio lançamento.\"}, {\"tipo\": \"objecao\", \"texto\": \"Tem gente que tem medo de dar acesso ao banco. A gente trabalha só com leitura de extrato, sem permissão de movimentar nada. Explico isso na primeira reunião, porque é a dúvida que mais aparece.\"}, {\"tipo\": \"frase\", \"texto\": \"Já vi diferença de caixa mudar de nome na planilha em vez de sumir.\"}, {\"tipo\": \"bastidor\", \"texto\": \"Nosso escritório fica num sobrado no Santo Antônio, em BH. Segunda de manhã a gente faz uma reunião de 15 minutos em pé, com café coado pela Rute do suporte. Se alguém fala mais de dois minutos, paga o pão de queijo.\"}, {\"tipo\": \"dado\", \"texto\": \"Nos clientes que a gente acompanha, o financeiro gastava em média 7,5 dias úteis por mês só conciliando. Depois de dois meses de uso, a média caiu para 3 dias. Foi só parar de procurar divergência que o sistema já achou.\"}, {\"tipo\": \"dado\", \"texto\": \"Cerca de 60% das divergências que o sistema acha nos primeiros 90 dias são taxa de cartão ou antecipação mal lançada. Quase nunca é erro de alguém.\"}], \"estilo\": {\"tom\": \"Direta e simples, fala como quem conhece a dor do financeiro por ter vivido, com humor leve e sem tom de guru.\", \"palavras_que_usa\": [\"fechar o mês\", \"caixa\", \"na mão\", \"bate ou não bate\", \"divergência\", \"dor de cabeça\", \"gente de verdade\", \"sem enrolação\"], \"palavras_que_nao_usa\": [], \"palavras_proibidas\": [\"disruptivo\", \"revolucionário\", \"game changer\", \"alavancar\"], \"tamanho_frase\": \"curta\", \"emojis\": false}}"
+    ],
+    "arquetipos_recentes": [],
+    "nicho": "saas-b2b",
+    "regionalismo": null,
+    "objetivo": "ser referência no assunto e gerar clientes"
+   },
+   "post": {
+    "id": "r15-ab5cee9758",
+    "rede_principal": "linkedin",
+    "formato": "carrossel",
+    "template": "capa-gancho",
+    "gancho": "A Solange tinha certeza de que perdia dinheiro na maquininha, mas não sabia por onde ela perdia.",
+    "slides": [
+     {
+      "titulo": "A Solange tinha certeza de que perdia dinheiro na maquininha, mas não sabia por onde ela perdia.",
+      "texto": "A história de uma dona de óticas em Betim."
+     },
+     {
+      "titulo": "Três óticas e uma suspeita",
+      "texto": "Solange tem três óticas em Betim e sentia que a maquininha custava mais do que devia. Faltava a prova.",
+      "visual": {
+       "tipo": "grifo",
+       "trecho": "sentia que a maquininha custava mais do que devia"
+      }
+     },
+     {
+      "titulo": "Conferir não mostrava nada",
+      "texto": "Cada venda tem a sua taxa, então olhar o total do mês escondia o que estava errado, e ela seguia pagando sem saber quanto custava."
+     },
+     {
+      "titulo": "O sistema comparou venda por venda",
+      "texto": "Cada venda foi colocada ao lado da taxa que ela tinha contratado, e o que não batia apareceu na tela."
+     },
+     {
+      "titulo": "A taxa cobrada passava do contratado",
+      "texto": "Era a taxa de antecipação, cobrada acima do combinado, e isso aconteceu em 14 vendas.",
+      "visual": {
+       "tipo": "numero",
+       "destaque": "14",
+       "legenda": "vendas com taxa de antecipação acima do contratado"
+      }
+     },
+     {
+      "titulo": "Ela levou o número para a adquirente",
+      "texto": "Com as 14 vendas, Solange renegociou com a empresa da maquininha e recuperou o valor do período."
+     },
+     {
+      "titulo": "Veja no site como o Conciliaí faz isso",
+      "texto": "No site você vê como cada venda é comparada com a taxa contratada, para achar onde cobraram a mais na sua loja."
+     }
+    ],
+    "legendas": {
+     "linkedin": "A Solange tinha certeza de que perdia dinheiro na maquininha, mas não sabia por onde ela perdia. Ela é dona de uma rede de três óticas em Betim e desconfiava da conta havia um tempo, só que olhar o total do mês não mostrava nada de errado.\n\nQuando cada venda foi comparada com a taxa que ela tinha contratado, apareceu uma taxa de antecipação cobrada acima do combinado em 14 vendas. Ela levou isso para a adquirente, renegociou e recuperou o valor do período.\n\nO Conciliaí compara cada venda com a taxa contratada e mostra onde cobraram a mais. Se você tem a mesma desconfiança com a maquininha da sua loja, veja como funciona no site do Conciliaí.\n\n#varejo #financeiro #maquininha"
+    },
+    "hashtags": [
+     "varejo",
+     "financeiro",
+     "maquininha"
+    ],
+    "padrao_inspirador": "",
+    "por_que": "",
+    "arquetipo": "historia"
+   }
+  },
+  {
+   "id": "r15-c835356c2d",
+   "rotulo": "Conciliaí roteiro",
+   "marca": "Conciliaí",
+   "nicho": "saas-b2b",
+   "formato": "roteiro",
+   "ordem_humana": "meio",
+   "entrada": {
+    "fontes": [
+     "{\"nicho\": \"saas-b2b\", \"empresa\": {\"nome\": \"Conciliaí\", \"cidade\": \"Belo Horizonte\", \"titulo_site\": \"Conciliação financeira que fecha o mês sem planilha emendada\", \"descricao_site\": \"O Conciliaí cruza extrato bancário, maquininha e ERP e mostra o que não bate, com o motivo. Feito para distribuidoras e redes de varejo de médio porte que ainda fecham o caixa na mão.\", \"secoes_site\": [\"O problema do fechamento\", \"Como funciona\", \"Integrações\", \"Quem usa\", \"Planos\", \"Perguntas frequentes\"], \"paragrafos_site\": [\"O Conciliaí é um sistema de conciliação financeira para empresas que recebem por vários caminhos: Pix, cartão, boleto, transferência. Ele puxa os dados do banco, da adquirente e do seu ERP e mostra, linha por linha, o que bateu e o que ficou pendente.\", \"Feito para distribuidoras, redes de lojas e prestadores de serviço com 20 a 300 funcionários. Se o seu financeiro ainda passa os primeiros dez dias do mês montando planilha para descobrir uma diferença de R$ 312,40, a gente foi feito para você.\", \"Como funciona: você conecta as contas em cerca de uma tarde, a gente importa o histórico dos últimos 90 dias e já aponta as divergências. A partir daí, a conciliação roda todo dia de manhã e o time só olha as exceções.\", \"Nosso diferencial é explicar a diferença. Em vez de só dizer que faltam R$ 1.870, o sistema diz que o valor é uma taxa de antecipação cobrada em duas vendas de terça, e sugere o lançamento correto.\", \"Integramos com os principais bancos, as maquininhas mais usadas no Brasil e ERPs de mercado. Se o seu sistema não está na lista, a gente monta a integração por arquivo em até duas semanas.\", \"\\\"Antes eu e a Lari passávamos uns oito dias fechando o mês. Agora fecha na segunda semana e sobra tempo para olhar o fluxo de caixa de verdade.\\\" Josué, financeiro de uma distribuidora de bebidas em Contagem.\", \"Time pequeno, atendimento por WhatsApp com gente de verdade, e suporte em português que responde no mesmo dia útil.\"], \"paleta\": [\"#1F4B3F\", \"#F2B84B\", \"#F7F5EF\"]}, \"founder\": {\"nome\": \"Raquel Drummond Quintela\", \"idade\": 34, \"genero\": \"feminino\", \"fala_onboarding\": \"Oi, eu sou a Raquel, tenho 34 anos e sou de BH. Eu criei o Conciliaí há três anos. Antes eu trabalhava como analista financeira numa distribuidora de material de construção e passava os primeiros dez dias de todo mês caçando diferença de caixa. Era Pix que caía com nome errado, cartão com taxa que ninguém entendia, boleto pago em duplicidade. Um dia achei uma diferença de trezentos reais que me custou dois dias de trabalho e era uma taxa de antecipação. Naquele dia eu pensei que aquilo era um problema de software. Hoje a gente tem 41 clientes, quase todos em Minas e em São Paulo, e uma equipe de nove pessoas. Eu vendo para dono de empresa e para gerente financeiro. A dor é sempre igual: fechamento demorado e medo de erro. O que eu quero é falar mais disso no LinkedIn, mostrar bastidor, contar caso de cliente e atrair gente que sente essa dor. Também estou pensando em contratar uma pessoa de vendas no ano que vem. Não gosto de texto com cara de guru, gosto de falar das coisas como elas são.\"}, \"publico_alvo\": \"Donos e gerentes financeiros de distribuidoras, redes de varejo e prestadores de serviço de médio porte em Minas Gerais e São Paulo que ainda fecham o caixa em planilha.\", \"objetivos\": [\"autoridade_founder\", \"gerar_clientes\"], \"perfil_alvo\": \"ambos\", \"tom_de_voz\": {\"formal_descontraido\": 0.65, \"tecnico_simples\": 0.7, \"serio_humor\": 0.4, \"cauteloso_provocador\": 0.55}, \"conhecimento\": {\"problema_cliente\": \"O financeiro gasta de 8 a 10 dias por mês conciliando extrato, maquininha e ERP na mão, e mesmo assim sobra diferença que ninguém sabe explicar.\", \"objecao_cliente\": \"Já temos um ERP que faz isso, e não quero mexer em integração com banco, que dá dor de cabeça.\", \"diferencial\": \"O sistema não só aponta a diferença, ele explica a causa e sugere o lançamento correto. Implantação em uma tarde, sem trocar o ERP.\", \"crenca_contraria\": \"Contratar mais gente para o financeiro não resolve fechamento lento. Se três pessoas conciliam na mão, cinco vão conciliar na mão do mesmo jeito, só que mais caro.\", \"historia\": \"Em 2022, ainda como analista, Raquel passou dois dias achando uma diferença de R$ 312 que era uma taxa de antecipação de cartão cobrada em duas vendas. A chefe pediu para investigar porque o balancete não fechava. Ao terminar, ela escreveu num caderno: isso não deveria ser trabalho de gente. Seis meses depois, pediu demissão e montou o primeiro protótipo numa planilha com script, usando as próprias contas da empresa onde trabalhava, com autorização do dono. O dono virou o primeiro cliente pagante e ainda indicou dois colegas.\", \"caso_com_numero\": \"Uma distribuidora de bebidas de Contagem reduziu o fechamento mensal de 8 para 3 dias úteis nos primeiros dois meses de uso.\"}, \"entendimento\": {\"negocio\": \"O Conciliaí é um software de conciliação financeira que cruza extrato bancário, adquirentes e ERP e explica as divergências. Atende empresas de médio porte que recebem por vários meios de pagamento.\", \"segmento\": \"SaaS B2B financeiro, conciliação bancária e de cartões\", \"publico\": \"Donos de empresa e gerentes financeiros de distribuidoras, varejo e serviços com 20 a 300 funcionários\"}, \"pilares\": [\"Fechamento financeiro sem sofrimento\", \"Bastidores de construir SaaS em BH\", \"Casos reais de clientes\", \"Contratar e liderar time pequeno\"], \"memoria\": [{\"tipo\": \"historia\", \"texto\": \"Em 2022 eu passei dois dias procurando R$ 312 que faltavam no fechamento do mês. Era taxa de antecipação de cartão em duas vendas de terça. Naquela noite escrevi num caderno: isso não deveria ser trabalho de gente. Seis meses depois eu saí do emprego para montar o Conciliaí.\"}, {\"tipo\": \"historia\", \"texto\": \"O primeiro cliente do Conciliaí foi o dono da empresa onde eu trabalhava. Ele topou testar com as contas dele quando eu ainda tinha um script e uma planilha. Em dois meses ele indicou outros dois donos de distribuidora. Sem ele, eu teria desistido no quarto mês.\"}, {\"tipo\": \"historia\", \"texto\": \"Uma vez a gente integrou um banco regional e o arquivo de extrato vinha com data em formato diferente em cada agência. Passei uma madrugada com o Tiago, nosso dev, na videochamada, até achar o padrão. Às 3h da manhã a gente comemorou com pão de queijo requentado. Hoje essa integração roda sozinha.\"}, {\"tipo\": \"cliente\", \"texto\": \"O Josué é financeiro de uma distribuidora de bebidas em Contagem. Fechava o mês em 8 dias, com ele e a Lari virando madrugada em planilha. Depois que implantou o Conciliaí, caiu para 3 dias úteis. Ele me disse que agora sobra tempo para olhar fluxo de caixa de verdade.\"}, {\"tipo\": \"cliente\", \"texto\": \"A Solange é dona de uma rede de três óticas em Betim. Ela achava que perdia dinheiro com maquininha, mas não sabia onde. O sistema mostrou uma taxa de antecipação cobrada acima do contratado em 14 vendas. Ela renegociou com a adquirente e recuperou o valor do período.\"}, {\"tipo\": \"opiniao\", \"texto\": \"Contratar mais gente para o financeiro não resolve fechamento lento. Se o processo é manual, mais gente só deixa o processo manual mais caro. Primeiro arrume o fluxo, depois decida quantas pessoas precisa.\"}, {\"tipo\": \"opiniao\", \"texto\": \"Todo mundo acha que conciliação é coisa de contador. Eu vejo como coisa de dono que quer saber quanto dinheiro tem de verdade no caixa, hoje, sem esperar o dia 15.\"}, {\"tipo\": \"prova\", \"texto\": \"A gente tem 41 clientes ativos, nenhum cancelamento por causa de produto nos últimos 12 meses. Os que saíram foram por fechamento da empresa ou troca de ERP. Isso eu falo com tranquilidade, porque confiro todo mês.\"}, {\"tipo\": \"objecao\", \"texto\": \"Quando o cliente diz que já tem ERP, eu respondo que o ERP registra o que você lançou, não o que o banco recebeu. A conciliação é justamente a ponte entre os dois. Sem ela, você confia no seu próprio lançamento.\"}, {\"tipo\": \"objecao\", \"texto\": \"Tem gente que tem medo de dar acesso ao banco. A gente trabalha só com leitura de extrato, sem permissão de movimentar nada. Explico isso na primeira reunião, porque é a dúvida que mais aparece.\"}, {\"tipo\": \"frase\", \"texto\": \"Já vi diferença de caixa mudar de nome na planilha em vez de sumir.\"}, {\"tipo\": \"bastidor\", \"texto\": \"Nosso escritório fica num sobrado no Santo Antônio, em BH. Segunda de manhã a gente faz uma reunião de 15 minutos em pé, com café coado pela Rute do suporte. Se alguém fala mais de dois minutos, paga o pão de queijo.\"}, {\"tipo\": \"dado\", \"texto\": \"Nos clientes que a gente acompanha, o financeiro gastava em média 7,5 dias úteis por mês só conciliando. Depois de dois meses de uso, a média caiu para 3 dias. Foi só parar de procurar divergência que o sistema já achou.\"}, {\"tipo\": \"dado\", \"texto\": \"Cerca de 60% das divergências que o sistema acha nos primeiros 90 dias são taxa de cartão ou antecipação mal lançada. Quase nunca é erro de alguém.\"}], \"estilo\": {\"tom\": \"Direta e simples, fala como quem conhece a dor do financeiro por ter vivido, com humor leve e sem tom de guru.\", \"palavras_que_usa\": [\"fechar o mês\", \"caixa\", \"na mão\", \"bate ou não bate\", \"divergência\", \"dor de cabeça\", \"gente de verdade\", \"sem enrolação\"], \"palavras_que_nao_usa\": [], \"palavras_proibidas\": [\"disruptivo\", \"revolucionário\", \"game changer\", \"alavancar\"], \"tamanho_frase\": \"curta\", \"emojis\": false}}"
+    ],
+    "arquetipos_recentes": [],
+    "nicho": "saas-b2b",
+    "regionalismo": null,
+    "objetivo": "ser referência no assunto e gerar clientes"
+   },
+   "roteiro": {
+    "titulo": "O número do seu sistema e o que o banco recebeu",
+    "duracao_seg": 75,
+    "gancho": "Você confia no número do seu sistema? Eu não confiaria.",
+    "gancho_tela": "Você confia no número do seu sistema?",
+    "cenas": [
+     {
+      "fala": "Quando um dono me diz que já tem sistema e que ele resolve tudo, eu respondo que o sistema só registra o que você lançou, não o que o banco recebeu.",
+      "tela": "Lançado não é recebido"
+     },
+     {
+      "fala": "São dois números que parecem o mesmo, só que vêm de lugares diferentes: um é o que alguém digitou, o outro é o que caiu na conta. E quando ninguém compara os dois, você acaba confiando no seu próprio lançamento!",
+      "tela": "Dois números, duas origens"
+     },
+     {
+      "fala": "O mês fecha com uma diferença que ninguém sabe explicar, o financeiro passa dias atrás dela e você decide com base num caixa que talvez não seja o real. Já aconteceu com você?",
+      "tela": "Decidir com o caixa errado"
+     },
+     {
+      "fala": "A conciliação é a ponte entre os dois números, porque ela cruza o que você lançou com o que o banco recebeu e mostra o que não bate.",
+      "tela": "Conciliação: cruza o lançado com o recebido"
+     },
+     {
+      "fala": "E o melhor: você não precisa trocar de sistema, a gente liga ele ao banco numa tarde.",
+      "tela": "Sem trocar de sistema, numa tarde"
+     }
+    ],
+    "chamada_final": "Se você ainda não compara o que o sistema diz com o que o banco recebeu, salve este vídeo para lembrar de conferir os dois.",
+    "legenda": "Seu sistema mostra o que alguém lançou. Quem mostra o que de fato entrou na conta é o banco. Quando os dois nunca se encontram, o caixa que você olha pode ser só uma boa estimativa.\n\nNo vídeo eu explico onde fica a ponte entre esses dois números e por que ela não pede troca de sistema.",
+    "dica_gravacao": "Grave em pé, no celular vertical (9:16), com o extrato impresso e a tela do ERP à mão para mostrar de perto.",
+    "viral_origem": {
+     "id": "17894206203414062",
+     "nicho": "saas-b2b",
+     "emprestado": false,
+     "formato": "video",
+     "capa": {
+      "layout": "pessoa-falando",
+      "posicao_texto": "centro",
+      "tamanho_texto": "medio",
+      "caixa_alta": false,
+      "destaque": "cor",
+      "fundo": "foto",
+      "elementos": [],
+      "palavras": 10
+     },
+     "numero": "3x o normal do perfil",
+     "miniatura": "saas-b2b/17894206203414062.webp",
+     "publicado_em": "2026-09-21T21:25:25+00:00",
+     "dna": {
+      "versao": 1,
+      "quadro": "9:16",
+      "identidade": {
+       "cores": {
+        "fundo": "#181a1b",
+        "texto": "#ffffff",
+        "destaque": "#ffffff",
+        "apoio": null
+       },
+       "tom_fundo": "escuro",
+       "cores_fortes": 1,
+       "fonte_titulo": {
+        "estilo": "sans-grotesca",
+        "peso": "negrito"
+       },
+       "fonte_corpo": {
+        "estilo": "sans-grotesca",
+        "peso": "regular"
+       },
+       "textura": "foto"
+      },
+      "moldura": {
+       "cabecalho": "nenhum",
+       "rodape": "nenhum",
+       "seta_deslize": false,
+       "numeracao": false,
+       "borda": "nenhuma"
+      },
+      "motivo_recorrente": "legenda dinâmica branca centralizada com quebras curtas de palavras",
+      "laminas": [
+       {
+        "n": 1,
+        "papel": "capa",
+        "composicao": "texto-sobre-foto",
+        "texto": {
+         "posicao": "centro",
+         "alinhamento": "centro",
+         "tamanho_titulo": "grande",
+         "palavras_titulo": 9,
+         "palavras_corpo": 0,
+         "caixa_alta": false,
+         "grifo": "nenhum",
+         "onde_grifo": ""
+        },
+        "imagem": {
+         "tipo": "pessoa",
+         "quem": "criador",
+         "enquadramento": "meio-corpo",
+         "ocupa": "cheia",
+         "descricao": "fundador em camisa polo preta sentado em mesa de escritório de frente para a câmera"
+        },
+        "proporcao": "mais-imagem",
+        "fundo": "foto",
+        "texto_tom": "claro",
+        "funcao": "chama atenção com citação reflexiva sobre resiliência e fé",
+        "texto_visivel": "\"Eu nunca perdi a fé que eu ia vencer aquele lugar\"."
+       },
+       {
+        "n": 2,
+        "papel": "miolo",
+        "composicao": "texto-sobre-foto",
+        "texto": {
+         "posicao": "centro",
+         "alinhamento": "centro",
+         "tamanho_titulo": "medio",
+         "palavras_titulo": 2,
+         "palavras_corpo": 0,
+         "caixa_alta": false,
+         "grifo": "nenhum",
+         "onde_grifo": ""
+        },
+        "imagem": {
+         "tipo": "pessoa",
+         "quem": "criador",
+         "enquadramento": "meio-corpo",
+         "ocupa": "cheia",
+         "descricao": "fundador falando à mesa com cafeteria corporativa desfocada ao fundo"
+        },
+        "proporcao": "mais-imagem",
+        "fundo": "foto",
+        "texto_tom": "claro",
+        "funcao": "abre o gancho contra-intuitivo do vídeo",
+        "texto_visivel": "Os otimistas"
+       },
+       {
+        "n": 3,
+        "papel": "miolo",
+        "composicao": "cartao",
+        "texto": {
+         "posicao": "base",
+         "alinhamento": "centro",
+         "tamanho_titulo": "pequeno",
+         "palavras_titulo": 2,
+         "palavras_corpo": 0,
+         "caixa_alta": false,
+         "grifo": "nenhum",
+         "onde_grifo": ""
+        },
+        "imagem": {
+         "tipo": "documento",
+         "quem": "famoso",
+         "enquadramento": "meio-corpo",
+         "ocupa": "metade",
+         "descricao": "pintura em moldura quadrada arredondada de almirante militar fardado sobre fundo preto"
+        },
+        "proporcao": "mais-imagem",
+        "fundo": "escuro",
+        "texto_tom": "claro",
+        "funcao": "introduz o personagem histórico da narrativa de apoio",
+        "texto_visivel": "almirante americano"
+       },
+       {
+        "n": 4,
+        "papel": "miolo",
+        "composicao": "cartao",
+        "texto": {
+         "posicao": "base",
+         "alinhamento": "centro",
+         "tamanho_titulo": "pequeno",
+         "palavras_titulo": 3,
+         "palavras_corpo": 0,
+         "caixa_alta": false,
+         "grifo": "nenhum",
+         "onde_grifo": ""
+        },
+        "imagem": {
+         "tipo": "pessoa",
+         "quem": "pessoa-generica",
+         "enquadramento": "plano-aberto",
+         "ocupa": "metade",
+         "descricao": "foto preto e branco de soldados e helicópteros militares na guerra"
+        },
+        "proporcao": "mais-imagem",
+        "fundo": "escuro",
+        "texto_tom": "claro",
+        "funcao": "contextualiza o cenário de guerra e dificuldade extrema da história",
+        "texto_visivel": "no Vietnã."
+       },
+       {
+        "n": 5,
+        "papel": "fecho",
+        "composicao": "texto-sobre-foto",
+        "texto": {
+         "posicao": "centro",
+         "alinhamento": "centro",
+         "tamanho_titulo": "medio",
+         "palavras_titulo": 5,
+         "palavras_corpo": 0,
+         "caixa_alta": false,
+         "grifo": "nenhum",
+         "onde_grifo": ""
+        },
+        "imagem": {
+         "tipo": "pessoa",
+         "quem": "criador",
+         "enquadramento": "meio-corpo",
+         "ocupa": "cheia",
+         "descricao": "fundador gesticulando com foco e serenidade em ambiente de trabalho corporativo"
+        },
+        "proporcao": "mais-imagem",
+        "fundo": "foto",
+        "texto_tom": "claro",
+        "funcao": "conclui com metáfora de gestão e liderança pragmática",
+        "texto_visivel": "mas ele precisa saber quando"
+       }
+      ],
+      "ritmo": "depoimento em plano médio com cortes de imagens históricas de apoio e moral no final",
+      "exige": [
+       "video-founder"
+      ]
+     },
+     "video": {
+      "versao": 1,
+      "duracao_s": 45.5,
+      "transcricao": "Os otimistas são sempre os primeiros a morrer. Tem uma história de um almirante americano que foi sequestrado e ele ficou preso por mais de sete anos no Vietnã. E quando ele saiu, ele disse uma coisa muito impactante: 'Eu nunca perdi a fé que eu ia vencer aquele lugar'. Mas os otimistas que estavam presos junto com ele diziam que iam sair até o Natal. E esses aí foram os primeiros a morrer. Eles tinham certeza que alguma coisa ia acontecer, mas quando não aconteceu, eles quebraram. Mas o almirante sobreviveu porque ele não focou na saída. Ele focou em sobreviver até conseguir sair. Ele não ficou cego pelo otimismo. O que você precisa entender é que as crises vão acontecer, tanto na sua vida quanto nos seus negócios. Você vai precisar ser otimista, mas você vai precisar ler o cenário, os dados e os fatos, porque o comandante do navio até pode ser otimista, mas ele precisa saber quando a comida do navio vai acabar. Senão ele",
+      "primeiros_3s": {
+       "fala": "Os otimistas são sempre os primeiros a morrer. Tem uma história",
+       "texto_tela": "",
+       "imagem": "homem de camisa polo preta sentado à mesa em ambiente corporativo falando para a câmera"
+      },
+      "cena": "pessoa-falando-camera",
+      "cortes_por_10s": 2.2,
+      "texto_na_tela": {
+       "tem": true,
+       "estilo": "centralizado, branco, caixa mista com palavras em negrito alternado",
+       "grifa_palavra": true
+      },
+      "tom": "firme, reflexivo e instrutivo em tom de mentoria executiva",
+      "viradas": [
+       {
+        "s": 2,
+        "o_que": "afirmação contra-intuitiva forte: 'os otimistas são os primeiros a morrer'"
+       },
+       {
+        "s": 4,
+        "o_que": "corte para pintura histórica do almirante americano"
+       },
+       {
+        "s": 17,
+        "o_que": "revelação do motivo da quebra psicológica dos otimistas ingênuos"
+       },
+       {
+        "s": 31,
+        "o_que": "transição da lição histórica para a aplicação prática nos negócios"
+       }
+      ],
+      "por_que_segura": "Começa com uma quebra radical de senso comum ancorada numa história de sobrevivência extrema para embasar pragmatismo empresarial."
+     }
+    }
+   },
+   "arquetipo": "confronto"
+  },
+  {
+   "id": "r15-ab12484e31",
+   "rotulo": "Cobra Fácil carrossel (Vânia)",
+   "marca": "Cobra Fácil Pagamentos",
+   "nicho": "fintech",
+   "formato": "carrossel",
+   "ordem_humana": "pior",
+   "entrada": {
+    "fontes": [
+     "{\"nicho\": \"fintech\", \"empresa\": {\"nome\": \"Cobra Fácil Pagamentos\", \"cidade\": \"Recife\", \"titulo_site\": \"Cobrança por Pix e boleto para quem vende no fiado e quer receber em dia\", \"descricao_site\": \"A Cobra Fácil organiza as cobranças do seu pequeno negócio em um só lugar: Pix, boleto e lembrete automático por WhatsApp. Feito para oficina, escola, clínica de bairro, distribuidora e quem mais vive de mensalidade e prazo.\", \"secoes_site\": [\"Como funciona\", \"Para quem é\", \"Lembrete que não constrange\", \"Conciliação sem planilha\", \"Quanto custa\", \"Quem já usa\"], \"paragrafos_site\": [\"A Cobra Fácil nasceu no Recife para resolver um problema simples: o dono do negócio passa a sexta-feira inteira olhando extrato do banco para descobrir quem pagou e quem não pagou. Aqui você cadastra o cliente, define o valor e a data, e a gente cuida do resto.\", \"Cada cobrança sai com Pix copia e cola, QR Code e boleto, tudo no mesmo link. O cliente escolhe como pagar e o pagamento é baixado sozinho no seu painel, sem você conferir nada na mão.\", \"O lembrete vai por WhatsApp, no tom que você escolher. Tem o jeitinho amigável para quem atrasou um dia e o mais firme para quem já passou de uma semana. Nada de mensagem robótica que queima a relação com o cliente antigo.\", \"Atendemos oficinas, escolas de idiomas, pequenas clínicas, academias, distribuidoras e prestadores de serviço recorrente. Se você manda cobrança todo mês para mais de 20 clientes, a Cobra Fácil foi feita para você.\", \"Nosso diferencial é o suporte. Você fala com gente de Recife, por WhatsApp, em horário comercial e também no sábado de manhã, quando o comércio realmente trabalha. Não tem fila nem robô respondendo por nós.\", \"Cobramos uma mensalidade fixa por faixa de clientes e uma taxa pequena por cobrança paga. Sem fidelidade: se não fizer sentido, você cancela quando quiser e leva seus dados embora em planilha.\", \"\\\"Eu perdia umas quatro horas por semana conferindo extrato. Hoje abro o painel na segunda, vejo quem atrasou e mando o lembrete em dois cliques. Minha inadimplência caiu bastante.\\\" Vânia, dona de escola de inglês em Boa Viagem.\"], \"paleta\": [\"#0B3C49\", \"#F2A541\", \"#F7F3EA\"]}, \"founder\": {\"nome\": \"Rodrigo Albuquerque Teixeira\", \"idade\": 41, \"genero\": \"masculino\", \"fala_onboarding\": \"Meu nome é Rodrigo, tenho 41 anos, sou de Recife e toco a Cobra Fácil. A gente faz cobrança para pequeno negócio, Pix, boleto e lembrete no WhatsApp. Eu trabalhei quinze anos em banco, em crédito para pequena empresa, e vi de perto o dono de oficina, de escola, de distribuidora, tudo no caderninho ou na planilha, correndo atrás de cliente que atrasa. Meu cunhado tem uma oficina em Casa Amarela e foi ele quem me mostrou: ele perdia a sexta inteira conferindo extrato. Aí em 2021 eu saí do banco e comecei a montar isso. Hoje somos onze pessoas, temos uns 900 clientes ativos e a maioria tem entre 20 e 300 cobranças por mês. O que eu quero com as redes sociais é mostrar que dá para cobrar bem sem perder cliente. E também quero ser a referência de cobrança para pequeno negócio aqui no Nordeste. Meu cliente é gente do comércio e do serviço, que não tem tempo, não quer saber de termo difícil. Eu falo do jeito que eu falaria numa conversa de balcão.\"}, \"publico_alvo\": \"Donos de pequenos negócios de serviço recorrente e comércio com venda a prazo no Nordeste, que cobram 20 a 300 clientes por mês e ainda conferem pagamento na mão.\", \"objetivos\": [\"gerar_clientes\", \"autoridade_founder\"], \"perfil_alvo\": \"ambos\", \"tom_de_voz\": {\"formal_descontraido\": 0.7, \"tecnico_simples\": 0.8, \"serio_humor\": 0.4, \"cauteloso_provocador\": 0.4}, \"conhecimento\": {\"problema_cliente\": \"O dono perde horas conferindo extrato, esquece de cobrar quem atrasou, tem vergonha de mandar mensagem e acaba deixando a inadimplência crescer sem perceber.\", \"objecao_cliente\": \"Já uso o aplicativo do meu banco e a planilha. Por que pagar mais uma mensalidade?\", \"diferencial\": \"Cobrança, baixa automática e lembrete por WhatsApp no mesmo lugar, com suporte humano de Recife que atende até no sábado de manhã e sem fidelidade.\", \"crenca_contraria\": \"Cobrar rápido, com aviso antes, não estraga a relação com o cliente. Cobrar três meses depois e de mau humor estraga.\", \"historia\": \"Em 2020 meu cunhado Jairo, que tem uma oficina em Casa Amarela, me ligou desesperado numa sexta à noite. Tinha passado o dia conferindo extrato e ainda faltava saber quem tinha pago uma revisão de frota de uma empresa. Eu abri a planilha dele e vi que três clientes estavam marcados como pagos sem terem pago. Ele tinha perdido uns 6 mil reais por erro de conferência. Na segunda eu comecei a sair do meu emprego no banco, aos poucos, porque decidi tocar isso. Montei a primeira versão em casa, com um desenvolvedor amigo, e o Jairo foi o primeiro cliente. Hoje a oficina dele usa a Cobra Fácil e ele não abre mais extrato na sexta.\", \"caso_com_numero\": \"Uma escola de idiomas em Boa Viagem baixou a inadimplência de 14% para 8% em quatro meses depois de passar a mandar lembrete automático três dias antes do vencimento.\"}, \"entendimento\": {\"negocio\": \"A Cobra Fácil é uma fintech de cobrança para pequenos negócios. Gera cobranças por Pix e boleto, baixa o pagamento automaticamente e manda lembretes pelo WhatsApp.\", \"segmento\": \"Fintech de cobrança e conciliação para pequenos negócios\", \"publico\": \"Donos de oficinas, escolas, clínicas de bairro, academias e distribuidoras no Nordeste\"}, \"pilares\": [\"Cobrança sem constrangimento\", \"Bastidores de fintech pequena no Nordeste\", \"Educação financeira prática para dono de negócio\", \"Histórias de clientes e números reais\"], \"memoria\": [{\"tipo\": \"historia\", \"texto\": \"Meu cunhado Jairo me ligou numa sexta à noite, depois de um dia inteiro conferindo extrato. Tinha três clientes marcados como pagos que nunca pagaram. Ele perdeu uns 6 mil por erro de conferência. Na segunda eu comecei a sair do meu emprego no banco, e a Cobra Fácil começou ali.\", \"extra\": \"\"}, {\"tipo\": \"historia\", \"texto\": \"No começo de 2022 a gente mandou um lembrete automático com um tom frio demais e um cliente nosso, dono de uma academia, quase cancelou. Ele disse que a mensagem parecia banco cobrando. Refizemos tudo, criamos tom amigável e tom firme, e hoje o dono escolhe.\", \"extra\": \"\"}, {\"tipo\": \"historia\", \"texto\": \"Em novembro de 2023 o sistema do Pix de um banco caiu numa sexta, dia de muito vencimento. A gente tinha mais de 300 cobranças em aberto. Passei a noite no escritório com a equipe, reenviando link e conferindo na mão com os clientes que ligaram. Dormi às 4h. Na segunda, ninguém tinha cancelado e três clientes elogiaram o atendimento.\", \"extra\": \"\"}, {\"tipo\": \"cliente\", \"texto\": \"A Vânia tem uma escola de inglês em Boa Viagem. Perdia quatro horas por semana conferindo extrato e a inadimplência estava em 14%. Passou a usar lembrete automático três dias antes do vencimento. Em quatro meses caiu para 8%. Ela diz que o melhor foi parar de ter vergonha de cobrar.\", \"extra\": \"\"}, {\"tipo\": \"cliente\", \"texto\": \"O Fábio tem uma distribuidora de bebidas em Olinda e vende a prazo para uns 80 bares. Mandava cobrança por áudio de WhatsApp e perdia o controle. Hoje cada bar recebe link com Pix e boleto e o painel mostra quem atrasou. Ele recuperou uns 11 mil reais de cobranças esquecidas só no primeiro mês.\", \"extra\": \"\"}, {\"tipo\": \"cliente\", \"texto\": \"A Dra. Mirian tem uma clínica de fisioterapia pequena em Casa Forte e cobrava pacote de sessões por transferência. Misturava pagamento de paciente com gasto pessoal. Com a Cobra Fácil, cada pacote vira uma cobrança separada e ela fecha o mês em meia hora.\", \"extra\": \"\"}, {\"tipo\": \"opiniao\", \"texto\": \"Eu acredito que cobrar rápido não estraga relação com cliente. Estraga deixar atrasar três meses e depois cobrar de mau humor. Se você avisa antes e cobra no dia seguinte do vencimento, com respeito, quase nunca perde o cliente.\", \"extra\": \"\"}, {\"tipo\": \"opiniao\", \"texto\": \"Planilha é ótima para quem tem dez clientes. Passou de vinte, ela vira um problema que ninguém assume. Já vi dono com seis abas e nenhuma batendo com o extrato. Planilha não foi feita para isso, então nem culpo o dono.\", \"extra\": \"\"}, {\"tipo\": \"prova\", \"texto\": \"Hoje a Cobra Fácil tem uns 900 clientes ativos e mais de 40 mil cobranças por mês. Somos onze pessoas, todas aqui em Recife. A taxa de baixa automática passa de 97%, o resto é pagamento em dinheiro ou transferência avulsa que o cliente registra no painel.\", \"extra\": \"\"}, {\"tipo\": \"objecao\", \"texto\": \"Todo mês alguém me diz: já uso o aplicativo do meu banco, pra que mais um? O app do banco recebe o dinheiro, mas não cobra por você e não separa quem atrasou. A gente faz esse trabalho todo dia, com educação.\", \"extra\": \"\"}, {\"tipo\": \"frase\", \"texto\": \"Cobrar faz parte do serviço. Se o cliente aceitou o preço, ele aceitou o prazo também.\", \"extra\": \"\"}, {\"tipo\": \"bastidor\", \"texto\": \"Nosso escritório fica num sobrado alugado na Madalena. Toda segunda às 9h a equipe de suporte se reúne e a gente lê em voz alta as dez mensagens mais difíceis da semana. É assim que a gente decide o que melhorar no produto.\", \"extra\": \"\"}, {\"tipo\": \"bastidor\", \"texto\": \"Eu mesmo atendo o WhatsApp do suporte no sábado de manhã, de seis em seis semanas. Quero saber o que o cliente sente. Dia desses um dono de padaria me mandou áudio de dois minutos reclamando da data de repasse e eu aprendi mais ali do que em um mês de relatório.\", \"extra\": \"\"}, {\"tipo\": \"dado\", \"texto\": \"Nos nossos números, lembrete enviado três dias antes do vencimento reduz o atraso em torno de um terço, comparado a só cobrar depois que venceu. Lembrete depois do vencimento ajuda, mas o aviso antes pesa mais.\", \"extra\": \"\"}], \"estilo\": {\"tom\": \"Conversa de balcão: direto, simples, com exemplo do dia a dia e um humor leve de quem já viveu a dor do cliente.\", \"palavras_que_usa\": [\"dono de negócio\", \"no balcão\", \"cobrar sem constrangimento\", \"baixa automática\", \"fechar o mês\", \"sexta-feira de extrato\", \"gente de carne e osso\"], \"palavras_proibidas\": [\"disruptivo\", \"ecossistema\", \"solução 360\", \"unicórnio\"], \"tamanho_frase\": \"curta\", \"emojis\": false}}"
+    ],
+    "arquetipos_recentes": [],
+    "nicho": "fintech",
+    "regionalismo": null,
+    "objetivo": "gerar clientes e ser referência no assunto"
+   },
+   "post": {
+    "id": "r15-ab12484e31",
+    "rede_principal": "instagram",
+    "formato": "carrossel",
+    "template": "capa-gancho",
+    "gancho": "O que mudou na escola da Vânia quando ela parou de ter vergonha de cobrar?",
+    "slides": [
+     {
+      "titulo": "O que mudou na escola da Vânia quando ela parou de ter vergonha de cobrar?",
+      "texto": "Quatro meses de diferença, um item por lâmina.",
+      "cena": "Foto realista de uma mesa de madeira com um caderno laranja, uma caneca laranja e um vaso de planta, estante de livros ao fundo, sala vazia sem pessoas"
+     },
+     {
+      "titulo": "A semana dela tinha sexta-feira de extrato",
+      "texto": "A Vânia tem uma escola de inglês em Boa Viagem e perdia 4 horas por semana conferindo extrato."
+     },
+     {
+      "titulo": "Cobrar dava vergonha, então ela deixava para depois",
+      "texto": "Cada mensagem pedindo pagamento parecia um incômodo, e a inadimplência da escola chegou a 14%.",
+      "visual": {
+       "tipo": "numero",
+       "destaque": "14%",
+       "legenda": "de inadimplência na escola, antes do aviso"
+      }
+     },
+     {
+      "titulo": "Ela passou a avisar antes de vencer",
+      "texto": "O lembrete automático sai três dias antes do vencimento, então a cobrança chega como aviso e não como cobrança de mau humor."
+     },
+     {
+      "titulo": "Em quatro meses, a inadimplência caiu",
+      "texto": "Foi de 14% para 8% na escola da Vânia, sem ela precisar correr atrás de aluno no balcão.",
+      "visual": {
+       "tipo": "comparacao",
+       "antes": "14% de inadimplência",
+       "depois": "8% em quatro meses"
+      }
+     },
+     {
+      "titulo": "E a vergonha de cobrar foi embora",
+      "texto": "Ela diz que esse foi o melhor da mudança, porque o lembrete automático fala por ela e o extrato deixou de tomar a semana.",
+      "visual": {
+       "tipo": "grifo",
+       "trecho": "parar de ter vergonha de cobrar"
+      }
+     },
+     {
+      "titulo": "Me chama no direct",
+      "texto": "Me conta quantas horas por semana a cobrança da sua escola ou clínica toma de você, que eu te mostro como a Vânia resolveu a dela."
+     }
+    ],
+    "legendas": {
+     "instagram": "O que mudou na escola da Vânia quando ela parou de ter vergonha de cobrar?\n\nEla tem uma escola de inglês em Boa Viagem e passava 4 horas por semana conferindo extrato. A inadimplência estava em 14%, e cada mensagem de cobrança pesava.\n\nO lembrete automático três dias antes do vencimento foi feito pela Cobra Fácil. Ele avisa o aluno com tom amigável, e a Vânia deixou de cobrar de última hora.\n\nEm quatro meses, a inadimplência foi para 8%.\n\nSe a cobrança da sua escola, clínica ou academia também pesa, me chama no direct e me conta como está o seu fechamento do mês.\n\n#cobranca #pequenonegocio #escoladeidiomas"
+    },
+    "hashtags": [
+     "cobranca",
+     "pequenonegocio",
+     "escoladeidiomas"
+    ],
+    "padrao_inspirador": "",
+    "por_que": "",
+    "arquetipo": "historia"
+   }
+  },
+  {
+   "id": "r15-70657226ef",
+   "rotulo": "Cobra Fácil print",
+   "marca": "Cobra Fácil Pagamentos",
+   "nicho": "fintech",
+   "formato": "print-tweet",
+   "ordem_humana": "melhor",
+   "entrada": {
+    "fontes": [
+     "{\"nicho\": \"fintech\", \"empresa\": {\"nome\": \"Cobra Fácil Pagamentos\", \"cidade\": \"Recife\", \"titulo_site\": \"Cobrança por Pix e boleto para quem vende no fiado e quer receber em dia\", \"descricao_site\": \"A Cobra Fácil organiza as cobranças do seu pequeno negócio em um só lugar: Pix, boleto e lembrete automático por WhatsApp. Feito para oficina, escola, clínica de bairro, distribuidora e quem mais vive de mensalidade e prazo.\", \"secoes_site\": [\"Como funciona\", \"Para quem é\", \"Lembrete que não constrange\", \"Conciliação sem planilha\", \"Quanto custa\", \"Quem já usa\"], \"paragrafos_site\": [\"A Cobra Fácil nasceu no Recife para resolver um problema simples: o dono do negócio passa a sexta-feira inteira olhando extrato do banco para descobrir quem pagou e quem não pagou. Aqui você cadastra o cliente, define o valor e a data, e a gente cuida do resto.\", \"Cada cobrança sai com Pix copia e cola, QR Code e boleto, tudo no mesmo link. O cliente escolhe como pagar e o pagamento é baixado sozinho no seu painel, sem você conferir nada na mão.\", \"O lembrete vai por WhatsApp, no tom que você escolher. Tem o jeitinho amigável para quem atrasou um dia e o mais firme para quem já passou de uma semana. Nada de mensagem robótica que queima a relação com o cliente antigo.\", \"Atendemos oficinas, escolas de idiomas, pequenas clínicas, academias, distribuidoras e prestadores de serviço recorrente. Se você manda cobrança todo mês para mais de 20 clientes, a Cobra Fácil foi feita para você.\", \"Nosso diferencial é o suporte. Você fala com gente de Recife, por WhatsApp, em horário comercial e também no sábado de manhã, quando o comércio realmente trabalha. Não tem fila nem robô respondendo por nós.\", \"Cobramos uma mensalidade fixa por faixa de clientes e uma taxa pequena por cobrança paga. Sem fidelidade: se não fizer sentido, você cancela quando quiser e leva seus dados embora em planilha.\", \"\\\"Eu perdia umas quatro horas por semana conferindo extrato. Hoje abro o painel na segunda, vejo quem atrasou e mando o lembrete em dois cliques. Minha inadimplência caiu bastante.\\\" Vânia, dona de escola de inglês em Boa Viagem.\"], \"paleta\": [\"#0B3C49\", \"#F2A541\", \"#F7F3EA\"]}, \"founder\": {\"nome\": \"Rodrigo Albuquerque Teixeira\", \"idade\": 41, \"genero\": \"masculino\", \"fala_onboarding\": \"Meu nome é Rodrigo, tenho 41 anos, sou de Recife e toco a Cobra Fácil. A gente faz cobrança para pequeno negócio, Pix, boleto e lembrete no WhatsApp. Eu trabalhei quinze anos em banco, em crédito para pequena empresa, e vi de perto o dono de oficina, de escola, de distribuidora, tudo no caderninho ou na planilha, correndo atrás de cliente que atrasa. Meu cunhado tem uma oficina em Casa Amarela e foi ele quem me mostrou: ele perdia a sexta inteira conferindo extrato. Aí em 2021 eu saí do banco e comecei a montar isso. Hoje somos onze pessoas, temos uns 900 clientes ativos e a maioria tem entre 20 e 300 cobranças por mês. O que eu quero com as redes sociais é mostrar que dá para cobrar bem sem perder cliente. E também quero ser a referência de cobrança para pequeno negócio aqui no Nordeste. Meu cliente é gente do comércio e do serviço, que não tem tempo, não quer saber de termo difícil. Eu falo do jeito que eu falaria numa conversa de balcão.\"}, \"publico_alvo\": \"Donos de pequenos negócios de serviço recorrente e comércio com venda a prazo no Nordeste, que cobram 20 a 300 clientes por mês e ainda conferem pagamento na mão.\", \"objetivos\": [\"gerar_clientes\", \"autoridade_founder\"], \"perfil_alvo\": \"ambos\", \"tom_de_voz\": {\"formal_descontraido\": 0.7, \"tecnico_simples\": 0.8, \"serio_humor\": 0.4, \"cauteloso_provocador\": 0.4}, \"conhecimento\": {\"problema_cliente\": \"O dono perde horas conferindo extrato, esquece de cobrar quem atrasou, tem vergonha de mandar mensagem e acaba deixando a inadimplência crescer sem perceber.\", \"objecao_cliente\": \"Já uso o aplicativo do meu banco e a planilha. Por que pagar mais uma mensalidade?\", \"diferencial\": \"Cobrança, baixa automática e lembrete por WhatsApp no mesmo lugar, com suporte humano de Recife que atende até no sábado de manhã e sem fidelidade.\", \"crenca_contraria\": \"Cobrar rápido, com aviso antes, não estraga a relação com o cliente. Cobrar três meses depois e de mau humor estraga.\", \"historia\": \"Em 2020 meu cunhado Jairo, que tem uma oficina em Casa Amarela, me ligou desesperado numa sexta à noite. Tinha passado o dia conferindo extrato e ainda faltava saber quem tinha pago uma revisão de frota de uma empresa. Eu abri a planilha dele e vi que três clientes estavam marcados como pagos sem terem pago. Ele tinha perdido uns 6 mil reais por erro de conferência. Na segunda eu comecei a sair do meu emprego no banco, aos poucos, porque decidi tocar isso. Montei a primeira versão em casa, com um desenvolvedor amigo, e o Jairo foi o primeiro cliente. Hoje a oficina dele usa a Cobra Fácil e ele não abre mais extrato na sexta.\", \"caso_com_numero\": \"Uma escola de idiomas em Boa Viagem baixou a inadimplência de 14% para 8% em quatro meses depois de passar a mandar lembrete automático três dias antes do vencimento.\"}, \"entendimento\": {\"negocio\": \"A Cobra Fácil é uma fintech de cobrança para pequenos negócios. Gera cobranças por Pix e boleto, baixa o pagamento automaticamente e manda lembretes pelo WhatsApp.\", \"segmento\": \"Fintech de cobrança e conciliação para pequenos negócios\", \"publico\": \"Donos de oficinas, escolas, clínicas de bairro, academias e distribuidoras no Nordeste\"}, \"pilares\": [\"Cobrança sem constrangimento\", \"Bastidores de fintech pequena no Nordeste\", \"Educação financeira prática para dono de negócio\", \"Histórias de clientes e números reais\"], \"memoria\": [{\"tipo\": \"historia\", \"texto\": \"Meu cunhado Jairo me ligou numa sexta à noite, depois de um dia inteiro conferindo extrato. Tinha três clientes marcados como pagos que nunca pagaram. Ele perdeu uns 6 mil por erro de conferência. Na segunda eu comecei a sair do meu emprego no banco, e a Cobra Fácil começou ali.\", \"extra\": \"\"}, {\"tipo\": \"historia\", \"texto\": \"No começo de 2022 a gente mandou um lembrete automático com um tom frio demais e um cliente nosso, dono de uma academia, quase cancelou. Ele disse que a mensagem parecia banco cobrando. Refizemos tudo, criamos tom amigável e tom firme, e hoje o dono escolhe.\", \"extra\": \"\"}, {\"tipo\": \"historia\", \"texto\": \"Em novembro de 2023 o sistema do Pix de um banco caiu numa sexta, dia de muito vencimento. A gente tinha mais de 300 cobranças em aberto. Passei a noite no escritório com a equipe, reenviando link e conferindo na mão com os clientes que ligaram. Dormi às 4h. Na segunda, ninguém tinha cancelado e três clientes elogiaram o atendimento.\", \"extra\": \"\"}, {\"tipo\": \"cliente\", \"texto\": \"A Vânia tem uma escola de inglês em Boa Viagem. Perdia quatro horas por semana conferindo extrato e a inadimplência estava em 14%. Passou a usar lembrete automático três dias antes do vencimento. Em quatro meses caiu para 8%. Ela diz que o melhor foi parar de ter vergonha de cobrar.\", \"extra\": \"\"}, {\"tipo\": \"cliente\", \"texto\": \"O Fábio tem uma distribuidora de bebidas em Olinda e vende a prazo para uns 80 bares. Mandava cobrança por áudio de WhatsApp e perdia o controle. Hoje cada bar recebe link com Pix e boleto e o painel mostra quem atrasou. Ele recuperou uns 11 mil reais de cobranças esquecidas só no primeiro mês.\", \"extra\": \"\"}, {\"tipo\": \"cliente\", \"texto\": \"A Dra. Mirian tem uma clínica de fisioterapia pequena em Casa Forte e cobrava pacote de sessões por transferência. Misturava pagamento de paciente com gasto pessoal. Com a Cobra Fácil, cada pacote vira uma cobrança separada e ela fecha o mês em meia hora.\", \"extra\": \"\"}, {\"tipo\": \"opiniao\", \"texto\": \"Eu acredito que cobrar rápido não estraga relação com cliente. Estraga deixar atrasar três meses e depois cobrar de mau humor. Se você avisa antes e cobra no dia seguinte do vencimento, com respeito, quase nunca perde o cliente.\", \"extra\": \"\"}, {\"tipo\": \"opiniao\", \"texto\": \"Planilha é ótima para quem tem dez clientes. Passou de vinte, ela vira um problema que ninguém assume. Já vi dono com seis abas e nenhuma batendo com o extrato. Planilha não foi feita para isso, então nem culpo o dono.\", \"extra\": \"\"}, {\"tipo\": \"prova\", \"texto\": \"Hoje a Cobra Fácil tem uns 900 clientes ativos e mais de 40 mil cobranças por mês. Somos onze pessoas, todas aqui em Recife. A taxa de baixa automática passa de 97%, o resto é pagamento em dinheiro ou transferência avulsa que o cliente registra no painel.\", \"extra\": \"\"}, {\"tipo\": \"objecao\", \"texto\": \"Todo mês alguém me diz: já uso o aplicativo do meu banco, pra que mais um? O app do banco recebe o dinheiro, mas não cobra por você e não separa quem atrasou. A gente faz esse trabalho todo dia, com educação.\", \"extra\": \"\"}, {\"tipo\": \"frase\", \"texto\": \"Cobrar faz parte do serviço. Se o cliente aceitou o preço, ele aceitou o prazo também.\", \"extra\": \"\"}, {\"tipo\": \"bastidor\", \"texto\": \"Nosso escritório fica num sobrado alugado na Madalena. Toda segunda às 9h a equipe de suporte se reúne e a gente lê em voz alta as dez mensagens mais difíceis da semana. É assim que a gente decide o que melhorar no produto.\", \"extra\": \"\"}, {\"tipo\": \"bastidor\", \"texto\": \"Eu mesmo atendo o WhatsApp do suporte no sábado de manhã, de seis em seis semanas. Quero saber o que o cliente sente. Dia desses um dono de padaria me mandou áudio de dois minutos reclamando da data de repasse e eu aprendi mais ali do que em um mês de relatório.\", \"extra\": \"\"}, {\"tipo\": \"dado\", \"texto\": \"Nos nossos números, lembrete enviado três dias antes do vencimento reduz o atraso em torno de um terço, comparado a só cobrar depois que venceu. Lembrete depois do vencimento ajuda, mas o aviso antes pesa mais.\", \"extra\": \"\"}], \"estilo\": {\"tom\": \"Conversa de balcão: direto, simples, com exemplo do dia a dia e um humor leve de quem já viveu a dor do cliente.\", \"palavras_que_usa\": [\"dono de negócio\", \"no balcão\", \"cobrar sem constrangimento\", \"baixa automática\", \"fechar o mês\", \"sexta-feira de extrato\", \"gente de carne e osso\"], \"palavras_proibidas\": [\"disruptivo\", \"ecossistema\", \"solução 360\", \"unicórnio\"], \"tamanho_frase\": \"curta\", \"emojis\": false}}"
+    ],
+    "arquetipos_recentes": [],
+    "nicho": "fintech",
+    "regionalismo": null,
+    "objetivo": "gerar clientes e ser referência no assunto"
+   },
+   "post": {
+    "id": "r15-70657226ef",
+    "rede_principal": "instagram",
+    "formato": "print-tweet",
+    "template": "print-x",
+    "gancho": "Sua planilha funcionava. Até você ter vinte clientes.",
+    "slides": [
+     {
+      "titulo": "",
+      "texto": "Sua planilha funcionava. Até você ter vinte clientes.",
+      "cena": "Print de texto em fundo branco com a foto de perfil (foto real de um homem) e o nome do dono acima da frase; a frase ocupa uma faixa pequena e o resto do quadro fica vazio"
+     }
+    ],
+    "legendas": {
+     "instagram": "Sua planilha funcionava. Até você ter vinte clientes.\n\nPlanilha é ótima para quem tem dez clientes. Passou de vinte, ela vira um problema que ninguém assume, porque cada pagamento que chega pede uma conferência na mão e cada conferência é uma chance de erro.\n\nJá vi seis abas abertas, e nenhuma batendo com o extrato. Ele passava a sexta inteira tentando entender onde estava a diferença, e achava que o erro era dele.\n\nNão era. Planilha não foi feita para acompanhar quem deve, quem pagou e quem atrasou, então eu nem culpo o dono.\n\nNa Cobra Fácil, a baixa é automática e o painel mostra quem pagou e quem atrasou, sem precisar de planilha. Dá para cobrar sem constrangimento e manter tudo alinhado com o extrato.\n\nQuantas abas tem a sua planilha de quem te deve hoje?"
+    },
+    "hashtags": [],
+    "padrao_inspirador": "",
+    "por_que": "",
+    "arquetipo": "erro_comum"
+   }
+  },
+  {
+   "id": "r15-7bb1b907c0",
+   "rotulo": "Erva & Cuia",
+   "marca": "Erva & Cuia",
+   "nicho": "ecommerce-dtc",
+   "formato": "carrossel",
+   "ordem_humana": "melhor",
+   "entrada": {
+    "fontes": [
+     "{\"nicho\": \"ecommerce-dtc\", \"empresa\": {\"nome\": \"Erva & Cuia\", \"cidade\": \"Porto Alegre\", \"titulo_site\": \"Erva-mate de pequenos produtores gaúchos, direto na sua casa\", \"descricao_site\": \"Vendemos erva-mate, cuias e bombas selecionadas de produtores do Rio Grande do Sul. Moemos, embalamos e despachamos de Porto Alegre toda semana, com a data de moagem impressa no pacote.\", \"secoes_site\": [\"Nossas ervas\", \"Kits para começar\", \"Assinatura mensal\", \"De onde vem\", \"Perguntas frequentes\", \"Fale com a gente\"], \"paragrafos_site\": [\"A Erva & Cuia nasceu em Porto Alegre para resolver um problema simples: achar erva-mate boa fora do Sul não é fácil, e muita gente do Sul também compra no automático, sem saber de onde vem o que está tomando. A gente compra direto de pequenos produtores do Rio Grande do Sul e entrega na sua porta.\", \"Trabalhamos com sete produtores, entre o Alto Uruguai, o Vale do Taquari e a Serra. Visitamos cada propriedade pelo menos uma vez por ano. Quem planta, quem seca e quem mói tem nome e sobrenome aqui no site, na página De onde vem.\", \"Cada pacote sai com a data de moagem impressa. A erva perde aroma com o tempo, então a gente só despacha o que foi moído nos últimos 45 dias. Se o pacote chegar fora disso, a gente troca.\", \"Para quem está começando, o Kit Primeira Roda traz um pacote de erva suave, uma cuia de porongo curada, uma bomba de inox e um guia de uma página explicando como curar a cuia e montar o mate sem queimar a erva. Não precisa entender nada para começar.\", \"Na assinatura mensal você escolhe a erva, o tamanho do pacote e a frequência. Dá para pular um mês, trocar de erva ou cancelar direto pelo site, sem ligar para ninguém e sem justificar.\", \"Atendemos pelo WhatsApp, e quem responde são o Osvaldo e a Daiane, que estão aqui desde o primeiro ano. Se a erva ficou amarga demais, a gente ajuda a ajustar a temperatura da água e a quantidade antes de você desistir.\", \"\\\"Mudei para Florianópolis e achei que ia ficar sem a erva da minha infância. Chegou em quatro dias, com cheiro de recém-moída. Já estou na terceira assinatura.\\\" Letícia, cliente desde 2024.\"], \"paleta\": [\"#2F4A2B\", \"#C8A24A\", \"#F3EBDD\"]}, \"founder\": {\"nome\": \"Argemiro Sandri Bittencourt\", \"idade\": 52, \"genero\": \"masculino\", \"fala_onboarding\": \"Eu trabalhei 24 anos em distribuidora de bebidas, na parte de compras. Em 2019 fui demitido numa reestruturação e fiquei uns meses sem saber o que fazer. Minha família é de Erechim, meu tio planta erva-mate, e eu sempre via ele reclamando que vendia tudo barato pra uma indústria e que ninguém sabia o nome dele. Daí comecei a vender uns pacotes dele pra conhecido, pelo WhatsApp, na garagem de casa. Em 2020, com a pandemia, aquilo explodiu. Hoje são sete produtores, a gente tem um galpão pequeno no bairro Navegantes e sete pessoas na equipe. Vendemos pra o Brasil todo, mas a maior parte ainda é gente do Sul que mora fora. O que me incomoda é que o mercado vende erva como se fosse tudo igual, e não é. Tem erva velha, tem erva com muito pau, tem erva moída há um ano. Eu quero que o cliente saiba o que está tomando. Não sei escrever bem nas redes, nunca fui disso, mas sei contar história de produtor e de cliente. Quero mostrar o bastidor, o jeito que a gente escolhe, e atrair mais gente que valoriza isso.\"}, \"publico_alvo\": \"Adultos de 28 a 55 anos que tomam chimarrão, muitos gaúchos morando fora do Sul, e curiosos que querem começar a tomar com uma erva de qualidade.\", \"objetivos\": [\"gerar_clientes\", \"autoridade_founder\"], \"perfil_alvo\": \"ambos\", \"tom_de_voz\": {\"formal_descontraido\": 0.7, \"tecnico_simples\": 0.75, \"serio_humor\": 0.4, \"cauteloso_provocador\": 0.45}, \"conhecimento\": {\"problema_cliente\": \"Quem mora fora do Sul não acha erva boa e fresca, e quem acha no mercado não sabe de onde veio nem quando foi moída.\", \"objecao_cliente\": \"Erva é tudo igual, então por que pagar mais caro do que no supermercado?\", \"diferencial\": \"Compra direta de sete pequenos produtores gaúchos, data de moagem impressa no pacote e despacho só de erva moída nos últimos 45 dias.\", \"crenca_contraria\": \"O que faz o chimarrão ser bom ou ruim é o frescor da erva, e o costume de quem toma pesa pouco. Erva velha é a principal razão de gente achar que não gosta de mate.\", \"historia\": \"Em 2020 o Argemiro vendia pacotes do tio de Erechim pelo WhatsApp, da garagem. Um cliente de Brasília mandou mensagem dizendo que a erva tinha chegado sem cheiro nenhum. O Argemiro foi conferir e descobriu que o pacote tinha ficado quase três semanas parado numa transportadora. Naquela noite ele decidiu imprimir a data de moagem em todo pacote e só despachar com no máximo 45 dias. Perdeu dois meses de estoque que não se encaixava na regra. Hoje isso é o que mais aparece nas avaliações dos clientes.\", \"caso_com_numero\": \"Depois que a assinatura mensal passou a permitir pular um mês sem cancelar, o cancelamento caiu de 14% para 9% ao mês, em seis meses.\"}, \"entendimento\": {\"negocio\": \"A Erva & Cuia vende erva-mate, cuias e bombas selecionadas de sete pequenos produtores do Rio Grande do Sul, com entrega para todo o Brasil e assinatura mensal. Tem galpão próprio em Porto Alegre e equipe de sete pessoas.\", \"segmento\": \"E-commerce de alimentos e bebidas, venda direta ao consumidor.\", \"publico\": \"Gaúchos que moram fora do Sul e pessoas de outras regiões que querem começar a tomar chimarrão com erva de qualidade.\"}, \"pilares\": [\"Bastidor dos produtores e da escolha da erva\", \"Como tomar chimarrão direito, sem complicar\", \"Frescor e honestidade no mercado de erva-mate\", \"Rotina de um e-commerce pequeno no Sul\"], \"memoria\": [{\"tipo\": \"historia\", \"texto\": \"Em 2019 fui demitido depois de 24 anos em compras numa distribuidora. Fiquei três meses sem saber o que fazer. Meu tio de Erechim reclamava que vendia a erva barato e ninguém sabia o nome dele. Comecei a vender uns pacotes dele pro pessoal da rua. Foi assim que começou.\", \"agrupamento\": null}, {\"tipo\": \"historia\", \"texto\": \"Um cliente de Brasília me escreveu dizendo que a erva chegou sem cheiro. Fui atrás e o pacote tinha ficado quase três semanas parado na transportadora. Naquela noite decidi: data de moagem impressa em todo pacote e despacho só com no máximo 45 dias. Joguei fora dois meses de estoque que não servia mais. Doeu no bolso.\", \"agrupamento\": null}, {\"tipo\": \"historia\", \"texto\": \"Em 2022 a gente quase quebrou. Fiz um pedido enorme de cuias de porongo achando que ia vender no Dia dos Pais. Chegaram mofadas, metade. O fornecedor sumiu. Eu e a Daiane passamos um fim de semana lixando e curando cuia por cuia. Salvamos 60%. Hoje só compro de quem eu visitei.\", \"agrupamento\": null}, {\"tipo\": \"cliente\", \"texto\": \"A Letícia mudou pra Florianópolis e achou que ia ficar sem a erva da infância. Pediu um kit de teste, chegou em quatro dias. Escreveu dizendo que o cheiro lembrou a cozinha da avó em Santa Maria. Está na terceira assinatura e já indicou cinco amigos.\", \"agrupamento\": null}, {\"tipo\": \"cliente\", \"texto\": \"O Seu Nelson, de Caxias, comprou um kit de presente pro filho que mora em Curitiba e nunca tinha tomado mate. O filho me escreveu no WhatsApp perguntando por que a erva queimava na boca. Era água fervendo. Expliquei os 75 graus. Três semanas depois ele assinou a mensal.\", \"agrupamento\": null}, {\"tipo\": \"opiniao\", \"texto\": \"Erva muda muito de uma para outra, pelo frescor e pela secagem. Muita gente acha que não gosta de chimarrão porque nunca tomou erva fresca. Tomou erva velha, amarga, com gosto de papelão.\", \"agrupamento\": null}, {\"tipo\": \"opiniao\", \"texto\": \"Pra mim e-commerce pequeno tem que entregar rápido e responder rápido, sem mentir pro cliente. Marca de lifestyle fica pra depois.\", \"agrupamento\": null}, {\"tipo\": \"prova\", \"texto\": \"Depois que deixei o cliente pular um mês da assinatura sem cancelar, o cancelamento caiu de 14% pra 9% ao mês, em seis meses. Pelo que vi, o pessoal só queria dar um tempo.\", \"agrupamento\": null}, {\"tipo\": \"prova\", \"texto\": \"Das nossas avaliações, mais de 40% falam do cheiro da erva quando abre o pacote. Nenhuma fala de embalagem bonita. Isso me diz onde investir.\", \"agrupamento\": null}, {\"tipo\": \"objecao\", \"texto\": \"Todo mundo pergunta: por que pagar R$ 38 no pacote de um quilo se no mercado custa R$ 22? Eu respondo: pega um pacote dos dois, abre e cheira. A diferença é essa, não precisa eu explicar mais nada.\", \"agrupamento\": null}, {\"tipo\": \"frase\", \"texto\": \"Pra mim chimarrão é conversa, e a erva só precisa estar boa pra não atrapalhar.\", \"agrupamento\": null}, {\"tipo\": \"bastidor\", \"texto\": \"Toda segunda de manhã eu e o Osvaldo abrimos três pacotes ao acaso do lote que vai sair. Cheiramos, provamos, vemos se tem muito talo. Se algum não passa, o lote inteiro fica parado. Já aconteceu quatro vezes.\", \"agrupamento\": null}, {\"tipo\": \"bastidor\", \"texto\": \"Nosso galpão no Navegantes tem 90 metros quadrados e cheira a erva o dia inteiro. A Daiane diz que vai levar esse cheiro pra casa na roupa até a aposentadoria. Eu acho ótimo.\", \"agrupamento\": null}, {\"tipo\": \"dado\", \"texto\": \"Somos sete na equipe, sete produtores parceiros, e despachamos de segunda a quinta. Sexta a gente não manda porque o pacote pode ficar parado no fim de semana na transportadora.\", \"agrupamento\": null}], \"estilo\": {\"tom\": \"Conversa de balcão: direto, simples, com humor leve e sem enfeite.\", \"palavras_que_usa\": [\"pra valer\", \"na real\", \"erva fresca\", \"moagem\", \"produtor\", \"pacote\", \"pegar a mão\", \"tchê\"], \"palavras_proibidas\": [\"disruptivo\", \"experiência premium\", \"jornada\", \"ecossistema\"], \"tamanho_frase\": \"curta\", \"emojis\": false}}"
+    ],
+    "arquetipos_recentes": [],
+    "nicho": "ecommerce-dtc",
+    "regionalismo": "fala regional da marca (tchê)",
+    "objetivo": "gerar clientes e ser referência no assunto"
+   },
+   "post": {
+    "id": "r15-7bb1b907c0",
+    "rede_principal": "instagram",
+    "formato": "carrossel",
+    "template": "capa-gancho",
+    "gancho": "Toda segunda de manhã, três pacotes decidem o teu mate.",
+    "slides": [
+     {
+      "titulo": "Toda segunda de manhã, três pacotes decidem o teu mate.",
+      "texto": "Eu mostro como a gente escolhe.",
+      "cena": "Foto realista em close de uma cuia de chimarrão com erva-mate e bomba de metal sobre mesa de madeira, luz quente; o texto da capa vai por cima da foto"
+     },
+     {
+      "titulo": "A gente abre os três e prova",
+      "texto": "Três pacotes ao acaso do lote que vai sair: cheiramos, provamos e olhamos quanto talo tem.",
+      "visual": {
+       "tipo": "checklist",
+       "itens": [
+        "Abrir três pacotes ao acaso",
+        "Cheirar",
+        "Provar",
+        "Ver se tem muito talo"
+       ]
+      }
+     },
+     {
+      "titulo": "Se um não passa, o lote para",
+      "texto": "Já deixamos um lote inteiro parado quatro vezes. Manda este post para quem procura erva boa fora do Sul."
+     }
+    ],
+    "legendas": {
+     "instagram": "Toda segunda de manhã, três pacotes decidem o teu mate.\n\nEu e o Osvaldo abrimos três pacotes ao acaso do lote que vai sair, cheiramos, provamos e vemos se tem muito talo.\n\nSe algum deles não passa, o lote inteiro fica parado, e isso já aconteceu quatro vezes. Dói parar um lote, só que a erva que chega na tua casa é a que a gente beberia, porque só sai de Porto Alegre o lote que passa no teste.\n\nManda este post para quem mora longe do Sul e vive procurando erva boa!\n\n#chimarrao #ervamate"
+    },
+    "hashtags": [
+     "chimarrao",
+     "ervamate"
+    ],
+    "padrao_inspirador": "",
+    "por_que": "",
+    "arquetipo": "historia"
+   }
+  },
+  {
+   "id": "r15-5d36e80a39",
+   "rotulo": "Agência (Maré Alta)",
+   "marca": "Estúdio Maré Alta",
+   "nicho": "marketing-agencias",
+   "formato": "bastidor-founder",
+   "ordem_humana": "pior",
+   "entrada": {
+    "fontes": [
+     "{\"nicho\": \"marketing-agencias\", \"empresa\": {\"nome\": \"Estúdio Maré Alta\", \"cidade\": \"Salvador\", \"titulo_site\": \"Marketing para quem vende de verdade em Salvador e no interior da Bahia\", \"descricao_site\": \"Somos uma agência pequena de Salvador que cuida de Instagram, tráfego pago e site para negócios locais. Pouco cliente por vez, relatório simples e conversa direta com quem toca o trabalho.\", \"secoes_site\": [\"O que a gente faz\", \"Para quem trabalhamos\", \"Como funciona o primeiro mês\", \"Clientes que ficam\", \"Quem está por trás\", \"Fale com a gente\"], \"paragrafos_site\": [\"A Maré Alta é uma agência de marketing digital de Salvador. Cuidamos de Instagram, anúncios no Meta e no Google, site e WhatsApp comercial para negócios que vendem para gente de carne e osso: clínica de estética, restaurante, loja de móveis, escola de idiomas, oficina.\", \"Atendemos no máximo 14 clientes ao mesmo tempo. É proposital. Quem fala com você é quem faz o trabalho, sem atendimento repassando recado.\", \"No primeiro mês a gente não sai postando. Primeiro olhamos o que você já vende, quem compra, de onde vem o cliente hoje e quanto custa cada venda. Só depois montamos o calendário e os anúncios. Você recebe um diagnóstico de duas páginas, sem termo difícil.\", \"Todo dia 5 você recebe um relatório de uma página: quanto investiu, quantas conversas chegaram no WhatsApp, quantas viraram venda e o que vamos mudar no mês seguinte. Sem gráfico bonito que não diz nada.\", \"Nosso diferencial é a conversa franca. Se o problema está no preço, no atendimento ou na vitrine, a gente fala. Já aconselhamos cliente a pausar anúncio porque o estoque não dava conta.\", \"\\\"Eu pagava uma agência havia um ano e não sabia dizer quantos clientes vinham do Instagram. Com a Maré Alta, em dois meses eu já sabia o número e o custo de cada um.\\\" Bruna, dona de uma clínica de estética em Pituba.\", \"Quer conversar? Chame no WhatsApp ou marque 30 minutos de papo. Se a gente não for a agência certa para você, vamos dizer isso logo no começo.\"], \"paleta\": [\"#0B3C5D\", \"#F2A541\", \"#F7F3EA\"]}, \"founder\": {\"nome\": \"Sílvia Cardim Bastos\", \"idade\": 38, \"genero\": \"feminino\", \"fala_onboarding\": \"Oi, eu sou a Sílvia, dona da Maré Alta, uma agência de marketing aqui de Salvador. Tenho 38 anos e passei onze deles em agência grande, em São Paulo e depois aqui, até que em 2021 eu abri a minha, na sala da minha casa, com um cliente só, a loja de móveis do meu tio. Hoje a gente é uma equipe de seis pessoas e atende 14 clientes, todos negócios locais: clínica de estética, restaurante, escola de inglês, oficina. Eu escolhi ficar pequena de propósito. Já recusei cliente grande porque eu sabia que não ia conseguir olhar de perto. O que eu mais ouço de quem chega é que a agência anterior mandava um relatório lindo e ninguém entendia nada. Então a gente faz o oposto: uma página, todo dia 5, dizendo quanto entrou, quanto vendeu e o que vamos mudar. Meu problema hoje é que eu sou a cara da agência, mas quase não apareço. Queria falar mais do que eu sei e mostrar o bastidor, pra atrair dono de negócio que cansou de pagar por post e não ver venda.\"}, \"publico_alvo\": \"Donos de pequenos e médios negócios locais na Bahia que já tentaram marketing digital, não viram retorno e querem entender o que estão pagando.\", \"objetivos\": [\"autoridade_founder\", \"gerar_clientes\"], \"perfil_alvo\": \"ambos\", \"tom_de_voz\": {\"formal_descontraido\": 0.75, \"tecnico_simples\": 0.8, \"serio_humor\": 0.55, \"cauteloso_provocador\": 0.6}, \"conhecimento\": {\"problema_cliente\": \"O dono paga por posts e anúncios mas não sabe quantas vendas vieram disso, então não consegue decidir se continua ou para.\", \"objecao_cliente\": \"Já contratei agência antes e joguei dinheiro fora, por que agora seria diferente?\", \"diferencial\": \"Poucos clientes por vez, quem atende é quem executa, e um relatório de uma página que mostra o caminho do dinheiro até a venda.\", \"crenca_contraria\": \"Postar todo dia não adianta se ninguém sabe te achar nem sabe o que você vende. Em muitos casos o que falta é clareza sobre o que a empresa vende, e post a mais não resolve.\", \"historia\": \"Em 2022 um cliente, dono de um restaurante em Ondina, gastava R$ 3.000 por mês em anúncio e reclamava que o telefone não tocava. Sílvia foi até lá num sábado de almoço e viu que o cardápio do anúncio tinha prato que o restaurante nem servia mais, e que o WhatsApp só era respondido depois das 15h. Ela trocou o anúncio, colocou horário de resposta e treinou o garçom para atender as mensagens no intervalo. Em seis semanas as reservas pelo WhatsApp passaram de 4 para 31 por semana. O restaurante é cliente até hoje.\", \"caso_com_numero\": \"A clínica de estética da Bruna, em Pituba, passou de cerca de 12 para 38 agendamentos por mês em quatro meses, investindo R$ 2.200 mensais em anúncios, com custo por agendamento caindo de R$ 91 para R$ 58.\"}, \"entendimento\": {\"negocio\": \"A Maré Alta é uma agência de marketing digital de Salvador que cuida de Instagram, anúncios, site e WhatsApp comercial para negócios locais. Trabalha com poucos clientes por vez e entrega relatório simples todo mês.\", \"segmento\": \"Marketing digital para pequenos e médios negócios locais\", \"publico\": \"Donos de clínicas, restaurantes, lojas e escolas em Salvador e no interior da Bahia\"}, \"pilares\": [\"Marketing que se mede em venda, não em curtida\", \"Bastidor de uma agência pequena\", \"Erros comuns de quem contrata agência\", \"Instagram e WhatsApp para negócio local\"], \"memoria\": [{\"tipo\": \"historia\", \"texto\": \"Abri a Maré Alta em 2021 na sala de casa, com um cliente só: a loja de móveis do meu tio. Ele não tinha site e vendia pelo boca a boca. Montei uma página simples e um anúncio de R$ 15 por dia. No segundo mês ele me ligou assustado dizendo que não dava conta dos pedidos. Aí vi que dava para fazer isso do meu jeito.\"}, {\"tipo\": \"historia\", \"texto\": \"O restaurante de Ondina gastava R$ 3 mil por mês em anúncio e dizia que ninguém ligava. Fui almoçar lá num sábado. O anúncio mostrava prato que não existia mais e o WhatsApp só era respondido depois das 15h. Arrumamos isso em duas semanas. Em seis, as reservas pelo zap foram de 4 para 31 por semana.\"}, {\"tipo\": \"historia\", \"texto\": \"Em 2023 quase fechei a agência. Perdi dois clientes grandes no mesmo mês porque mudaram de estratégia e fiquei com o caixa apertado. Passei um fim de semana inteiro refazendo as contas, cortei um custo de ferramenta que ninguém usava e decidi nunca mais depender de um cliente só. Hoje nenhum cliente passa de 15% do faturamento.\"}, {\"tipo\": \"cliente\", \"texto\": \"Bruna, dona de uma clínica de estética em Pituba, chegou dizendo que pagava agência havia um ano e não sabia de onde vinham as clientes. A gente colocou uma pergunta simples no agendamento: como você nos achou? Em dois meses ela já via que 60% vinham do Instagram. Foi de 12 para 38 agendamentos por mês em quatro meses.\"}, {\"tipo\": \"cliente\", \"texto\": \"O Flávio tem uma oficina mecânica em Lauro de Freitas e dizia que 'marketing não era para oficina'. Fizemos só uma coisa: ficha completa no Google, fotos reais e resposta rápida no WhatsApp. Sem anúncio no primeiro mês. As ligações dobraram em oito semanas e ele me mandou foto do pátio cheio.\"}, {\"tipo\": \"cliente\", \"texto\": \"A escola de inglês da Eliana, em Itapuã, queria ter 20 mil seguidores. Perguntei quantos alunos novos ela precisava por mês. Eram 25. Fizemos campanha local com aula experimental e ela chegou a 31 matrículas no semestre com 3 mil seguidores.\"}, {\"tipo\": \"opiniao\", \"texto\": \"Postar todo dia sozinho não vira estratégia. Se o cliente abre seu perfil e não entende em cinco segundos o que você vende e onde fica, o post de ontem não adiantou nada.\"}, {\"tipo\": \"opiniao\", \"texto\": \"Relatório de agência com 30 páginas costuma esconder resultado ruim. Se eu preciso de 30 páginas para explicar o mês, alguma coisa está errada. Uma página: quanto investiu, quanto entrou, o que muda.\"}, {\"tipo\": \"prova\", \"texto\": \"Custo por agendamento da clínica da Bruna: R$ 91 no primeiro mês, R$ 58 no quarto. O que mudou foi a oferta e a página de destino. O orçamento de anúncio ficou praticamente igual, perto de R$ 2.200 por mês.\"}, {\"tipo\": \"objecao\", \"texto\": \"Quando o dono diz 'já tentei agência e não funcionou', eu respondo que provavelmente ele tem razão. Aí pergunto o que ele recebia por mês. Se a resposta for 'um PDF bonito', a gente já descobre onde estava o problema.\"}, {\"tipo\": \"frase\", \"texto\": \"Curtida não paga boleto. Eu acompanho é a conversa no WhatsApp que vira venda.\"}, {\"tipo\": \"bastidor\", \"texto\": \"Toda segunda às 8h a gente faz uma reunião de 20 minutos de pé, na copa, com café da garrafa térmica. Cada pessoa fala o número do cliente que acompanha e o que vai testar na semana. Quem passa de 3 minutos ouve o sino da bicicleta do Murilo.\"}, {\"tipo\": \"dado\", \"texto\": \"Em 2025, dos nossos 14 clientes, 9 tinham o horário de resposta do WhatsApp acima de duas horas no começo. Quando baixamos para menos de 15 minutos, a conversão de conversa em venda subiu em média de 18% para 29%.\"}, {\"tipo\": \"bastidor\", \"texto\": \"Eu aceito no máximo 14 clientes. Já recusei uma rede de lojas que ia pagar três vezes o nosso ticket médio. Sei que ia virar um cliente que eu atendo no piloto automático, e eu abri a agência justamente para não fazer isso.\"}], \"estilo\": {\"tom\": \"Conversa direta de dona de negócio para dono de negócio, bem-humorada, sem enrolação e sem jargão.\", \"palavras_que_usa\": [\"na prática\", \"o número\", \"vira venda\", \"dono de negócio\", \"pé no chão\", \"de verdade\", \"conversa franca\", \"no zap\"], \"palavras_proibidas\": [\"sinergia\", \"disruptivo\", \"alavancar\", \"hackear o algoritmo\"], \"tamanho_frase\": \"curta\", \"emojis\": false}}"
+    ],
+    "arquetipos_recentes": [],
+    "nicho": "marketing-agencias",
+    "regionalismo": null,
+    "objetivo": "ser referência no assunto e gerar clientes"
+   },
+   "post": {
+    "id": "r15-5d36e80a39",
+    "rede_principal": "instagram",
+    "formato": "bastidor-founder",
+    "template": "bastidor",
+    "gancho": "Você sabe quem, na sua agência, olhou o seu resultado essa semana?",
+    "slides": [
+     {
+      "titulo": "Você sabe quem, na sua agência, olhou o seu resultado essa semana?",
+      "texto": "Toda segunda, às 8h, a gente se reúne de pé, na copa, e cada um diz em voz alta o número do cliente que acompanha.",
+      "cena": "Foto realista de quatro pessoas sentadas em volta de uma mesa de madeira num escritório claro, com copos, plantas e um tablet, conversando e sorrindo; embaixo, a foto de perfil e o nome da dona"
+     }
+    ],
+    "legendas": {
+     "instagram": "Você sabe quem, na sua agência, olhou o seu resultado essa semana?\n\nAqui na Maré Alta, toda segunda às 8h a gente faz uma reunião de 20 minutos, de pé, na copa, com café de garrafa térmica. Cada pessoa fala o número do cliente que acompanha e o que vai testar naquela semana.\n\nQuem passa de 3 minutos ouve o sino da bicicleta do Murilo, e ninguém reclama, porque o assunto é o seu dinheiro e a gente quer chegar logo no que vai mudar.\n\nPor isso eu aceito no máximo 14 clientes. Já recusei uma rede de lojas que pagaria três vezes o nosso ticket médio, porque sei que ela viraria um cliente que eu atendo no piloto automático, e abri a agência justamente para não fazer isso.\n\nPerguntas para fazer à sua agência:\n- Quem olhou o meu número essa semana?\n- Qual foi o número do meu negócio na última reunião?\n- O que vocês vão testar para mim essa semana?\n- Quantos clientes cada pessoa da equipe atende?\n- Quanto tempo dura a reunião em que meu resultado é discutido?\n\nSe você paga uma agência e não sabe responder quem olha o seu número, me chama no direct e me conta como está o seu resultado hoje. A gente começa por aí.\n\n#marketingparanegocioslocais #agenciadesalvador"
+    },
+    "hashtags": [
+     "marketingparanegocioslocais",
+     "agenciadesalvador"
+    ],
+    "padrao_inspirador": "",
+    "por_que": "",
+    "arquetipo": "confronto"
+   }
+  },
+  {
+   "id": "r15-fc7a3f51b8",
+   "rotulo": "Psicologia (Raiz)",
+   "marca": "Consultório Raiz",
+   "nicho": "psicologia",
+   "formato": "carrossel",
+   "ordem_humana": "meio",
+   "entrada": {
+    "fontes": [
+     "{\"nicho\": \"psicologia\", \"empresa\": {\"nome\": \"Consultório Raiz\", \"cidade\": \"Natal\", \"titulo_site\": \"Consultório Raiz | Psicoterapia para adultos em Natal\", \"descricao_site\": \"Psicoterapia individual para adultos em Natal, presencial em Ponta Negra e online para todo o Brasil. Atendimento com horário marcado, sem pressa e sem promessa de milagre.\", \"secoes_site\": [\"Como a terapia funciona aqui\", \"Para quem é\", \"Quem atende\", \"Primeira conversa\", \"Perguntas que todo mundo faz\", \"O que dizem os pacientes\"], \"paragrafos_site\": [\"O Consultório Raiz nasceu em 2019, numa sala pequena em Ponta Negra, com duas cadeiras, uma planta e uma regra: ninguém é atendido com pressa. Hoje somos uma equipe de quatro psicólogos e uma recepcionista, atendendo adultos de segunda a sábado, presencialmente e online.\", \"Atendemos adultos que estão lidando com ansiedade, esgotamento no trabalho, términos, luto, dificuldade de se posicionar e aquela sensação de estar no automático. Não atendemos crianças nem fazemos avaliação neuropsicológica, e preferimos dizer isso logo no começo a deixar você descobrir depois.\", \"A primeira conversa dura 30 minutos e serve para você contar o que está acontecendo e para a gente dizer com sinceridade se podemos ajudar. Se não for o nosso perfil, indicamos um colega. Se for, combinamos o dia e o horário fixos, porque terapia funciona melhor com constância.\", \"As sessões têm 50 minutos, uma vez por semana no começo. A abordagem é a psicoterapia de base psicanalítica, com uma linguagem simples: sem jargão e sem diagnóstico jogado de cara. O ritmo é o seu.\", \"Nosso diferencial é a continuidade. Cada paciente tem um psicólogo de referência e não troca de profissional a cada mês. Também mantemos horários à noite e aos sábados para quem trabalha em horário comercial, e o atendimento online usa uma plataforma segura, sem precisar instalar nada.\", \"Terapia não tem prazo certo nem garantia de resultado, e se alguém promete isso está vendendo outra coisa. Oferecemos um espaço sigiloso e regular para você se entender melhor, seguindo o Código de Ética da profissão.\", \"\\\"Eu achava que terapia era só para quem estava no fundo do poço. Comecei por causa do cansaço que não passava nem nas férias. Hoje consigo dizer não no trabalho sem passar a noite culpado.\\\" Danilo, paciente desde 2023.\"], \"paleta\": [\"#2F4F4A\", \"#E8DCC8\", \"#C97B4A\"]}, \"founder\": {\"nome\": \"Otávio Valadares\", \"idade\": 33, \"genero\": \"masculino\", \"fala_onboarding\": \"Oi, eu sou o Otávio, sou psicólogo aqui em Natal e dono do Consultório Raiz. Abri em 2019 numa salinha em Ponta Negra, sozinho, com um paciente por semana e muito medo de não dar certo. Hoje somos quatro psicólogos e a Nanda na recepção. A gente atende adultos, principalmente gente com ansiedade, esgotamento no trabalho, luto, essas coisas do dia a dia mesmo. O que eu mais ouço é: eu achava que não era tão grave para fazer terapia. Eu quero mudar essa ideia. Terapia serve para quem quer se entender, mesmo sem estar quebrado. Meu diferencial é que ninguém aqui é atendido com pressa e cada paciente tem um psicólogo só, que acompanha de verdade. Meu público é gente de 25 a 45 anos, que trabalha muito, tem vergonha de falar disso e não sabe por onde começar. Eu quero postar para tirar esse medo, explicar como funciona a primeira sessão e mostrar que psicólogo é gente normal. Quero também atrair mais pacientes para os horários da noite, que vivem mais vazios.\"}, \"publico_alvo\": \"Adultos de 25 a 45 anos em Natal, que trabalham muito, sentem cansaço e ansiedade e têm vergonha ou dúvida de começar terapia.\", \"objetivos\": [\"gerar_clientes\", \"autoridade_founder\"], \"perfil_alvo\": \"ambos\", \"tom_de_voz\": {\"formal_descontraido\": 0.65, \"tecnico_simples\": 0.8, \"serio_humor\": 0.35, \"cauteloso_provocador\": 0.3}, \"conhecimento\": {\"problema_cliente\": \"A pessoa vive cansada, ansiosa ou no automático, mas acha que o problema dela não é grave o bastante para procurar terapia, então adia por meses ou anos.\", \"objecao_cliente\": \"Terapia é cara, demora muito e eu consigo resolver sozinho conversando com amigos.\", \"diferencial\": \"Um psicólogo de referência por paciente, horários à noite e aos sábados, primeira conversa de 30 minutos com sinceridade sobre se somos a escolha certa, e linguagem sem jargão.\", \"crenca_contraria\": \"Ninguém precisa estar no fundo do poço para fazer terapia. Começar só depois de piorar costuma sair mais caro.\", \"historia\": \"Em 2020, com a pandemia, o consultório quase fechou: os pacientes sumiram em duas semanas. Otávio passou uma noite em dúvida se devolvia a sala. Decidiu migrar tudo para o online em quatro dias, ligou para cada paciente pessoalmente e ofereceu manter o mesmo horário. Dos 11 pacientes, 9 ficaram. Foi a partir daí que o consultório passou a atender gente de outras cidades, e a equipe cresceu nos anos seguintes.\", \"caso_com_numero\": \"Paciente que chegou com crises de ansiedade antes de reuniões e, depois de 5 meses de sessões semanais, relatou que as crises passaram de quase diárias para cerca de duas por mês, sem prometer que não voltam.\"}, \"entendimento\": {\"negocio\": \"O Consultório Raiz oferece psicoterapia individual para adultos, presencial em Ponta Negra e online. A equipe tem quatro psicólogos e atende de segunda a sábado, com horários à noite.\", \"segmento\": \"Saúde mental, psicoterapia individual para adultos\", \"publico\": \"Adultos de 25 a 45 anos em Natal e região, profissionais com rotina pesada que têm dúvidas ou vergonha de começar terapia.\"}, \"pilares\": [\"Como funciona a terapia na prática, sem mistério\", \"Saúde mental e trabalho\", \"Perder o medo de começar\", \"Bastidores de um consultório pequeno\"], \"memoria\": [{\"tipo\": \"historia\", \"texto\": \"Em 2020 o consultório quase fechou. Em duas semanas os pacientes sumiram. Passei uma noite pensando em devolver a sala. No dia seguinte liguei para cada um, um por um, e propus manter o mesmo horário, só que online. Montei tudo em quatro dias. De 11 pacientes, 9 ficaram.\", \"tipo_obs\": \"\"}, {\"tipo\": \"historia\", \"texto\": \"Meu primeiro paciente em 2019 era um rapaz que passou três sessões sem falar quase nada. Eu achei que estava fazendo tudo errado. Na quarta sessão ele chorou e disse que nunca tinha ficado 50 minutos falando de si. Ele ficou comigo dois anos.\"}, {\"tipo\": \"historia\", \"texto\": \"Fiz faculdade na UFRN e, no estágio, atendia na clínica-escola gente que esperava meses na fila. Isso me marcou. Por isso abri o consultório com horário à noite e no sábado, para quem trabalha não precisar pedir folga.\"}, {\"tipo\": \"cliente\", \"texto\": \"A Karina chegou dizendo que era só estresse, que não precisava de terapia, que veio porque a irmã insistiu. Na terceira sessão percebeu que carregava um luto de anos que nunca tinha falado em voz alta. Hoje faz sessão toda terça às 19h e diz que o 'estresse' era outra coisa. Ela autorizou eu contar, sem o sobrenome.\"}, {\"tipo\": \"cliente\", \"texto\": \"O Danilo, de 38 anos, trabalha em banco e chegou com o corpo avisando: dor de cabeça toda segunda, insônia no domingo. Em oito meses de terapia ele aprendeu a identificar quando estava aceitando demanda que não era dele. O trabalho continua o mesmo, mas ele mudou a forma de lidar com ele.\"}, {\"tipo\": \"opiniao\", \"texto\": \"Eu discordo de quem diz que terapia é para quem está mal. Eu acho que terapia é para quem quer se conhecer. Esperar ficar mal para começar sai mais caro pelo mesmo caminho.\"}, {\"tipo\": \"opiniao\", \"texto\": \"Não acho que todo mundo precisa de terapia a vida inteira. Tem gente que faz um ciclo de um ano e para, e está tudo bem.\"}, {\"tipo\": \"prova\", \"texto\": \"Dos 11 pacientes que tinha em 2020, 9 continuaram comigo no online. Hoje a equipe tem 4 psicólogos e cerca de 70% dos nossos pacientes chegam por indicação de outro paciente.\"}, {\"tipo\": \"dado\", \"texto\": \"A primeira conversa aqui dura 30 minutos. Em mais ou menos 1 a cada 6, a gente indica outro colega, porque não era o nosso perfil. Prefiro perder um paciente do que atender mal.\"}, {\"tipo\": \"objecao\", \"texto\": \"Ouço muito: 'terapia é caro'. Eu entendo. Mas pergunto quanto custa passar mais um ano com insônia, irritado com a família e produzindo menos. O valor não é pequeno, por isso a gente conversa abertamente sobre ele na primeira conversa.\"}, {\"tipo\": \"objecao\", \"texto\": \"'Eu converso com meus amigos e já resolve.' Amigo é ótimo, mas amigo opina, torce, tem pressa de consolar. O psicólogo escuta sem agenda. São coisas diferentes e uma não substitui a outra.\"}, {\"tipo\": \"frase\", \"texto\": \"Terapia serve para ficar menos perdido, e ninguém fica bem o tempo todo.\"}, {\"tipo\": \"bastidor\", \"texto\": \"Toda sexta, às 13h, a equipe se reúne por 40 minutos só para discutir casos, sem nome de paciente. Eu insisto nisso porque psicólogo que atende sozinho sem trocar com ninguém acaba cansado e atende pior. A Nanda deixa um café e pão de queijo na mesa.\"}, {\"tipo\": \"bastidor\", \"texto\": \"A sala de espera aqui tem uma planta que eu não consigo matar. Já esqueci de regar por semanas e ela segue firme. Um paciente disse que ela é o símbolo do consultório. Eu digo que é teimosia.\"}], \"estilo\": {\"tom\": \"Acolhedor e direto, como um amigo calmo que explica sem julgar e sem enrolar.\", \"palavras_que_usa\": [\"no seu tempo\", \"na prática\", \"sem pressa\", \"isso é normal\", \"vamos com calma\", \"faz sentido\", \"no dia a dia\"], \"palavras_proibidas\": [\"cura\", \"milagre\", \"transformação garantida\", \"bora\"], \"tamanho_frase\": \"curta\", \"emojis\": false}}"
+    ],
+    "arquetipos_recentes": [],
+    "nicho": "psicologia",
+    "regionalismo": null,
+    "objetivo": "gerar clientes e ser referência no assunto"
+   },
+   "post": {
+    "id": "r15-fc7a3f51b8",
+    "rede_principal": "instagram",
+    "formato": "carrossel",
+    "template": "capa-gancho",
+    "gancho": "Você tá esperando ficar pior para ter permissão de cuidar de você?",
+    "slides": [
+     {
+      "titulo": "Você tá esperando ficar pior para ter permissão?",
+      "texto": "",
+      "cena": "Foto de objeto: um coração de papel branco com um sinal de proibido vermelho por cima, sobre papel quadriculado"
+     },
+     {
+      "titulo": "\"Tô só cansado, tem gente pior\"",
+      "texto": "Faz meses que você pensa assim, trabalha no automático e deixa para depois, porque o seu cansaço nunca parece grave o bastante.",
+      "visual": {
+       "tipo": "grifo",
+       "trecho": "nunca parece grave o bastante"
+      }
+     },
+     {
+      "titulo": "Essa frase vira uma régua",
+      "texto": "Você mede o seu cansaço pelo de quem está pior e conclui que ainda não é a sua vez, e a régua só sobe."
+     },
+     {
+      "titulo": "É a frase que mais ouço aqui",
+      "texto": "Gente que chega e diz que achava que não era tão grave para fazer terapia, e quase todo mundo conta a mesma coisa."
+     },
+     {
+      "titulo": "Terapia é para quem quer se conhecer",
+      "texto": "Eu discordo de quem diz que ela é só para quem está mal, porque ninguém precisa estar quebrado para querer entender o que sente.",
+      "visual": {
+       "tipo": "grifo",
+       "trecho": "quem quer se conhecer"
+      }
+     },
+     {
+      "titulo": "Esperar piorar sai mais caro",
+      "texto": "Cada mês de espera já cobra um preço, mesmo sem você ter começado nada.",
+      "visual": {
+       "tipo": "checklist",
+       "itens": [
+        "Insônia nos domingos",
+        "Irritação com a família",
+        "Trabalho no automático",
+        "Mais um mês adiando"
+       ]
+      }
+     },
+     {
+      "titulo": "Começar não pede um motivo grande",
+      "texto": "Pede só vontade de ficar menos perdido, e isso já basta para marcar uma primeira conversa de 30 minutos, no seu tempo."
+     },
+     {
+      "titulo": "No Raiz, o cansaço basta",
+      "texto": "Atendemos quem só está cansado, à noite e no sábado, para você não precisar pedir folga. Há quanto tempo você adia?"
+     }
+    ],
+    "legendas": {
+     "instagram": "Você tá esperando ficar pior para ter permissão de cuidar de você?\n\nA frase que mais ouço de quem chega ao consultório é que achava que não era tão grave para fazer terapia. A pessoa trabalha muito, dorme mal no domingo, está cansada há meses e deixa para depois, porque sempre conhece alguém em situação pior.\n\nEu acho que terapia é para quem quer se conhecer. Esperar ficar mal para começar sai mais caro pelo mesmo caminho, porque os meses de espera também pesam, no sono, em casa e no trabalho. Cada mês de insônia, de irritação com a família e de trabalho no automático já é um preço que você paga, mesmo sem ter começado nada.\n\nNo Consultório Raiz a primeira conversa dura 30 minutos e a gente atende à noite e no sábado, para quem trabalha muito. Me conta aqui nos comentários: há quanto tempo você vem adiando?\n\n#terapia #saudemental #natal"
+    },
+    "hashtags": [
+     "terapia",
+     "saudemental",
+     "natal"
+    ],
+    "padrao_inspirador": "",
+    "por_que": "",
+    "arquetipo": "erro_comum"
+   }
+  },
+  {
+   "id": "r15-b788db1374",
+   "rotulo": "Fitness (Passo Firme)",
+   "marca": "Estúdio Passo Firme",
+   "nicho": "fitness",
+   "formato": "carrossel",
+   "ordem_humana": "melhor",
+   "entrada": {
+    "fontes": [
+     "{\"nicho\": \"fitness\", \"empresa\": {\"nome\": \"Estúdio Passo Firme\", \"cidade\": \"Ribeirão Preto\", \"titulo_site\": \"Estúdio Passo Firme: treino em grupo pequeno para quem quer ficar forte depois dos 40\", \"descricao_site\": \"Estúdio de musculação e treino funcional em Ribeirão Preto, com turmas de no máximo 6 pessoas e acompanhamento de perto. Feito para quem está começando ou voltando a treinar depois dos 40.\", \"secoes_site\": [\"Como funciona a aula experimental\", \"Turmas pequenas, atenção de verdade\", \"Quem treina aqui\", \"Nossos treinos\", \"Quem somos\", \"O que dizem as alunas e os alunos\"], \"paragrafos_site\": [\"O Passo Firme é um estúdio de treino de força em Ribeirão Preto, no bairro Jardim Sumaré. Aqui ninguém precisa ter experiência. A maioria de quem chega nunca gostou de academia e já tentou três ou quatro antes de nós.\", \"As turmas têm no máximo 6 pessoas. Isso significa que o professor sabe seu nome, sabe do seu joelho e sabe que você dormiu mal ontem. O treino é ajustado para você, mesmo dentro de um grupo.\", \"Antes de começar, fazemos uma conversa de 30 minutos e uma avaliação de movimento: como você agacha, como levanta do chão, como carrega peso. A partir daí montamos sua progressão, sem pressa e sem comparação com ninguém.\", \"Treinamos força, mobilidade e equilíbrio, com halteres, elásticos, kettlebells e o peso do próprio corpo. São 50 minutos de aula, com horários de manhã cedo, no almoço e à noite, de segunda a sábado.\", \"Nosso diferencial é simples: a gente não tem espelho enorme nem música estourando, e ninguém aqui cobra corpo perfeito. Tem gente de 38 a 72 anos treinando junto e se ajudando.\", \"\\\"Eu tinha pavor de academia. Aqui na primeira semana a professora já me chamava pelo nome e ajustou o exercício por causa do meu ombro. Estou há 8 meses e carrego as compras do mercado sem reclamar.\\\" Dulce, 61 anos, aluna desde 2025.\", \"Quer conhecer? Agende uma aula experimental pelo WhatsApp. Sem compromisso, você vem, treina com a turma e conversa com a gente no final.\"], \"paleta\": [\"#2F5D50\", \"#E8DCC8\", \"#C8553D\"]}, \"founder\": {\"nome\": \"Luciana Moraes Vidal\", \"idade\": 46, \"genero\": \"feminino\", \"fala_onboarding\": \"Oi, eu sou a Luciana, tenho 46 anos e sou educadora física há 23. Tenho o Passo Firme aqui em Ribeirão, um estúdio pequeno de treino de força. Abri em 2019, depois de trabalhar muitos anos em academia grande, daquelas que a pessoa entra, ninguém olha pra ela e ela some em três meses. Eu cansei de ver isso. Aqui a turma é de no máximo 6 pessoas, a maioria tem mais de 40 e muita gente nunca tinha treinado na vida. Hoje somos eu, mais três professores e uma recepcionista, e temos cerca de 140 alunos ativos. Meu problema é que eu sei treinar gente, mas não sei me comunicar. Instagram eu postava quando lembrava. E o que eu mais quero é que as pessoas entendam que não é tarde, que força depois dos 40 muda o equilíbrio e a disposição, e que não precisa sofrer pra isso. Eu quero falar de treino de um jeito honesto, sem aquela promessa de corpo novo em 30 dias, que eu acho uma mentira. Quero que a mulher de 50 anos veja meu conteúdo e pense: ah, eu consigo.\"}, \"publico_alvo\": \"Mulheres e homens de 40 a 70 anos de Ribeirão Preto que estão começando ou voltando a treinar e têm receio de academia grande.\", \"objetivos\": [\"gerar_clientes\", \"autoridade_founder\"], \"perfil_alvo\": \"ambos\", \"tom_de_voz\": {\"formal_descontraido\": 0.75, \"tecnico_simples\": 0.8, \"serio_humor\": 0.55, \"cauteloso_provocador\": 0.4}, \"conhecimento\": {\"problema_cliente\": \"A pessoa acima dos 40 quer treinar, mas já desistiu de academias grandes porque se sentiu perdida, julgada ou sem acompanhamento, e tem medo de se machucar.\", \"objecao_cliente\": \"Acho que já passei da idade, meu corpo não responde mais, e treino em grupo vai me expor.\", \"diferencial\": \"Turmas de no máximo 6 pessoas, avaliação de movimento antes de começar e progressão individual dentro do grupo, num ambiente sem pressão estética.\", \"crenca_contraria\": \"Não existe 'tarde demais' para treinar força, e a maioria das academias erra ao dar o mesmo treino para todo mundo e chamar de personalizado.\", \"historia\": \"Em 2018 a Luciana trabalhava numa academia grande e atendeu a dona Lourdes, de 58 anos, que estava no terceiro mês e quase desistindo porque nunca conseguia usar os aparelhos sozinha e tinha vergonha de perguntar. A Luciana ficou 40 minutos com ela numa tarde, ensinando só a levantar de uma cadeira com controle. A dona Lourdes chorou, porque fazia dois anos que não conseguia levantar do sofá sem apoio. Naquela noite a Luciana decidiu que ia abrir um lugar onde ninguém ficasse sozinho. Abriu o Passo Firme em 2019, com 11 alunos, numa sala alugada. A dona Lourdes foi a primeira matrícula e treina lá até hoje.\", \"caso_com_numero\": \"O seu Osmar, 67 anos, chegou sem conseguir fazer 5 repetições de levantar da cadeira em 30 segundos. Depois de 5 meses de treino duas vezes por semana, faz 14, e voltou a subir a escada do prédio sem parar no meio.\"}, \"entendimento\": {\"negocio\": \"O Passo Firme é um estúdio de treino de força em turmas de até 6 pessoas, em Ribeirão Preto. Atende principalmente pessoas acima dos 40 anos, iniciantes ou retomando os treinos, com avaliação de movimento e acompanhamento próximo.\", \"segmento\": \"Fitness e treino de força para público 40+\", \"publico\": \"Adultos de 40 a 72 anos, maioria mulheres, moradores de bairros de classe média de Ribeirão Preto\"}, \"pilares\": [\"Treino de força depois dos 40\", \"Bastidores do estúdio e histórias das alunas\", \"Mitos de academia e treino\", \"Rotina realista de quem treina com vida corrida\"], \"memoria\": [{\"tipo\": \"historia\", \"texto\": \"A dona Lourdes, 58 anos, estava quase desistindo da academia onde eu trabalhava. Fiquei 40 minutos ensinando só ela a levantar de uma cadeira com controle. Ela chorou, fazia 2 anos que não levantava do sofá sem apoio. Naquela noite decidi abrir o meu espaço.\"}, {\"tipo\": \"historia\", \"texto\": \"Abri o Passo Firme em março de 2019 com 11 alunos e uma sala alugada atrás de uma padaria. Tinha 8 halteres, 6 elásticos e um tapete emprestado da minha irmã. No segundo mês quase fechei por falta de caixa. Segurei porque a turma das 7h não me deixou desistir.\"}, {\"tipo\": \"historia\", \"texto\": \"Na pandemia fechei o estúdio por 3 meses. Dei aula por videochamada pra 22 alunos, com cabo de vassoura e galão de água de 5 litros. Dois terços voltaram quando reabri.\"}, {\"tipo\": \"cliente\", \"texto\": \"A Dulce, 61 anos, chegou dizendo que tinha pavor de academia, já tinha tentado quatro. Na primeira semana ajustei o exercício por causa do ombro dela. Hoje, 8 meses depois, ela carrega as compras do mercado sem reclamar e traz a cunhada pra treinar.\"}, {\"tipo\": \"cliente\", \"texto\": \"O seu Osmar, 67, não conseguia fazer 5 levantadas da cadeira em 30 segundos. Depois de 5 meses treinando 2 vezes por semana, faz 14. Voltou a subir a escada do prédio sem parar no meio. Ele me mostrou isso no celular, orgulhoso.\"}, {\"tipo\": \"cliente\", \"texto\": \"A Gabriela, 44 anos, veio por indicação do ortopedista, que liberou o treino de força. Tinha dor lombar de anos e muito medo. Começamos só com movimentos básicos, 3 semanas sem carga nenhuma. Hoje ela treina agachamento com kettlebell e diz que dorme melhor.\"}, {\"tipo\": \"opiniao\", \"texto\": \"Tarde demais pra treinar força eu nunca vi. Tem academia que não sabe receber quem tem 50 ou 60 anos. Quando o lugar é feito pra você, o corpo responde, devagar.\"}, {\"tipo\": \"opiniao\", \"texto\": \"Eu não acredito em corpo novo em 30 dias. Se alguém promete isso, tá mentindo ou vendendo outra coisa. Aqui a aluna é acompanhada e o treino fica no tamanho dela.\"}, {\"tipo\": \"objecao\", \"texto\": \"Todo mundo chega falando 'ah, mas eu já passei da idade'. Eu respondo sempre igual: a aluna mais velha aqui tem 72 anos e agacha com halter. Vem fazer a aula experimental e me conta se passou da idade.\"}, {\"tipo\": \"objecao\", \"texto\": \"Muita gente acha que treino em grupo vai expor. Aqui são 6 pessoas, todo mundo está concentrado no próprio exercício e ninguém tem tempo de olhar o do outro. Na segunda aula o povo já está conversando e rindo.\"}, {\"tipo\": \"frase\", \"texto\": \"Força deixa você carregar a compra do mercado e o neto. Estética vem depois.\"}, {\"tipo\": \"bastidor\", \"texto\": \"Toda sexta, depois da turma das 7h, a gente toma café com pão de queijo na recepção. Começou por acaso e virou ritual. Tem aluna que só vem sexta por causa do café, e tudo bem, eu levo.\"}, {\"tipo\": \"dado\", \"texto\": \"Hoje o Passo Firme tem cerca de 140 alunos ativos, 4 professores e turmas de no máximo 6 pessoas. A faixa etária vai de 38 a 72 anos, e a média fica em 54. Mais de 70% das alunas nunca tinham treinado força antes.\"}, {\"tipo\": \"prova\", \"texto\": \"Fazemos um teste simples de levantar da cadeira em 30 segundos no começo e a cada 3 meses. Dá pra ver a evolução em número, sem depender de balança. A maioria dobra a quantidade de repetições em 4 a 6 meses.\"}], \"estilo\": {\"tom\": \"Conversa de professora experiente, direta e acolhedora, sem frases de coach e sem exagero.\", \"palavras_que_usa\": [\"no seu tamanho\", \"devagar mas firme\", \"vem treinar\", \"sem pressa\", \"a turma\", \"carregar a vida\", \"no seu ritmo\"], \"palavras_proibidas\": [\"shape\", \"corpo dos sonhos\", \"queima de gordura\", \"sem dor sem ganho\"], \"tamanho_frase\": \"curta\", \"emojis\": false}}"
+    ],
+    "arquetipos_recentes": [],
+    "nicho": "fitness",
+    "regionalismo": null,
+    "objetivo": "gerar clientes e ser referência no assunto"
+   },
+   "post": {
+    "id": "r15-b788db1374",
+    "rede_principal": "instagram",
+    "formato": "carrossel",
+    "template": "capa-gancho",
+    "gancho": "Em 2018 eu vi uma mulher chorar por causa de uma cadeira.",
+    "slides": [
+     {
+      "titulo": "Em 2018 eu vi uma mulher chorar por causa de uma cadeira.",
+      "texto": "Era numa tarde, na academia grande onde eu trabalhava."
+     },
+     {
+      "titulo": "Dona Lourdes, 58 anos, quase desistindo.",
+      "texto": "Estava no terceiro mês e nunca conseguia usar os aparelhos sozinha.",
+      "visual": {
+       "tipo": "grifo",
+       "trecho": "quase desistindo"
+      },
+      "cena": "Foto realista de uma cadeira de madeira vazia num estúdio de treino, aparelhos ao fundo e luz de janela"
+     },
+     {
+      "titulo": "Ela tinha vergonha de perguntar.",
+      "texto": "Então ficava parada no meio da sala, esperando alguém reparar nela.",
+      "visual": {
+       "tipo": "grifo",
+       "trecho": "vergonha de perguntar"
+      },
+      "cena": "Foto realista em close da mão de uma mulher segurando o apoio de um aparelho de musculação, rosto fora do quadro"
+     },
+     {
+      "titulo": "Eu parei tudo e fiquei com ela.",
+      "texto": "Foram 40 minutos ensinando só uma coisa, levantar de uma cadeira com controle.",
+      "visual": {
+       "tipo": "numero",
+       "destaque": "40 minutos",
+       "legenda": "ensinando uma pessoa só a levantar da cadeira"
+      }
+     },
+     {
+      "titulo": "Ela chorou na cadeira.",
+      "texto": "Fazia 2 anos que a dona Lourdes não levantava do sofá sem apoio, e ali ela tinha acabado de conseguir.",
+      "visual": {
+       "tipo": "grifo",
+       "trecho": "2 anos"
+      }
+     },
+     {
+      "titulo": "Naquela noite eu decidi abrir o meu espaço.",
+      "texto": "O Passo Firme nasceu para ninguém ficar sozinho no treino: turmas de até 6 pessoas, com a professora perto de cada uma."
+     }
+    ],
+    "legendas": {
+     "instagram": "Em 2018 eu vi uma mulher chorar por causa de uma cadeira.\n\nA dona Lourdes tinha 58 anos e estava no terceiro mês da academia onde eu trabalhava. Ela nunca conseguia usar os aparelhos sozinha e tinha vergonha de perguntar, então ia ficando para trás sem dizer nada.\n\nNuma tarde, eu ensinei só uma coisa para ela: levantar de uma cadeira com controle. Foram 40 minutos. Quando ela levantou, chorou, porque fazia 2 anos que não saía do sofá sem apoio.\n\nQuem desiste da academia quase nunca é preguiçosa. Muitas vezes ficou sozinha no meio dos aparelhos, sem ninguém olhando por ela.\n\nNaquela noite eu decidi abrir um lugar onde isso não acontece. Hoje, no Passo Firme, a turma tem no máximo 6 pessoas e cada uma treina no seu tamanho, com acompanhamento de perto.\n\n#treinodeforca #depoisdos40 #ribeiraopreto"
+    },
+    "hashtags": [
+     "treinodeforca",
+     "depoisdos40",
+     "ribeiraopreto"
+    ],
+    "padrao_inspirador": "",
+    "por_que": "",
+    "arquetipo": "historia"
+   }
+  },
+  {
+   "id": "r15-ee80e60de3",
+   "rotulo": "Pets (Pata Mansa)",
+   "marca": "Pata Mansa Creche e Banho",
+   "nicho": "pets",
+   "formato": "carrossel",
+   "ordem_humana": "melhor",
+   "entrada": {
+    "fontes": [
+     "{\"nicho\": \"pets\", \"empresa\": {\"nome\": \"Pata Mansa Creche e Banho\", \"cidade\": \"Cuiabá\", \"titulo_site\": \"Pata Mansa: creche, hotelzinho e banho para cachorro que é tratado como gente\", \"descricao_site\": \"Creche, hotelzinho e banho e tosa em Cuiabá, com grupos pequenos separados por porte e temperamento. Seu cachorro passa o dia brincando, descansa de verdade e você recebe foto e relatório no fim do dia.\", \"secoes_site\": [\"Como funciona a creche\", \"Hotelzinho para viagens e feriados\", \"Banho e tosa com hora marcada\", \"Nossa equipe\", \"Quem já deixou o cachorro com a gente\", \"Agende uma visita\"], \"paragrafos_site\": [\"A Pata Mansa é uma creche e hotelzinho para cães no bairro Jardim das Américas, em Cuiabá. Funcionamos de segunda a sábado, das 7h às 19h, e temos vaga para cães de todos os portes, separados em grupos pequenos.\", \"Antes de começar, todo cachorro faz um dia de avaliação. A gente observa como ele se comporta com outros cães, se tem medo de barulho, se guarda comida ou brinquedo. Com isso montamos o grupo certo para ele.\", \"Nossa rotina tem hora de brincar, hora de água fresca, hora de cochilo em cama separada e hora de passeio no pátio gramado. Cuiabá é quente, então de 11h às 15h as brincadeiras acontecem na área coberta com ventilação e piso fresco.\", \"No hotelzinho, cada hóspede tem baia própria com cama, e os passeios acontecem em duplas compatíveis. Você recebe foto e vídeo todo dia e pode ligar quando quiser. Exigimos carteira de vacinação em dia, vermífugo e proteção contra pulga e carrapato.\", \"O banho e tosa é feito com hora marcada, um cachorro por vez por tosadora, sem fila e sem cachorro esperando preso na gaiola. Trabalhamos com produtos adequados para o tipo de pelo e para pele sensível.\", \"\\\"Minha Pipoca tinha pânico de creche. No segundo mês ela já puxava a coleira na porta da Pata Mansa. A Jéssica me manda foto dela dormindo de barriga pra cima.\\\" Marilene, tutora da Pipoca, um shih tzu de 4 anos.\", \"Quer conhecer o espaço? Marque uma visita pelo WhatsApp, traga seu cachorro para um dia de avaliação e veja como é a rotina por dentro antes de decidir.\"], \"paleta\": [\"#2F6F5E\", \"#F2B84B\", \"#FBF6EC\"]}, \"founder\": {\"nome\": \"Jéssica Arruda Campos\", \"idade\": 30, \"genero\": \"feminino\", \"fala_onboarding\": \"Oi, eu sou a Jéssica, tenho 30 anos e sou dona da Pata Mansa, aqui em Cuiabá. A gente é creche, hotelzinho e banho e tosa pra cachorro. Eu comecei em 2021, depois de trabalhar quatro anos como auxiliar em pet shop grande. Lá eu via cachorro sofrendo, preso o dia inteiro, e tutor sem saber de nada. Montei a Pata Mansa num terreno alugado com um pátio e duas baias, e hoje a gente tem 11 pessoas na equipe e cerca de 60 cachorros por dia na creche. O nosso diferencial é o grupo pequeno: no máximo 8 cachorros por monitor, separados por porte e temperamento. Meu cliente é gente que trabalha o dia todo, que tem cachorro em apartamento e sente culpa por deixar ele sozinho. O que mais pesa pra eles é a confiança, né, entregar o cachorro na mão de outra pessoa. Por isso eu mando foto e relatório todo dia. Eu quero falar mais sobre isso nas redes, mostrar os bastidores, mostrar que cuidar de cachorro é trabalho sério, e atrair mais tutor que valorize isso.\"}, \"publico_alvo\": \"Tutores de cachorro em Cuiabá, entre 25 e 45 anos, que trabalham fora, moram em apartamento ou casa pequena e querem um lugar de confiança para deixar o cão.\", \"objetivos\": [\"gerar_clientes\", \"autoridade_founder\"], \"perfil_alvo\": \"ambos\", \"tom_de_voz\": {\"formal_descontraido\": 0.8, \"tecnico_simples\": 0.75, \"serio_humor\": 0.6, \"cauteloso_provocador\": 0.4}, \"conhecimento\": {\"problema_cliente\": \"O tutor trabalha o dia todo, o cachorro fica sozinho, destrói a casa, late sem parar e o tutor sente culpa. Na hora de viajar, não sabe em quem confiar.\", \"objecao_cliente\": \"Tenho medo do meu cachorro brigar, se estressar ou ser maltratado quando eu não estiver olhando. E acho caro.\", \"diferencial\": \"Grupos de no máximo 8 cachorros por monitor, separados por porte e temperamento, com dia de avaliação antes de começar e relatório com foto todo dia.\", \"crenca_contraria\": \"Creche boa sabe a hora de separar e de dizer não pra um cachorro que ainda não está pronto. Juntar mais cachorro brincando não melhora nada.\", \"historia\": \"Em 2022, um labrador chamado Thor chegou na creche e, no terceiro dia, mordeu de leve outro cachorro. A equipe achou que ele era agressivo e queria tirar ele do grupo. A Jéssica observou e percebeu que ele só se estressava quando a brincadeira ficava agitada demais, perto do horário de calor. Ela mudou o Thor pra um grupo menor e mais calmo, com pausa antes do meio-dia. Ele nunca mais mordeu ninguém e hoje é o mascote da creche.\", \"caso_com_numero\": \"Uma tutora que recebia reclamação do condomínio por latidos levou o cachorro para a creche três vezes por semana. Em dois meses, as reclamações pararam e ela reduziu para duas vezes por semana, porque o cachorro chegava em casa cansado.\"}, \"entendimento\": {\"negocio\": \"A Pata Mansa é uma creche, hotelzinho e banho e tosa para cães em Cuiabá. Trabalha com grupos pequenos separados por porte e temperamento, com relatório diário para o tutor.\", \"segmento\": \"Serviços para pets, creche e hospedagem canina\", \"publico\": \"Tutores de cachorro que trabalham fora e buscam um lugar confiável para deixar o cão\"}, \"pilares\": [\"Bastidores da rotina na creche\", \"Comportamento canino explicado de forma simples\", \"Cuidados com cachorro no calor de Cuiabá\", \"Confiança entre tutor e quem cuida\"], \"memoria\": [{\"tipo\": \"historia\", \"texto\": \"Eu abri a Pata Mansa em 2021 num terreno alugado, com um pátio, duas baias e um ventilador emprestado. No primeiro mês eu tinha 4 cachorros. Eu mesma limpava, brincava, tosava e atendia o WhatsApp. Dormi muita noite no sofá da recepção quando tinha hóspede velhinho.\"}, {\"tipo\": \"historia\", \"texto\": \"O Thor, um labrador, mordeu de leve outro cachorro no terceiro dia. Todo mundo queria tirar ele. Eu fiquei olhando e vi que ele só se estressava com a brincadeira agitada no calor. Mudei ele pra um grupo menor, com pausa antes do meio-dia. Nunca mais mordeu ninguém. Hoje é o mascote.\"}, {\"tipo\": \"historia\", \"texto\": \"Teve um feriado de Carnaval em que lotamos o hotelzinho e uma tutora ligou chorando, no meio da viagem, porque não aguentava de saudade da Luna. Mandei vídeo da Luna dormindo na caminha e ela relaxou na hora. Dali em diante criei o relatório diário com foto.\"}, {\"tipo\": \"historia\", \"texto\": \"Em 2023 uma tempestade derrubou a energia da creche num sábado à tarde, com 40 cachorros lá. Não tinha ventilador, estava um calor absurdo. A equipe levou todo mundo pro pátio com mangueira e baldes de água. Ninguém passou mal. Depois disso comprei um gerador.\"}, {\"tipo\": \"cliente\", \"texto\": \"A Marilene tem a Pipoca, uma shih tzu de 4 anos que tinha pânico de creche. Fizemos dia de avaliação só com cachorro calmo. No segundo mês a Pipoca já puxava a coleira na porta. Hoje eu mando foto dela dormindo de barriga pra cima e a Marilene chora.\"}, {\"tipo\": \"cliente\", \"texto\": \"O Wagner levava o Bidu, um vira-lata de 2 anos, e recebia reclamação do condomínio por latido. Colocou três vezes por semana na creche. Em dois meses as reclamações pararam e ele reduziu pra duas vezes, porque o Bidu chegava em casa exausto.\"}, {\"tipo\": \"cliente\", \"texto\": \"A Dona Alzira deixa o Pingo, um poodle de 13 anos, no hotelzinho quando viaja pra visitar a filha. Ele tem artrose, então eu deixo baia no térreo, cama mais alta e passeio curtinho. Ela me liga todo dia e eu mando vídeo dele comendo.\"}, {\"tipo\": \"opiniao\", \"texto\": \"Creche boa sabe a hora de separar e de dizer não pra um cachorro que ainda não está pronto. Juntar mais cachorro brincando não melhora nada. Cachorro cansado e estressado não está feliz.\"}, {\"tipo\": \"opiniao\", \"texto\": \"Eu não aceito cachorro sem vacina em dia, nem pedindo por favor. Isso protege todo mundo que está lá dentro. Quem se importa de verdade entende.\"}, {\"tipo\": \"prova\", \"texto\": \"Desde 2021 a gente nunca teve cachorro fugindo da creche. Dupla porta no portão, cerca alta e conferência de coleira na chegada e na saída. Parece exagero até o dia em que evita um susto.\"}, {\"tipo\": \"objecao\", \"texto\": \"Todo mundo pergunta se vai ter briga. Eu respondo: grupo de no máximo 8 por monitor, separado por porte e temperamento, e dia de avaliação antes. Briga acontece em lugar que mistura todo mundo sem olhar. Aqui a gente olha.\"}, {\"tipo\": \"frase\", \"texto\": \"Cachorro vive bem com rotina e alguém prestando atenção nele. Brinquedo caro nem entra.\"}, {\"tipo\": \"bastidor\", \"texto\": \"Às 6h40 eu chego, ligo os ventiladores, lavo o pátio com mangueira pra esfriar o chão e confiro as baias. Às 7h abre o portão e vem a fila de rabo abanando. É o melhor horário do dia, juro.\"}, {\"tipo\": \"dado\", \"texto\": \"Hoje a Pata Mansa tem 11 pessoas na equipe, recebe cerca de 60 cachorros por dia na creche e mais de 80% dos tutores voltam depois do primeiro mês. A maioria chegou por indicação de outro tutor.\"}], \"estilo\": {\"tom\": \"Calorosa e direta, fala como quem está no pátio com o cachorro no colo, explicando sem enrolar.\", \"palavras_que_usa\": [\"tutor\", \"o bichinho\", \"pátio\", \"no calor daqui\", \"cachorro cansado é cachorro feliz\", \"juro\", \"né\", \"a gente\"], \"palavras_proibidas\": [\"pet lovers\", \"melhor amigo do homem\", \"fofura\", \"pet shop de luxo\"], \"tamanho_frase\": \"curta\", \"emojis\": false}}"
+    ],
+    "arquetipos_recentes": [],
+    "nicho": "pets",
+    "regionalismo": null,
+    "objetivo": "gerar clientes e ser referência no assunto"
+   },
+   "post": {
+    "id": "r15-ee80e60de3",
+    "rede_principal": "instagram",
+    "formato": "carrossel",
+    "template": "capa-gancho",
+    "gancho": "Ele mordeu no terceiro dia. Hoje é o mascote da creche.",
+    "slides": [
+     {
+      "titulo": "Ele mordeu no terceiro dia.",
+      "texto": "Hoje é o mascote da creche.",
+      "cena": "Foto realista de um labrador sorrindo no pátio da creche, outro cachorro deitado ao fundo e uma tigela de ração na frente"
+     },
+     {
+      "titulo": "Todo mundo achou que ele era bravo",
+      "texto": "O Thor é um labrador e mordeu de leve outro cachorro. A vontade de todo mundo era tirá-lo do grupo.",
+      "visual": {
+       "tipo": "grifo",
+       "trecho": "tirar ele do grupo"
+      },
+      "cena": "Ilustração cartoon colorida de um labrador e um beagle num pátio verde, com uma prancheta e uma seta tracejada entre eles"
+     },
+     {
+      "titulo": "Eu fiquei olhando e vi o que acontecia",
+      "texto": "Ele só se estressava quando a brincadeira ficava agitada, no calor daqui. Nos outros momentos ficava tranquilo."
+     },
+     {
+      "titulo": "Mandar o post para quem vive isso",
+      "texto": "Se você conhece um tutor que já ouviu que o cachorro é bravo, manda este post para ele. Depois do grupo menor e da pausa antes do meio-dia, o Thor nunca mais mordeu ninguém."
+     }
+    ],
+    "legendas": {
+     "instagram": "Ele mordeu no terceiro dia. Hoje é o mascote da creche.\n\nO Thor é um labrador e chegou na Pata Mansa mordendo de leve outro cachorro. Todo mundo queria tirar ele, mas eu fiquei olhando e vi que ele só se estressava com a brincadeira agitada no calor.\n\nMudei ele para um grupo menor, com pausa antes do meio-dia, e nunca mais mordeu ninguém. É por isso que aqui o grupo é pequeno e separado por porte e temperamento, porque cada cachorro tem um jeito e a gente precisa olhar antes de julgar.\n\nSe você tem um amigo tutor que já ouviu que o cachorro dele é bravo, manda este post para ele.\n\n#creche #cachorro #cuiaba"
+    },
+    "hashtags": [
+     "creche",
+     "cachorro",
+     "cuiaba"
+    ],
+    "padrao_inspirador": "",
+    "por_que": "",
+    "arquetipo": "historia"
+   }
+  },
+  {
+   "id": "r15-f7a5ac0381",
+   "rotulo": "Imobiliário (Casa Certa)",
+   "marca": "Casa Certa Maceió Imóveis",
+   "nicho": "imobiliario",
+   "formato": "carrossel",
+   "ordem_humana": "melhor",
+   "entrada": {
+    "fontes": [
+     "{\"nicho\": \"imobiliario\", \"empresa\": {\"nome\": \"Casa Certa Maceió Imóveis\", \"cidade\": \"Maceió\", \"titulo_site\": \"Casa Certa Maceió: comprar, vender e alugar com calma e com papel em dia\", \"descricao_site\": \"Imobiliária pequena de Maceió, focada em famílias que compram o primeiro imóvel e em proprietários que querem alugar sem dor de cabeça. Acompanhamento do primeiro contato até a entrega das chaves.\", \"secoes_site\": [\"Quem somos\", \"Comprar\", \"Vender\", \"Alugar e administrar\", \"Como trabalhamos\", \"O que dizem nossos clientes\"], \"paragrafos_site\": [\"A Casa Certa nasceu em 2016, no Farol, com uma mesa, dois telefones e a ideia de que comprar um imóvel não precisa ser uma experiência de medo. Hoje somos uma equipe de sete pessoas atendendo Maceió e arredores, com foco em Jatiúca, Ponta Verde, Farol, Cruz das Almas e Cidade Universitária.\", \"Atendemos quem está comprando o primeiro apartamento, quem quer trocar de imóvel por causa de filho ou trabalho, e quem tem uma casa ou sala para alugar e não quer perder fim de semana com inquilino. A gente também ajuda herdeiros que precisam vender um imóvel de família com inventário em andamento.\", \"Antes de mostrar qualquer imóvel, conversamos com você sobre orçamento real, financiamento, entrada, documentação e o que você aceita ou não aceita abrir mão. Só depois a gente marca visita. Isso evita cinco visitas à toa num sábado e deixa a decisão mais tranquila.\", \"Todo imóvel que entra no nosso portfólio passa por uma checagem: matrícula atualizada, certidões, situação de IPTU, condomínio e, quando é apartamento, a ata da última assembleia. Se alguma coisa não bate, a gente avisa você antes de qualquer proposta, mesmo que isso atrase a venda.\", \"Não prometemos prazo de venda nem valorização do imóvel. Você sabe o que estamos fazendo, o que está pendente e quem é a pessoa responsável pelo seu processo. Você tem o WhatsApp direto da corretora, sem robô no meio.\", \"Na administração de aluguel, cuidamos de vistoria de entrada e saída, cobrança, repasse e contato com inquilino. O proprietário recebe um relatório mensal simples, sem planilha complicada.\", \"\\\"Eu tinha pavor de financiamento. A Simone sentou comigo, mostrou a simulação no papel e me explicou cada taxa. Fechei meu primeiro apartamento no Farol e entendi tudo que assinei.\\\" Viviane, cliente de 2025.\"], \"paleta\": [\"#1F6F78\", \"#F2E8DA\", \"#D9822B\"]}, \"founder\": {\"nome\": \"Simone Rangel Tenório\", \"idade\": 42, \"genero\": \"feminino\", \"fala_onboarding\": \"Oi, eu sou a Simone, tenho 42 anos e sou dona da Casa Certa, uma imobiliária pequena aqui em Maceió. Comecei como corretora autônoma em 2013, trabalhava com tudo, depois montei a imobiliária em 2016 com uma sócia, que saiu em 2020, e hoje somos em sete. A gente trabalha mais com gente que está comprando o primeiro imóvel, casal novo, mãe solo, esse perfil, e com proprietário que quer alugar com segurança. O que me move é ver o cliente entender o que está assinando. Muita gente chega com medo, já ouviu história de golpe, de documento errado, de financiamento que não saiu. Meu diferencial é que eu conto o problema antes de contar a vantagem. Se o imóvel tem pendência, eu falo logo. Já perdi venda por isso e não me arrependo. Valorização e prazo eu não prometo, porque ninguém sabe. Você vai saber de tudo do seu processo. Quero usar as redes pra explicar as coisas de um jeito simples, tirar o mistério da compra e mostrar o bastidor do dia a dia, que tem muito mais coisa do que abrir porta de apartamento bonito.\"}, \"publico_alvo\": \"Casais e pessoas sozinhas de 25 a 45 anos em Maceió que querem comprar o primeiro imóvel, e proprietários que querem alugar com segurança.\", \"objetivos\": [\"autoridade_founder\", \"gerar_clientes\"], \"perfil_alvo\": \"ambos\", \"tom_de_voz\": {\"formal_descontraido\": 0.7, \"tecnico_simples\": 0.75, \"serio_humor\": 0.4, \"cauteloso_provocador\": 0.35}, \"conhecimento\": {\"problema_cliente\": \"Medo de errar na maior compra da vida: financiamento, documentação e golpe.\", \"objecao_cliente\": \"Por que pagar comissão a uma imobiliária se eu posso achar e negociar direto com o dono?\", \"diferencial\": \"Checagem documental antes da proposta e conversa franca sobre orçamento real antes de qualquer visita.\", \"crenca_contraria\": \"Visitar muitos imóveis não ajuda a decidir melhor. Se a gente conversa bem antes, o cliente visita três e escolhe com segurança.\", \"historia\": \"Em 2019 uma cliente se apaixonou por um apartamento na Jatiúca e queria fechar no mesmo dia. Pedi a matrícula atualizada e vi uma penhora que o vendedor não tinha mencionado. Ela ficou chateada comigo, achou que eu estava criando problema. Expliquei, mostrei o documento, e ela desistiu. Três meses depois achou outro apartamento, com papelada limpa, e hoje manda indicação pra mim toda hora.\", \"caso_com_numero\": \"Em 2025 uma família que achava que só podia financiar até R$ 280 mil descobriu, depois da simulação refeita com o FGTS e a renda dos dois, que a faixa era de R$ 340 mil. Compraram um apartamento de 2 quartos na Cruz das Almas.\"}, \"entendimento\": {\"negocio\": \"A Casa Certa é uma imobiliária de Maceió que trabalha com compra, venda, locação e administração de imóveis residenciais. Atende com acompanhamento próximo e checagem documental antes de qualquer proposta.\", \"segmento\": \"Mercado imobiliário residencial\", \"publico\": \"Compradores de primeiro imóvel, famílias que querem trocar de casa e proprietários que querem alugar.\"}, \"pilares\": [\"Explicar compra e financiamento sem juridiquês\", \"Documentação e como não cair em golpe\", \"Bastidores do dia a dia de uma corretora\", \"Aluguel sem dor de cabeça para o proprietário\"], \"memoria\": [{\"tipo\": \"historia\", \"texto\": \"Comecei em 2013 como corretora autônoma, sem carro, pegando ônibus pra mostrar apartamento. Meu primeiro cliente fechou depois de oito meses de conversa.\", \"id\": 1}, {\"tipo\": \"historia\", \"texto\": \"Em 2019 achei uma penhora na matrícula de um apartamento que minha cliente já queria fechar. Ela ficou brava comigo na hora. Três meses depois comprou outro, com papel limpo, e agradeceu. Hoje me indica pra todo mundo.\", \"id\": 2}, {\"tipo\": \"historia\", \"texto\": \"Em 2020 minha sócia saiu da empresa em plena pandemia. Fiquei com duas corretoras, um aluguel de sala atrasado e vontade de fechar. Reduzi custo, cortei anúncio pago e passei a investir só em atendimento. Fechamos o ano com mais vendas do que em 2019.\", \"id\": 3}, {\"tipo\": \"historia\", \"texto\": \"Um senhor veio vender a casa dos pais depois que os dois faleceram. Ele chorou na primeira reunião. A gente esperou o inventário andar, organizou os documentos com a advogada dele e vendeu só oito meses depois. Ele me mandou uma foto da casa nova da filha dele.\", \"id\": 4}, {\"tipo\": \"cliente\", \"texto\": \"A Viviane tinha pavor de financiamento. Sentei com ela, abri a simulação no papel e expliquei taxa por taxa. Ela comprou o primeiro apartamento no Farol e disse que foi a primeira vez que entendeu o que assinava.\", \"id\": 5}, {\"tipo\": \"cliente\", \"texto\": \"O casal Everton e Tatiane achava que só podia financiar até R$ 280 mil. Refizemos a simulação com FGTS e a renda dos dois, e a faixa subiu para R$ 340 mil. Compraram um 2 quartos na Cruz das Almas em 2025.\", \"id\": 6}, {\"tipo\": \"cliente\", \"texto\": \"Dona Telma tinha uma casinha no Poço e sofria com inquilino que atrasava. Assumimos a administração, fizemos vistoria e contrato novo. Hoje ela recebe o repasse todo dia 10 e não atende mais telefone de inquilino.\", \"id\": 7}, {\"tipo\": \"opiniao\", \"texto\": \"Quando o cliente visita 15 imóveis num sábado, no fim ele só está cansado. Se a gente conversa direito antes, ele visita três e decide melhor.\", \"id\": 8}, {\"tipo\": \"opiniao\", \"texto\": \"Imóvel barato demais pra região pede desconfiança. Antes de se empolgar, peça a matrícula atualizada.\", \"id\": 9}, {\"tipo\": \"objecao\", \"texto\": \"Cliente pergunta: por que pagar comissão se eu acho direto com o dono? Eu respondo: pode achar, mas quem confere matrícula, certidão e dívida de condomínio? Meu trabalho é você não descobrir o problema depois de assinar.\", \"id\": 10}, {\"tipo\": \"frase\", \"texto\": \"Eu conto o problema antes de contar a vantagem. Já perdi venda por isso e dormi tranquila.\", \"id\": 11}, {\"tipo\": \"bastidor\", \"texto\": \"Meu sábado de manhã: três visitas, uma conferência de certidão no cartório pelo celular, um cliente mandando áudio de dúvida sobre financiamento e o café que esfriou duas vezes.\", \"id\": 12}, {\"tipo\": \"prova\", \"texto\": \"Desde 2022 todo cliente nosso recebe um checklist de documentos antes da proposta. Nos últimos dois anos, nenhuma venda que a gente intermediou travou por documento que a gente já devia ter checado.\", \"id\": 13}, {\"tipo\": \"dado\", \"texto\": \"Boa parte das propostas que travam em financiamento é por pendência de documento do vendedor ou renda mal comprovada do comprador. Por isso a gente confere os dois lados antes de assinar proposta.\", \"id\": 14}], \"estilo\": {\"tom\": \"Conversa de corretora experiente: direta, acolhedora, sem enrolação e sem prometer o que não depende dela.\", \"palavras_que_usa\": [\"papel em dia\", \"sem susto\", \"matrícula atualizada\", \"conversa franca\", \"orçamento real\", \"dor de cabeça\", \"assina entendendo\"], \"palavras_proibidas\": [\"oportunidade imperdível\", \"garantia de valorização\", \"negócio da China\", \"corra\"], \"tamanho_frase\": \"curta\", \"emojis\": false}}"
+    ],
+    "arquetipos_recentes": [],
+    "nicho": "imobiliario",
+    "regionalismo": null,
+    "objetivo": "ser referência no assunto e gerar clientes"
+   },
+   "post": {
+    "id": "r15-f7a5ac0381",
+    "rede_principal": "instagram",
+    "formato": "carrossel",
+    "template": "capa-gancho",
+    "gancho": "Achou um apê barato direto com o dono? Calma antes do pix.",
+    "slides": [
+     {
+      "titulo": "Achou um apê barato direto com o dono? Calma antes do pix.",
+      "texto": ""
+     },
+     {
+      "titulo": "Preço muito abaixo da região pede desconfiança",
+      "texto": "Dá vontade de fechar logo, mas barato demais para o bairro é o primeiro aviso.",
+      "visual": {
+       "tipo": "grifo",
+       "trecho": "barato demais para o bairro"
+      }
+     },
+     {
+      "titulo": "Pode comprar direto, sim",
+      "texto": "Só que alguém precisa conferir matrícula, certidão e dívida de condomínio, e quase ninguém se lembra disso na empolgação.",
+      "visual": {
+       "tipo": "checklist",
+       "itens": [
+        "Matrícula atualizada",
+        "Certidão do imóvel",
+        "Dívida de condomínio"
+       ]
+      }
+     },
+     {
+      "titulo": "A matrícula vem antes do sinal",
+      "texto": "É o documento do cartório que mostra de quem é o imóvel e se existe penhora ou dívida em cima dele."
+     },
+     {
+      "titulo": "Quem confere é o nosso trabalho",
+      "texto": "Desde 2022, todo cliente da Casa Certa recebe um checklist de documentos antes da proposta, para não descobrir o problema depois de assinar."
+     },
+     {
+      "titulo": "Quer o checklist antes de pagar o sinal?",
+      "texto": "Ele está no link da bio. Pegue lá e confira o apartamento que você achou, para assinar entendendo o que está comprando."
+     }
+    ],
+    "legendas": {
+     "instagram": "Achou um apê barato direto com o dono? Calma antes do pix.\n\nA empolgação é grande e o medo de golpe vem junto, e os dois têm razão de existir. Imóvel com preço muito abaixo da região pede desconfiança, e o primeiro passo é verificar toda a documentação do imóvel antes de pagar qualquer sinal.\n\nVocê pode negociar direto com o dono, ninguém proíbe, só que alguém precisa conferir a matrícula, a certidão e a dívida de condomínio, porque é isso que evita descobrir o problema depois de assinar.\n\nÉ o que a gente faz na Casa Certa: desde 2022, todo cliente recebe um checklist de documentos antes da proposta. E o mesmo checklist está no link da bio, para você conferir o apartamento que achou antes de pagar o sinal.\n\n#comprarimovel #primeiroimovel #maceio"
+    },
+    "hashtags": [
+     "comprarimovel",
+     "primeiroimovel",
+     "maceio"
+    ],
+    "padrao_inspirador": "",
+    "por_que": "",
+    "arquetipo": "erro_comum"
+   }
+  }
+ ]
+}

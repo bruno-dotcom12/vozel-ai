@@ -1,0 +1,747 @@
+{
+ "provedor": "whisper-1",
+ "idioma": "pt",
+ "palavras": [
+  {
+   "texto": "Gente,",
+   "ini_ms": 0,
+   "fim_ms": 780
+  },
+  {
+   "texto": "eu",
+   "ini_ms": 940,
+   "fim_ms": 940
+  },
+  {
+   "texto": "não",
+   "ini_ms": 940,
+   "fim_ms": 1000
+  },
+  {
+   "texto": "podia",
+   "ini_ms": 1000,
+   "fim_ms": 1220
+  },
+  {
+   "texto": "falar",
+   "ini_ms": 1220,
+   "fim_ms": 1480
+  },
+  {
+   "texto": "antes,",
+   "ini_ms": 1480,
+   "fim_ms": 2000
+  },
+  {
+   "texto": "mas",
+   "ini_ms": 2740,
+   "fim_ms": 2820
+  },
+  {
+   "texto": "agora",
+   "ini_ms": 2820,
+   "fim_ms": 3060
+  },
+  {
+   "texto": "tá",
+   "ini_ms": 3060,
+   "fim_ms": 3200
+  },
+  {
+   "texto": "liberado.",
+   "ini_ms": 3200,
+   "fim_ms": 3600
+  },
+  {
+   "texto": "Era",
+   "ini_ms": 3880,
+   "fim_ms": 3880
+  },
+  {
+   "texto": "segredo,",
+   "ini_ms": 3880,
+   "fim_ms": 4860
+  },
+  {
+   "texto": "mas",
+   "ini_ms": 5020,
+   "fim_ms": 5200
+  },
+  {
+   "texto": "agora",
+   "ini_ms": 5200,
+   "fim_ms": 5380
+  },
+  {
+   "texto": "vocês",
+   "ini_ms": 5380,
+   "fim_ms": 5640
+  },
+  {
+   "texto": "podem",
+   "ini_ms": 5640,
+   "fim_ms": 5880
+  },
+  {
+   "texto": "saber.",
+   "ini_ms": 5880,
+   "fim_ms": 6240
+  },
+  {
+   "texto": "E",
+   "ini_ms": 6720,
+   "fim_ms": 6820
+  },
+  {
+   "texto": "eu",
+   "ini_ms": 6820,
+   "fim_ms": 6940
+  },
+  {
+   "texto": "tô",
+   "ini_ms": 6940,
+   "fim_ms": 6960
+  },
+  {
+   "texto": "aqui",
+   "ini_ms": 6960,
+   "fim_ms": 7240
+  },
+  {
+   "texto": "do",
+   "ini_ms": 7240,
+   "fim_ms": 7420
+  },
+  {
+   "texto": "outro",
+   "ini_ms": 7420,
+   "fim_ms": 7580
+  },
+  {
+   "texto": "lado",
+   "ini_ms": 7580,
+   "fim_ms": 7680
+  },
+  {
+   "texto": "do",
+   "ini_ms": 7680,
+   "fim_ms": 8180
+  },
+  {
+   "texto": "mundo,",
+   "ini_ms": 8180,
+   "fim_ms": 8180
+  },
+  {
+   "texto": "literalmente.",
+   "ini_ms": 8380,
+   "fim_ms": 8960
+  },
+  {
+   "texto": "Tô",
+   "ini_ms": 9200,
+   "fim_ms": 9200
+  },
+  {
+   "texto": "na",
+   "ini_ms": 9200,
+   "fim_ms": 9440
+  },
+  {
+   "texto": "China",
+   "ini_ms": 9440,
+   "fim_ms": 9760
+  },
+  {
+   "texto": "e",
+   "ini_ms": 9760,
+   "fim_ms": 10540
+  },
+  {
+   "texto": "tô",
+   "ini_ms": 10540,
+   "fim_ms": 10700
+  },
+  {
+   "texto": "aqui",
+   "ini_ms": 10700,
+   "fim_ms": 10900
+  },
+  {
+   "texto": "pra",
+   "ini_ms": 10900,
+   "fim_ms": 11120
+  },
+  {
+   "texto": "avisar",
+   "ini_ms": 11120,
+   "fim_ms": 11480
+  },
+  {
+   "texto": "pra",
+   "ini_ms": 11480,
+   "fim_ms": 11760
+  },
+  {
+   "texto": "vocês",
+   "ini_ms": 11760,
+   "fim_ms": 12060
+  },
+  {
+   "texto": "que",
+   "ini_ms": 12060,
+   "fim_ms": 12740
+  },
+  {
+   "texto": "vai",
+   "ini_ms": 12740,
+   "fim_ms": 13300
+  },
+  {
+   "texto": "sair",
+   "ini_ms": 13300,
+   "fim_ms": 13800
+  },
+  {
+   "texto": "a",
+   "ini_ms": 13800,
+   "fim_ms": 14600
+  },
+  {
+   "texto": "Dog",
+   "ini_ms": 14600,
+   "fim_ms": 14880
+  },
+  {
+   "texto": "House",
+   "ini_ms": 14880,
+   "fim_ms": 15180
+  },
+  {
+   "texto": "Brasil.",
+   "ini_ms": 15180,
+   "fim_ms": 15660
+  },
+  {
+   "texto": "Um",
+   "ini_ms": 15940,
+   "fim_ms": 16400
+  },
+  {
+   "texto": "programa",
+   "ini_ms": 16400,
+   "fim_ms": 16780
+  },
+  {
+   "texto": "incrível",
+   "ini_ms": 16780,
+   "fim_ms": 17520
+  },
+  {
+   "texto": "no",
+   "ini_ms": 17520,
+   "fim_ms": 18200
+  },
+  {
+   "texto": "GNT",
+   "ini_ms": 18200,
+   "fim_ms": 18540
+  },
+  {
+   "texto": "e",
+   "ini_ms": 18540,
+   "fim_ms": 18720
+  },
+  {
+   "texto": "no",
+   "ini_ms": 18720,
+   "fim_ms": 18840
+  },
+  {
+   "texto": "Globoplay",
+   "ini_ms": 18840,
+   "fim_ms": 19320
+  },
+  {
+   "texto": "de",
+   "ini_ms": 19320,
+   "fim_ms": 20720
+  },
+  {
+   "texto": "adoção",
+   "ini_ms": 20720,
+   "fim_ms": 21060
+  },
+  {
+   "texto": "de",
+   "ini_ms": 21060,
+   "fim_ms": 21520
+  },
+  {
+   "texto": "cães,",
+   "ini_ms": 21520,
+   "fim_ms": 21540
+  },
+  {
+   "texto": "de",
+   "ini_ms": 21860,
+   "fim_ms": 22580
+  },
+  {
+   "texto": "encontros",
+   "ini_ms": 22580,
+   "fim_ms": 22580
+  },
+  {
+   "texto": "entre",
+   "ini_ms": 22580,
+   "fim_ms": 23060
+  },
+  {
+   "texto": "cães",
+   "ini_ms": 23060,
+   "fim_ms": 23460
+  },
+  {
+   "texto": "e",
+   "ini_ms": 23460,
+   "fim_ms": 23900
+  },
+  {
+   "texto": "famílias",
+   "ini_ms": 23900,
+   "fim_ms": 24220
+  },
+  {
+   "texto": "adotantes.",
+   "ini_ms": 24220,
+   "fim_ms": 24760
+  },
+  {
+   "texto": "E",
+   "ini_ms": 24760,
+   "fim_ms": 25120
+  },
+  {
+   "texto": "eu",
+   "ini_ms": 25120,
+   "fim_ms": 25240
+  },
+  {
+   "texto": "vou",
+   "ini_ms": 25240,
+   "fim_ms": 25400
+  },
+  {
+   "texto": "ser",
+   "ini_ms": 25400,
+   "fim_ms": 25500
+  },
+  {
+   "texto": "um",
+   "ini_ms": 25500,
+   "fim_ms": 25620
+  },
+  {
+   "texto": "dos",
+   "ini_ms": 25620,
+   "fim_ms": 25860
+  },
+  {
+   "texto": "especialistas",
+   "ini_ms": 25860,
+   "fim_ms": 26500
+  },
+  {
+   "texto": "que",
+   "ini_ms": 26500,
+   "fim_ms": 26920
+  },
+  {
+   "texto": "vai",
+   "ini_ms": 26920,
+   "fim_ms": 27060
+  },
+  {
+   "texto": "estar",
+   "ini_ms": 27060,
+   "fim_ms": 27200
+  },
+  {
+   "texto": "lá",
+   "ini_ms": 27200,
+   "fim_ms": 27460
+  },
+  {
+   "texto": "participando,",
+   "ini_ms": 27460,
+   "fim_ms": 28000
+  },
+  {
+   "texto": "ajudando",
+   "ini_ms": 28660,
+   "fim_ms": 28680
+  },
+  {
+   "texto": "a",
+   "ini_ms": 28680,
+   "fim_ms": 29460
+  },
+  {
+   "texto": "facilitar,",
+   "ini_ms": 29460,
+   "fim_ms": 30020
+  },
+  {
+   "texto": "a",
+   "ini_ms": 30380,
+   "fim_ms": 30840
+  },
+  {
+   "texto": "construir",
+   "ini_ms": 30840,
+   "fim_ms": 30840
+  },
+  {
+   "texto": "esses",
+   "ini_ms": 30840,
+   "fim_ms": 31220
+  },
+  {
+   "texto": "matches",
+   "ini_ms": 31220,
+   "fim_ms": 31540
+  },
+  {
+   "texto": "entre",
+   "ini_ms": 31540,
+   "fim_ms": 31840
+  },
+  {
+   "texto": "as",
+   "ini_ms": 31840,
+   "fim_ms": 32280
+  },
+  {
+   "texto": "famílias.",
+   "ini_ms": 32280,
+   "fim_ms": 32280
+  },
+  {
+   "texto": "A",
+   "ini_ms": 32620,
+   "fim_ms": 32780
+  },
+  {
+   "texto": "apresentadora",
+   "ini_ms": 32780,
+   "fim_ms": 33220
+  },
+  {
+   "texto": "é",
+   "ini_ms": 33220,
+   "fim_ms": 33460
+  },
+  {
+   "texto": "a",
+   "ini_ms": 33460,
+   "fim_ms": 33780
+  },
+  {
+   "texto": "incrível",
+   "ini_ms": 33780,
+   "fim_ms": 33780
+  },
+  {
+   "texto": "Sabrina",
+   "ini_ms": 33780,
+   "fim_ms": 34200
+  },
+  {
+   "texto": "Sato.",
+   "ini_ms": 34200,
+   "fim_ms": 34620
+  },
+  {
+   "texto": "Esse",
+   "ini_ms": 35060,
+   "fim_ms": 35220
+  },
+  {
+   "texto": "programa,",
+   "ini_ms": 35220,
+   "fim_ms": 35660
+  },
+  {
+   "texto": "essa",
+   "ini_ms": 36080,
+   "fim_ms": 36260
+  },
+  {
+   "texto": "série,",
+   "ini_ms": 36260,
+   "fim_ms": 36620
+  },
+  {
+   "texto": "na",
+   "ini_ms": 36920,
+   "fim_ms": 37520
+  },
+  {
+   "texto": "verdade,",
+   "ini_ms": 37520,
+   "fim_ms": 37520
+  },
+  {
+   "texto": "começa",
+   "ini_ms": 37760,
+   "fim_ms": 37820
+  },
+  {
+   "texto": "dia",
+   "ini_ms": 37820,
+   "fim_ms": 38200
+  },
+  {
+   "texto": "8",
+   "ini_ms": 38200,
+   "fim_ms": 38560
+  },
+  {
+   "texto": "de",
+   "ini_ms": 38560,
+   "fim_ms": 39040
+  },
+  {
+   "texto": "outubro,",
+   "ini_ms": 39040,
+   "fim_ms": 39040
+  },
+  {
+   "texto": "o",
+   "ini_ms": 39160,
+   "fim_ms": 39480
+  },
+  {
+   "texto": "primeiro",
+   "ini_ms": 39480,
+   "fim_ms": 39480
+  },
+  {
+   "texto": "episódio",
+   "ini_ms": 39480,
+   "fim_ms": 39940
+  },
+  {
+   "texto": "dessa",
+   "ini_ms": 39940,
+   "fim_ms": 40500
+  },
+  {
+   "texto": "primeira",
+   "ini_ms": 40500,
+   "fim_ms": 40900
+  },
+  {
+   "texto": "temporada,",
+   "ini_ms": 40900,
+   "fim_ms": 41240
+  },
+  {
+   "texto": "às",
+   "ini_ms": 41540,
+   "fim_ms": 41700
+  },
+  {
+   "texto": "9h45,",
+   "ini_ms": 41700,
+   "fim_ms": 42580
+  },
+  {
+   "texto": "como",
+   "ini_ms": 42720,
+   "fim_ms": 42840
+  },
+  {
+   "texto": "eu",
+   "ini_ms": 42840,
+   "fim_ms": 43200
+  },
+  {
+   "texto": "falei,",
+   "ini_ms": 43200,
+   "fim_ms": 43380
+  },
+  {
+   "texto": "no",
+   "ini_ms": 43500,
+   "fim_ms": 44040
+  },
+  {
+   "texto": "Globoplay",
+   "ini_ms": 44040,
+   "fim_ms": 44500
+  },
+  {
+   "texto": "e",
+   "ini_ms": 44500,
+   "fim_ms": 45080
+  },
+  {
+   "texto": "no",
+   "ini_ms": 45080,
+   "fim_ms": 45700
+  },
+  {
+   "texto": "GNT.",
+   "ini_ms": 45700,
+   "fim_ms": 46140
+  },
+  {
+   "texto": "Então",
+   "ini_ms": 46540,
+   "fim_ms": 46740
+  },
+  {
+   "texto": "eu",
+   "ini_ms": 46740,
+   "fim_ms": 46960
+  },
+  {
+   "texto": "espero",
+   "ini_ms": 46960,
+   "fim_ms": 47080
+  },
+  {
+   "texto": "vocês.",
+   "ini_ms": 47080,
+   "fim_ms": 47660
+  },
+  {
+   "texto": "Foi",
+   "ini_ms": 48020,
+   "fim_ms": 48360
+  },
+  {
+   "texto": "uma",
+   "ini_ms": 48360,
+   "fim_ms": 49280
+  },
+  {
+   "texto": "experiência",
+   "ini_ms": 49280,
+   "fim_ms": 49280
+  },
+  {
+   "texto": "incrível",
+   "ini_ms": 49280,
+   "fim_ms": 49680
+  },
+  {
+   "texto": "e",
+   "ini_ms": 49680,
+   "fim_ms": 49860
+  },
+  {
+   "texto": "tá",
+   "ini_ms": 49860,
+   "fim_ms": 50000
+  },
+  {
+   "texto": "sendo",
+   "ini_ms": 50000,
+   "fim_ms": 50260
+  },
+  {
+   "texto": "agora",
+   "ini_ms": 50260,
+   "fim_ms": 50560
+  },
+  {
+   "texto": "uma",
+   "ini_ms": 50560,
+   "fim_ms": 50780
+  },
+  {
+   "texto": "experiência",
+   "ini_ms": 50780,
+   "fim_ms": 51040
+  },
+  {
+   "texto": "incrível",
+   "ini_ms": 51040,
+   "fim_ms": 51340
+  },
+  {
+   "texto": "poder",
+   "ini_ms": 51340,
+   "fim_ms": 51700
+  },
+  {
+   "texto": "compartilhar",
+   "ini_ms": 51700,
+   "fim_ms": 52080
+  },
+  {
+   "texto": "isso",
+   "ini_ms": 52080,
+   "fim_ms": 52380
+  },
+  {
+   "texto": "com",
+   "ini_ms": 52380,
+   "fim_ms": 52580
+  },
+  {
+   "texto": "vocês.",
+   "ini_ms": 52580,
+   "fim_ms": 52780
+  },
+  {
+   "texto": "Eu",
+   "ini_ms": 52780,
+   "fim_ms": 53200
+  },
+  {
+   "texto": "tenho",
+   "ini_ms": 53200,
+   "fim_ms": 53360
+  },
+  {
+   "texto": "certeza",
+   "ini_ms": 53360,
+   "fim_ms": 53820
+  },
+  {
+   "texto": "que",
+   "ini_ms": 53820,
+   "fim_ms": 54020
+  },
+  {
+   "texto": "vocês",
+   "ini_ms": 54020,
+   "fim_ms": 54340
+  },
+  {
+   "texto": "vão",
+   "ini_ms": 54340,
+   "fim_ms": 54740
+  },
+  {
+   "texto": "amar",
+   "ini_ms": 54740,
+   "fim_ms": 55100
+  },
+  {
+   "texto": "esse",
+   "ini_ms": 55100,
+   "fim_ms": 55940
+  },
+  {
+   "texto": "programa.",
+   "ini_ms": 55940,
+   "fim_ms": 56300
+  }
+ ],
+ "texto": "Gente, eu não podia falar antes, mas agora tá liberado. Era segredo, mas agora vocês podem saber. E eu tô aqui do outro lado do mundo, literalmente. Tô na China e tô aqui pra avisar pra vocês que vai sair a Dog House Brasil. Um programa incrível no GNT e no Globoplay de adoção de cães, de encontros entre cães e famílias adotantes. E eu vou ser um dos especialistas que vai estar lá participando, ajudando a facilitar, a construir esses matches entre as famílias. A apresentadora é a incrível Sabrina Sato. Esse programa, essa série, na verdade, começa dia 8 de outubro, o primeiro episódio dessa primeira temporada, às 9h45, como eu falei, no Globoplay e no GNT. Então eu espero vocês. Foi uma experiência incrível e tá sendo agora uma experiência incrível poder compartilhar isso com vocês. Eu tenho certeza que vocês vão amar esse programa."
+}

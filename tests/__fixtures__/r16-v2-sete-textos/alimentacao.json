@@ -1,0 +1,302 @@
+{
+ "nicho": "alimentacao",
+ "congelado_de": "data/qualidade/r16/amostra/pautas/alimentacao.json (amostra v2, 06/10, posts[0])",
+ "analise": {
+  "posts": [
+   {
+    "id": "W5zyoXP2-p1",
+    "rede_principal": "instagram",
+    "formato": "carrossel",
+    "template": "capa-gancho",
+    "hashtags": [
+     "padaria",
+     "joinville",
+     "paofermentado"
+    ],
+    "padrao_inspirador": "carrossel--curiosidade",
+    "por_que": "Assume a objeção do preço de frente e vira a conta pelo lixo da cozinha, uma dor que o morador reconhece e quer mostrar a quem faz as compras.",
+    "trilho": "founder",
+    "estrategia_assunto": "Pão barato que vai metade pro lixo sai mais caro que o fermentado que dura três dias.",
+    "fio_da_historia": "Sebastião admite que seu pão custa 20% a mais, mas o do mercado vai metade pro lixo porque a massa não descansou.",
+    "termos": [
+     {
+      "termo": "fermentação natural",
+      "explicacao": "É o pão que cresce devagar com um fermento caseiro, sem pressa, e por isso dura mais."
+     }
+    ],
+    "dor": {
+     "pensa": "Comprei ontem e já tá borrachudo, de novo vou jogar fora.",
+     "perde": "Metade do pão do mercado, todo dia seguinte."
+    },
+    "chamada_tipo": "direct",
+    "autor": {
+     "nome": "Sebastião Kuhnen",
+     "arroba": "",
+     "selo": false
+    },
+    "molde_gancho": "Cena concreta que assume a objeção de preço e vira a conta de ponta-cabeça",
+    "leitor": "cliente_final",
+    "arquetipo": "cena_do_grupo",
+    "forma": "frase_sobre_foto",
+    "assunto": "Pão fermentado e preço",
+    "pedido_kit": {
+     "fotos": 3,
+     "numero": false,
+     "para": "a próxima pauta",
+     "texto": "Mande 3 fotos reais desta semana (o trabalho, o produto ou o lugar): com elas, a próxima pauta usa foto sua no lugar de ilustração."
+    },
+    "objetivo": "gerar_clientes",
+    "enderecamento": {
+     "objetivo": "gerar_clientes",
+     "publico": "Morador do Anita Garibaldi que compra pão no mercado pra família e joga fora o que sobra no dia seguinte",
+     "gatilho_identificacao": "Pão comprado ontem que já está borrachudo e vai pro lixo, e a culpa de achar caro o pão bom",
+     "acao_esperada": "Chamar a Pão de Casa no direct pra saber como funciona a entrega de pão fermentado no bairro"
+    },
+    "formato_motor": "carrossel",
+    "origem_tema": "founder",
+    "padrao_referencia": {
+     "nome": "Carrossel com gancho de curiosidade",
+     "fonte_url": "https://www.instagram.com/p/DdryHHFD_te/"
+    },
+    "chamada_final": "Se o pão aí da sua casa vira borracha no dia seguinte, me chama no direct que eu te conto como funciona a entrega no bairro.",
+    "precisa_revisao": [
+     "Mande 3 fotos reais desta semana (o trabalho, o produto ou o lugar): com elas, a próxima pauta usa foto sua no lugar de ilustração."
+    ],
+    "padrao_viral": {
+     "nome": "Frase de impacto sobre foto de fundo, fecho de história curta",
+     "origem": "biblioteca"
+    },
+    "destaque": "metade do pão de ontem",
+    "direcao_capa": {
+     "cena": "Candid phone photo: a Brazilian woman at a kitchen counter dropping half a bag of stale bread into the trash, morning light from a window, no text visible.",
+     "estilo": "fotografia"
+    },
+    "gatilho_salvar": "checklist",
+    "gatilho_compartilhar": "mande_para_quem",
+    "por_que_este": {
+     "frase": "Mostra a conta do pão jogado fora e deixa uma conferência simples pra guardar e mandar a quem faz as compras da casa."
+    },
+    "principio_aplicado": null,
+    "pode_lista": true,
+    "virais_ref": [
+     "saas-b2b-30",
+     "saas-b2b-41",
+     "fintech-33"
+    ],
+    "gancho": "Terça de manhã, metade do pão de ontem foi pro lixo",
+    "slides": [
+     {
+      "titulo": "Terça de manhã, metade do pão de ontem foi pro lixo",
+      "texto": "Quem compra no mercado conhece essa conta",
+      "cena": "Candid phone photo: a middle-aged Brazilian woman, seen from the side, tossing stale bread rolls into a kitchen trash bin, in a family kitchen in Joinville. Light: soft morning window light. Camera: chest height, slightly from the side."
+     },
+     {
+      "titulo": "No balcão, todo mundo me diz",
+      "texto": "que meu pão é mais caro que o do mercado.",
+      "cena": "Candid phone photo: a baker in a white apron, seen from behind, leaning on the counter of a neighborhood bakery talking to a customer, shelves of bread behind. Light: warm bakery lamps and daylight from the front window. Camera: over the shoulder.",
+      "visual": {
+       "tipo": "grifo",
+       "trecho": "mais caro que o do mercado"
+      }
+     },
+     {
+      "titulo": "É verdade, uns 20% a mais,",
+      "texto": "só que o pão do mercado vai metade fora no dia seguinte.",
+      "cena": "Candid phone photo: hands holding a hard, dry bread roll over a trash bin in a home kitchen. Light: cold morning light from a kitchen window. Camera: from above."
+     },
+     {
+      "titulo": "Você abre o saco e vê o pão já borrachudo",
+      "texto": "\"Comprei ontem e já tá borrachudo, de novo vou jogar fora.\"",
+      "cena": "Candid phone photo: a Brazilian man in his forties at a kitchen counter, frowning while squeezing a limp bread roll from a plastic bag. Light: fluorescent ceiling light. Camera: chest height, three-quarter view."
+     },
+     {
+      "titulo": "Massa que não descansa",
+      "texto": "seca rápido, e a que fermenta no tempo certo segura a umidade por três dias.",
+      "cena": "Candid phone photo: bakery dough resting in a large wooden tray covered with a cloth, flour on the table, a baker's hands at the edge. Light: early morning bakery lamp. Camera: from above, close.",
+      "papel": "causa"
+     },
+     {
+      "titulo": "Meu fermentado dura três dias fora da geladeira",
+      "texto": "A fermentação natural é o pão que cresce devagar, com fermento caseiro.",
+      "cena": "Candid phone photo: a rustic sourdough loaf sliced on a wooden board on a family kitchen table, a bread knife beside it. Light: natural window light. Camera: slightly from above.",
+      "visual": {
+       "tipo": "numero",
+       "destaque": "3 dias",
+       "legenda": "pão fermentado fora da geladeira"
+      }
+     },
+     {
+      "titulo": "Antes de achar o pão caro,",
+      "texto": "conte quanto dele vai pro lixo na semana.",
+      "cena": "Candid phone photo: hands of a woman separating leftover bread into a trash bag next to a kitchen sink. Light: dim evening kitchen light. Camera: from above, over the shoulder.",
+      "visual": {
+       "tipo": "checklist",
+       "itens": [
+        "Quanto pão sobrou ontem",
+        "Quanto foi pro lixo",
+        "Quanto custou o que você jogou fora"
+       ]
+      }
+     },
+     {
+      "titulo": "O pão que dura na sua mesa",
+      "texto": "Se o pão aí da sua casa vira borracha no dia seguinte, me chama no direct que eu te conto como funciona a entrega no bairro.",
+      "cena": "Candid phone photo: a paper bag of fresh bread on a doorstep of a house in a Joinville neighborhood in the early morning. Light: soft sunrise. Camera: low, from the front steps."
+     }
+    ],
+    "legendas": {
+     "instagram": "Terça de manhã, metade do pão de ontem foi pro lixo. Quem compra no mercado conhece.\n\nTodo mundo me diz no balcão que meu pão custa mais. É verdade, uns 20% a mais.\n\nSó que o pão do mercado vai metade fora no dia seguinte, e o meu fermentado dura três dias fora da geladeira, porque a massa descansa o tempo que precisa.\n\nAntes de achar o pão caro, conte quanto dele vai pro lixo na semana.\n\nSe o pão aí da sua casa vira borracha no dia seguinte, me chama no direct que eu te conto como funciona a entrega no bairro.\n\n#padaria #joinville #paofermentado",
+     "linkedin": "Terça de manhã, metade do pão de ontem foi pro lixo. Quem compra no mercado conhece.\n\nTodo mundo me diz no balcão que meu pão custa mais. É verdade, uns 20% a mais.\n\nSó que o pão do mercado vai metade fora no dia seguinte, e o meu fermentado dura três dias fora da geladeira, porque a massa descansa o tempo que precisa.\n\nAntes de achar o pão caro, conte quanto dele vai pro lixo na semana.\n\nSe o pão aí da sua casa vira borracha no dia seguinte, me chama no direct que eu te conto como funciona a entrega no bairro.",
+     "x": "Terça de manhã, metade do pão de ontem foi pro lixo.\n\nTodo mundo me diz no balcão que meu pão custa mais. É verdade, uns 20% a mais.",
+     "facebook": "Terça de manhã, metade do pão de ontem foi pro lixo. Quem compra no mercado conhece.\n\nTodo mundo me diz no balcão que meu pão custa mais. É verdade, uns 20% a mais.\n\nSó que o pão do mercado vai metade fora no dia seguinte, e o meu fermentado dura três dias fora da geladeira, porque a massa descansa o tempo que precisa.\n\nAntes de achar o pão caro, conte quanto dele vai pro lixo na semana."
+    },
+    "origem_numeros": [
+     {
+      "numero": "metade",
+      "fonte": "memoria",
+      "trecho": "É verdade, uns 20% a mais. Só que o do mercado você joga metade fora no dia seguinte, o meu fermentado dura três dias fora da geladeira."
+     },
+     {
+      "numero": "20%",
+      "fonte": "memoria",
+      "trecho": "que o meu pão é mais caro que o do mercado. É verdade, uns 20% a mais. Só que o do mercado você joga metade fora no dia seguinte, o meu fermentado dura três"
+     },
+     {
+      "numero": "3 dias",
+      "fonte": "memoria",
+      "trecho": "A padaria tem 14 funcionários, 3 deles aqui desde 2010. Faço questão de dizer o tempo de casa de cada um no balcão. Tem gente aqui há 15 anos."
+     }
+    ],
+    "origem_caso": {
+     "memoria_id": "alimentacao-m11",
+     "trecho": "Todo mundo fala que o meu pão é mais caro que o do mercado. É verdade, uns 20% a mais. Só que o do mercado você joga metade fora no dia seguinte, o meu fermentado dura três dias fora da geladeira."
+    },
+    "cirurgia": {
+     "laminas": [
+      1,
+      4,
+      5,
+      6
+     ],
+     "legenda": true,
+     "gatilhos": [
+      "voz_ia",
+      "texto_confuso",
+      "H11"
+     ],
+     "nota_antes": 36,
+     "dolares": 0.0326,
+     "trocou": false,
+     "nota_depois": 46,
+     "abertos": [
+      "voz_ia",
+      "texto_confuso",
+      "H11"
+     ],
+     "motivos_abertos": [
+      "voz_ia: \"A fermentação natural é o pão que cresce devagar, com fermento caseiro.\" \"Antes de achar o pão caro, conte quanto dele vai pro lixo na semana.\"",
+      "texto_confuso: Na lâmina 2 \"No balcão, todo mundo me diz\" o \"eu\" nunca diz que é padeiro, e \"fermentação natural\" na lâmina 6 só é explicada com \"fermento caseiro\", outra expressão do ramo. Há duas causas para o pão estragar, \"Massa que não descansa\" e a ",
+      "H11: A lâmina 5 \"seca rápido, e a que fermenta no tempo certo segura a umidade por três dias\" soa como manual; a causa não vira cena e o leitor não vê a virada."
+     ]
+    },
+    "avaliacao": {
+     "nota": 36,
+     "criterios": {
+      "gancho": 0,
+      "compartilhavel": 10,
+      "utilidade": 8,
+      "historia": 0,
+      "imagem": 14,
+      "voz": 1,
+      "chamada": 3
+     },
+     "descontos": [
+      {
+       "criterio": "gancho",
+       "pontos": 25,
+       "motivo": "A capa \"Terça de manhã, metade do pão de ontem foi pro lixo\" é um fato solto, sem tensão nem sentimento; falta a frustração de quem joga dinheiro fora. A capa não diz de quem é o pão nem põe o leitor na cena; a dor do desperdício fica fria, sem a fala de quem joga fora."
+      },
+      {
+       "criterio": "compartilhavel",
+       "pontos": 10,
+       "motivo": "Não há humor nem emoção forte; o tom é de argumento de preço, e ninguém mandaria isso a outra pessoa. A lâmina 4 tem a fala \"Comprei ontem e já tá borrachudo, de novo vou jogar fora\", mas falta o que a pessoa perde e sente, e o padeiro não mostra que viveu essa dor."
+      },
+      {
+       "criterio": "utilidade",
+       "pontos": 7,
+       "motivo": "O post é uma defesa do preço do próprio pão e termina em venda de entrega; soa a folheto, não a conteúdo para quem segue."
+      },
+      {
+       "criterio": "historia",
+       "pontos": 10,
+       "motivo": "Há objeção de preço e resposta, mas nenhuma cena em que algo dá errado e vira; é argumento, não história. A lâmina 4 volta ao pão borrachudo depois de a 3 já ter dado a explicação, e a lâmina 5 troca a voz da cena por explicação de massa."
+      },
+      {
+       "criterio": "historia",
+       "pontos": 3,
+       "motivo": "A lista da lâmina 7 repete em tópicos o que o texto já tinha dito."
+      },
+      {
+       "criterio": "historia",
+       "pontos": 2,
+       "motivo": "O corpo passa do teto (15 palavras em prosa, 25 em lista) na lâmina 8 (26 palavras): divida a lâmina em vez de encher."
+      },
+      {
+       "criterio": "imagem",
+       "pontos": 1,
+       "motivo": "O avaliador tirou pontos sem dizer o motivo."
+      },
+      {
+       "criterio": "voz",
+       "pontos": 4,
+       "motivo": "\"A fermentação natural é o pão que cresce devagar, com fermento caseiro.\" \"Fermentação natural\", \"fermentado\" e \"massa que não descansa\" são jargão de padaria sem tradução na primeira vez."
+      },
+      {
+       "criterio": "chamada",
+       "pontos": 2,
+       "motivo": "O convite \"me chama no direct\" é de venda e não nasce da história; falta mandar para alguém que joga pão fora."
+      }
+     ],
+     "zerado": false,
+     "portao": [
+      {
+       "regra": "voz_ia",
+       "motivo": "\"A fermentação natural é o pão que cresce devagar, com fermento caseiro.\" \"Antes de achar o pão caro, conte quanto dele vai pro lixo na semana.\""
+      },
+      {
+       "regra": "texto_confuso",
+       "motivo": "Na lâmina 2 \"No balcão, todo mundo me diz\" o \"eu\" nunca diz que é padeiro, e \"fermentação natural\" na lâmina 6 só é explicada com \"fermento caseiro\", outra expressão do ramo. Há duas causas para o pão estragar, \"Massa que não descansa\" e a umidade da fermentação, e a lâmina 7 abre um conselho novo de contar o lixo que a história não preparou."
+      },
+      {
+       "regra": "texto_confuso",
+       "motivo": "As lâminas dão mais de uma causa («O pão do mercado fica borrachudo e vai fora no dia seguinte» e «A massa que não descansa seca rápido, enquanto a fermentação natural segura a umidade»): fique com a do fio e tire a outra."
+      }
+     ],
+     "voltas": 0,
+     "aviso": "Nota 36 de 100. Não sai como está: \"A fermentação natural é o pão que cresce devagar, com fermento caseiro.\" \"Antes de achar o pão caro, conte quanto dele vai pro lixo na semana.\"; Na lâmina 2 \"No balcão, todo mundo me diz\" o \"eu\" nunca diz que é padeiro, e \"fermentação natural\" na lâmina 6 só é explicada com \"fermento caseiro\", outra expressão do ramo. Há duas causas para o pão estragar, \"Massa que não descansa\" e a umidade da fermentação, e a lâmina 7 abre um conselho novo de contar o lixo que a história não preparou; As lâminas dão mais de uma causa («O pão do mercado fica borrachudo e vai fora no dia seguinte» e «A massa que não descansa seca rápido, enquanto a fermentação natural segura a umidade»): fique com a do fio e tire a outra. O que ficou fraco: gancho (A capa \"Terça de manhã, metade do pão de ontem foi pro lixo\" é um fato solto, sem tensão nem sentimento; falta a frustração de quem joga dinheiro fora. A capa não diz de quem é o pão nem põe o leitor na cena; a dor do desperdício fica fria, sem a fala de quem joga fora); história (Há objeção de preço e resposta, mas nenhuma cena em que algo dá errado e vira; é argumento, não história. A lâmina 4 volta ao pão borrachudo depois de a 3 já ter dado a explicação, e a lâmina 5 troca a voz da cena por explicação de massa); mandaria para alguém (Não há humor nem emoção forte; o tom é de argumento de preço, e ninguém mandaria isso a outra pessoa. A lâmina 4 tem a fala \"Comprei ontem e já tá borrachudo, de novo vou jogar fora\", mas falta o que a pessoa perde e sente, e o padeiro não mostra que viveu essa dor)."
+    },
+    "memoria_usada": [
+     "alimentacao-m11",
+     "alimentacao-m9"
+    ],
+    "revisao": [
+     {
+      "texto": "Mande 3 fotos reais desta semana (o trabalho, o produto ou o lugar): com elas, a próxima pauta usa foto sua no lugar de ilustração.",
+      "nivel": "sugestao"
+     }
+    ],
+    "estilo_visual": "foto_ia_realista",
+    "veio_de": [
+     {
+      "tipo": "cadastro",
+      "rotulo": "o que você contou no cadastro",
+      "item": {
+       "aba": "memoria",
+       "ancora": "memoria-alimentacao-m11"
+      }
+     }
+    ]
+   }
+  ]
+ }
+}

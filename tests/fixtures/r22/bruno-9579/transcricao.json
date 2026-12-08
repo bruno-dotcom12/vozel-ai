@@ -1,0 +1,597 @@
+{
+ "provedor": "whisper-1",
+ "idioma": "pt",
+ "palavras": [
+  {
+   "texto": "Boa",
+   "ini_ms": 0,
+   "fim_ms": 1080
+  },
+  {
+   "texto": "noite,",
+   "ini_ms": 1080,
+   "fim_ms": 1140
+  },
+  {
+   "texto": "galera",
+   "ini_ms": 1420,
+   "fim_ms": 1420
+  },
+  {
+   "texto": "da",
+   "ini_ms": 1420,
+   "fim_ms": 1640
+  },
+  {
+   "texto": "Agrolink,",
+   "ini_ms": 1640,
+   "fim_ms": 1960
+  },
+  {
+   "texto": "me",
+   "ini_ms": 2080,
+   "fim_ms": 2280
+  },
+  {
+   "texto": "chamo",
+   "ini_ms": 2280,
+   "fim_ms": 2380
+  },
+  {
+   "texto": "Leonardo",
+   "ini_ms": 2380,
+   "fim_ms": 2660
+  },
+  {
+   "texto": "Confetura",
+   "ini_ms": 2660,
+   "fim_ms": 3140
+  },
+  {
+   "texto": "Costa,",
+   "ini_ms": 3140,
+   "fim_ms": 3500
+  },
+  {
+   "texto": "tenho",
+   "ini_ms": 3720,
+   "fim_ms": 3720
+  },
+  {
+   "texto": "21",
+   "ini_ms": 3720,
+   "fim_ms": 4180
+  },
+  {
+   "texto": "anos,",
+   "ini_ms": 4180,
+   "fim_ms": 4460
+  },
+  {
+   "texto": "sou",
+   "ini_ms": 4760,
+   "fim_ms": 4820
+  },
+  {
+   "texto": "nascido",
+   "ini_ms": 4820,
+   "fim_ms": 5100
+  },
+  {
+   "texto": "e",
+   "ini_ms": 5100,
+   "fim_ms": 5440
+  },
+  {
+   "texto": "criado",
+   "ini_ms": 5440,
+   "fim_ms": 5440
+  },
+  {
+   "texto": "no",
+   "ini_ms": 5440,
+   "fim_ms": 5600
+  },
+  {
+   "texto": "interior",
+   "ini_ms": 5600,
+   "fim_ms": 5740
+  },
+  {
+   "texto": "do",
+   "ini_ms": 5740,
+   "fim_ms": 5920
+  },
+  {
+   "texto": "Rio",
+   "ini_ms": 5920,
+   "fim_ms": 6040
+  },
+  {
+   "texto": "de",
+   "ini_ms": 6040,
+   "fim_ms": 6120
+  },
+  {
+   "texto": "Janeiro.",
+   "ini_ms": 6120,
+   "fim_ms": 6400
+  },
+  {
+   "texto": "Minha",
+   "ini_ms": 6980,
+   "fim_ms": 7040
+  },
+  {
+   "texto": "ligação",
+   "ini_ms": 7040,
+   "fim_ms": 7340
+  },
+  {
+   "texto": "com",
+   "ini_ms": 7340,
+   "fim_ms": 7600
+  },
+  {
+   "texto": "o",
+   "ini_ms": 7600,
+   "fim_ms": 7700
+  },
+  {
+   "texto": "agronegócio",
+   "ini_ms": 7700,
+   "fim_ms": 8160
+  },
+  {
+   "texto": "vem",
+   "ini_ms": 8160,
+   "fim_ms": 8640
+  },
+  {
+   "texto": "principalmente",
+   "ini_ms": 8640,
+   "fim_ms": 9200
+  },
+  {
+   "texto": "da",
+   "ini_ms": 9200,
+   "fim_ms": 9460
+  },
+  {
+   "texto": "parte",
+   "ini_ms": 9460,
+   "fim_ms": 9640
+  },
+  {
+   "texto": "da",
+   "ini_ms": 9640,
+   "fim_ms": 9820
+  },
+  {
+   "texto": "minha",
+   "ini_ms": 9820,
+   "fim_ms": 10320
+  },
+  {
+   "texto": "família,",
+   "ini_ms": 10320,
+   "fim_ms": 10320
+  },
+  {
+   "texto": "onde",
+   "ini_ms": 10500,
+   "fim_ms": 10760
+  },
+  {
+   "texto": "a",
+   "ini_ms": 10760,
+   "fim_ms": 11260
+  },
+  {
+   "texto": "gente",
+   "ini_ms": 11260,
+   "fim_ms": 11260
+  },
+  {
+   "texto": "mexe",
+   "ini_ms": 11260,
+   "fim_ms": 11280
+  },
+  {
+   "texto": "com",
+   "ini_ms": 11280,
+   "fim_ms": 11480
+  },
+  {
+   "texto": "o",
+   "ini_ms": 11480,
+   "fim_ms": 11720
+  },
+  {
+   "texto": "setor",
+   "ini_ms": 11720,
+   "fim_ms": 11720
+  },
+  {
+   "texto": "da",
+   "ini_ms": 11720,
+   "fim_ms": 12080
+  },
+  {
+   "texto": "pecuária.",
+   "ini_ms": 12080,
+   "fim_ms": 12400
+  },
+  {
+   "texto": "Acredito",
+   "ini_ms": 14020,
+   "fim_ms": 14580
+  },
+  {
+   "texto": "que",
+   "ini_ms": 14580,
+   "fim_ms": 15140
+  },
+  {
+   "texto": "eu",
+   "ini_ms": 15140,
+   "fim_ms": 15560
+  },
+  {
+   "texto": "possa",
+   "ini_ms": 15560,
+   "fim_ms": 15560
+  },
+  {
+   "texto": "contribuir",
+   "ini_ms": 15560,
+   "fim_ms": 16020
+  },
+  {
+   "texto": "futuramente",
+   "ini_ms": 16020,
+   "fim_ms": 16780
+  },
+  {
+   "texto": "na",
+   "ini_ms": 16780,
+   "fim_ms": 17700
+  },
+  {
+   "texto": "Agrolink",
+   "ini_ms": 17700,
+   "fim_ms": 17980
+  },
+  {
+   "texto": "trazendo",
+   "ini_ms": 17980,
+   "fim_ms": 18480
+  },
+  {
+   "texto": "o",
+   "ini_ms": 18480,
+   "fim_ms": 18860
+  },
+  {
+   "texto": "conhecimento",
+   "ini_ms": 18860,
+   "fim_ms": 19160
+  },
+  {
+   "texto": "que",
+   "ini_ms": 19160,
+   "fim_ms": 19340
+  },
+  {
+   "texto": "eu",
+   "ini_ms": 19340,
+   "fim_ms": 19680
+  },
+  {
+   "texto": "tenho,",
+   "ini_ms": 19680,
+   "fim_ms": 19680
+  },
+  {
+   "texto": "os",
+   "ini_ms": 20000,
+   "fim_ms": 20200
+  },
+  {
+   "texto": "contatos",
+   "ini_ms": 20200,
+   "fim_ms": 20200
+  },
+  {
+   "texto": "que",
+   "ini_ms": 20200,
+   "fim_ms": 20360
+  },
+  {
+   "texto": "eu",
+   "ini_ms": 20360,
+   "fim_ms": 20760
+  },
+  {
+   "texto": "tenho,",
+   "ini_ms": 20760,
+   "fim_ms": 20760
+  },
+  {
+   "texto": "ainda",
+   "ini_ms": 21120,
+   "fim_ms": 21200
+  },
+  {
+   "texto": "mais",
+   "ini_ms": 21200,
+   "fim_ms": 21500
+  },
+  {
+   "texto": "porque",
+   "ini_ms": 21500,
+   "fim_ms": 21740
+  },
+  {
+   "texto": "eu",
+   "ini_ms": 21740,
+   "fim_ms": 21920
+  },
+  {
+   "texto": "tô",
+   "ini_ms": 21920,
+   "fim_ms": 22000
+  },
+  {
+   "texto": "criando",
+   "ini_ms": 22000,
+   "fim_ms": 22220
+  },
+  {
+   "texto": "uma",
+   "ini_ms": 22220,
+   "fim_ms": 23360
+  },
+  {
+   "texto": "empresa",
+   "ini_ms": 23360,
+   "fim_ms": 23360
+  },
+  {
+   "texto": "relacionada",
+   "ini_ms": 23360,
+   "fim_ms": 24140
+  },
+  {
+   "texto": "ao",
+   "ini_ms": 24200,
+   "fim_ms": 24760
+  },
+  {
+   "texto": "agronegócio.",
+   "ini_ms": 24760,
+   "fim_ms": 25320
+  },
+  {
+   "texto": "Se",
+   "ini_ms": 27580,
+   "fim_ms": 28220
+  },
+  {
+   "texto": "futuramente",
+   "ini_ms": 28220,
+   "fim_ms": 28800
+  },
+  {
+   "texto": "eu",
+   "ini_ms": 28800,
+   "fim_ms": 29240
+  },
+  {
+   "texto": "entrar",
+   "ini_ms": 29240,
+   "fim_ms": 29360
+  },
+  {
+   "texto": "no",
+   "ini_ms": 29360,
+   "fim_ms": 29480
+  },
+  {
+   "texto": "processo",
+   "ini_ms": 29480,
+   "fim_ms": 29740
+  },
+  {
+   "texto": "seletivo,",
+   "ini_ms": 29740,
+   "fim_ms": 30320
+  },
+  {
+   "texto": "eu",
+   "ini_ms": 31200,
+   "fim_ms": 31380
+  },
+  {
+   "texto": "posso",
+   "ini_ms": 31380,
+   "fim_ms": 31580
+  },
+  {
+   "texto": "ajudar",
+   "ini_ms": 31580,
+   "fim_ms": 31940
+  },
+  {
+   "texto": "na",
+   "ini_ms": 31940,
+   "fim_ms": 32460
+  },
+  {
+   "texto": "criação",
+   "ini_ms": 32460,
+   "fim_ms": 32700
+  },
+  {
+   "texto": "de",
+   "ini_ms": 32700,
+   "fim_ms": 32980
+  },
+  {
+   "texto": "novos",
+   "ini_ms": 32980,
+   "fim_ms": 33180
+  },
+  {
+   "texto": "projetos,",
+   "ini_ms": 33180,
+   "fim_ms": 33760
+  },
+  {
+   "texto": "de",
+   "ini_ms": 34420,
+   "fim_ms": 34440
+  },
+  {
+   "texto": "eventos",
+   "ini_ms": 34440,
+   "fim_ms": 35060
+  },
+  {
+   "texto": "e",
+   "ini_ms": 35060,
+   "fim_ms": 35980
+  },
+  {
+   "texto": "até",
+   "ini_ms": 35980,
+   "fim_ms": 37120
+  },
+  {
+   "texto": "trazer",
+   "ini_ms": 37120,
+   "fim_ms": 37360
+  },
+  {
+   "texto": "pessoas",
+   "ini_ms": 37360,
+   "fim_ms": 37940
+  },
+  {
+   "texto": "pra",
+   "ini_ms": 37940,
+   "fim_ms": 38320
+  },
+  {
+   "texto": "palestrar",
+   "ini_ms": 38320,
+   "fim_ms": 38860
+  },
+  {
+   "texto": "também,",
+   "ini_ms": 38860,
+   "fim_ms": 39960
+  },
+  {
+   "texto": "pra",
+   "ini_ms": 40160,
+   "fim_ms": 41400
+  },
+  {
+   "texto": "melhorar",
+   "ini_ms": 41400,
+   "fim_ms": 41580
+  },
+  {
+   "texto": "o",
+   "ini_ms": 41580,
+   "fim_ms": 41660
+  },
+  {
+   "texto": "conhecimento",
+   "ini_ms": 41660,
+   "fim_ms": 42100
+  },
+  {
+   "texto": "da",
+   "ini_ms": 42100,
+   "fim_ms": 42340
+  },
+  {
+   "texto": "galera",
+   "ini_ms": 42340,
+   "fim_ms": 42580
+  },
+  {
+   "texto": "dentro",
+   "ini_ms": 42580,
+   "fim_ms": 42840
+  },
+  {
+   "texto": "da",
+   "ini_ms": 42840,
+   "fim_ms": 43320
+  },
+  {
+   "texto": "liga.",
+   "ini_ms": 43320,
+   "fim_ms": 43320
+  },
+  {
+   "texto": "Mas",
+   "ini_ms": 44560,
+   "fim_ms": 45080
+  },
+  {
+   "texto": "é",
+   "ini_ms": 45080,
+   "fim_ms": 45720
+  },
+  {
+   "texto": "um",
+   "ini_ms": 45720,
+   "fim_ms": 45940
+  },
+  {
+   "texto": "pouco",
+   "ini_ms": 45940,
+   "fim_ms": 46040
+  },
+  {
+   "texto": "de",
+   "ini_ms": 46040,
+   "fim_ms": 46280
+  },
+  {
+   "texto": "mim",
+   "ini_ms": 46280,
+   "fim_ms": 46520
+  },
+  {
+   "texto": "e",
+   "ini_ms": 46520,
+   "fim_ms": 48040
+  },
+  {
+   "texto": "saroba,",
+   "ini_ms": 48040,
+   "fim_ms": 48540
+  },
+  {
+   "texto": "se",
+   "ini_ms": 49460,
+   "fim_ms": 49740
+  },
+  {
+   "texto": "foda,",
+   "ini_ms": 49740,
+   "fim_ms": 49880
+  },
+  {
+   "texto": "falou.",
+   "ini_ms": 50160,
+   "fim_ms": 50220
+  }
+ ],
+ "texto": "Boa noite, galera da Agrolink, me chamo Leonardo Confetura Costa, tenho 21 anos, sou nascido e criado no interior do Rio de Janeiro. Minha ligação com o agronegócio vem principalmente da parte da minha família, onde a gente mexe com o setor da pecuária. Acredito que eu possa contribuir futuramente na Agrolink trazendo o conhecimento que eu tenho, os contatos que eu tenho, ainda mais porque eu tô criando uma empresa relacionada ao agronegócio. Se futuramente eu entrar no processo seletivo, eu posso ajudar na criação de novos projetos, de eventos e até trazer pessoas pra palestrar também, pra melhorar o conhecimento da galera dentro da liga. Mas é um pouco de mim e saroba, se foda, falou."
+}

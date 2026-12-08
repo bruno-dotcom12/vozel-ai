@@ -1,0 +1,462 @@
+{
+ "provedor": "whisper-1",
+ "idioma": "pt",
+ "palavras": [
+  {
+   "texto": "Perguntar",
+   "ini_ms": 1520,
+   "fim_ms": 2000
+  },
+  {
+   "texto": "de",
+   "ini_ms": 2000,
+   "fim_ms": 2200
+  },
+  {
+   "texto": "verdade",
+   "ini_ms": 2200,
+   "fim_ms": 2700
+  },
+  {
+   "texto": "é",
+   "ini_ms": 2700,
+   "fim_ms": 3560
+  },
+  {
+   "texto": "a",
+   "ini_ms": 3560,
+   "fim_ms": 3880
+  },
+  {
+   "texto": "coisa",
+   "ini_ms": 3880,
+   "fim_ms": 3880
+  },
+  {
+   "texto": "mais",
+   "ini_ms": 3880,
+   "fim_ms": 4100
+  },
+  {
+   "texto": "inteligente",
+   "ini_ms": 4100,
+   "fim_ms": 4600
+  },
+  {
+   "texto": "que",
+   "ini_ms": 4600,
+   "fim_ms": 4760
+  },
+  {
+   "texto": "você",
+   "ini_ms": 4760,
+   "fim_ms": 4960
+  },
+  {
+   "texto": "pode",
+   "ini_ms": 4960,
+   "fim_ms": 5180
+  },
+  {
+   "texto": "fazer.",
+   "ini_ms": 5180,
+   "fim_ms": 5940
+  },
+  {
+   "texto": "E",
+   "ini_ms": 7360,
+   "fim_ms": 7380
+  },
+  {
+   "texto": "é",
+   "ini_ms": 7380,
+   "fim_ms": 7500
+  },
+  {
+   "texto": "a",
+   "ini_ms": 7500,
+   "fim_ms": 7700
+  },
+  {
+   "texto": "dúvida",
+   "ini_ms": 7700,
+   "fim_ms": 7700
+  },
+  {
+   "texto": "que",
+   "ini_ms": 7700,
+   "fim_ms": 7840
+  },
+  {
+   "texto": "mais",
+   "ini_ms": 7840,
+   "fim_ms": 8220
+  },
+  {
+   "texto": "chega",
+   "ini_ms": 8220,
+   "fim_ms": 8280
+  },
+  {
+   "texto": "pra",
+   "ini_ms": 8280,
+   "fim_ms": 8440
+  },
+  {
+   "texto": "mim",
+   "ini_ms": 8440,
+   "fim_ms": 8660
+  },
+  {
+   "texto": "sobre",
+   "ini_ms": 8660,
+   "fim_ms": 8820
+  },
+  {
+   "texto": "o",
+   "ini_ms": 8820,
+   "fim_ms": 8960
+  },
+  {
+   "texto": "meu",
+   "ini_ms": 8960,
+   "fim_ms": 9400
+  },
+  {
+   "texto": "produto,",
+   "ini_ms": 9400,
+   "fim_ms": 9500
+  },
+  {
+   "texto": "o",
+   "ini_ms": 9940,
+   "fim_ms": 10060
+  },
+  {
+   "texto": "protocolo",
+   "ini_ms": 10060,
+   "fim_ms": 10460
+  },
+  {
+   "texto": "Menopausa",
+   "ini_ms": 10460,
+   "fim_ms": 11000
+  },
+  {
+   "texto": "Leve.",
+   "ini_ms": 11000,
+   "fim_ms": 11200
+  },
+  {
+   "texto": "E",
+   "ini_ms": 11680,
+   "fim_ms": 11760
+  },
+  {
+   "texto": "eu",
+   "ini_ms": 11760,
+   "fim_ms": 11820
+  },
+  {
+   "texto": "não",
+   "ini_ms": 11820,
+   "fim_ms": 11960
+  },
+  {
+   "texto": "acho",
+   "ini_ms": 11960,
+   "fim_ms": 12020
+  },
+  {
+   "texto": "ruim,",
+   "ini_ms": 12020,
+   "fim_ms": 12300
+  },
+  {
+   "texto": "quem",
+   "ini_ms": 12620,
+   "fim_ms": 12920
+  },
+  {
+   "texto": "pergunta",
+   "ini_ms": 12920,
+   "fim_ms": 13300
+  },
+  {
+   "texto": "está",
+   "ini_ms": 13300,
+   "fim_ms": 13520
+  },
+  {
+   "texto": "levando",
+   "ini_ms": 13520,
+   "fim_ms": 13780
+  },
+  {
+   "texto": "a",
+   "ini_ms": 13780,
+   "fim_ms": 13940
+  },
+  {
+   "texto": "própria",
+   "ini_ms": 13940,
+   "fim_ms": 14260
+  },
+  {
+   "texto": "saúde",
+   "ini_ms": 14260,
+   "fim_ms": 14460
+  },
+  {
+   "texto": "a",
+   "ini_ms": 14460,
+   "fim_ms": 14860
+  },
+  {
+   "texto": "sério,",
+   "ini_ms": 14860,
+   "fim_ms": 14860
+  },
+  {
+   "texto": "e",
+   "ini_ms": 15040,
+   "fim_ms": 15200
+  },
+  {
+   "texto": "isso",
+   "ini_ms": 15200,
+   "fim_ms": 15320
+  },
+  {
+   "texto": "eu",
+   "ini_ms": 15320,
+   "fim_ms": 15800
+  },
+  {
+   "texto": "considero",
+   "ini_ms": 15800,
+   "fim_ms": 15880
+  },
+  {
+   "texto": "extremamente",
+   "ini_ms": 16620,
+   "fim_ms": 17100
+  },
+  {
+   "texto": "benéfico.",
+   "ini_ms": 17100,
+   "fim_ms": 17580
+  },
+  {
+   "texto": "Mas",
+   "ini_ms": 18420,
+   "fim_ms": 18720
+  },
+  {
+   "texto": "eu",
+   "ini_ms": 18720,
+   "fim_ms": 19000
+  },
+  {
+   "texto": "quero",
+   "ini_ms": 19000,
+   "fim_ms": 19040
+  },
+  {
+   "texto": "dizer",
+   "ini_ms": 19040,
+   "fim_ms": 19160
+  },
+  {
+   "texto": "uma",
+   "ini_ms": 19160,
+   "fim_ms": 19380
+  },
+  {
+   "texto": "coisa,",
+   "ini_ms": 19380,
+   "fim_ms": 19520
+  },
+  {
+   "texto": "o",
+   "ini_ms": 19600,
+   "fim_ms": 19840
+  },
+  {
+   "texto": "material",
+   "ini_ms": 19840,
+   "fim_ms": 20020
+  },
+  {
+   "texto": "nunca",
+   "ini_ms": 20020,
+   "fim_ms": 20320
+  },
+  {
+   "texto": "vai",
+   "ini_ms": 20320,
+   "fim_ms": 20640
+  },
+  {
+   "texto": "substituir",
+   "ini_ms": 20640,
+   "fim_ms": 21100
+  },
+  {
+   "texto": "seu",
+   "ini_ms": 21100,
+   "fim_ms": 21320
+  },
+  {
+   "texto": "médico,",
+   "ini_ms": 21320,
+   "fim_ms": 21660
+  },
+  {
+   "texto": "então",
+   "ini_ms": 22080,
+   "fim_ms": 22520
+  },
+  {
+   "texto": "é",
+   "ini_ms": 22520,
+   "fim_ms": 23100
+  },
+  {
+   "texto": "preciso",
+   "ini_ms": 23100,
+   "fim_ms": 23100
+  },
+  {
+   "texto": "conversar",
+   "ini_ms": 23100,
+   "fim_ms": 23520
+  },
+  {
+   "texto": "com",
+   "ini_ms": 23520,
+   "fim_ms": 23880
+  },
+  {
+   "texto": "ele",
+   "ini_ms": 23880,
+   "fim_ms": 23880
+  },
+  {
+   "texto": "antes",
+   "ini_ms": 23880,
+   "fim_ms": 24080
+  },
+  {
+   "texto": "de",
+   "ini_ms": 24080,
+   "fim_ms": 24360
+  },
+  {
+   "texto": "mudar",
+   "ini_ms": 24360,
+   "fim_ms": 24360
+  },
+  {
+   "texto": "a",
+   "ini_ms": 24360,
+   "fim_ms": 24860
+  },
+  {
+   "texto": "rotina.",
+   "ini_ms": 24860,
+   "fim_ms": 24860
+  },
+  {
+   "texto": "Se",
+   "ini_ms": 25560,
+   "fim_ms": 25660
+  },
+  {
+   "texto": "vocês",
+   "ini_ms": 25660,
+   "fim_ms": 26020
+  },
+  {
+   "texto": "tem",
+   "ini_ms": 26020,
+   "fim_ms": 26100
+  },
+  {
+   "texto": "dúvida",
+   "ini_ms": 26100,
+   "fim_ms": 26340
+  },
+  {
+   "texto": "se",
+   "ini_ms": 26340,
+   "fim_ms": 26600
+  },
+  {
+   "texto": "funciona",
+   "ini_ms": 26600,
+   "fim_ms": 26900
+  },
+  {
+   "texto": "pra",
+   "ini_ms": 26900,
+   "fim_ms": 27080
+  },
+  {
+   "texto": "você,",
+   "ini_ms": 27080,
+   "fim_ms": 27420
+  },
+  {
+   "texto": "me",
+   "ini_ms": 27640,
+   "fim_ms": 27820
+  },
+  {
+   "texto": "manda",
+   "ini_ms": 27820,
+   "fim_ms": 27820
+  },
+  {
+   "texto": "uma",
+   "ini_ms": 27820,
+   "fim_ms": 28020
+  },
+  {
+   "texto": "pergunta",
+   "ini_ms": 28020,
+   "fim_ms": 28340
+  },
+  {
+   "texto": "aqui",
+   "ini_ms": 28340,
+   "fim_ms": 28540
+  },
+  {
+   "texto": "nos",
+   "ini_ms": 28540,
+   "fim_ms": 28660
+  },
+  {
+   "texto": "comentários",
+   "ini_ms": 28660,
+   "fim_ms": 29120
+  },
+  {
+   "texto": "e",
+   "ini_ms": 29120,
+   "fim_ms": 29600
+  },
+  {
+   "texto": "eu",
+   "ini_ms": 29600,
+   "fim_ms": 29680
+  },
+  {
+   "texto": "respondo.",
+   "ini_ms": 29680,
+   "fim_ms": 30140
+  }
+ ],
+ "texto": "Perguntar de verdade é a coisa mais inteligente que você pode fazer. E é a dúvida que mais chega pra mim sobre o meu produto, o protocolo Menopausa Leve. E eu não acho ruim, quem pergunta está levando a própria saúde a sério, e isso eu considero extremamente benéfico. Mas eu quero dizer uma coisa, o material nunca vai substituir seu médico, então é preciso conversar com ele antes de mudar a rotina. Se vocês tem dúvida se funciona pra você, me manda uma pergunta aqui nos comentários e eu respondo."
+}

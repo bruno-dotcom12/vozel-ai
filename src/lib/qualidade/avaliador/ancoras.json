@@ -1,0 +1,431 @@
+{
+ "versao": "r15c-fase2",
+ "fonte": "constituição v0 seção 3 e avaliacoes-bruno.json (referencia_design)",
+ "pares": [
+  {
+   "formato": "carrossel",
+   "bom": {
+    "id": "q-149462d59c",
+    "nota": 8,
+    "nicho": "fintech",
+    "texto": "Capa: R$ 6 mil perdidos numa sexta de extrato\n1. R$ 6 mil perdidos numa sexta de extrato / A história do meu cunhado e 4 conferências que eu faria hoje.\n2. Sexta à noite, o telefone toca / Meu cunhado Jairo tinha passado o dia inteiro conferindo extrato. Ele me ligou cansado, sem saber quem tinha pago.\n3. O número que doeu: 6 mil / Tinha cliente marcado como pago que nunca pagou. Ele perdeu uns 6 mil reais por erro de conferência.\n4. 1. Marque pago só com baixa / Pago é o que caiu na conta e foi baixado. Marcar de memória foi o erro do Jairo.\n5. 2. Uma cobrança por cliente / Cada cobrança separada, com valor e data. Misturar tudo esconde quem está devendo.\n6. 3. Olhe quem atrasou na segunda / Não deixe para a sexta de extrato. Atraso visto cedo ainda dá para resolver.\n7. 4. Feche o mês com a lista na mão / Antes de fechar o mês, confira pago contra aberto. Salve este checklist para...",
+    "motivo": "número concreto, curto, grifo em \"6 mil\""
+   },
+   "ruim": {
+    "id": "q-c278d0c3b8",
+    "nota": 5,
+    "nicho": "fintech",
+    "texto": "Capa: Cobrar antes do vencimento derrubou a inadimplência dela de 14% para 8%\n1. Cobrar antes do vencimento derrubou o atraso dela de 14% para 8% / A Marlene tem escola de inglês em Boa Viagem. Veja o que ela mudou em quatro meses.\n2. Antes: quatro horas por semana no extrato / A Marlene conferia extrato à mão toda semana. A inadimplência estava em 14%. E cobrar dava vergonha.\n3. Passo 1: avise antes de vencer / Ela passou a mandar lembrete automático três dias antes do vencimento. O aviso chega antes de o atraso existir.\n4. Passo 2: deixe a baixa automática trabalhar / Pagou, o sistema dá a baixa. Você abre o painel e vê só quem atrasou. Sem extrato, sem caderno.\n5. Passo 3: cobre no dia seguinte, com respeito / Quem avisa antes e cobra logo depois, falando com respeito, quase nunca perde o cliente.\n6. Quatro meses depois: 8% / A inadimplência caiu de 14% para 8%. Ela diz que o...",
+    "motivo": "o gancho tem 14 palavras e o grifo está em \"antes do vencimento\""
+   }
+  },
+  {
+   "formato": "carrossel",
+   "bom": {
+    "id": "q-cf5d8a2b91",
+    "nota": 8,
+    "nicho": "saas-b2b",
+    "texto": "Capa: R$ 312 me custaram dois dias de trabalho\n1. R$ 312 me custaram dois dias de trabalho / O que eu aprendi caçando uma diferença de caixa que não fechava.\n2. Era uma terça qualquer / O balancete não fechava e a chefe pediu para eu investigar. Passei dois dias olhando extrato, maquininha e ERP.\n3. A causa era pequena / Taxa de antecipação de cartão cobrada em duas vendas de terça. Nada de erro grave, só falta de visibilidade.\n4. 1. Comece pelo cartão / Taxa e antecipação são o primeiro lugar para olhar quando o caixa não bate. Compare o que a adquirente pagou com o que foi vendido.\n5. 2. Separe por dia e por venda / Diferença total não ajuda. Quebre a divergência até chegar nas vendas que a causam.\n6. 3. Anote a causa, não só o valor / Se a explicação fica só na sua cabeça, no mês seguinte você caça de novo.\n7. Salve para o próximo fechar o mês / Naquela noite escrevi num caderno:...",
+    "motivo": "eu gostei da construção de história"
+   },
+   "ruim": {
+    "id": "q-bec9586664",
+    "nota": 4,
+    "nicho": "saas-b2b",
+    "texto": "Capa: O primeiro cliente do Conciliaí foi o dono da empresa onde eu trabalhava.\n1. O primeiro cliente do Conciliaí foi o meu chefe / A história de como um script e uma planilha viraram produto, e de quem acreditou antes de existir produto.\n2. Eu só tinha um script e uma planilha / Na época o Conciliaí ainda não era sistema. Era um script e uma planilha que eu usava para conciliar contas.\n3. O dono da empresa onde eu trabalhava topou / Ele aceitou testar com as contas dele, quando eu ainda tinha só isso nas mãos.\n4. Em dois meses, duas indicações / Ele indicou outros dois donos de distribuidora. O teste de um virou porta de entrada para os próximos.\n5. Sem ele, eu teria desistido / No quarto mês eu teria largado tudo. Quem confia em você antes de o produto estar pronto sustenta o começo.\n6. O aprendizado / Procure quem aceite testar com a operação real, mesmo com o produto cru. A...",
+    "motivo": "a lição é para quem está construindo produto, o CTA é para o financeiro que vai comprar"
+   }
+  },
+  {
+   "formato": "carrossel",
+   "bom": {
+    "id": "q-53476021ae",
+    "nota": 8,
+    "nicho": "seguros",
+    "texto": "Capa: Ela recusou a cobertura por achar cara. Numa sexta à noite, o freezer queimou.\n1. Ela recusou a cobertura por achar cara. Numa sexta à noite, o freezer queimou. / O que eu aprendi sentado com ela, de apólice aberta. Vale para quem tem loja.\n2. A ligação de sexta à noite / Em 2019, a dona de uma lanchonete me ligou. Curto-circuito queimou o freezer e a chapa. Ela tinha recusado a cobertura de danos elétricos por achar cara.\n3. Eu tinha anotado a recusa / Eu tinha oferecido e ela disse não. Anotei. Naquela noite não adiantava lembrar quem tinha dito o quê. Adiantava sentar com ela.\n4. Abri a apólice com ela / Mostrei o que cobria e o que não cobria. Parte do prejuízo ela pagou. Foi uma das conversas mais difíceis que já tive.\n5. 1. Procure o que ficou de fora / Na sua apólice, olhe a lista do que não está coberto. É ali que mora a surpresa.\n6. 2. Pergunte pelos seus equipamentos...",
+    "motivo": "História forte (recusou por achar caro, freezer queimou numa sexta), tensão real"
+   },
+   "ruim": {
+    "id": "q-b480f3636a",
+    "nota": 5,
+    "nicho": "seguros",
+    "texto": "Capa: A renovação veio 22% mais cara. Antes de cancelar, faça 4 coisas\n1. Renovação 22% mais cara? Faça 4 coisas / O passo a passo que usei com um cliente que ia cancelar o seguro auto. Deslize.\n2. 1. Não cancele no susto / Um cliente quis cancelar porque a renovação veio 22% mais cara. Cancelar é aceitar o preço sem olhar o resto.\n3. 2. Peça nova cotação / Passei uma tarde recotando em outras seguradoras. Achei uma com preço parecido ao do ano anterior.\n4. 3. Compare a franquia / Essa seguradora tinha franquia maior. É aí que mora a pegadinha: preço parecido, apólice diferente. Leia a letra miúda.\n5. 4. Escolha com a conta na mão / Expliquei a diferença e ele decidiu ficar com a franquia maior e economizar. Ele sabia o que estava trocando.\n6. Salve para a sua renovação / Hoje ele é cliente fixo. Com esses quatro passos você decide sem susto. Bora conversar?",
+    "motivo": "lista sem história e capa IA de mesa com caneca e caderno"
+   }
+  },
+  {
+   "formato": "roteiro",
+   "bom": {
+    "id": "q-fc0508adac",
+    "nota": 6,
+    "nicho": "alimentacao",
+    "texto": "Primeira fala: Meu pão é mais caro? Sim, uns 20%\n- E eu concordo com eles.\n- Só que tem uma coisa que a etiqueta não mostra. O pão do mercado você compra hoje e, no dia seguinte, joga metade fora.\n- O meu é fermentado, feito com massa descansada. Dura três dias fora da geladeira.\n- Você não paga mais caro. Você paga por um pão que vai até o fim, sem sobra pra jogar fora.\n- Pão bom é pão feito no tempo certo.",
+    "motivo": "assume a objeção de preço de frente, gancho curto e honesto"
+   },
+   "ruim": {
+    "id": "q-1c559267ff",
+    "nota": 2,
+    "nicho": "estetica",
+    "texto": "Primeira fala: Estética é cara? Depende do que você faz. Muita gente gasta mais em pacote que não precisava do que gastaria com um plano certo.\n- É a pergunta que mais ouço aqui na Vértice, em Londrina. E a resposta honesta é que depende do que se faz.\n- Muita cliente chega com medo de clínica que só quer vender pacote. Eu entendo essa desconfiança porque ela existe por um motivo.\n- Por isso, na prática, a avaliação vem antes de qualquer valor. São quarenta minutos olhando a pele, ouvindo a sua rotina e perguntando o que você já fez.\n- Só depois a gente monta um plano. Às vezes ele é menor do que o procedimento que você veio pedir. E tudo bem.\n- Cuidar da pele sem pressa e sem virar refém de clínica é possível. Começa por saber o que a sua pele realmente precisa.",
+    "motivo": "Abertura com 3 frases, 1min05 longo demais para um argumento sem caso"
+   }
+  },
+  {
+   "formato": "roteiro",
+   "bom": {
+    "id": "q-c4c3c172f1",
+    "nota": 7,
+    "nicho": "edtech",
+    "texto": "Primeira fala: 31 de 38 alunos subiram a média. E os outros 7?\n- Em 2025, 38 alunos ficaram pelo menos quatro meses com a gente. Desses, 31 subiram pelo menos um ponto na média de matemática da escola.\n- É acompanhamento. Professor fixo, turma pequena e a família sabendo como o aluno está.\n- Os outros 7 mantiveram a média ou oscilaram. Eu não escondo isso.\n- Com cada uma dessas famílias a gente sentou e conversou. Para entender o que travou e o que muda no plano.\n- Reforço bom é o que mostra o resultado inteiro para a família, inclusive a parte que não deu certo ainda.",
+    "motivo": "gancho curto com número e curiosidade"
+   },
+   "ruim": {
+    "id": "q-f58d62d4a4",
+    "nota": 3,
+    "nicho": "fitness",
+    "texto": "Primeira fala: Mais de 70% das alunas aqui nunca tinham treinado força na vida. E sabe por quê? Porque academia grande não é feita para quem tem 50, 60 anos.\n- A mulher chega aos 40, 50, e pensa que já passou da hora. Mas a real é outra.\n- Quando a gente abre a porta daqui, é diferente. Seis pessoas, máximo. Todo mundo conhece pelo nome.\n- Aquela mulher que chegou com medo? Agora ela carrega a compra do mercado, brinca com neto, sobe escada sem parar.\n- A maioria das pessoas que estão aqui pagava academia grande, desistia em dois meses e achava que o problema era delas.",
+    "motivo": "vem colado com mais duas frases e um ataque genérico à \"academia grande\""
+   }
+  },
+  {
+   "formato": "print-tweet",
+   "bom": {
+    "id": "q-4e62e0c61a",
+    "nota": 7,
+    "nicho": "contabilidade",
+    "texto": "Capa: Perdi um cliente por não avisar de uma guia.\n1.  / Perdi um cliente por não avisar de uma guia. Ele pagou R$ 600 de multa e com razão ficou bravo. Eu devia ter ligado antes. Hoje a regra é uma: prazo apertado, a gente avisa antes, nunca depois.",
+    "motivo": "Gancho vulnerável e forte (perdi um cliente), gera autoridade por honestidade"
+   },
+   "ruim": {
+    "id": "q-e63fcbab7f",
+    "nota": 3,
+    "nicho": "consultoria",
+    "texto": "Capa: Dono de empresa que não sabe de onde vem seu lucro é como piloto que só olha para o tanque de combustível.\n1.  / Dono de empresa que não sabe de onde vem seu lucro é como piloto que só olha para o tanque de combustível.",
+    "motivo": "Metáfora clichê e confusa (piloto que só olha o tanque não explica lucro) e longa para gancho"
+   }
+  },
+  {
+   "formato": "print-tweet",
+   "bom": {
+    "id": "q-290c1d949a",
+    "nota": 4,
+    "nicho": "servicos-locais",
+    "texto": "Capa: Placa, R$ 1.800. Era dreno entupido, R$ 180.\n1.  / Placa, R$ 1.800. Era dreno entupido, R$ 180. Janeiro de 2016, consultório sem ar com paciente marcado. O Jorge achou o problema em vinte minutos. Peça nenhuma foi trocada.",
+    "motivo": "contraste de números e tensão de golpe"
+   },
+   "ruim": {
+    "id": "q-f17fc0b81d",
+    "nota": 1,
+    "nicho": "marketing-agencias",
+    "texto": "Capa: A maioria das agências esconde resultado ruim em 30 páginas de relatório. Eu escondo em uma.\n1.  / A maioria das agências esconde resultado ruim em 30 páginas de relatório. Eu escondo em uma.\n\nNem é brincadeira. Quando chega um cliente que pagou agência antes, a primeira pergunta é sempre a mesma: você recebe um relatório grande? Aí eu sei exatamente onde está o problema.\n\nRelatório de 30 páginas com gráficos lindos, termos que ninguém entende e conclusão que não leva a nada é jeito de esticar o que deveria levar dois minutos.\n\nAqui é diferente: uma página. Quanto investiu no mês. Quanto entrou de venda. O que muda na semana que vem. Pronto.\n\nSe você precisa de 30 páginas para explicar seu",
+    "motivo": "a legenda inteira foi colada dentro do tweet em letra minúscula; o gancho é um tiro no pé"
+   }
+  },
+  {
+   "formato": "imagem-unica",
+   "bom": {
+    "id": "q-b5984152ec",
+    "nota": 6,
+    "nicho": "fotografia",
+    "texto": "Capa: 900 fotos no casamento. Entreguei 140. Era o melhor trabalho.\n1. Estúdio Lume / 900 fotos no casamento. Entreguei 140. Quem escolhe o que mostrar conta o dia inteiro.",
+    "motivo": "número concreto e polêmico, gera comentário"
+   },
+   "ruim": {
+    "id": "q-fab847885e",
+    "nota": 2,
+    "nicho": "escolas",
+    "texto": "Capa: A gente convida você para um jeito de escola onde seu filho é mais que um número.\n1. Seu filho é mais que um número. / Aqui a criança é conhecida pelo nome, pelo jeito de aprender e pela família que tem. Turmas de no máximo 16. Relatório escrito de cada criança a cada bimestre. E uma conversa de verdade com você sobre o que ele já sabe e o que ainda falta.",
+    "motivo": "arte é um parágrafo de 45 palavras em letra pequena e o \"gancho\" é o clichê"
+   }
+  },
+  {
+   "formato": "carrossel",
+   "bom": {
+    "id": "ig-18101580458379401",
+    "nota": 8,
+    "nicho": "fisioterapia",
+    "texto": "Capa: Depois de trabalhar no hospital, descobri novos medos.\n2. Medo de um infarto ou AVC mudar toda a minha vida em poucos minutos.\n3. Medo de estar consciente, cercado por quem amo, mas sem conseguir dizer o que estou sentindo.\n4. Medo de precisar de ajuda para aquilo que hoje faço sem perceber, respirar, falar, comer ou caminhar.\n5. Medo de olhar para quem amo e não reconhecer a história que construímos juntos.\n6. No hospital, entendi que independência não é um detalhe. Respirar sem ajuda... Desde então, tento não chamar de rotina aquilo que, na verdade, é um privilégio.",
+    "motivo": "gosto do tipo, gancho forte, so a formatado que esta errada mas esta bom, imagens em todos, ganchos fortes em todos"
+   },
+   "ruim": {
+    "id": "r15-b788db1374",
+    "nota": 5,
+    "nicho": "fitness",
+    "texto": "Capa: Em 2018 eu vi uma mulher chorar por causa de uma cadeira.\nEra numa tarde, na academia grande onde eu trabalhava.\n2. Dona Lourdes, 58 anos, quase desistindo.\nEstava no terceiro mês e nunca conseguia usar os aparelhos sozinha.\n3. Ela tinha vergonha de perguntar.\nEntão ficava parada no meio da sala, esperando alguém reparar nela.\n4. Eu parei tudo e fiquei com ela.\nForam 40 minutos ensinando só uma coisa, levantar de uma cadeira com controle.\n5. Ela chorou na cadeira.\nFazia 2 anos que a dona Lourdes não levantava do sofá sem apoio, e ali ela tinha acabado de conseguir.\n6. Naquela noite eu decidi abrir o meu espaço.\nO Passo Firme nasceu para ninguém ficar sozinho no treino: turmas de até 6 pessoas, com a professora perto de cada uma.",
+    "motivo": "muito texto, sem imagem referente ao texto do post e texto com muita cara de inteligência artificial, precisa ser mais humanizado"
+   }
+  }
+ ],
+ "referencias": [
+  {
+   "id": "ig-17996340618041342",
+   "n": 1,
+   "nicho": "servicos-locais",
+   "formato": "imagem",
+   "usuario": "altemirrochacv",
+   "frase": "porque ataca um sentimento mutuo de muitas pessoas que tem esse cargo de corretor",
+   "gosta_de": [
+    "Fonte do título",
+    "Composição"
+   ],
+   "motivos": [
+    "Gancho forte",
+    "Foto real",
+    "Grifo bom"
+   ]
+  },
+  {
+   "id": "ig-18101580458379401",
+   "n": 11,
+   "nicho": "fisioterapia",
+   "formato": "carrossel",
+   "usuario": "daniel.lagoborges",
+   "frase": "gosto do tipo, gancho forte, so a formatado que esta errada mas esta bom, imagens em todos, ganchos fortes em todos",
+   "gosta_de": [
+    "Fonte do título",
+    "Par de fontes",
+    "Tratamento da foto"
+   ],
+   "motivos": []
+  },
+  {
+   "id": "ig-18085401923694588",
+   "n": 14,
+   "nicho": "advocacia",
+   "formato": "carrossel",
+   "usuario": "stjnoticias",
+   "frase": "gosto, ensina algo, pega emocional das pessoas",
+   "gosta_de": [],
+   "motivos": []
+  },
+  {
+   "id": "ig-18029066054896709",
+   "n": 16,
+   "nicho": "pets",
+   "formato": "carrossel",
+   "usuario": "cachorroverde",
+   "frase": "gosto, mudaria a fonte e colocaria a foto menos transparente atras nos posts",
+   "gosta_de": [],
+   "motivos": []
+  },
+  {
+   "id": "ig-17882982132505846",
+   "n": 19,
+   "nicho": "franquias",
+   "formato": "carrossel",
+   "usuario": "microlinsbrasil.oficial",
+   "frase": "gosto do tipo passo a passo ( alta taxa de salvamento ), gosto do design tb",
+   "gosta_de": [],
+   "motivos": []
+  },
+  {
+   "id": "ig-18090098141679463",
+   "n": 21,
+   "nicho": "servicos-locais",
+   "formato": "imagem",
+   "usuario": "janguiediniz",
+   "frase": "gosto, pega um pouco emocial, bom post",
+   "gosta_de": [],
+   "motivos": []
+  },
+  {
+   "id": "ig-17933853861381305",
+   "n": 24,
+   "nicho": "arquitetura",
+   "formato": "carrossel",
+   "usuario": "mauricioarruda",
+   "frase": "gosto, fala algo novo e faz design  bonitos com isso",
+   "gosta_de": [],
+   "motivos": []
+  },
+  {
+   "id": "ig-18102583265276006",
+   "n": 25,
+   "nicho": "marketing-agencias",
+   "formato": "carrossel",
+   "usuario": "jotade.mkt",
+   "frase": "gosto desse design, imapctante, diminuiria o tamanho do texto e grifaria oq for mais importante mas é legalzinho",
+   "gosta_de": [
+    "Paleta",
+    "Fonte do título"
+   ],
+   "motivos": []
+  },
+  {
+   "id": "ig-17901019083657645",
+   "n": 28,
+   "nicho": "edtech",
+   "formato": "carrossel",
+   "usuario": "tramposco",
+   "frase": "gosto, design bonito e mostra algumas útil para as pessoas so tomar cuidado com transparencia dms nas fontes",
+   "gosta_de": [],
+   "motivos": []
+  },
+  {
+   "id": "ig-18292921681174835",
+   "n": 29,
+   "nicho": "turismo",
+   "formato": "carrossel",
+   "usuario": "janelasabertas",
+   "frase": "gosto porque envolve historia, fotos legais, passo a passo e impacto cultural forte",
+   "gosta_de": [],
+   "motivos": []
+  },
+  {
+   "id": "ig-18109003340044032",
+   "n": 37,
+   "nicho": "ecommerce-dtc",
+   "formato": "carrossel",
+   "usuario": "casabeterraba",
+   "frase": "gosto, conta historia, gancho forte para a pessoa arrastar pro lado",
+   "gosta_de": [
+    "Fonte do título",
+    "Paleta",
+    "Capa",
+    "Ritmo entre lâminas"
+   ],
+   "motivos": []
+  },
+  {
+   "id": "ig-17930910528407429",
+   "n": 42,
+   "nicho": "fintech",
+   "formato": "carrossel",
+   "usuario": "thiago.nigro",
+   "frase": "gosto, tweet com história e pega emocional do dinheiro",
+   "gosta_de": [],
+   "motivos": []
+  },
+  {
+   "id": "ig-18095287592432466",
+   "n": 45,
+   "nicho": "marketing-agencias",
+   "formato": "carrossel",
+   "usuario": "postarpravender",
+   "frase": "gosto, design bonito, fonte bonita, talvez melhoraria texto maior mas esta muito bom",
+   "gosta_de": [
+    "Fonte do título",
+    "Tratamento da foto",
+    "Composição",
+    "Ritmo entre lâminas",
+    "Capa"
+   ],
+   "motivos": []
+  },
+  {
+   "id": "ig-18016986599869145",
+   "n": 49,
+   "nicho": "ecommerce-dtc",
+   "formato": "carrossel",
+   "usuario": "lojaintegrada",
+   "frase": "gosto bastante, gancho forte de curiosidade e imagens boas e fontes boas e historia boa",
+   "gosta_de": [
+    "Fonte do título",
+    "Par de fontes",
+    "Ritmo entre lâminas",
+    "Composição"
+   ],
+   "motivos": []
+  },
+  {
+   "id": "ig-18109230944287914",
+   "n": 54,
+   "nicho": "fintech",
+   "formato": "carrossel",
+   "usuario": "sairdovermelho",
+   "frase": "gosto, gancho bom, gatilho curiosidade, fotos boas",
+   "gosta_de": [],
+   "motivos": []
+  },
+  {
+   "id": "ig-17907172587506893",
+   "n": 57,
+   "nicho": "advocacia",
+   "formato": "carrossel",
+   "usuario": "rafagoncalvesoficial",
+   "frase": "gosto, conta historia com tweet com imagens ( sempre levar esse tipo de referencia para posts estilo tweet )",
+   "gosta_de": [],
+   "motivos": []
+  },
+  {
+   "id": "ig-17903188086577035",
+   "n": 63,
+   "nicho": "franquias",
+   "formato": "carrossel",
+   "usuario": "yazigi_oficial",
+   "frase": "gosto, varias imagens cool com uma frase no meio, bem jovem",
+   "gosta_de": [],
+   "motivos": []
+  },
+  {
+   "id": "ig-17908947279519810",
+   "n": 65,
+   "nicho": "energia-solar",
+   "formato": "carrossel",
+   "usuario": "portal_solar",
+   "frase": "gosto do design mas algo temporal o assunto, mas bom post",
+   "gosta_de": [],
+   "motivos": []
+  },
+  {
+   "id": "ig-18167724121412551",
+   "n": 70,
+   "nicho": "financas-pessoais",
+   "formato": "carrossel",
+   "usuario": "geracaoinvestidora_",
+   "frase": "gosto, passo a passo com imagens, melhoria essa fonte para uma mais cool  mas com alta taxa de salvamento",
+   "gosta_de": [],
+   "motivos": []
+  },
+  {
+   "id": "ig-17869910190643911",
+   "n": 78,
+   "nicho": "nutricao",
+   "formato": "imagem",
+   "usuario": "neyfelipef",
+   "frase": "gosto do estilo de caneta",
+   "gosta_de": [],
+   "motivos": []
+  },
+  {
+   "id": "ig-17903759124660502",
+   "n": 80,
+   "nicho": "pets",
+   "formato": "carrossel",
+   "usuario": "cambruzzifelipe",
+   "frase": "gosto, gancho forte da imagem inicial, historia boa com poucas frases",
+   "gosta_de": [],
+   "motivos": []
+  },
+  {
+   "id": "ig-17885783076486812",
+   "n": 83,
+   "nicho": "healthtech",
+   "formato": "carrossel",
+   "usuario": "angelini.psi",
+   "frase": "gosto desse estilo de tweet com foto atras",
+   "gosta_de": [],
+   "motivos": []
+  },
+  {
+   "id": "ig-17942634273087256",
+   "n": 86,
+   "nicho": "healthtech",
+   "formato": "carrossel",
+   "usuario": "angelini.psi",
+   "frase": "gosto, so tomar cuidado com muito texto mas cores bonitas",
+   "gosta_de": [],
+   "motivos": []
+  },
+  {
+   "id": "ig-17921448036224867",
+   "n": 88,
+   "nicho": "ia-dev",
+   "formato": "carrossel",
+   "usuario": "olhardigital",
+   "frase": "gosto, muito texto ent diminuiria mas conta algo interessante e com Imagens de alta qualidade",
+   "gosta_de": [],
+   "motivos": []
+  }
+ ]
+}

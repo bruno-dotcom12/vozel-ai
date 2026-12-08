@@ -1,0 +1,8 @@
+# HTTPS automático no domínio do .env (hoje <ip>.sslip.io; depois o domínio próprio, sem mudar nada aqui).
+{$DOMINIO} {
+	encode gzip
+	request_body {
+		max_size 3MB
+	}
+	reverse_proxy render:8080
+}

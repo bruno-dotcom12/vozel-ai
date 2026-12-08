@@ -1,0 +1,111 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+/node_modules
+/.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# testing
+/coverage
+
+# next.js
+/.next/
+/out/
+
+# production
+/build
+
+# misc
+.DS_Store
+*.pem
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# env files (can opt-in for committing if needed)
+.env*
+!.env.example
+
+# vercel
+.vercel
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+
+# armazenamento local (modo sem Supabase)
+/.data/
+
+# rascunhos visuais do brainstorming
+/.superpowers/
+
+# Material do Instagram das marcas, só para análise (não versionar)
+banca/instagram/
+# Imagens candidatas e rascunhos que não entram no deploy
+banca/arquivo-publico/
+
+# Maestri (canvas de agentes)
+.maestri/
+
+# Respostas brutas do formulário de validação (têm nome de pessoas; ficam só na máquina)
+validacao/dados/
+
+# Capturas da auditoria de UX: mostram fotos reais da conta de teste, ficam só na máquina.
+docs/pesquisa/capturas-ux/
+
+# teste Gemini x Claude (vídeos de terceiros, só local)
+/.teste-video/
+# testes de modelo da Rodada 9 (imagens de terceiros e respostas, só local)
+/.teste-gemini/
+/.teste-capa/
+/.teste-modelos/
+
+# vídeos da banca da Rodada 7 (fora do git)
+/video-teste/
+
+# Pacote do servidor de render (infra/render-vps/empacotar.sh)
+/infra/render-vps/build/
+
+# Ferramentas locais de agente (a skill instalada se recupera pelo skills-lock.json)
+/.agents/
+/.claude/skills/
+/.claude/worktrees/
+/.claude/settings.local.json
+
+# Fotos dos founders fictícios e capas da frente de qualidade (ficam no R2, fora do git)
+data/qualidade/founders-ficticios/fotos/
+
+# Rodada 10 (Prisma): teste de provedor das fotos do founder, rosto de pessoa real
+data/qualidade/r10/rosto/
+
+# R10: artes renderizadas da amostra e pasta cega da banca (grandes; refazem com os scripts)
+data/qualidade/r10/amostra/artes/
+data/qualidade/r10/banca/cega/
+data/qualidade/r10/amostra-*/artes/
+data/qualidade/r10/banca-*/cega/
+# Rodada 13: as artes da amostra e as capturas de capa ficam fora (grandes; as do /admin/notas estão no R2).
+data/qualidade/r13/*/artes/
+data/qualidade/r13/capas/
+data/qualidade/r16/gasto.json.trava
+data/qualidade/r16/gasto.json.*.tmp
+
+# Rodada 18: a amostra de 8 posts inclui a vaga da NOZ com o rosto da founder (autorizada pelo Bruno): só em disco, nunca no git.
+data/qualidade/r18/amostra/
+# R18 arte (Vitral): artes de antes e depois e folhas para o Bruno (a NOZ tem o rosto da founder, nada vai ao git)
+/data/qualidade/r18/arte/
+
+# R21/R22 (11/10/2026): worktrees, mídia de teste e MP3 licenciados ficam fora do git
+/.worktrees/
+/data/qualidade/r22/
+/docs/rodada-22-video/musicas/arquivos/
+/logs.err
+# R21 (validação): as amostras e galerias da rodada 21 (1,4 GB: artes, respostas guardadas, fotos congeladas) ficam só em disco; os scripts as refazem.
+data/qualidade/r21/

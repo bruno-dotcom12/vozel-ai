@@ -1,0 +1,537 @@
+{
+  "lista_de": "2026-10-11",
+  "validade_dias": 14,
+  "aviso": "Lista curada à mão a partir de blogs e ferramentas de terceiros (base nos EUA ou global, não é o ranking do Brasil). Só nome e artista: o vozel.ai não toca, não baixa e não distribui a música. Disponibilidade para cada conta a confirmar no app.",
+  "origem_documento": "docs/rodada-22-video/musicas-apps-semana-2026-10-11.md",
+  "faixas": [
+    {
+      "id": "m01",
+      "titulo": "Insomniac",
+      "artista": "Memo Boy",
+      "apps": [
+        "tiktok"
+      ],
+      "clima": [
+        "calmo",
+        "aconchegante"
+      ],
+      "energia": 1,
+      "uso_empresa": "comercial",
+      "origem": "faixa",
+      "secao": "A",
+      "fonte": "SocialPilot, TikTok trends, 25/09 a 10/10/2026",
+      "url_som": {
+        "tiktok": "https://www.tiktok.com/music/Insomniac-6950942462173186049"
+      }
+    },
+    {
+      "id": "m02",
+      "titulo": "Spooky, Scary Skeletons (House VIP Remix)",
+      "artista": "Crystal Knives & Lex Allen",
+      "apps": [
+        "tiktok"
+      ],
+      "clima": [
+        "animado",
+        "sombrio"
+      ],
+      "energia": 4,
+      "uso_empresa": "comercial",
+      "origem": "faixa",
+      "secao": "A",
+      "fonte": "SocialPilot, TikTok trends, 25/09 a 10/10/2026",
+      "url_som": {
+        "tiktok": "https://www.tiktok.com/music/Spooky-Scary-Skeletons-House-VIP-Remix-7268430678977579009"
+      }
+    },
+    {
+      "id": "m03",
+      "titulo": "Sweetly",
+      "artista": "jkl",
+      "apps": [
+        "instagram"
+      ],
+      "clima": [],
+      "energia": null,
+      "uso_empresa": "comercial",
+      "origem": "faixa",
+      "secao": "A",
+      "fonte": "SocialPilot, Instagram Reels trends, 15/09 a 10/10/2026",
+      "observacao": "Alternativa segura para empresa, fora da lista de alta da semana.",
+      "url_som": {}
+    },
+    {
+      "id": "m04",
+      "titulo": "Love",
+      "artista": "The Something Specials, Taylor Olin",
+      "apps": [
+        "instagram"
+      ],
+      "clima": [],
+      "energia": null,
+      "uso_empresa": "comercial",
+      "origem": "faixa",
+      "secao": "A",
+      "fonte": "SocialPilot, Instagram Reels trends, 15/09 a 10/10/2026",
+      "observacao": "Alternativa segura para empresa, fora da lista de alta da semana.",
+      "url_som": {}
+    },
+    {
+      "id": "m05",
+      "titulo": "Love Story",
+      "artista": "ViOLiNiA Zhanna Stelmakh",
+      "apps": [
+        "instagram"
+      ],
+      "clima": [],
+      "energia": null,
+      "uso_empresa": "comercial",
+      "origem": "faixa",
+      "secao": "A",
+      "fonte": "SocialPilot, Instagram Reels trends, 15/09 a 10/10/2026",
+      "observacao": "Alternativa segura para empresa, fora da lista de alta da semana.",
+      "url_som": {}
+    },
+    {
+      "id": "m06",
+      "titulo": "Summer Vibes",
+      "artista": "Past Day",
+      "apps": [
+        "instagram"
+      ],
+      "clima": [],
+      "energia": null,
+      "uso_empresa": "comercial",
+      "origem": "faixa",
+      "secao": "A",
+      "fonte": "SocialPilot, Instagram Reels trends, 15/09 a 10/10/2026",
+      "observacao": "Alternativa segura para empresa, fora da lista de alta da semana.",
+      "url_som": {
+        "instagram": "https://www.instagram.com/reels/audio/3224555394493285/"
+      }
+    },
+    {
+      "id": "m07",
+      "titulo": "FREAKED OUT",
+      "artista": "Fat Papi & prodshushy",
+      "apps": [
+        "instagram"
+      ],
+      "clima": [],
+      "energia": null,
+      "uso_empresa": "comercial",
+      "origem": "faixa",
+      "secao": "A",
+      "fonte": "SocialPilot, Instagram Reels trends, 15/09 a 10/10/2026",
+      "observacao": "Alternativa segura para empresa, fora da lista de alta da semana.",
+      "url_som": {}
+    },
+    {
+      "id": "m08",
+      "titulo": "Please Keep Me in Your Thoughts",
+      "artista": "Áudio original · @lindseyelliottrealtor",
+      "apps": [
+        "instagram"
+      ],
+      "clima": [
+        "divertido"
+      ],
+      "energia": 3,
+      "uso_empresa": "comercial",
+      "origem": "audio_original",
+      "secao": "A",
+      "fonte": "CreatorDB 07/10/2026 e SocialPilot até 10/10/2026",
+      "observacao": "Áudio original: a maioria serve a empresa, este em particular não foi confirmado.",
+      "url_som": {
+        "instagram": "https://www.instagram.com/reels/audio/28090396370590374/"
+      }
+    },
+    {
+      "id": "m09",
+      "titulo": "The Process",
+      "artista": "Áudio original · @its_drfarah",
+      "apps": [
+        "instagram"
+      ],
+      "clima": [
+        "calmo"
+      ],
+      "energia": 2,
+      "uso_empresa": "comercial",
+      "origem": "audio_original",
+      "secao": "A",
+      "fonte": "CreatorDB 07/10/2026 e SocialPilot até 10/10/2026",
+      "observacao": "Áudio original: a maioria serve a empresa, este em particular não foi confirmado.",
+      "url_som": {
+        "instagram": "https://www.instagram.com/reels/audio/27554386410835342/"
+      }
+    },
+    {
+      "id": "m10",
+      "titulo": "Gossip Girl's Fall",
+      "artista": "Áudio original · @aineelyaa",
+      "apps": [
+        "instagram"
+      ],
+      "clima": [
+        "elegante"
+      ],
+      "energia": 3,
+      "uso_empresa": "comercial",
+      "origem": "audio_original",
+      "secao": "A",
+      "fonte": "CreatorDB 07/10/2026 e SocialPilot até 10/10/2026",
+      "observacao": "Áudio original: a maioria serve a empresa, este em particular não foi confirmado.",
+      "url_som": {
+        "instagram": "https://www.instagram.com/reels/audio/1956905171929909/"
+      }
+    },
+    {
+      "id": "m11",
+      "titulo": "Two Fishes",
+      "artista": "Corbin Mims",
+      "apps": [
+        "tiktok"
+      ],
+      "clima": [
+        "divertido",
+        "calmo"
+      ],
+      "energia": 1,
+      "uso_empresa": "nao_confirmada",
+      "origem": "som_de_meme",
+      "secao": "A",
+      "fonte": "New Engen, October 2026 TikTok Trends, 30/09/2026",
+      "observacao": "Som de reality: uso comercial não confirmado.",
+      "url_som": {}
+    },
+    {
+      "id": "m12",
+      "titulo": "Patient Zero",
+      "artista": "Taylor Swift",
+      "apps": [
+        "instagram",
+        "tiktok"
+      ],
+      "clima": [
+        "dramatico"
+      ],
+      "energia": 3,
+      "uso_empresa": "restrita",
+      "origem": "faixa",
+      "secao": "B1",
+      "fonte": "CreatorDB 07/10/2026, SocialPilot até 10/10/2026, New Engen 30/09/2026",
+      "url_som": {
+        "instagram": "https://www.instagram.com/reels/audio/1408221234024254/"
+      }
+    },
+    {
+      "id": "m13",
+      "titulo": "Upside Down",
+      "artista": "Diana Ross",
+      "apps": [
+        "instagram"
+      ],
+      "clima": [
+        "divertido",
+        "animado"
+      ],
+      "energia": 5,
+      "uso_empresa": "restrita",
+      "origem": "faixa",
+      "secao": "B1",
+      "fonte": "CreatorDB 07/10/2026, SocialPilot, SocialBee 23/09/2026",
+      "url_som": {
+        "instagram": "https://www.instagram.com/reels/audio/2006821089449485/"
+      }
+    },
+    {
+      "id": "m14",
+      "titulo": "Funkytown",
+      "artista": "Lipps Inc.",
+      "apps": [
+        "instagram"
+      ],
+      "clima": [
+        "animado",
+        "nostalgico"
+      ],
+      "energia": 5,
+      "uso_empresa": "restrita",
+      "origem": "faixa",
+      "secao": "B1",
+      "fonte": "CreatorDB 07/10/2026, SocialPilot, SocialBee 29/09/2026",
+      "url_som": {
+        "instagram": "https://www.instagram.com/reels/audio/2165992323727548/"
+      }
+    },
+    {
+      "id": "m15",
+      "titulo": "Nicole Kidman",
+      "artista": "ADÉLA",
+      "apps": [
+        "instagram"
+      ],
+      "clima": [
+        "confiante",
+        "divertido"
+      ],
+      "energia": 4,
+      "uso_empresa": "nao_confirmada",
+      "origem": "faixa",
+      "secao": "B2",
+      "fonte": "CreatorDB 07/10/2026, SocialPilot, SocialBee 18/09/2026",
+      "url_som": {
+        "instagram": "https://www.instagram.com/reels/audio/887898060786981/"
+      }
+    },
+    {
+      "id": "m16",
+      "titulo": "Someday We Will Dream About Today",
+      "artista": "The Sways",
+      "apps": [
+        "instagram"
+      ],
+      "clima": [
+        "inspirador",
+        "calmo"
+      ],
+      "energia": 2,
+      "uso_empresa": "nao_confirmada",
+      "origem": "faixa",
+      "secao": "B2",
+      "fonte": "CreatorDB 07/10/2026 e SocialPilot até 10/10/2026",
+      "url_som": {
+        "instagram": "https://www.instagram.com/reels/audio/1935055823927858/"
+      }
+    },
+    {
+      "id": "m17",
+      "titulo": "Autumn Colors",
+      "artista": "LuLuMusic",
+      "apps": [
+        "instagram"
+      ],
+      "clima": [
+        "calmo",
+        "aconchegante"
+      ],
+      "energia": 1,
+      "uso_empresa": "nao_confirmada",
+      "origem": "faixa",
+      "secao": "B2",
+      "fonte": "CreatorDB 07/10/2026 e SocialPilot até 10/10/2026",
+      "url_som": {
+        "instagram": "https://www.instagram.com/reels/audio/812753228169577/"
+      }
+    },
+    {
+      "id": "m18",
+      "titulo": "Pure",
+      "artista": "Sienna Spiro",
+      "apps": [
+        "instagram"
+      ],
+      "clima": [
+        "calmo",
+        "sonhador"
+      ],
+      "energia": 1,
+      "uso_empresa": "nao_confirmada",
+      "origem": "faixa",
+      "secao": "B2",
+      "fonte": "CreatorDB 07/10/2026 e SocialPilot até 10/10/2026",
+      "url_som": {
+        "instagram": "https://www.instagram.com/reels/audio/1880208132650544/"
+      }
+    },
+    {
+      "id": "m19",
+      "titulo": "La La La (Gilmore Girls Theme)",
+      "artista": "Carole King",
+      "apps": [
+        "instagram"
+      ],
+      "clima": [
+        "aconchegante",
+        "nostalgico"
+      ],
+      "energia": 3,
+      "uso_empresa": "nao_confirmada",
+      "origem": "faixa",
+      "secao": "B2",
+      "fonte": "CreatorDB 07/10/2026, SocialPilot, SocialBee 29/09/2026",
+      "url_som": {}
+    },
+    {
+      "id": "m20",
+      "titulo": "About You",
+      "artista": "The 1975",
+      "apps": [
+        "instagram"
+      ],
+      "clima": [
+        "sonhador",
+        "nostalgico"
+      ],
+      "energia": 2,
+      "uso_empresa": "nao_confirmada",
+      "origem": "faixa",
+      "secao": "B2",
+      "fonte": "SocialBee, 07/10/2026 (uma só fonte)",
+      "url_som": {}
+    },
+    {
+      "id": "m21",
+      "titulo": "Hello October",
+      "artista": "Sugar Lime Blue",
+      "apps": [
+        "instagram"
+      ],
+      "clima": [],
+      "energia": null,
+      "uso_empresa": "nao_confirmada",
+      "origem": "faixa",
+      "secao": "B2",
+      "fonte": "CreatorDB 07/10/2026 (uma só fonte)",
+      "url_som": {
+        "instagram": "https://www.instagram.com/reels/audio/767547983717133/"
+      }
+    },
+    {
+      "id": "m22",
+      "titulo": "Ramalama (Bang Bang)",
+      "artista": "Róisín Murphy",
+      "apps": [
+        "tiktok"
+      ],
+      "clima": [
+        "dramatico"
+      ],
+      "energia": 4,
+      "uso_empresa": "nao_confirmada",
+      "origem": "faixa",
+      "secao": "B3",
+      "fonte": "New Engen 30/09/2026 e SocialPilot TikTok até 10/10/2026",
+      "url_som": {
+        "tiktok": "https://www.tiktok.com/music/Ramalama-Bang-Bang-6919100601457215489"
+      }
+    },
+    {
+      "id": "m23",
+      "titulo": "we fell in love in october",
+      "artista": "girl in red",
+      "apps": [
+        "tiktok"
+      ],
+      "clima": [
+        "aconchegante",
+        "nostalgico"
+      ],
+      "energia": 2,
+      "uso_empresa": "nao_confirmada",
+      "origem": "faixa",
+      "secao": "B3",
+      "fonte": "SocialPilot TikTok até 10/10/2026",
+      "url_som": {
+        "tiktok": "https://www.tiktok.com/music/we-fell-in-love-in-october-6711980022204205826"
+      }
+    },
+    {
+      "id": "m24",
+      "titulo": "Be OK",
+      "artista": "Ingrid Michaelson",
+      "apps": [
+        "tiktok"
+      ],
+      "clima": [
+        "emotivo"
+      ],
+      "energia": 3,
+      "uso_empresa": "nao_confirmada",
+      "origem": "faixa",
+      "secao": "B3",
+      "fonte": "New Engen, 30/09/2026",
+      "url_som": {
+        "tiktok": "https://www.tiktok.com/music/Be-OK-6919908743442368513"
+      }
+    },
+    {
+      "id": "m25",
+      "titulo": "Bow Bow Bow",
+      "artista": "Zeddy Will",
+      "apps": [
+        "tiktok"
+      ],
+      "clima": [
+        "animado",
+        "divertido"
+      ],
+      "energia": 5,
+      "uso_empresa": "nao_confirmada",
+      "origem": "faixa",
+      "secao": "B3",
+      "fonte": "SocialPilot TikTok até 10/10/2026",
+      "url_som": {
+        "tiktok": "https://www.tiktok.com/music/Bow-Bow-Bow-7683550930130257937"
+      }
+    },
+    {
+      "id": "m26",
+      "titulo": "DIP ON EM",
+      "artista": "SouthMemphisHypeman",
+      "apps": [
+        "tiktok"
+      ],
+      "clima": [
+        "animado",
+        "confiante"
+      ],
+      "energia": 5,
+      "uso_empresa": "nao_confirmada",
+      "origem": "faixa",
+      "secao": "B3",
+      "fonte": "SocialPilot TikTok até 10/10/2026",
+      "url_som": {
+        "tiktok": "https://www.tiktok.com/music/DIP-ON-EM-7585687637122631696"
+      }
+    },
+    {
+      "id": "m27",
+      "titulo": "white rabbit's bells",
+      "artista": "Tomb Gazer",
+      "apps": [
+        "tiktok"
+      ],
+      "clima": [
+        "sombrio",
+        "calmo"
+      ],
+      "energia": 1,
+      "uso_empresa": "nao_confirmada",
+      "origem": "faixa",
+      "secao": "B3",
+      "fonte": "SocialPilot TikTok até 10/10/2026",
+      "url_som": {}
+    },
+    {
+      "id": "m28",
+      "titulo": "Stop the Wedding!",
+      "artista": "Ashe",
+      "apps": [
+        "instagram",
+        "tiktok"
+      ],
+      "clima": [],
+      "energia": null,
+      "uso_empresa": "nao_confirmada",
+      "origem": "faixa",
+      "secao": "B3",
+      "fonte": "CreatorDB 07/10/2026 e New Engen 30/09/2026",
+      "url_som": {
+        "instagram": "https://www.instagram.com/reels/audio/1011819495100398/"
+      }
+    }
+  ],
+  "aviso_url_som": "url_som: página OFICIAL do som por app (tiktok.com/music/... ou instagram.com/reels/audio/...). Preencher só com link conferido; vazio, a tela não mostra o botão."
+}

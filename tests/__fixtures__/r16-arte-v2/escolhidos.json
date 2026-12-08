@@ -1,0 +1,600 @@
+{
+ "escolhidos": [
+  {
+   "id": "r16-0f72c3c041",
+   "tela_r13": 15,
+   "r13": "r13-dd6177f5c8",
+   "r14": "r14-09bcc4f105",
+   "r15": "r15c-3e2d38fe88",
+   "nicho": "pets",
+   "formato": "carrossel",
+   "fio": false,
+   "layout": "foto-metade",
+   "viral": "18098777996007970",
+   "origem_caso": {
+    "memoria_id": "pets-m2",
+    "trecho": "O Thor, um labrador, mordeu de leve outro cachorro no terceiro dia. Todo mundo queria tirar ele. Eu fiquei olhando e vi que ele só se estressava com a brincadeira agitada no calor. Mudei ele pra um grupo menor, com pausa antes do meio-dia. Nunca mais mordeu ninguém. Hoje é o mascote."
+   },
+   "gancho": "Todo tutor pergunta no portão: \"mas vai ter briga?\"",
+   "arquetipo": "cena_do_grupo",
+   "avaliacao": {
+    "nota": 72,
+    "criterios": {
+     "gancho": 25,
+     "compartilhavel": 10,
+     "utilidade": 8,
+     "historia": 8,
+     "imagem": 12,
+     "voz": 4,
+     "chamada": 5
+    },
+    "descontos": [
+     {
+      "criterio": "compartilhavel",
+      "pontos": 10,
+      "motivo": "Lâmina 5: o final com o Thor virando mascote é simpático, mas não tem humor nem emoção forte o bastante para alguém mandar a outra pessoa. Lâmina 1: o medo vem só como pergunta no portão; falta o pensamento por dentro (deixar o bichinho onde não vejo) e o que o tutor perde, que só aparece na legenda."
+     },
+     {
+      "criterio": "utilidade",
+      "pontos": 7,
+      "motivo": "Lâmina 6 e a lâmina 5 empurram a avaliação da creche; o conteúdo pende para folheto da própria creche, e a lista de perguntas fica enterrada."
+     },
+     {
+      "criterio": "historia",
+      "pontos": 5,
+      "motivo": "Lâmina 4: a causa vem em duas frases juntas (bagunça no calor e grupo menor com pausa) e na 3 aparece 'se estressava' sem mostrar a mordida ligada ao calor com clareza; soa explicação, não gente falando. Lâminas 4 e 5 trazem duas ideias cada: a lâmina 5 mistura final do Thor, pergunta e lista de três itens na arte."
+     },
+     {
+      "criterio": "historia",
+      "pontos": 2,
+      "motivo": "O corpo passa do teto (15 palavras em prosa, 25 em lista) na lâmina 6 (27 palavras): divida a lâmina em vez de encher."
+     },
+     {
+      "criterio": "imagem",
+      "pontos": 3,
+      "motivo": "O avaliador tirou pontos sem dizer o motivo."
+     },
+     {
+      "criterio": "voz",
+      "pontos": 1,
+      "motivo": "\"Antes de escolher creche, pergunte: quantos cachorros ficam com cada pessoa?\" e \"Seu medo é briga?\" soam como aula e título de folheto, e a lâmina 4 explica tudo como relatório."
+     }
+    ],
+    "zerado": false,
+    "portao": [
+     {
+      "regra": "texto_confuso",
+      "motivo": "\"Eu fiquei olhando e vi que a bagunça no calor era o problema\": quem é esse 'eu' nunca é dito nas lâminas (dono da creche?). Lâmina 5: \"Antes de escolher creche, pergunte: quantos cachorros ficam com cada pessoa?\" abre um conselho de escolha de creche que a história do calor e do Thor não preparou."
+     }
+    ],
+    "voltas": 0,
+    "aviso": "Nota 72 de 100. Não sai como está: \"Eu fiquei olhando e vi que a bagunça no calor era o problema\": quem é esse 'eu' nunca é dito nas lâminas (dono da creche?). Lâmina 5: \"Antes de escolher creche, pergunte: quantos cachorros ficam com cada pessoa?\" abre um conselho de escolha de creche que a história do calor e do Thor não preparou. O que ficou fraco: mandaria para alguém (Lâmina 5: o final com o Thor virando mascote é simpático, mas não tem humor nem emoção forte o bastante para alguém mandar a outra pessoa. Lâmina 1: o medo vem só como pergunta no portão; falta o pensamento por dentro (deixar o bichinho onde não vejo) e o que o tutor perde, que só aparece na legenda); salvaria (Lâmina 6 e a lâmina 5 empurram a avaliação da creche; o conteúdo pende para folheto da própria creche, e a lista de perguntas fica enterrada); história (Lâmina 4: a causa vem em duas frases juntas (bagunça no calor e grupo menor com pausa) e na 3 aparece 'se estressava' sem mostrar a mordida ligada ao calor com clareza; soa explicação, não gente falando. Lâminas 4 e 5 trazem duas ideias cada: a lâmina 5 mistura final do Thor, pergunta e lista de três itens na arte)."
+   }
+  },
+  {
+   "id": "r16-9cdb020e02",
+   "tela_r13": 13,
+   "r13": "r13-fac11b2b6a",
+   "formato_antes": "imagem-unica",
+   "r14": "r14-5121f4d56c",
+   "r15": "r15c-8d88157062",
+   "nicho": "fitness",
+   "formato": "carrossel",
+   "fio": false,
+   "layout": "foto-cheia",
+   "viral": "18150320602548178",
+   "origem_caso": {
+    "memoria_id": "fitness-m1",
+    "trecho": "A dona Lourdes, 58 anos, estava quase desistindo da academia onde eu trabalhava. Fiquei 40 minutos ensinando só ela a levantar de uma cadeira com controle. Ela chorou, fazia 2 anos que não levantava do sofá sem apoio. Naquela noite decidi abrir o meu espaço."
+   },
+   "gancho": "Terceiro mês de academia: você para de ir e se culpa",
+   "arquetipo": "cena_do_grupo",
+   "avaliacao": {
+    "nota": 71,
+    "criterios": {
+     "gancho": 13,
+     "compartilhavel": 20,
+     "utilidade": 8,
+     "historia": 10,
+     "imagem": 11,
+     "voz": 4,
+     "chamada": 5
+    },
+    "descontos": [
+     {
+      "criterio": "gancho",
+      "pontos": 12,
+      "motivo": "A capa \"Terceiro mês de academia: você para de ir e se culpa\" descreve o problema como título e aponta o dedo para o leitor, sem tensão nem cena."
+     },
+     {
+      "criterio": "utilidade",
+      "pontos": 7,
+      "motivo": "Não há lista, passos nem frase pronta para guardar; a lâmina 4 só conta o que foi feito com a Lourdes."
+     },
+     {
+      "criterio": "historia",
+      "pontos": 5,
+      "motivo": "A lâmina 6 \"Ninguém mostrou o básico a ela\" solta uma tese e a lâmina 7 pula para o anúncio sem ligar a cadeira ao treino. A lâmina 6 dá a causa como \"ninguém mostrou o básico\" enquanto a 2 e a 3 davam vergonha e idade; e não explica por que levantar da cadeira resolveu a vergonha."
+     },
+     {
+      "criterio": "imagem",
+      "pontos": 4,
+      "motivo": "Só as lâminas 2 e 3 têm grifo; capa e lâmina 5 (\"2 anos\") ficam sem destaque."
+     },
+     {
+      "criterio": "voz",
+      "pontos": 1,
+      "motivo": "\"Ela saía da academia achando que o problema era seu corpo.\""
+     }
+    ],
+    "zerado": false,
+    "portao": [
+     {
+      "regra": "texto_confuso",
+      "motivo": "Na lâmina 4 \"Eu parei com ela\" aparece sem dizer quem é o \"eu\" (instrutor) nas lâminas, e a lâmina 7 \"Passo Firme\" surge sem apresentação. Há duas causas: \"com vergonha de perguntar\" / \"Já passei da idade\" e depois \"Ninguém mostrou o básico a ela\"."
+     },
+     {
+      "regra": "texto_confuso",
+      "motivo": "As lâminas dão mais de uma causa («vergonha de perguntar e achar que passou da idade» e «ninguém mostrou o básico a ela»): fique com a do fio e tire a outra."
+     }
+    ],
+    "voltas": 0,
+    "aviso": "Nota 71 de 100. Não sai como está: Na lâmina 4 \"Eu parei com ela\" aparece sem dizer quem é o \"eu\" (instrutor) nas lâminas, e a lâmina 7 \"Passo Firme\" surge sem apresentação. Há duas causas: \"com vergonha de perguntar\" / \"Já passei da idade\" e depois \"Ninguém mostrou o básico a ela\"; As lâminas dão mais de uma causa («vergonha de perguntar e achar que passou da idade» e «ninguém mostrou o básico a ela»): fique com a do fio e tire a outra. O que ficou fraco: gancho (A capa \"Terceiro mês de academia: você para de ir e se culpa\" descreve o problema como título e aponta o dedo para o leitor, sem tensão nem cena); salvaria (Não há lista, passos nem frase pronta para guardar; a lâmina 4 só conta o que foi feito com a Lourdes); história (A lâmina 6 \"Ninguém mostrou o básico a ela\" solta uma tese e a lâmina 7 pula para o anúncio sem ligar a cadeira ao treino. A lâmina 6 dá a causa como \"ninguém mostrou o básico\" enquanto a 2 e a 3 davam vergonha e idade; e não explica por que levantar da cadeira resolveu a vergonha)."
+   }
+  },
+  {
+   "id": "r16-29aeab0876",
+   "tela_r13": 7,
+   "r13": "r13-7db846401d",
+   "r14": "r14-852a4ee421",
+   "r15": "r15c-0399bef64d",
+   "nicho": "ecommerce-dtc",
+   "formato": "carrossel",
+   "fio": false,
+   "layout": "sem viral",
+   "viral": null,
+   "origem_caso": {
+    "memoria_id": "ecommerce-dtc-m5",
+    "trecho": "O Seu Nelson, de Caxias, comprou um kit de presente pro filho que mora em Curitiba e nunca tinha tomado mate. O filho me escreveu no WhatsApp perguntando por que a erva queimava na boca. Era água fervendo. Expliquei os 75 graus. Três semanas depois ele assinou a mensal."
+   },
+   "gancho": "75 graus separam quem ama chimarrão de quem desistiu dele",
+   "arquetipo": "numero",
+   "avaliacao": {
+    "nota": 45,
+    "criterios": {
+     "gancho": 6,
+     "compartilhavel": 10,
+     "utilidade": 5,
+     "historia": 7,
+     "imagem": 11,
+     "voz": 3,
+     "chamada": 3
+    },
+    "descontos": [
+     {
+      "criterio": "gancho",
+      "pontos": 19,
+      "motivo": "Capa \"75 graus separam quem ama chimarrão de quem desistiu dele\" soa como slogan e abstração; o número não diz o que mede e a dor não aparece. Quem não conhece a marca não entende o que são 75 graus na capa nem sente a dor; só vira cena na lâmina 3."
+     },
+     {
+      "criterio": "compartilhavel",
+      "pontos": 10,
+      "motivo": "A cena é simpática, mas sem emoção nem humor forte para alguém mandar a outra pessoa. Lâmina 3 só cita a pergunta do filho (\"Por que a erva queima a minha boca?\"); não diz o que ele pensa nem o que perde com a decepção."
+     },
+     {
+      "criterio": "utilidade",
+      "pontos": 10,
+      "motivo": "A lista da lâmina 7 existe só na arte e o texto da lâmina mistura passos com explicação; os passos não estão claros e prontos para copiar. Termina em venda (\"assinou a mensal\") e o caso parece prova de produto, mais anúncio do que conteúdo para seguir."
+     },
+     {
+      "criterio": "historia",
+      "pontos": 7,
+      "motivo": "A lâmina 7 mistura a explicação com a lista, e a lâmina 8 pula de \"Três semanas depois\" para a chamada sem mostrar a virada. A causa (lâmina 6) é só uma frase seca e a virada falta: de explicar os 75 graus a \"assinou a mensal\" não se vê o que ele fez nem a mudança."
+     },
+     {
+      "criterio": "historia",
+      "pontos": 1,
+      "motivo": "O corpo passa do teto (15 palavras em prosa, 25 em lista) na lâmina 8 (21 palavras): divida a lâmina em vez de encher."
+     },
+     {
+      "criterio": "imagem",
+      "pontos": 4,
+      "motivo": "Pelas descrições, as imagens são cenas caseiras sem pessoas de frente e com várias linhas de texto, mais próximas de modelo genérico que de perfil grande."
+     },
+     {
+      "criterio": "voz",
+      "pontos": 2,
+      "motivo": "\"Água fervendo queima a erva e a língua, e o mate sai amargo e agressivo.\" soa como frase montada de explicação. \"Expliquei os 75 graus: bolhinhas no fundo da chaleira, antes de ferver\" explica tudo como relatório e deixa a lâmina cortada no meio."
+     },
+     {
+      "criterio": "chamada",
+      "pontos": 2,
+      "motivo": "O convite \"me chama no direct que eu te digo por qual kit começar\" nasce da história, mas a lâmina 8 está cheia e o motivo é genérico."
+     }
+    ],
+    "zerado": false,
+    "portao": [
+     {
+      "regra": "voz_ia",
+      "motivo": "\"Água fervendo queima a erva e a língua, e o mate sai amargo e agressivo.\" soa como frase montada de explicação. \"Expliquei os 75 graus: bolhinhas no fundo da chaleira, antes de ferver\" explica tudo como relatório e deixa a lâmina cortada no meio."
+     },
+     {
+      "regra": "texto_confuso",
+      "motivo": "\"Perguntei como ele esquentou a água\": o \"eu\" nunca diz quem é, e a capa traz \"75 graus\" sem dizer que é a temperatura da água. Em \"Pensou que era coisa de gaúcho e quase largou o mate\" abre-se uma segunda causa (preconceito), além da água fervendo, e o pai, Seu Nelson, vira outro personagem."
+     }
+    ],
+    "voltas": 0,
+    "aviso": "Nota 45 de 100. Não sai como está: \"Água fervendo queima a erva e a língua, e o mate sai amargo e agressivo.\" soa como frase montada de explicação. \"Expliquei os 75 graus: bolhinhas no fundo da chaleira, antes de ferver\" explica tudo como relatório e deixa a lâmina cortada no meio; \"Perguntei como ele esquentou a água\": o \"eu\" nunca diz quem é, e a capa traz \"75 graus\" sem dizer que é a temperatura da água. Em \"Pensou que era coisa de gaúcho e quase largou o mate\" abre-se uma segunda causa (preconceito), além da água fervendo, e o pai, Seu Nelson, vira outro personagem. O que ficou fraco: gancho (Capa \"75 graus separam quem ama chimarrão de quem desistiu dele\" soa como slogan e abstração; o número não diz o que mede e a dor não aparece. Quem não conhece a marca não entende o que são 75 graus na capa nem sente a dor; só vira cena na lâmina 3); mandaria para alguém (A cena é simpática, mas sem emoção nem humor forte para alguém mandar a outra pessoa. Lâmina 3 só cita a pergunta do filho (\"Por que a erva queima a minha boca?\"); não diz o que ele pensa nem o que perde com a decepção); salvaria (A lista da lâmina 7 existe só na arte e o texto da lâmina mistura passos com explicação; os passos não estão claros e prontos para copiar. Termina em venda (\"assinou a mensal\") e o caso parece prova de produto, mais anúncio do que conteúdo para seguir)."
+   }
+  },
+  {
+   "id": "r16-f6aee9dec6",
+   "tela_r13": 20,
+   "r13": "r13-20f1cd1608",
+   "r14": "r14-7f562f2394",
+   "r15": "r15c-325928efe3",
+   "nicho": "imobiliario",
+   "formato": "carrossel",
+   "fio": false,
+   "layout": "sem viral",
+   "viral": null,
+   "origem_caso": {
+    "memoria_id": "imobiliario-m2",
+    "trecho": "Em 2019 achei uma penhora na matrícula de um apartamento que minha cliente já queria fechar. Ela ficou brava comigo na hora. Três meses depois comprou outro, com papel limpo, e agradeceu. Hoje me indica pra todo mundo."
+   },
+   "gancho": "Primeira visita, varanda linda, e o corretor já pergunta: fecha hoje?",
+   "arquetipo": "cena_do_grupo",
+   "avaliacao": {
+    "nota": 60,
+    "criterios": {
+     "gancho": 13,
+     "compartilhavel": 10,
+     "utilidade": 10,
+     "historia": 10,
+     "imagem": 11,
+     "voz": 3,
+     "chamada": 3
+    },
+    "descontos": [
+     {
+      "criterio": "gancho",
+      "pontos": 12,
+      "motivo": "A capa fala de um corretor que pergunta 'fecha hoje?', mas não deixa sentir o medo de perder dinheiro; a dor só aparece na lâmina 5 e 6. A frase mais forte, 'Anos de economia presos numa dívida alheia', está enterrada na arte da lâmina 6, e a capa não a usa nem fecha com ela."
+     },
+     {
+      "criterio": "compartilhavel",
+      "pontos": 10,
+      "motivo": "A emoção é morna: a lâmina 6 tem a cliente brava, mas falta uma fala ou um exagero que faça alguém mostrar o post a outra pessoa. Na lâmina 6, 'É esse, não posso perder' mostra o pensamento dela, mas não diz o que ela perde nem o que sentiu na hora; a corretora só conta que ela ficou brava."
+     },
+     {
+      "criterio": "utilidade",
+      "pontos": 5,
+      "motivo": "Os passos da lâmina 7 ('Peça a matrícula atualizada; Procure dívida registrada') são conselhos soltos e não dizem onde pedir a certidão nem o que procurar no papel."
+     },
+     {
+      "criterio": "historia",
+      "pontos": 5,
+      "motivo": "A lâmina 3 dá a matrícula como 'passo 1' e a 7 volta a listar passos, o que quebra a história; a lâmina 5 explica penhora em tom de aula antes de a lâmina 6 voltar à cena. A lâmina 5 ('Penhora é dívida do dono. Se eu compro, posso herdar essa briga...') explica o mecanismo em tom de manual, e o vendedor que escondeu a penhora fica sem explicação."
+     },
+     {
+      "criterio": "imagem",
+      "pontos": 4,
+      "motivo": "A lâmina 5 mostra chaves numa porta de prédio velho, que não é a penhora, e a 4 mostra duas mulheres numa mesa, sem o documento que o texto cita."
+     },
+     {
+      "criterio": "voz",
+      "pontos": 2,
+      "motivo": "\"É a certidão do cartório que diz quem é o dono e que dívidas estão presas no imóvel.\" \"Penhora é dívida do dono\" e \"Peça a matrícula atualizada; Procure dívida registrada; Só então fale em proposta\" funcionam como definição de aula e lista de dicas."
+     },
+     {
+      "criterio": "chamada",
+      "pontos": 2,
+      "motivo": "A lâmina 8 só pede o direct sem ligar à cena da cliente; 'mandar para alguém que vai visitar um apê' ficou só na legenda."
+     }
+    ],
+    "zerado": false,
+    "portao": [
+     {
+      "regra": "voz_ia",
+      "motivo": "\"É a certidão do cartório que diz quem é o dono e que dívidas estão presas no imóvel.\" \"Penhora é dívida do dono\" e \"Peça a matrícula atualizada; Procure dívida registrada; Só então fale em proposta\" funcionam como definição de aula e lista de dicas."
+     },
+     {
+      "regra": "texto_confuso",
+      "motivo": "A lâmina 1 diz 'o corretor já pergunta: fecha hoje?', e fica confuso se esse corretor é quem narra ou outro; e quem conta não diz que é corretora antes da lâmina 3. O post tem dois fios: a lâmina 7 troca a história pela lista de passos, e 'Três meses depois ela comprou outro' traz um segundo caso; o vendedor e o corretor da capa se misturam."
+     },
+     {
+      "regra": "texto_confuso",
+      "motivo": "As lâminas dão mais de uma causa («O vendedor não mencionou a penhora, uma dívida do dono na Justiça presa ao imóvel» e «A cliente tinha pressa por medo de que alguém fechasse antes dela»): fique com a do fio e tire a outra."
+     }
+    ],
+    "voltas": 0,
+    "aviso": "Nota 60 de 100. Não sai como está: \"É a certidão do cartório que diz quem é o dono e que dívidas estão presas no imóvel.\" \"Penhora é dívida do dono\" e \"Peça a matrícula atualizada; Procure dívida registrada; Só então fale em proposta\" funcionam como definição de aula e lista de dicas; A lâmina 1 diz 'o corretor já pergunta: fecha hoje?', e fica confuso se esse corretor é quem narra ou outro; e quem conta não diz que é corretora antes da lâmina 3. O post tem dois fios: a lâmina 7 troca a história pela lista de passos, e 'Três meses depois ela comprou outro' traz um segundo caso; o vendedor e o corretor da capa se misturam; As lâminas dão mais de uma causa («O vendedor não mencionou a penhora, uma dívida do dono na Justiça presa ao imóvel» e «A cliente tinha pressa por medo de que alguém fechasse antes dela»): fique com a do fio e tire a outra. O que ficou fraco: gancho (A capa fala de um corretor que pergunta 'fecha hoje?', mas não deixa sentir o medo de perder dinheiro; a dor só aparece na lâmina 5 e 6. A frase mais forte, 'Anos de economia presos numa dívida alheia', está enterrada na arte da lâmina 6, e a capa não a usa nem fecha com ela); mandaria para alguém (A emoção é morna: a lâmina 6 tem a cliente brava, mas falta uma fala ou um exagero que faça alguém mostrar o post a outra pessoa. Na lâmina 6, 'É esse, não posso perder' mostra o pensamento dela, mas não diz o que ela perde nem o que sentiu na hora; a corretora só conta que ela ficou brava); salvaria (Os passos da lâmina 7 ('Peça a matrícula atualizada; Procure dívida registrada') são conselhos soltos e não dizem onde pedir a certidão nem o que procurar no papel)."
+   }
+  },
+  {
+   "id": "r16-eb1b96a83b",
+   "tela_r13": 3,
+   "r13": "r13-bd69c202ba",
+   "r14": "r14-b281c7749c",
+   "r15": "r15c-cf0f554be7",
+   "nicho": "fintech",
+   "formato": "carrossel",
+   "fio": true,
+   "layout": "print",
+   "viral": "18106165172198545",
+   "origem_caso": {
+    "memoria_id": "fintech-m4",
+    "trecho": "A Vânia tem uma escola de inglês em Boa Viagem. Perdia quatro horas por semana conferindo extrato e a inadimplência estava em 14%. Passou a usar lembrete automático três dias antes do vencimento. Em quatro meses caiu para 8%. Ela diz que o melhor foi parar de ter vergonha de cobrar."
+   },
+   "gancho": "Vânia apagou a mensagem de cobrança da mensalidade antes de enviar",
+   "arquetipo": "cena_do_grupo",
+   "avaliacao": {
+    "nota": 46,
+    "criterios": {
+     "gancho": 13,
+     "compartilhavel": 10,
+     "utilidade": 8,
+     "historia": 3,
+     "imagem": 6,
+     "voz": 3,
+     "chamada": 3
+    },
+    "descontos": [
+     {
+      "criterio": "gancho",
+      "pontos": 12,
+      "motivo": "A capa só mostra uma Vânia que ninguém conhece apagando a mensagem; falta dizer quem ela é e o que ela teme, e a imagem mostra um homem, não a Vânia. A frase mais forte ('só lembrando') está enterrada na lâmina 6, e a capa é um fato solto, não uma frase que fecha a história."
+     },
+     {
+      "criterio": "compartilhavel",
+      "pontos": 10,
+      "motivo": "A emoção fica na vergonha de cobrar, mas o texto é morno e não tem humor nem frase que faça alguém mostrar a outra pessoa. Na lâmina 2 há o pensamento 'chamando o aluno de caloteiro', mas é narrado em terceira pessoa, sem a fala dela nem o que ela perde, e depois vira relatório."
+     },
+     {
+      "criterio": "utilidade",
+      "pontos": 7,
+      "motivo": "O post fecha com 'Nos nossos números' na legenda e com a tese de que avisar antes funciona, o que soa como caso de venda do produto."
+     },
+     {
+      "criterio": "historia",
+      "pontos": 8,
+      "motivo": "A lâmina 3 muda de cena (extrato, quatro horas) e a 4 solta o 14% sem ligar com a vergonha de cobrar da abertura, então a sequência não se puxa. A causa está na lâmina 6, mas a lâmina 3 abre outra dor (quatro horas de extrato) e a lâmina 6 soa como explicação de manual, não como gente falando."
+     },
+     {
+      "criterio": "historia",
+      "pontos": 4,
+      "motivo": "O corpo passa do teto (15 palavras em prosa, 25 em lista) nas lâminas 2, 3, 7 e 8 (20, 18, 23 e 19 palavras): divida a lâmina em vez de encher."
+     },
+     {
+      "criterio": "imagem",
+      "pontos": 9,
+      "motivo": "A capa mostra um homem de 40 anos para a Vânia e só 2 de 8 lâminas têm imagem, então a maioria não mostra a cena do texto. Só a capa e a lâmina 3 têm imagem; seis das oito lâminas são só texto, inclusive a última com a chamada."
+     },
+     {
+      "criterio": "voz",
+      "pontos": 2,
+      "motivo": "\"Depois que vence, a mensagem soa como 'você me deve'; antes, soa como 'só lembrando'\" tem o paralelismo montado de texto de IA. \"Foi o que ela passou a mandar\" é título que nomeia a parte da história, e \"Os alunos que não pagavam no prazo eram 14% da escola dela\" explica como relatório."
+     },
+     {
+      "criterio": "chamada",
+      "pontos": 2,
+      "motivo": "A última lâmina manda o post ao sócio mas não convida para o que a marca vende, que é a ferramenta de aviso e conciliação."
+     }
+    ],
+    "zerado": false,
+    "portao": [
+     {
+      "regra": "voz_ia",
+      "motivo": "\"Depois que vence, a mensagem soa como 'você me deve'; antes, soa como 'só lembrando'\" tem o paralelismo montado de texto de IA. \"Foi o que ela passou a mandar\" é título que nomeia a parte da história, e \"Os alunos que não pagavam no prazo eram 14% da escola dela\" explica como relatório."
+     },
+     {
+      "regra": "texto_confuso",
+      "motivo": "Na lâmina 1 'Vânia' aparece sem apresentação e a lâmina 7 traz 'os alunos com atraso caíram para 8%' sem dizer que os 14% e os 8% são os inadimplentes da escola; 'o dono' na lâmina 2 muda o personagem. A lâmina 3 'perdia quatro horas por semana conferindo extrato' abre uma segunda dor, além da vergonha de cobrar, e a lâmina 7 diz 'quem conta' em 'a Vânia me disse', trocando a voz."
+     }
+    ],
+    "voltas": 0,
+    "aviso": "Nota 46 de 100. Não sai como está: \"Depois que vence, a mensagem soa como 'você me deve'; antes, soa como 'só lembrando'\" tem o paralelismo montado de texto de IA. \"Foi o que ela passou a mandar\" é título que nomeia a parte da história, e \"Os alunos que não pagavam no prazo eram 14% da escola dela\" explica como relatório; Na lâmina 1 'Vânia' aparece sem apresentação e a lâmina 7 traz 'os alunos com atraso caíram para 8%' sem dizer que os 14% e os 8% são os inadimplentes da escola; 'o dono' na lâmina 2 muda o personagem. A lâmina 3 'perdia quatro horas por semana conferindo extrato' abre uma segunda dor, além da vergonha de cobrar, e a lâmina 7 diz 'quem conta' em 'a Vânia me disse', trocando a voz. O que ficou fraco: gancho (A capa só mostra uma Vânia que ninguém conhece apagando a mensagem; falta dizer quem ela é e o que ela teme, e a imagem mostra um homem, não a Vânia. A frase mais forte ('só lembrando') está enterrada na lâmina 6, e a capa é um fato solto, não uma frase que fecha a história); história (A lâmina 3 muda de cena (extrato, quatro horas) e a 4 solta o 14% sem ligar com a vergonha de cobrar da abertura, então a sequência não se puxa. A causa está na lâmina 6, mas a lâmina 3 abre outra dor (quatro horas de extrato) e a lâmina 6 soa como explicação de manual, não como gente falando); mandaria para alguém (A emoção fica na vergonha de cobrar, mas o texto é morno e não tem humor nem frase que faça alguém mostrar a outra pessoa. Na lâmina 2 há o pensamento 'chamando o aluno de caloteiro', mas é narrado em terceira pessoa, sem a fala dela nem o que ela perde, e depois vira relatório)."
+   }
+  },
+  {
+   "id": "r16-a7a00f7d31",
+   "tela_r13": 2,
+   "r13": "r13-41b9278452",
+   "r14": "r14-343de0f90a",
+   "r15": "r15c-fd177bb091",
+   "nicho": "saas-b2b",
+   "formato": "roteiro",
+   "fio": false,
+   "layout": "roteiro",
+   "viral": "17894206203414062",
+   "origem_caso": null,
+   "gancho": "Contratar mais gente deixou seu fechamento mais lento. E mais caro.",
+   "arquetipo": "confronto",
+   "avaliacao": null
+  },
+  {
+   "id": "r16-959d833882",
+   "tela_r13": 21,
+   "r13": null,
+   "r14": null,
+   "r15": null,
+   "nicho": "alimentacao",
+   "formato": "carrossel",
+   "fio": false,
+   "layout": "sem viral",
+   "viral": null,
+   "origem_caso": {
+    "memoria_id": "alimentacao-m11",
+    "trecho": "Todo mundo fala que o meu pão é mais caro que o do mercado. É verdade, uns 20% a mais. Só que o do mercado você joga metade fora no dia seguinte, o meu fermentado dura três dias fora da geladeira."
+   },
+   "gancho": "Terça de manhã, metade do pão de ontem foi pro lixo",
+   "arquetipo": "cena_do_grupo",
+   "avaliacao": {
+    "nota": 36,
+    "criterios": {
+     "gancho": 0,
+     "compartilhavel": 10,
+     "utilidade": 8,
+     "historia": 0,
+     "imagem": 14,
+     "voz": 1,
+     "chamada": 3
+    },
+    "descontos": [
+     {
+      "criterio": "gancho",
+      "pontos": 25,
+      "motivo": "A capa \"Terça de manhã, metade do pão de ontem foi pro lixo\" é um fato solto, sem tensão nem sentimento; falta a frustração de quem joga dinheiro fora. A capa não diz de quem é o pão nem põe o leitor na cena; a dor do desperdício fica fria, sem a fala de quem joga fora."
+     },
+     {
+      "criterio": "compartilhavel",
+      "pontos": 10,
+      "motivo": "Não há humor nem emoção forte; o tom é de argumento de preço, e ninguém mandaria isso a outra pessoa. A lâmina 4 tem a fala \"Comprei ontem e já tá borrachudo, de novo vou jogar fora\", mas falta o que a pessoa perde e sente, e o padeiro não mostra que viveu essa dor."
+     },
+     {
+      "criterio": "utilidade",
+      "pontos": 7,
+      "motivo": "O post é uma defesa do preço do próprio pão e termina em venda de entrega; soa a folheto, não a conteúdo para quem segue."
+     },
+     {
+      "criterio": "historia",
+      "pontos": 10,
+      "motivo": "Há objeção de preço e resposta, mas nenhuma cena em que algo dá errado e vira; é argumento, não história. A lâmina 4 volta ao pão borrachudo depois de a 3 já ter dado a explicação, e a lâmina 5 troca a voz da cena por explicação de massa."
+     },
+     {
+      "criterio": "historia",
+      "pontos": 3,
+      "motivo": "A lista da lâmina 7 repete em tópicos o que o texto já tinha dito."
+     },
+     {
+      "criterio": "historia",
+      "pontos": 2,
+      "motivo": "O corpo passa do teto (15 palavras em prosa, 25 em lista) na lâmina 8 (26 palavras): divida a lâmina em vez de encher."
+     },
+     {
+      "criterio": "imagem",
+      "pontos": 1,
+      "motivo": "O avaliador tirou pontos sem dizer o motivo."
+     },
+     {
+      "criterio": "voz",
+      "pontos": 4,
+      "motivo": "\"A fermentação natural é o pão que cresce devagar, com fermento caseiro.\" \"Fermentação natural\", \"fermentado\" e \"massa que não descansa\" são jargão de padaria sem tradução na primeira vez."
+     },
+     {
+      "criterio": "chamada",
+      "pontos": 2,
+      "motivo": "O convite \"me chama no direct\" é de venda e não nasce da história; falta mandar para alguém que joga pão fora."
+     }
+    ],
+    "zerado": false,
+    "portao": [
+     {
+      "regra": "voz_ia",
+      "motivo": "\"A fermentação natural é o pão que cresce devagar, com fermento caseiro.\" \"Antes de achar o pão caro, conte quanto dele vai pro lixo na semana.\""
+     },
+     {
+      "regra": "texto_confuso",
+      "motivo": "Na lâmina 2 \"No balcão, todo mundo me diz\" o \"eu\" nunca diz que é padeiro, e \"fermentação natural\" na lâmina 6 só é explicada com \"fermento caseiro\", outra expressão do ramo. Há duas causas para o pão estragar, \"Massa que não descansa\" e a umidade da fermentação, e a lâmina 7 abre um conselho novo de contar o lixo que a história não preparou."
+     },
+     {
+      "regra": "texto_confuso",
+      "motivo": "As lâminas dão mais de uma causa («O pão do mercado fica borrachudo e vai fora no dia seguinte» e «A massa que não descansa seca rápido, enquanto a fermentação natural segura a umidade»): fique com a do fio e tire a outra."
+     }
+    ],
+    "voltas": 0,
+    "aviso": "Nota 36 de 100. Não sai como está: \"A fermentação natural é o pão que cresce devagar, com fermento caseiro.\" \"Antes de achar o pão caro, conte quanto dele vai pro lixo na semana.\"; Na lâmina 2 \"No balcão, todo mundo me diz\" o \"eu\" nunca diz que é padeiro, e \"fermentação natural\" na lâmina 6 só é explicada com \"fermento caseiro\", outra expressão do ramo. Há duas causas para o pão estragar, \"Massa que não descansa\" e a umidade da fermentação, e a lâmina 7 abre um conselho novo de contar o lixo que a história não preparou; As lâminas dão mais de uma causa («O pão do mercado fica borrachudo e vai fora no dia seguinte» e «A massa que não descansa seca rápido, enquanto a fermentação natural segura a umidade»): fique com a do fio e tire a outra. O que ficou fraco: gancho (A capa \"Terça de manhã, metade do pão de ontem foi pro lixo\" é um fato solto, sem tensão nem sentimento; falta a frustração de quem joga dinheiro fora. A capa não diz de quem é o pão nem põe o leitor na cena; a dor do desperdício fica fria, sem a fala de quem joga fora); história (Há objeção de preço e resposta, mas nenhuma cena em que algo dá errado e vira; é argumento, não história. A lâmina 4 volta ao pão borrachudo depois de a 3 já ter dado a explicação, e a lâmina 5 troca a voz da cena por explicação de massa); mandaria para alguém (Não há humor nem emoção forte; o tom é de argumento de preço, e ninguém mandaria isso a outra pessoa. A lâmina 4 tem a fala \"Comprei ontem e já tá borrachudo, de novo vou jogar fora\", mas falta o que a pessoa perde e sente, e o padeiro não mostra que viveu essa dor)."
+   }
+  },
+  {
+   "id": "r16-41f0f1230a",
+   "tela_r13": 22,
+   "r13": null,
+   "r14": null,
+   "r15": null,
+   "nicho": "advocacia",
+   "formato": "carrossel",
+   "fio": false,
+   "layout": "sem viral",
+   "viral": null,
+   "origem_caso": {
+    "memoria_id": "advocacia-m8",
+    "trecho": "Contrato bom é o que o dono do negócio consegue ler sozinho e entender o que vai acontecer se algo der errado. Se ele precisa de advogado para traduzir, o contrato falhou. Quantidade de página nem entra na conta."
+   },
+   "gancho": "Fornecedor mandou a renovação\nVocê assinou na mesma tarde",
+   "arquetipo": "numero",
+   "avaliacao": {
+    "nota": 52,
+    "criterios": {
+     "gancho": 13,
+     "compartilhavel": 10,
+     "utilidade": 10,
+     "historia": 4,
+     "imagem": 10,
+     "voz": 0,
+     "chamada": 5
+    },
+    "descontos": [
+     {
+      "criterio": "gancho",
+      "pontos": 6,
+      "motivo": "Nada concreto nas 7 primeiras palavras do gancho (pessoa com nome, número, objeto ou lugar)."
+     },
+     {
+      "criterio": "gancho",
+      "pontos": 6,
+      "motivo": "A frase mais forte ('A multa pra sair estava numa frase que ninguém leu') abre, mas a lâmina 7 fecha com instrução de mandar, sem retomar a frase como lição."
+     },
+     {
+      "criterio": "compartilhavel",
+      "pontos": 10,
+      "motivo": "Falta emoção ou humor forte; o tom é de aviso didático, nada que faça alguém querer mostrar a outra pessoa por rir ou sentir. Na lâmina 3 há um pensamento ('vou ter que pagar pra sair?'), mas só uma linha; falta o que ele perde e quem conta mostrar que já viu isso."
+     },
+     {
+      "criterio": "utilidade",
+      "pontos": 5,
+      "motivo": "A lâmina 6 junta os passos numa só e na arte 'Veja se esse valor cabe no caixa' é conselho vago, sem número ou exemplo para copiar."
+     },
+     {
+      "criterio": "historia",
+      "pontos": 10,
+      "motivo": "O dono de restaurante é genérico, sem nome, valor de multa ou número; é uma cena típica e não um caso concreto. Não há virada: nada dá errado de fato nem muda, o post só avisa do risco e passa direto ao método."
+     },
+     {
+      "criterio": "historia",
+      "pontos": 1,
+      "motivo": "O corpo passa do teto (15 palavras em prosa, 25 em lista) na lâmina 7 (18 palavras): divida a lâmina em vez de encher."
+     },
+     {
+      "criterio": "imagem",
+      "pontos": 5,
+      "motivo": "A lâmina 5 mostra uma dona de salão dobrando toalhas para falar de multa de rescisão, e a 2 mostra mãos limpando bancada, que não ilustram a renovação."
+     },
+     {
+      "criterio": "voz",
+      "pontos": 5,
+      "motivo": "\"Pra mim, contrato bom é o que o dono consegue ler sozinho\" e \"Revisar antes de assinar costuma custar bem menos\" soam como frase montada de redação. \"multa de rescisão\" é termo do ramo e só é explicada na lâmina 5; \"renovação\" também aparece sem explicação logo na capa."
+     }
+    ],
+    "zerado": false,
+    "portao": [
+     {
+      "regra": "voz_ia",
+      "motivo": "\"Pra mim, contrato bom é o que o dono consegue ler sozinho\" e \"Revisar antes de assinar costuma custar bem menos\" soam como frase montada de redação. \"Por que ninguém lê\" é título que nomeia a parte da explicação, e \"Antes da próxima renovação\" é rótulo de fecho."
+     },
+     {
+      "regra": "texto_confuso",
+      "motivo": "\"Fornecedor mandou a renovação\" sem dizer quem é o 'você'; \"Ele pensa\" na lâmina 3 e 'Eu procuro' na 6 sem dizer quem conta; \"Esse preço é a multa de rescisão\" aparece sem o preço ter sido dito antes. \"o valor pago pra encerrar o contrato antes do fim\" aparece na lâmina de dona de salão; o post troca de dono de restaurante para dona de salão e para sócios, e de 'você' para 'ele' para 'eu'."
+     }
+    ],
+    "voltas": 0,
+    "aviso": "Nota 52 de 100. Não sai como está: \"Pra mim, contrato bom é o que o dono consegue ler sozinho\" e \"Revisar antes de assinar costuma custar bem menos\" soam como frase montada de redação. \"Por que ninguém lê\" é título que nomeia a parte da explicação, e \"Antes da próxima renovação\" é rótulo de fecho; \"Fornecedor mandou a renovação\" sem dizer quem é o 'você'; \"Ele pensa\" na lâmina 3 e 'Eu procuro' na 6 sem dizer quem conta; \"Esse preço é a multa de rescisão\" aparece sem o preço ter sido dito antes. \"o valor pago pra encerrar o contrato antes do fim\" aparece na lâmina de dona de salão; o post troca de dono de restaurante para dona de salão e para sócios, e de 'você' para 'ele' para 'eu'. O que ficou fraco: gancho (Nada concreto nas 7 primeiras palavras do gancho (pessoa com nome, número, objeto ou lugar)); história (O dono de restaurante é genérico, sem nome, valor de multa ou número; é uma cena típica e não um caso concreto. Não há virada: nada dá errado de fato nem muda, o post só avisa do risco e passa direto ao método); mandaria para alguém (Falta emoção ou humor forte; o tom é de aviso didático, nada que faça alguém querer mostrar a outra pessoa por rir ou sentir. Na lâmina 3 há um pensamento ('vou ter que pagar pra sair?'), mas só uma linha; falta o que ele perde e quem conta mostrar que já viu isso)."
+   }
+  }
+ ],
+ "faltas": [],
+ "formatos_gerados": {
+  "carrossel": 8,
+  "roteiro": 1
+ }
+}

@@ -1,0 +1,33 @@
+// Gerado por scripts/r14-calibrar-marcas.ts (--gravar). Não edite à mão: rode o script de novo.
+// Ocorrências por 100 palavras de cada padrão de VOZ no corpus humano de calibração (legendas dos virais do radar em
+// português e peças com nota 7 ou mais do Bruno, metade de cada). Relatório: data/qualidade/r14/calibracao-marcas.json.
+export const TAXA_HUMANA_CALIBRADA = {
+  "frase-de-efeito": 0.0886,
+  "frase-de-efeito:slogan": 0.0177,
+  "frase-de-efeito:aforismo": 0.0709,
+  "conclusao-moral": 0.0177,
+  "nega-para-afirmar": 0.1005,
+  "nega-para-afirmar:nao-eh-x-eh-y": 0.0355,
+  "nega-para-afirmar:x-nao-y": 0.0177,
+  "nega-para-afirmar:nao-so": 0.0059,
+  "nega-para-afirmar:mais-do-que": 0,
+  "nega-para-afirmar:se-explica": 0,
+  "nega-para-afirmar:uma-coisa-outra": 0.0059,
+  "nega-para-afirmar:nega-curta": 0.0059,
+  "nega-para-afirmar:o-que-eh": 0,
+  "nega-para-afirmar:deixou-de-ser": 0,
+  "nega-para-afirmar:vai-alem": 0.0118,
+  "nega-para-afirmar:modal": 0,
+  "nega-para-afirmar:nao-eh-tudo": 0.0059,
+  "nega-para-afirmar:pos-posta": 0,
+  "nega-para-afirmar:contrafactual": 0,
+  "nega-para-afirmar:verbo-volta": 0.0118,
+  "nega-para-afirmar:sujeito-volta": 0,
+  "trio-ritmado": 0.0532,
+  "pergunta-de-ponte": 0,
+  "ponte-de-revelacao": 0,
+  staccato: 0.0355,
+  "sinceridade-anunciada": 0.0236,
+  "fecho-morto": 0.0059,
+  jargao: 0,
+} as const;

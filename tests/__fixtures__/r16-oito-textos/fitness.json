@@ -1,0 +1,614 @@
+{
+ "nicho": "fitness",
+ "kit": false,
+ "analise": {
+  "id": "X25riwp_",
+  "url": "https://sem-site.social.ai/estudio-passo-firme-1e0fi1",
+  "nicho": "fitness",
+  "resumo_negocio": "Estúdio Passo Firme: treino em grupo pequeno para quem quer ficar forte depois dos 40 Público: Adultos de 40 a 72 anos, maioria mulheres, moradores de bairros de classe média de Ribeirão Preto, iniciantes ou retomando o treino de força depois de desistir de academias grandes",
+  "publico": "Adultos de 40 a 72 anos, maioria mulheres, moradores de bairros de classe média de Ribeirão Preto, iniciantes ou retomando o treino de força depois de desistir de academias grandes",
+  "tom_de_voz": "Conversa de professora experiente: direta, acolhedora e simples, com frases curtas, sem promessa de corpo novo e sem frase de coach",
+  "posicionamento": "Estúdio Passo Firme: treino em grupo pequeno para quem quer ficar forte depois dos 40",
+  "pilares": [
+   {
+    "nome": "Problema do cliente",
+    "descricao": "Posts que nomeiam a dor que o produto resolve, com exemplos do dia a dia de quem compra."
+   },
+   {
+    "nome": "Bastidor e opinião",
+    "descricao": "O que o time aprende construindo a empresa, contado em primeira pessoa e com posição clara."
+   },
+   {
+    "nome": "Prova e resultado",
+    "descricao": "Casos, números e relatos reais, só quando existirem e estiverem autorizados."
+   }
+  ],
+  "diagnostico": [
+   {
+    "titulo": "Ainda não sabemos o que já funcionou com o seu público",
+    "texto": "Registre curtidas, comentários e alcance dos posts publicados. O próximo lote aprende com isso."
+   },
+   {
+    "titulo": "Horários ainda são hipótese",
+    "texto": "Sem dados da sua audiência, os horários do calendário são pontos de partida para teste. Revise depois de 2 semanas."
+   },
+   {
+    "titulo": "Mais contexto deixa a pauta mais parecida com você",
+    "texto": "Adicione o @ das redes e grave 1 minuto contando sobre a empresa."
+   }
+  ],
+  "estrategia": [
+   {
+    "rede": "instagram",
+    "frequencia_semanal": 1,
+    "foco": "Rede do plano: posts do calendário abaixo, com horários para testar."
+   }
+  ],
+  "posts": [
+   {
+    "id": "X25riwp_-p1",
+    "rede_principal": "instagram",
+    "formato": "carrossel",
+    "template": "capa-gancho",
+    "gancho": "Uma cadeira fez uma aluna de 58 anos chorar na minha frente",
+    "slides": [
+     {
+      "titulo": "Uma cadeira fez uma aluna de 58 anos chorar na minha frente",
+      "texto": "Vi isso depois de anos em academia grande",
+      "cena": "Candid phone photo: a woman in her late 50s seen from the side, sitting on a wooden chair in a small bright training studio, hands resting on her knees. Light: soft window light. Camera: chest height."
+     },
+     {
+      "titulo": "Entrar e rodar entre os aparelhos",
+      "texto": "Sem saber regular nenhum, olhando se alguém percebe.",
+      "cena": "Candid phone photo: a woman around 50, from behind, standing hesitant between gym machines in a large crowded gym. Light: cold ceiling lights. Camera: over the shoulder.",
+      "visual": {
+       "tipo": "grifo",
+       "trecho": "Sem saber regular nenhum"
+      }
+     },
+     {
+      "titulo": "Esperar o aparelho vagar",
+      "texto": "Só para ninguém ver como você usa.",
+      "cena": "Candid phone photo: a woman in her 50s standing a few steps back from an empty leg press machine, looking at others nearby, in a big gym. Light: bright fluorescent. Camera: chest height, from the side.",
+      "visual": {
+       "tipo": "grifo",
+       "trecho": "ninguém ver"
+      }
+     },
+     {
+      "titulo": "Ter vergonha de perguntar",
+      "texto": "E voltar para casa achando que o problema era você.",
+      "cena": "Candid phone photo: a woman in her 50s in a gym locker room corridor, bag on her shoulder, walking toward the exit, partly turned away. Light: dim evening light from a doorway. Camera: from behind, chest height."
+     },
+     {
+      "titulo": "Ninguém parou ao lado dela",
+      "texto": "Aí ela some em três meses, e a culpa nunca foi dela.",
+      "cena": "Candid phone photo: a gym floor with many machines in use and no trainer near a lone woman in her 50s who looks lost. Light: cold overhead light. Camera: wide, from above.",
+      "papel": "causa"
+     },
+     {
+      "titulo": "Aqui alguém olha para você",
+      "texto": "Turma de no máximo 6, com avaliação de movimento antes de começar\nSe você saiu da academia achando que o problema era você, me chama no direct e eu te conto como seria a sua primeira aula aqui.",
+      "cena": "Candid phone photo: a small group of 5 women and men in their 50s and 60s in a small studio, a female instructor beside one of them adjusting her posture. Light: warm window light. Camera: chest height, from the side."
+     }
+    ],
+    "legendas": {
+     "instagram": "Uma cadeira fez uma aluna de 58 anos chorar na minha frente.\n\nEra a dona Lourdes. Eu trabalhava numa academia grande, ela estava quase desistindo porque não conseguia usar os aparelhos sozinha e tinha vergonha de perguntar.\n\nFiquei 40 minutos com ela, ensinando só a levantar de uma cadeira com controle. Naquela noite decidi abrir um lugar onde ninguém ficasse sozinho.\n\nHoje no Passo Firme as turmas têm no máximo 6 pessoas e cada aluna passa por uma avaliação de movimento antes de começar. Eu levo isso para a aula, devagar mas firme.\n\nSe você saiu da academia achando que o problema era você, me chama no direct e eu te conto como seria a sua primeira aula aqui.\n\n#treinodeforca #depoisdos40 #ribeiraopreto",
+     "linkedin": "Uma cadeira fez uma aluna de 58 anos chorar na minha frente.\n\nEra a dona Lourdes. Eu trabalhava numa academia grande, ela estava quase desistindo porque não conseguia usar os aparelhos sozinha e tinha vergonha de perguntar.\n\nFiquei 40 minutos com ela, ensinando só a levantar de uma cadeira com controle. Naquela noite decidi abrir um lugar onde ninguém ficasse sozinho.\n\nHoje no Passo Firme as turmas têm no máximo 6 pessoas e cada aluna passa por uma avaliação de movimento antes de começar. Eu levo isso para a aula, devagar mas firme.\n\nSe você saiu da academia achando que o problema era você, me chama no direct e eu te conto como seria a sua primeira aula aqui.",
+     "x": "Uma cadeira fez uma aluna de 58 anos chorar na minha frente.\n\nEra a dona Lourdes. Eu trabalhava numa academia grande, ela estava quase desistindo porque não conseguia usar os aparelhos sozinha e tinha vergonha de perguntar.",
+     "facebook": "Uma cadeira fez uma aluna de 58 anos chorar na minha frente.\n\nEra a dona Lourdes. Eu trabalhava numa academia grande, ela estava quase desistindo porque não conseguia usar os aparelhos sozinha e tinha vergonha de perguntar.\n\nFiquei 40 minutos com ela, ensinando só a levantar de uma cadeira com controle. Naquela noite decidi abrir um lugar onde ninguém ficasse sozinho.\n\nHoje no Passo Firme as turmas têm no máximo 6 pessoas e cada aluna passa por uma avaliação de movimento antes de começar. Eu levo isso para a aula, devagar mas firme."
+    },
+    "hashtags": [
+     "treinodeforca",
+     "depoisdos40",
+     "ribeiraopreto"
+    ],
+    "padrao_inspirador": "carrossel--historia-pessoal",
+    "por_que": "Série de cenas que a leitora reconhece como suas, no formato de emoção em série, com a marca só no fim.",
+    "trilho": "founder",
+    "estrategia_assunto": "Quem some da academia grande em três meses não falhou: ninguém olhou para ela.",
+    "chamada_tipo": "direct",
+    "autor": {
+     "nome": "Luciana Moraes Vidal",
+     "arroba": "",
+     "selo": false
+    },
+    "molde_gancho": "[Depois de trabalhar em lugar] + [descobri o que a pessoa sente], afirmação seca em 8 palavras, sem você",
+    "leitor": "cliente_final",
+    "arquetipo": "historia",
+    "forma": "emocao_em_serie",
+    "assunto": "Desistir da academia",
+    "pedido_kit": {
+     "fotos": 3,
+     "numero": false,
+     "para": "a próxima pauta",
+     "texto": "Mande 3 fotos reais desta semana (o trabalho, o produto ou o lugar): com elas, a próxima pauta usa foto sua no lugar de ilustração."
+    },
+    "objetivo": "gerar_clientes",
+    "enderecamento": {
+     "objetivo": "gerar_clientes",
+     "publico": "Mulher de 45 a 65 anos em Ribeirão Preto que já tentou academia grande e saiu",
+     "gatilho_identificacao": "Eu me senti perdida lá dentro, tive vergonha de perguntar e achei que o problema era eu.",
+     "acao_esperada": "Chamar a Luciana no direct para saber como seria a sua primeira aula no estúdio"
+    },
+    "formato_motor": "carrossel",
+    "origem_tema": "founder",
+    "padrao_referencia": {
+     "nome": "Emoção em série, uma frase por lâmina",
+     "fonte_url": ""
+    },
+    "chamada_final": "Se você saiu da academia achando que o problema era você, me chama no direct e eu te conto como seria a sua primeira aula aqui.",
+    "precisa_revisao": [
+     "Mande 3 fotos reais desta semana (o trabalho, o produto ou o lugar): com elas, a próxima pauta usa foto sua no lugar de ilustração."
+    ],
+    "padrao_viral": {
+     "nome": "Emoção em série, uma frase por lâmina",
+     "origem": "ao_vivo"
+    },
+    "direcao_capa": {
+     "cena": "Candid phone photo: a woman in her late 50s seen from the side, sitting on a wooden chair in a small bright training studio, hands resting on her knees, a faint emotional expression. Light: soft window light. Camera: chest height.",
+     "estilo": "fotografia"
+    },
+    "gatilho_salvar": "nenhum",
+    "gatilho_compartilhar": "identidade",
+    "por_que_este": {
+     "frase": "Abre com a cena da dona Lourdes e põe a leitora dentro da vergonha que ela já sentiu, até o convite para a primeira aula."
+    },
+    "principio_aplicado": null,
+    "viral_origem": {
+     "id": "18101580458379401",
+     "nicho": "fisioterapia",
+     "emprestado": true,
+     "formato": "carrossel",
+     "capa": {
+      "layout": "foto-cheia",
+      "posicao_texto": "centro",
+      "tamanho_texto": "grande",
+      "caixa_alta": false,
+      "destaque": "cor",
+      "fundo": "foto",
+      "elementos": [],
+      "palavras": 8
+     },
+     "numero": "16,7x o normal do perfil",
+     "miniatura": "fisioterapia/18101580458379401.webp",
+     "publicado_em": "2026-09-27T12:00:07+00:00",
+     "motivo": "Bastidor em primeira pessoa com lista de cenas e lição no fim; das formas próximas, é a que serve à emoção em série (os virais do nicho são confronto de dados…",
+     "dna": {
+      "versao": 1,
+      "quadro": "4:5",
+      "identidade": {
+       "cores": {
+        "fundo": "#3b4952",
+        "texto": "#ffffff",
+        "destaque": "#f2cb24",
+        "apoio": null
+       },
+       "tom_fundo": "foto",
+       "cores_fortes": 1,
+       "fonte_titulo": {
+        "estilo": "sans-grotesca",
+        "peso": "negrito"
+       },
+       "fonte_corpo": {
+        "estilo": "sans-grotesca",
+        "peso": "negrito"
+       },
+       "textura": "foto"
+      },
+      "moldura": {
+       "cabecalho": "nenhum",
+       "rodape": "numero-pagina",
+       "seta_deslize": false,
+       "numeracao": true,
+       "borda": "nenhuma"
+      },
+      "motivo_recorrente": "texto branco alinhado à esquerda com destaque em amarelo sobre fotos reais de ambiente hospitalar",
+      "laminas": [
+       {
+        "n": 1,
+        "papel": "capa",
+        "composicao": "texto-sobre-foto",
+        "texto": {
+         "posicao": "centro",
+         "alinhamento": "esquerda",
+         "tamanho_titulo": "enorme",
+         "palavras_titulo": 8,
+         "palavras_corpo": 0,
+         "caixa_alta": false,
+         "grifo": "cor",
+         "onde_grifo": "a dor"
+        },
+        "imagem": {
+         "tipo": "bastidor",
+         "quem": "ninguem",
+         "enquadramento": "plano-aberto",
+         "ocupa": "cheia",
+         "descricao": "leito de UTI com monitor de sinais vitais, bombas de infusão e cama hospitalar em ambiente de penumbra"
+        },
+        "proporcao": "mais-imagem",
+        "fundo": "foto",
+        "texto_tom": "claro",
+        "funcao": "abre com frase reflexiva de impacto e curiosidade sobre experiência profissional",
+        "texto_visivel": "Depois de trabalhar no hospital, descobri novos medos."
+       },
+       {
+        "n": 2,
+        "papel": "miolo",
+        "composicao": "texto-sobre-foto",
+        "texto": {
+         "posicao": "base",
+         "alinhamento": "esquerda",
+         "tamanho_titulo": "grande",
+         "palavras_titulo": 14,
+         "palavras_corpo": 0,
+         "caixa_alta": false,
+         "grifo": "cor",
+         "onde_grifo": "o resultado"
+        },
+        "imagem": {
+         "tipo": "objeto",
+         "quem": "ninguem",
+         "enquadramento": "detalhe",
+         "ocupa": "cheia",
+         "descricao": "monitor multiparamétrico hospitalar de perto exibindo traçado de eletrocardiograma e saturação"
+        },
+        "proporcao": "mais-imagem",
+        "fundo": "foto",
+        "texto_tom": "claro",
+        "funcao": "apresenta o primeiro medo da lista com tom dramático e real",
+        "texto_visivel": "Medo de um infarto ou AVC mudar toda a minha vida em poucos minutos."
+       },
+       {
+        "n": 3,
+        "papel": "miolo",
+        "composicao": "texto-sobre-foto",
+        "texto": {
+         "posicao": "base",
+         "alinhamento": "esquerda",
+         "tamanho_titulo": "grande",
+         "palavras_titulo": 15,
+         "palavras_corpo": 0,
+         "caixa_alta": false,
+         "grifo": "cor",
+         "onde_grifo": "a dor"
+        },
+        "imagem": {
+         "tipo": "objeto",
+         "quem": "ninguem",
+         "enquadramento": "detalhe",
+         "ocupa": "cheia",
+         "descricao": "mão segurando monitor cardíaco portátil sobre cama de hospital com cabos e lençóis"
+        },
+        "proporcao": "mais-imagem",
+        "fundo": "foto",
+        "texto_tom": "claro",
+        "funcao": "aprofunda a vulnerabilidade emocional citando o medo da incapacidade de comunicação",
+        "texto_visivel": "Medo de estar consciente, cercado por quem amo, mas sem conseguir dizer o que estou sentindo."
+       },
+       {
+        "n": 4,
+        "papel": "miolo",
+        "composicao": "texto-sobre-foto",
+        "texto": {
+         "posicao": "centro",
+         "alinhamento": "esquerda",
+         "tamanho_titulo": "grande",
+         "palavras_titulo": 16,
+         "palavras_corpo": 0,
+         "caixa_alta": false,
+         "grifo": "cor",
+         "onde_grifo": "o resultado"
+        },
+        "imagem": {
+         "tipo": "pessoa",
+         "quem": "pessoa-generica",
+         "enquadramento": "meio-corpo",
+         "ocupa": "cheia",
+         "descricao": "paciente de costas de camisola hospitalar olhando pela janela do quarto segurando suporte de soro"
+        },
+        "proporcao": "equilibrado",
+        "fundo": "foto",
+        "texto_tom": "claro",
+        "funcao": "humaniza a mensagem mostrando a perda da autonomia física diária",
+        "texto_visivel": "Medo de precisar de ajuda para aquilo que hoje faço sem perceber, respirar, falar, comer ou caminhar."
+       },
+       {
+        "n": 5,
+        "papel": "miolo",
+        "composicao": "texto-sobre-foto",
+        "texto": {
+         "posicao": "base",
+         "alinhamento": "esquerda",
+         "tamanho_titulo": "grande",
+         "palavras_titulo": 14,
+         "palavras_corpo": 0,
+         "caixa_alta": false,
+         "grifo": "cor",
+         "onde_grifo": "a dor"
+        },
+        "imagem": {
+         "tipo": "objeto",
+         "quem": "ninguem",
+         "enquadramento": "detalhe",
+         "ocupa": "cheia",
+         "descricao": "torre com diversas bombas de infusão empilhadas identificadas com etiquetas de medicamentos ao lado do leito"
+        },
+        "proporcao": "mais-imagem",
+        "fundo": "foto",
+        "texto_tom": "claro",
+        "funcao": "aponta para o medo de perda de memória e desconexão com pessoas queridas",
+        "texto_visivel": "Medo de olhar para quem amo e não reconhecer a história que construímos juntos."
+       },
+       {
+        "n": 6,
+        "papel": "fecho",
+        "composicao": "texto-sobre-foto",
+        "texto": {
+         "posicao": "centro",
+         "alinhamento": "esquerda",
+         "tamanho_titulo": "medio",
+         "palavras_titulo": 8,
+         "palavras_corpo": 31,
+         "caixa_alta": false,
+         "grifo": "cor",
+         "onde_grifo": "o resultado"
+        },
+        "imagem": {
+         "tipo": "pessoa",
+         "quem": "pessoa-generica",
+         "enquadramento": "meio-corpo",
+         "ocupa": "cheia",
+         "descricao": "paciente em pé de camisola de costas olhando pela janela ensolarada do quarto de hospital"
+        },
+        "proporcao": "equilibrado",
+        "fundo": "foto",
+        "texto_tom": "claro",
+        "funcao": "conclui com lição de valorização e ressignificação da rotina comum",
+        "texto_visivel": "No hospital, entendi que independência não é um detalhe. Respirar sem ajuda... Desde então, tento não chamar de rotina aquilo que, na verdade, é um privilégio."
+       }
+      ],
+      "ritmo": "capa com gancho reflexivo, quatro lâminas listando medos sobre monitores e paciente, fecho conclusivo reflexivo",
+      "exige": []
+     }
+    },
+    "origem_numeros": [
+     {
+      "numero": "58 anos",
+      "fonte": "memoria",
+      "trecho": "A dona Lourdes, 58 anos, estava quase desistindo da academia onde eu trabalhava. Fiquei 40 minutos ensinando só ela a levantar de uma cadeira com controle. Ela"
+     },
+     {
+      "numero": "6",
+      "fonte": "memoria",
+      "trecho": "e uma sala alugada atrás de uma padaria. Tinha 8 halteres, 6 elásticos e um tapete emprestado da minha irmã. No segundo mês quase fechei por falta de caixa."
+     },
+     {
+      "numero": "40 minutos",
+      "fonte": "memoria",
+      "trecho": "quase desistindo da academia onde eu trabalhava. Fiquei 40 minutos ensinando só ela a levantar de uma cadeira com controle. Ela chorou, fazia 2 anos que não"
+     }
+    ],
+    "origem_caso": {
+     "memoria_id": "fitness-m1",
+     "trecho": "A dona Lourdes, 58 anos, estava quase desistindo da academia onde eu trabalhava. Fiquei 40 minutos ensinando só ela a levantar de uma cadeira com controle. Ela chorou, fazia 2 anos que não levantava do sofá sem apoio. Naquela noite decidi abrir o meu espaço."
+    },
+    "avaliacao": {
+     "nota": 76,
+     "criterios": {
+      "gancho": 19,
+      "compartilhavel": 20,
+      "utilidade": 8,
+      "historia": 11,
+      "imagem": 10,
+      "voz": 3,
+      "chamada": 5
+     },
+     "descontos": [
+      {
+       "criterio": "gancho",
+       "pontos": 6,
+       "motivo": "A capa já entrega o final (a cadeira fez a aluna chorar); falta esconder o motivo para só se resolver deslizando."
+      },
+      {
+       "criterio": "utilidade",
+       "pontos": 7,
+       "motivo": "Não há nada concreto para guardar além da descrição da turma; é uma emoção em série sem lista, passo ou frase pronta."
+      },
+      {
+       "criterio": "historia",
+       "pontos": 2,
+       "motivo": "O corpo passa do teto (12 palavras em prosa, 25 em lista) na lâmina 6 (38 palavras): divida a lâmina em vez de encher."
+      },
+      {
+       "criterio": "historia",
+       "pontos": 2,
+       "motivo": "A lâmina 6 junta oferta, turma de 6, avaliação de movimento e chamada para o direct em parágrafo; precisa ser dividida."
+      },
+      {
+       "criterio": "imagem",
+       "pontos": 5,
+       "motivo": "Só as lâminas 2 e 3 têm grifo; a capa e a lâmina 6 não destacam o que mais importa (58 anos, turma de no máximo 6). Na lâmina 6 o texto é longo demais para caber em letra grande no celular."
+      },
+      {
+       "criterio": "voz",
+       "pontos": 2,
+       "motivo": "Não há fala de dona Lourdes nem diálogo; só narração e descrição das situações. \"Turma de no máximo 6, com avaliação de movimento antes de começar\" e \"me chama no direct e eu te conto como seria a sua primeira aula aqui\" explicam tudo como folheto e anunciam o que vem."
+      }
+     ],
+     "zerado": false,
+     "portao": [],
+     "voltas": 0,
+     "aviso": "Nota 76 de 100. O que ficou fraco: salvaria (Não há nada concreto para guardar além da descrição da turma; é uma emoção em série sem lista, passo ou frase pronta); gancho (A capa já entrega o final (a cadeira fez a aluna chorar); falta esconder o motivo para só se resolver deslizando); imagem (Só as lâminas 2 e 3 têm grifo; a capa e a lâmina 6 não destacam o que mais importa (58 anos, turma de no máximo 6). Na lâmina 6 o texto é longo demais para caber em letra grande no celular)."
+    },
+    "memoria_usada": [
+     "fitness-m1",
+     "fitness-m7",
+     "fitness-m10"
+    ],
+    "revisao": [
+     {
+      "texto": "Mande 3 fotos reais desta semana (o trabalho, o produto ou o lugar): com elas, a próxima pauta usa foto sua no lugar de ilustração.",
+      "nivel": "sugestao"
+     }
+    ],
+    "estilo_visual": "foto_ia_realista",
+    "veio_de": [
+     {
+      "tipo": "cadastro",
+      "rotulo": "o que você contou no cadastro",
+      "item": {
+       "aba": "memoria",
+       "ancora": "memoria-fitness-m1"
+      }
+     }
+    ]
+   }
+  ],
+  "calendario": [
+   {
+    "data": "2026-10-13",
+    "dia_semana": "terça",
+    "horario": "19:00",
+    "rede": "instagram",
+    "post_id": "X25riwp_-p1",
+    "fonte": "teste"
+   }
+  ],
+  "brand": {
+   "url": "https://sem-site.social.ai/estudio-passo-firme-1e0fi1",
+   "dominio": "sem-site.social.ai/estudio-passo-firme-1e0fi1",
+   "nome": "Estúdio Passo Firme",
+   "title": "Estúdio Passo Firme: treino em grupo pequeno para quem quer ficar forte depois dos 40",
+   "description": "Estúdio de musculação e treino funcional em Ribeirão Preto, com turmas de no máximo 6 pessoas e acompanhamento de perto. Feito para quem está começando ou voltando a treinar depois dos 40.",
+   "og": {
+    "title": "Estúdio Passo Firme: treino em grupo pequeno para quem quer ficar forte depois dos 40",
+    "description": "Estúdio de musculação e treino funcional em Ribeirão Preto, com turmas de no máximo 6 pessoas e acompanhamento de perto. Feito para quem está começando ou voltando a treinar depois dos 40.",
+    "image": null
+   },
+   "favicon": null,
+   "appleTouchIcon": null,
+   "logo": null,
+   "themeColor": null,
+   "headings": {
+    "h1": [
+     "Estúdio Passo Firme: treino em grupo pequeno para quem quer ficar forte depois dos 40"
+    ],
+    "h2": [
+     "Como funciona a aula experimental",
+     "Turmas pequenas, atenção de verdade",
+     "Quem treina aqui",
+     "Nossos treinos",
+     "Quem somos",
+     "O que dizem as alunas e os alunos"
+    ]
+   },
+   "paragrafos": [
+    "O Passo Firme é um estúdio de treino de força em Ribeirão Preto, no bairro Jardim Sumaré. Aqui ninguém precisa ter experiência. A maioria de quem chega nunca gostou de academia e já tentou três ou quatro antes de nós.",
+    "As turmas têm no máximo 6 pessoas. Isso significa que o professor sabe seu nome, sabe do seu joelho e sabe que você dormiu mal ontem. O treino é ajustado para você, mesmo dentro de um grupo.",
+    "Antes de começar, fazemos uma conversa de 30 minutos e uma avaliação de movimento: como você agacha, como levanta do chão, como carrega peso. A partir daí montamos sua progressão, sem pressa e sem comparação com ninguém.",
+    "Treinamos força, mobilidade e equilíbrio, com halteres, elásticos, kettlebells e o peso do próprio corpo. São 50 minutos de aula, com horários de manhã cedo, no almoço e à noite, de segunda a sábado.",
+    "Nosso diferencial é simples: a gente não tem espelho enorme nem música estourando, e ninguém aqui cobra corpo perfeito. Tem gente de 38 a 72 anos treinando junto e se ajudando.",
+    "\"Eu tinha pavor de academia. Aqui na primeira semana a professora já me chamava pelo nome e ajustou o exercício por causa do meu ombro. Estou há 8 meses e carrego as compras do mercado sem reclamar.\" Dulce, 61 anos, aluna desde 2025.",
+    "Quer conhecer? Agende uma aula experimental pelo WhatsApp. Sem compromisso, você vem, treina com a turma e conversa com a gente no final."
+   ],
+   "redesEncontradas": {},
+   "handles": {},
+   "paleta": {
+    "primaria": "#2F5D50",
+    "secundaria": "#E8DCC8",
+    "destaque": "#C8553D",
+    "fundo": "#f7f6f2",
+    "texto": "#16130f",
+    "todas": []
+   },
+   "fontes": {
+    "titulo": "Inter",
+    "corpo": "Inter",
+    "encontradas": [],
+    "sugeridas": true
+   },
+   "avisos": [],
+   "lidoEm": "2026-10-06T16:57:53.440Z",
+   "sem_site": true,
+   "identidade": {
+    "versao": 2,
+    "origem": "gerada",
+    "paleta": {
+     "primaria": "#2f5d50",
+     "secundaria": "#e8dcc8",
+     "destaque": "#c8553d"
+    },
+    "fonte_titulo": "Oswald",
+    "assinatura": "numero",
+    "chamada": "TEM MAIS →",
+    "base": "escuro",
+    "capa": "cor",
+    "acento": "primaria",
+    "grifo": "sublinhado",
+    "composicao": "foto_atras",
+    "alinhamento": "centro",
+    "arquetipo": "editorial",
+    "referencias": [
+     "ig-18016986599869145",
+     "ig-18102583265276006",
+     "ig-17996340618041342"
+    ]
+   }
+  },
+  "origem": "ia",
+  "provedor": "claude:claude-sonnet-5-5",
+  "avisos": [
+   "Mande uma foto sua de verdade (rosto, trabalhando ou falando): os posts que mais rendem no seu nicho agora mostram quem fala, e com ela a pauta pode seguir esse formato.",
+   "Terça às 19h é um horário para testar: troque por quinta de manhã na semana seguinte e compare as reações.",
+   "O seu Instagram ainda não está ligado, então conecte a conta para o sistema aprender com o que as suas alunas curtem e comentam."
+  ],
+  "criadoEm": "2026-10-06T16:59:05.564Z",
+  "contexto_inferido": {
+   "nicho": "fitness",
+   "publico": "Adultos de 40 a 72 anos, maioria mulheres, moradores de bairros de classe média de Ribeirão Preto, iniciantes ou retomando o treino de força depois de desistir de academias grandes",
+   "tom_resumo": "Conversa de professora experiente: direta, acolhedora e simples, com frases curtas, sem promessa de corpo novo e sem frase de coach",
+   "objetivos": [
+    "gerar_clientes",
+    "autoridade_founder"
+   ],
+   "confianca": "alta"
+  },
+  "por_rede": [],
+  "comentario_frequencia": "Um post por semana é uma carga realista para quem cuida de tudo sozinha, mas a constância é o que mais conta no começo. Quando o ritmo estiver firme, dá para subir para 2 por semana.",
+  "perfil_alvo": "ambos",
+  "sem_site": true
+ },
+ "usd": 0.269,
+ "ms": 72261,
+ "log": [
+  "[ia] embeddings voyage-4 tokens=4007 1692ms",
+  "[radar] 2 virais fora como referência (R1 a R3)",
+  "[analyze] escrita humana: 7 referências, 2 concorrentes",
+  "[analyze] emprestados: 6 de 9 com a mesma linguagem",
+  "[analyze] plano de chamadas (recomendado): 1 direct",
+  "[ia] aquecer claude-sonnet-5-5 entrada=5 saida=0 cache_leitura=28683 cache_escrita=11746 1634ms",
+  "[ia] gerar claude-sonnet-5-5 entrada=4995 saida=265 2747ms",
+  "[analyze] casamento: 1 de 1 vagas pela IA, 1 com recusa",
+  "[ia] gerar claude-opus-5-5 entrada=10534 saida=3285 cache_leitura=5629 pensou 31768ms",
+  "[ia] avaliador-ganchos claude-sonnet-5-5 entrada=615 saida=407 cache_leitura=4386 4459ms",
+  "[analyze] ciclo: ganchos pelo avaliador em 1 de 1 vagas (p1 historia 23/25)",
+  "[analyze] estrategia p1: {\"objetivo\":\"Criar identificação com quem desistiu de academia grande e levar ao direct para conhecer o estúdio.\",\"leitor\":\"Mulher de 45 a 65 anos em Ribeirão Preto que já tentou academia grande e saiu.\",\"sente\":\"Eu me senti perdida lá dentro, tive vergonha de perguntar e achei que o problema era eu.\",\"assunto\":\"Quem some da academia grande em três meses não falhou: ninguém olhou para ela.\",\"forma\":\"radar:18101580458379401\",\"forma_copiavel\":9,\"formato\":\"carrossel\",\"gancho\":\"Uma cadeira fez uma aluna de 58 anos chorar na minha frente.\",\"fora\":[\"Quase fechar no segundo mês por falta de caixa.\",\"Estúdio fechado 3 meses na pandemia e um terço que não voltou.\"],\"venda\":\"Turma de no máximo 6 pessoas, com avaliação de movimento antes de começar: ninguém fica perdido.\"}",
+  "[analyze] estrategista: 1 de 1 vagas em 36.2s (forma: 1 do radar, 0 de concorrente, 0 sem; 0 fio)",
+  "[ia] resto-geral claude-sonnet-5-5 entrada=396 saida=510 cache_leitura=40429 4876ms",
+  "[ia] post-1 claude-sonnet-5-5 entrada=9406 saida=2060 cache_leitura=40429 14267ms",
+  "[ia] gerar-ao-vivo claude-haiku-4-5-20251001 entrada=1403 saida=103 1093ms",
+  "[analyze] português (post 1): 1 correções",
+  "[ia] gerar gemini-3.8-flash entrada=2927 saida=6 2527ms",
+  "[ia] gerar claude-sonnet-5-5 entrada=4283 saida=1596 8164ms",
+  "[analyze] portão: X25riwp_-p1 fim-da-serie-longo,lamina-longa,frase-de-efeito",
+  "[analyze] portão (post 1): 1 posts reprovados, 1 limpos na reescrita",
+  "[analyze] visual: X25riwp_-p1 passo-solto",
+  "[ia] avaliador-post claude-sonnet-5-5 entrada=1815 saida=974 cache_leitura=6403 6360ms",
+  "[analyze] ciclo (post 1): X25riwp_-p1 nota 76 (0 voltas, 6.4 s, US$ 0.0146)",
+  "[analyze] costura: X25riwp_-p1 frases 14->14, palavras por frase 9.3->9.4, ligadas 0.5->0.5",
+  "[analyze] post 1 checado aos 72.1s",
+  "[analyze] lote em paralelo: 1 posts em 72s",
+  "[analyze] etapas: referências do nicho 2.7s US$0.0002 | contexto 0.0s US$0.0000 | casamento empresa x viral 2.7s US$0.0126 | estrategista do lote 36.2s US$0.1163 | tiques (post 1) 0.0s US$0.0000 | português (post 1) 1.1s US$0.0019 | portão (post 1) 11.0s US$0.0267 | ciclo (post 1) 6.4s US$0.0147 | escrita e checagem dos posts 33.1s US$0.1048 | tiques do lote 0.0s US$0.0000 | fotos e origens 0.0s US$0.0000 | checagens 0.1s US$0.0000 | total 72.2s"
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "nicho": "pets",
+ "analise": {
+  "posts": [
+   {
+    "id": "p-creche",
+    "forma": "cena_do_grupo_meme",
+    "slides": [
+     {
+      "titulo": "O cachorro voltou cansado da creche",
+      "texto": "Parecia só o calor.\nMas o grupo era grande demais."
+     },
+     {
+      "papel": "causa",
+      "titulo": "A causa era o tamanho do grupo",
+      "texto": "Com menos cachorros por cuidador, a bagunça acabou."
+     },
+     {
+      "titulo": "Hoje ele corre sem estresse",
+      "texto": "Grupo menor e pausa antes do meio-dia."
+     }
+    ],
+    "legendas": {
+     "instagram": "Cada cachorro tem um ritmo.\nConversa com a gente."
+    },
+    "origem_caso": {
+     "memoria_id": "pets-m9",
+     "trecho": "O grupo grande demais estressava os cães mais novos."
+    }
+   }
+  ],
+  "roteiros": []
+ }
+}

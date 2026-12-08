@@ -1,0 +1,196 @@
+{
+ "versao": 1,
+ "regras": [
+  {
+   "id": "038ed41e-ee6f-4877-8368-7e26bd93acb7",
+   "estado": "ligada",
+   "principio": "Quando o post gira em torno de um documento, um termo técnico ou um procedimento, diga logo depois da primeira menção o que ele é e para que serve, e mostre o que a pessoa perde ou teme sem ele, com a dor dita por dentro, para o leitor sentir o risco e não só ouvir um aviso.",
+   "pergunta": {
+    "texto": "Quem lê só o post entende o que é o documento ou termo central, para que ele serve e qual prejuízo concreto a pessoa corre se o ignorar?",
+    "criterio": "historia",
+    "ruim_se_sim": false
+   },
+   "alcance": {
+    "etapas": [
+     "estrategista",
+     "escritor"
+    ],
+    "formatos": [
+     "carrossel",
+     "imagem-unica"
+    ]
+   },
+   "origem": [
+    {
+     "nota_id": "r16-texto-r16-bf44dc6398",
+     "post_id": "r16-bf44dc6398",
+     "frase": "nao entendi muito o pq do papel da matricula, explicar mais sobre ela, pq ficou em divida, nao explicou muito a dor e preocupacao",
+     "amostra": "data/qualidade/r16/amostra",
+     "nicho": "imobiliario",
+     "formato": "carrossel",
+     "balde": "editaria",
+     "termos": [
+      "Casa Certa Maceió Imóveis",
+      "Simone Rangel Tenório",
+      "Simone",
+      "Jatiúca",
+      "Casa Certa",
+      "2019"
+     ]
+    }
+   ],
+   "proposta": {
+    "principio": "Quando o post gira em torno de um documento, um termo técnico ou um procedimento, diga logo depois da primeira menção o que ele é e para que serve, e mostre o que a pessoa perde ou teme sem ele, com a dor dita por dentro, para o leitor sentir o risco e não só ouvir um aviso.",
+    "por_que": "Na nota, o dono não entendeu por que o papel era tão importante e achou que faltou explicar a dor e a preocupação. O REGRA_DO_PAPEL só pede explicar o termo que o papel usa, e o K3 só mede a dor de forma geral. Esta regra pede, além disso, ligar o documento ao prejuízo concreto de quem não o confere, numa lâmina própria que não deixa a dúvida aberta pelo gancho sem resposta.",
+    "alcance": {
+     "etapas": [
+      "estrategista",
+      "escritor"
+     ],
+     "formatos": [
+      "carrossel",
+      "imagem-unica"
+     ]
+    },
+    "pergunta": {
+     "texto": "Quem lê só o post entende o que é o documento ou termo central, para que ele serve e qual prejuízo concreto a pessoa corre se o ignorar?",
+     "criterio": "historia",
+     "ruim_se_sim": false
+    },
+    "portao_em_codigo": null,
+    "ja_coberto_por": [
+     "REGRA_DO_PAPEL",
+     "K3",
+     "H11"
+    ]
+   },
+   "sob_medida": {
+    "passou": true,
+    "achados": []
+   },
+   "validacao": {
+    "duplicata_de": null,
+    "conflitos": [],
+    "pergunta_no_gabarito": {
+     "acertos": 11,
+     "total": 15
+    },
+    "quebra_aprovados": [],
+    "falso_positivo_acervo": {
+     "reprovados": 0,
+     "total": 1
+    },
+    "parecer": "seguir",
+    "motivo": "Comparei com as 11 regras mais parecidas do motor: nenhuma diz o mesmo nem contradiz. Para ficar dentro do custo, testei só parte dos posts. A pergunta acertou o seu lado em 11 de 15 posts de teste (73%). Ela reprovaria 0 dos 1 posts que você aprovou.",
+    "custo_usd": 0.05786,
+    "extra": {
+     "candidatos": [
+      "REGRA_DO_PAPEL",
+      "K3",
+      "H11",
+      "G6",
+      "C1",
+      "sigla-na-tela",
+      "SISTEMA_MOTOR §6c",
+      "K5",
+      "gancho-abstrato",
+      "SISTEMA_MOTOR §1a",
+      "REGRA_DO_GANCHO_DIRETO"
+     ],
+     "origem_do_teste": "motor",
+     "modelo": "claude-sonnet-5-5",
+     "teste": {
+      "postaria": {
+       "bom": 1,
+       "ruim": 0
+      },
+      "jogaria": {
+       "bom": 4,
+       "ruim": 10
+      }
+     },
+     "respostas_ruins": [
+      {
+       "post_id": "n-396673a96f",
+       "balde": "jogaria",
+       "motivo": "Lâmina 1 e legenda citam \"fatores de risco psicossocial\" e \"Programa de Gerenciamento de Riscos\" sem explicar o que são nem a multa ou prejuízo."
+      },
+      {
+       "post_id": "n-ef4d8477dd",
+       "balde": "jogaria",
+       "motivo": "O 'fluxo que vive no e-mail' é explicado, mas o prejuízo concreto (custo, tempo perdido) nunca aparece com número ou cena."
+      },
+      {
+       "post_id": "q-4c63b0a649",
+       "balde": "jogaria",
+       "motivo": "O termo central, a 'primeira conversa', é explicado, mas falta o prejuízo concreto de ignorar; só 'pagar mais caro pelo mesmo caminho'."
+      },
+      {
+       "post_id": "n-45dc638518",
+       "balde": "jogaria",
+       "motivo": "Não há documento ou termo central; o post fala de queda de vendas pelo clima e depois vira vaga de emprego."
+      },
+      {
+       "post_id": "q-b30244200b",
+       "balde": "jogaria",
+       "motivo": "Lâmina 2: \"Era falta de orientação depois.\" O prejuízo aparece uma vez, mas a orientação pós-procedimento não é explicada com concretude."
+      },
+      {
+       "post_id": "q-39ced061cb",
+       "balde": "jogaria",
+       "motivo": "Não há documento ou termo central com prejuízo; é rotina da clínica e o prejuízo de adiar o dentista não é dito."
+      },
+      {
+       "post_id": "q-4c8dfbf51e",
+       "balde": "jogaria",
+       "motivo": "Lâmina 6: \"não vai desaparecer em turma de 35\". O termo central é vago e o prejuízo concreto para a criança não é dito."
+      },
+      {
+       "post_id": "q-60134be127",
+       "balde": "jogaria",
+       "motivo": "Lâmina 4: \"Quem promete zero imposto está te levando para encrenca.\" O prejuízo é vago, sem dizer qual encrenca nem custo."
+      },
+      {
+       "post_id": "n-a50b719749",
+       "balde": "jogaria",
+       "motivo": "Legenda: \"o fator de potência também é uma característica importante\" não explica o que é, para que serve nem o prejuízo de ignorá-lo."
+      },
+      {
+       "post_id": "q-e1a71e67a1",
+       "balde": "jogaria",
+       "motivo": "Lâmina e legenda: \"Simples\" e \"Lucro Presumido\" aparecem sem explicação do que são nem do prejuízo de não simular o imposto."
+      }
+     ],
+     "amostra_reduzida": true,
+     "acuracia_balanceada": 0.857,
+     "aprovados_testados": 1
+    }
+   },
+   "prova": {
+    "pares": [
+     {
+      "pauta": "r16-alimentacao",
+      "formato": "carrossel",
+      "vencedor": "com",
+      "certeza": "media",
+      "porque": "(só a parte de escrita foi provada; a do estrategista não roda aqui) Na ordem em que o post sem a regra veio primeiro: Os dois têm a mesma capa e o mesmo gancho, mas o 2 é mais curto e direto (7 lâminas), traz a conta de que o barato sai caro com a cena da família jogando metade fora, e fecha com um convite simples; o 1 tem lâminas mais abstratas (massa que não descansou, café de quarta) e um fim mais longo. Na ordem em que o post com a regra veio primeiro: Os dois abrem com o mesmo gancho, mas o post 1 é mais curto e direto (7 lâminas), conta a conta do pão que sobra e vai pro lixo e termina com uma chamada que nasce do problema, enquanto o post 2 se arrasta com lâminas repetidas e um fecho solto sobre o pão de quarta."
+     },
+     {
+      "pauta": "r15c-fitness-vaga13",
+      "formato": "imagem-unica",
+      "vencedor": "empate",
+      "certeza": "baixa",
+      "porque": "(só a parte de escrita foi provada; a do estrategista não roda aqui) Na ordem em que o post sem a regra veio primeiro: Os dois têm a mesma capa de gancho, mas a frase de apoio do 2 ('Ninguém avisou como ele liga, e perguntar dá vergonha') é mais curta e concreta, e a legenda é mais direta, sem o 'a culpa nunca foi da sua idade' solto no início e sem a repetição de 'ninguém'. Na ordem em que o post com a regra veio primeiro: A capa é a mesma, mas o subtítulo do 2 (\"a vergonha de perguntar pesa mais que o peso\") é mais emocional e direto que o do 1, e a legenda do 2 fecha a história da dona Lourdes com uma virada humana (\"naquela noite eu decidi abrir o meu espaço\"), o que dá mais autoridade e voz de gente."
+     }
+    ],
+    "resultado": "liga",
+    "custo_usd": 0.23496,
+    "em": "2026-10-07T12:28:11.729Z"
+   },
+   "comentario_bruno": "Aprovada pelo Bruno no chat em 07/10",
+   "criada_em": "2026-10-07T12:19:37.223Z",
+   "decidida_em": "2026-10-07T12:26:49.114Z",
+   "ligada_em": "2026-10-07T12:28:11.733Z"
+  }
+ ]
+}

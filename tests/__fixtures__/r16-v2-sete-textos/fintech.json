@@ -1,0 +1,345 @@
+{
+ "nicho": "fintech",
+ "congelado_de": "data/qualidade/r16/amostra/pautas/fintech.json (amostra v2, 06/10, posts[0])",
+ "analise": {
+  "posts": [
+   {
+    "id": "CsoiXvJx-p1",
+    "rede_principal": "instagram",
+    "formato": "carrossel",
+    "template": "print-x",
+    "hashtags": [],
+    "padrao_inspirador": "print-tweet--polemica",
+    "por_que": "O print curto com voz de gente prende na primeira linha e a cena da mensagem apagada faz o dono se reconhecer, como no viral de opinião forte.",
+    "trilho": "founder",
+    "fio": true,
+    "estrategia_assunto": "Cobrar depois do vencimento parece acusação, e avisar antes vira só um lembrete.",
+    "fio_da_historia": "O dono apaga a cobrança por vergonha porque cobra depois de vencer; o aviso antes tira o peso, como a Vânia viu.",
+    "termos": [
+     {
+      "termo": "inadimplência",
+      "explicacao": "A parte dos clientes que não pagou no prazo."
+     }
+    ],
+    "dor": {
+     "pensa": "Vai parecer que estou chamando ele de caloteiro.",
+     "perde": "Dinheiro parado e horas conferindo extrato, como as quatro horas por semana da Vânia."
+    },
+    "chamada_tipo": "direct",
+    "autor": {
+     "nome": "Rodrigo Albuquerque Teixeira",
+     "arroba": "",
+     "selo": false
+    },
+    "molde_gancho": "[Dono de tal negócio] [faz tal gesto], né? [O que ele faz em seguida].",
+    "leitor": "cliente_final",
+    "arquetipo": "cena_do_grupo",
+    "forma": "serie_de_tweets_com_foto",
+    "assunto": "Vergonha de cobrar",
+    "objetivo": "gerar_clientes",
+    "enderecamento": {
+     "objetivo": "gerar_clientes",
+     "publico": "dono de escola, oficina ou clínica de bairro no Nordeste que vive de mensalidade e prazo e já apagou uma mensagem de cobrança",
+     "gatilho_identificacao": "Escrever 'oi, tudo bem?' para cobrar quem atrasou, sentir vergonha e apagar a mensagem.",
+     "acao_esperada": "Chamar a Cobra Fácil no direct para ver como o aviso sai antes do vencimento no negócio dele."
+    },
+    "formato_motor": "print_de_tweet",
+    "origem_tema": "founder",
+    "padrao_referencia": {
+     "nome": "Print de tweet com gancho de polêmica",
+     "fonte_url": "https://www.instagram.com/p/DdwIoX6oH7r/"
+    },
+    "chamada_final": "Se cobrar ainda trava você, me chama no direct que eu mostro como o aviso sai antes, no seu tom.",
+    "precisa_revisao": [],
+    "padrao_viral": {
+     "nome": "Print de tweet com gancho de polêmica",
+     "origem": "ao_vivo"
+    },
+    "gatilho_salvar": "nenhum",
+    "gatilho_compartilhar": "opiniao_forte",
+    "por_que_este": {
+     "frase": "Abre na mensagem que o dono apaga e leva à frase do aviso que ele pode copiar e mandar ao sócio."
+    },
+    "principio_aplicado": null,
+    "viral_origem": {
+     "id": "18106165172198545",
+     "nicho": "fintech",
+     "emprestado": false,
+     "formato": "print-tweet",
+     "capa": {
+      "layout": "print",
+      "posicao_texto": "centro",
+      "tamanho_texto": "medio",
+      "caixa_alta": false,
+      "destaque": "nenhum",
+      "fundo": "escuro",
+      "elementos": [
+       "print de tweet"
+      ],
+      "palavras": 9
+     },
+     "numero": "3,9x o normal do perfil",
+     "miniatura": "fintech/18106165172198545.webp",
+     "publicado_em": "2026-09-26T13:24:28+00:00",
+     "motivo": "O print curto com voz de gente prende na primeira linha.",
+     "dna": {
+      "versao": 1,
+      "quadro": "4:5",
+      "identidade": {
+       "cores": {
+        "fundo": "#000000",
+        "texto": "#ffffff",
+        "destaque": "#ffffff",
+        "apoio": "#71767b"
+       },
+       "tom_fundo": "escuro",
+       "cores_fortes": 1,
+       "fonte_titulo": {
+        "estilo": "sistema-rede",
+        "peso": "regular"
+       },
+       "fonte_corpo": {
+        "estilo": "sistema-rede",
+        "peso": "regular"
+       },
+       "textura": "lisa"
+      },
+      "moldura": {
+       "cabecalho": "perfil",
+       "rodape": "nenhum",
+       "seta_deslize": false,
+       "numeracao": false,
+       "borda": "nenhuma"
+      },
+      "motivo_recorrente": null,
+      "laminas": [
+       {
+        "n": 1,
+        "papel": "capa",
+        "composicao": "print-post",
+        "texto": {
+         "posicao": "centro",
+         "alinhamento": "esquerda",
+         "tamanho_titulo": "medio",
+         "palavras_titulo": 9,
+         "palavras_corpo": 0,
+         "caixa_alta": false,
+         "grifo": "nenhum",
+         "onde_grifo": ""
+        },
+        "imagem": {
+         "tipo": "print",
+         "quem": "criador",
+         "enquadramento": "close-rosto",
+         "ocupa": "pequena",
+         "descricao": "Foto de perfil redonda do criador usando boné branco, no cabeçalho do tweet."
+        },
+        "proporcao": "mais-texto",
+        "fundo": "escuro",
+        "texto_tom": "claro",
+        "funcao": "provoca com pergunta irônica no formato de tweet sobre tema polêmico recente",
+        "texto_visivel": "FAVELADO INVESTIDOR @faveladoinvest X.com Perder a renda do mês dói né influencer de tigrinho?"
+       }
+      ],
+      "ritmo": "imagem única em formato de tweet centralizado sobre fundo preto sólido",
+      "exige": []
+     }
+    },
+    "virais_ref": [
+     "17930193882408341",
+     "saas-b2b-09",
+     "ecommerce-dtc-56",
+     "healthtech-47"
+    ],
+    "gancho": "Vânia apagou a mensagem de cobrança da mensalidade antes de enviar",
+    "slides": [
+     {
+      "titulo": "",
+      "texto": "Vânia apagou a mensagem de cobrança da mensalidade antes de enviar",
+      "cena": "Candid phone photo: a man in his 40s at the counter of a small neighborhood language school, hand on his chin, looking at the floor. Light: cool ceiling lamp. Camera: chest height, from the side."
+     },
+     {
+      "titulo": "",
+      "texto": "O dono escreve de novo, pensa que vai parecer que está chamando o aluno de caloteiro, e apaga outra vez.",
+      "visual": {
+       "tipo": "grifo",
+       "trecho": "chamando o aluno de caloteiro"
+      }
+     },
+     {
+      "titulo": "",
+      "texto": "A Vânia, dona de uma escola de inglês em Boa Viagem, perdia quatro horas por semana conferindo extrato.",
+      "cena": "Candid phone photo: a woman in her 40s seen from behind, sitting at a small desk in a classroom after hours, papers stacked beside her. Light: late afternoon sun through a window. Camera: over the shoulder."
+     },
+     {
+      "titulo": "",
+      "texto": "Os alunos que não pagavam no prazo eram 14% da escola dela."
+     },
+     {
+      "titulo": "",
+      "texto": "Ela passou a avisar três dias antes do vencimento, e a mensagem mudou de cara."
+     },
+     {
+      "titulo": "",
+      "texto": "Depois que vence, a mensagem soa como \"você me deve\"; antes, soa como \"só lembrando\".",
+      "papel": "causa",
+      "visual": {
+       "tipo": "grifo",
+       "trecho": "só lembrando"
+      }
+     },
+     {
+      "titulo": "",
+      "texto": "Em quatro meses, os alunos com atraso caíram para 8%, e a Vânia me disse que o melhor foi parar de ter vergonha."
+     },
+     {
+      "titulo": "Foi o que ela passou a mandar",
+      "texto": "\"Oi, sua mensalidade vence sexta, segue o Pix.\"\nSe cobrar ainda trava você, manda este post pro seu sócio."
+     }
+    ],
+    "legendas": {
+     "instagram": "A Vânia, que tem uma escola de inglês em Boa Viagem, escrevia a cobrança e apagava antes de enviar, como quase todo dono de escola, oficina ou clínica.\n\nO peso estava em cobrar depois que o aluno já tinha atrasado. Quando passou a avisar três dias antes, a mensagem virou só um lembrete e ela parou de adiar.\n\nNos nossos números, o aviso antes do vencimento reduz o atraso em torno de um terço, e cobrar rápido e com respeito quase nunca faz perder o cliente.\n\nSe cobrar ainda trava você, manda este post pro seu sócio, que também empurra essa cobrança.",
+     "linkedin": "Quase todo dono de escola, oficina ou clínica já escreveu uma cobrança e apagou antes de enviar.\n\nA Vânia, que tem uma escola de inglês em Boa Viagem, me contou que o peso estava em cobrar depois que o aluno já tinha atrasado. Quando passou a avisar três dias antes, a mensagem virou só um lembrete.\n\nNos nossos números, o aviso antes do vencimento reduz o atraso em torno de um terço. Cobrar rápido e com respeito quase nunca faz perder o cliente.\n\nSe cobrar ainda trava você, me chama no direct que eu mostro como o aviso sai antes, no seu tom. E manda este post pro seu sócio, que também empurra essa cobrança.",
+     "x": "Dono de escola digita \"oi, tudo bem?\" para cobrar mensalidade e apaga.",
+     "facebook": "Quase todo dono de escola, oficina ou clínica já escreveu uma cobrança e apagou antes de enviar.\n\nA Vânia, que tem uma escola de inglês em Boa Viagem, me contou que o peso estava em cobrar depois que o aluno já tinha atrasado. Quando passou a avisar três dias antes, a mensagem virou só um lembrete.\n\nNos nossos números, o aviso antes do vencimento reduz o atraso em torno de um terço. Cobrar rápido e com respeito quase nunca faz perder o cliente."
+    },
+    "origem_numeros": [
+     {
+      "numero": "14%",
+      "fonte": "memoria",
+      "trecho": "por semana conferindo extrato e a inadimplência estava em 14%. Passou a usar lembrete automático três dias antes do vencimento. Em quatro meses caiu para"
+     },
+     {
+      "numero": "8%",
+      "fonte": "memoria",
+      "trecho": "três dias antes do vencimento. Em quatro meses caiu para 8%. Ela diz que o melhor foi parar de ter vergonha de cobrar."
+     },
+     {
+      "numero": "um terço",
+      "fonte": "memoria",
+      "trecho": "três dias antes do vencimento reduz o atraso em torno de um terço, comparado a só cobrar depois que venceu. Lembrete depois do vencimento ajuda, mas o aviso"
+     }
+    ],
+    "origem_caso": {
+     "memoria_id": "fintech-m4",
+     "trecho": "A Vânia tem uma escola de inglês em Boa Viagem. Perdia quatro horas por semana conferindo extrato e a inadimplência estava em 14%. Passou a usar lembrete automático três dias antes do vencimento. Em quatro meses caiu para 8%. Ela diz que o melhor foi parar de ter vergonha de cobrar."
+    },
+    "cirurgia": {
+     "laminas": [
+      2,
+      5,
+      6,
+      7
+     ],
+     "legenda": true,
+     "gatilhos": [
+      "voz_ia",
+      "texto_confuso",
+      "U7",
+      "H11"
+     ],
+     "nota_antes": 46,
+     "dolares": 0.0363,
+     "trocou": false,
+     "nota_depois": 48,
+     "abertos": [
+      "voz_ia",
+      "texto_confuso",
+      "H11",
+      "folheto-ficha"
+     ],
+     "motivos_abertos": [
+      "voz_ia: \"Depois que vence, a mensagem soa como 'você me deve'; antes, soa como 'só lembrando'\" tem o paralelismo montado de texto de IA. \"Foi o que ela passou a mandar\" é título que nomeia a parte da história, e \"Os alunos que não pagavam no prazo ",
+      "texto_confuso: Na lâmina 1 'Vânia' aparece sem apresentação e a lâmina 7 traz 'os alunos com atraso caíram para 8%' sem dizer que os 14% e os 8% são os inadimplentes da escola; 'o dono' na lâmina 2 muda o personagem. A lâmina 3 'perdia quatro horas por se",
+      "H11: A causa está na lâmina 6, mas a lâmina 3 abre outra dor (quatro horas de extrato) e a lâmina 6 soa como explicação de manual, não como gente falando.",
+      "folheto-ficha: a lâmina 8 lista os atributos do produto (\"Se você também apaga cobrança e perde horas no extrato, chama a gente...\"): é ficha técnica, cara de folheto; a venda entra por um dos quatro jeitos (o post é amostra e o convite oferece o resto, o"
+     ]
+    },
+    "avaliacao": {
+     "nota": 46,
+     "criterios": {
+      "gancho": 13,
+      "compartilhavel": 10,
+      "utilidade": 8,
+      "historia": 3,
+      "imagem": 6,
+      "voz": 3,
+      "chamada": 3
+     },
+     "descontos": [
+      {
+       "criterio": "gancho",
+       "pontos": 12,
+       "motivo": "A capa só mostra uma Vânia que ninguém conhece apagando a mensagem; falta dizer quem ela é e o que ela teme, e a imagem mostra um homem, não a Vânia. A frase mais forte ('só lembrando') está enterrada na lâmina 6, e a capa é um fato solto, não uma frase que fecha a história."
+      },
+      {
+       "criterio": "compartilhavel",
+       "pontos": 10,
+       "motivo": "A emoção fica na vergonha de cobrar, mas o texto é morno e não tem humor nem frase que faça alguém mostrar a outra pessoa. Na lâmina 2 há o pensamento 'chamando o aluno de caloteiro', mas é narrado em terceira pessoa, sem a fala dela nem o que ela perde, e depois vira relatório."
+      },
+      {
+       "criterio": "utilidade",
+       "pontos": 7,
+       "motivo": "O post fecha com 'Nos nossos números' na legenda e com a tese de que avisar antes funciona, o que soa como caso de venda do produto."
+      },
+      {
+       "criterio": "historia",
+       "pontos": 8,
+       "motivo": "A lâmina 3 muda de cena (extrato, quatro horas) e a 4 solta o 14% sem ligar com a vergonha de cobrar da abertura, então a sequência não se puxa. A causa está na lâmina 6, mas a lâmina 3 abre outra dor (quatro horas de extrato) e a lâmina 6 soa como explicação de manual, não como gente falando."
+      },
+      {
+       "criterio": "historia",
+       "pontos": 4,
+       "motivo": "O corpo passa do teto (15 palavras em prosa, 25 em lista) nas lâminas 2, 3, 7 e 8 (20, 18, 23 e 19 palavras): divida a lâmina em vez de encher."
+      },
+      {
+       "criterio": "imagem",
+       "pontos": 9,
+       "motivo": "A capa mostra um homem de 40 anos para a Vânia e só 2 de 8 lâminas têm imagem, então a maioria não mostra a cena do texto. Só a capa e a lâmina 3 têm imagem; seis das oito lâminas são só texto, inclusive a última com a chamada."
+      },
+      {
+       "criterio": "voz",
+       "pontos": 2,
+       "motivo": "\"Depois que vence, a mensagem soa como 'você me deve'; antes, soa como 'só lembrando'\" tem o paralelismo montado de texto de IA. \"Foi o que ela passou a mandar\" é título que nomeia a parte da história, e \"Os alunos que não pagavam no prazo eram 14% da escola dela\" explica como relatório."
+      },
+      {
+       "criterio": "chamada",
+       "pontos": 2,
+       "motivo": "A última lâmina manda o post ao sócio mas não convida para o que a marca vende, que é a ferramenta de aviso e conciliação."
+      }
+     ],
+     "zerado": false,
+     "portao": [
+      {
+       "regra": "voz_ia",
+       "motivo": "\"Depois que vence, a mensagem soa como 'você me deve'; antes, soa como 'só lembrando'\" tem o paralelismo montado de texto de IA. \"Foi o que ela passou a mandar\" é título que nomeia a parte da história, e \"Os alunos que não pagavam no prazo eram 14% da escola dela\" explica como relatório."
+      },
+      {
+       "regra": "texto_confuso",
+       "motivo": "Na lâmina 1 'Vânia' aparece sem apresentação e a lâmina 7 traz 'os alunos com atraso caíram para 8%' sem dizer que os 14% e os 8% são os inadimplentes da escola; 'o dono' na lâmina 2 muda o personagem. A lâmina 3 'perdia quatro horas por semana conferindo extrato' abre uma segunda dor, além da vergonha de cobrar, e a lâmina 7 diz 'quem conta' em 'a Vânia me disse', trocando a voz."
+      }
+     ],
+     "voltas": 0,
+     "aviso": "Nota 46 de 100. Não sai como está: \"Depois que vence, a mensagem soa como 'você me deve'; antes, soa como 'só lembrando'\" tem o paralelismo montado de texto de IA. \"Foi o que ela passou a mandar\" é título que nomeia a parte da história, e \"Os alunos que não pagavam no prazo eram 14% da escola dela\" explica como relatório; Na lâmina 1 'Vânia' aparece sem apresentação e a lâmina 7 traz 'os alunos com atraso caíram para 8%' sem dizer que os 14% e os 8% são os inadimplentes da escola; 'o dono' na lâmina 2 muda o personagem. A lâmina 3 'perdia quatro horas por semana conferindo extrato' abre uma segunda dor, além da vergonha de cobrar, e a lâmina 7 diz 'quem conta' em 'a Vânia me disse', trocando a voz. O que ficou fraco: gancho (A capa só mostra uma Vânia que ninguém conhece apagando a mensagem; falta dizer quem ela é e o que ela teme, e a imagem mostra um homem, não a Vânia. A frase mais forte ('só lembrando') está enterrada na lâmina 6, e a capa é um fato solto, não uma frase que fecha a história); história (A lâmina 3 muda de cena (extrato, quatro horas) e a 4 solta o 14% sem ligar com a vergonha de cobrar da abertura, então a sequência não se puxa. A causa está na lâmina 6, mas a lâmina 3 abre outra dor (quatro horas de extrato) e a lâmina 6 soa como explicação de manual, não como gente falando); mandaria para alguém (A emoção fica na vergonha de cobrar, mas o texto é morno e não tem humor nem frase que faça alguém mostrar a outra pessoa. Na lâmina 2 há o pensamento 'chamando o aluno de caloteiro', mas é narrado em terceira pessoa, sem a fala dela nem o que ela perde, e depois vira relatório)."
+    },
+    "memoria_usada": [
+     "fintech-m4",
+     "fintech-m14",
+     "fintech-m7"
+    ],
+    "revisao": [],
+    "estilo_visual": "foto_ia_realista",
+    "veio_de": [
+     {
+      "tipo": "cadastro",
+      "rotulo": "o que você contou no cadastro",
+      "item": {
+       "aba": "memoria",
+       "ancora": "memoria-fintech-m4"
+      }
+     }
+    ]
+   }
+  ]
+ }
+}

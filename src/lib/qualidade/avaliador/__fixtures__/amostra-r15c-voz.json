@@ -1,0 +1,385 @@
+{
+ "descricao": "Os 9 posts da amostra r15c (r15-motor/data/qualidade/r15c/amostra/pautas, 06/10) com o motivo do portão voz_ia que o avaliador gravou, para testar a regra da citação sem chamada.",
+ "posts": [
+  {
+   "nicho": "ecommerce-dtc",
+   "id": "udLSuAVj-p1",
+   "forma": "cena_do_grupo_meme",
+   "gancho": "Gaúcho fora do Sul abre a erva do mercado e quase nada se sente",
+   "slides": [
+    {
+     "titulo": "Gaúcho fora do Sul abrindo erva do mercado",
+     "texto": "Cheira, cheira de novo, quase nada"
+    },
+    {
+     "titulo": "Primeiro gole da manhã",
+     "texto": "Amargo, com gosto de papelão, e você bebe mesmo assim, porque é o que tem."
+    },
+    {
+     "titulo": "Você jura que a água estava boa",
+     "texto": "Troca a água, troca a cuia, e o gosto continua igual."
+    },
+    {
+     "titulo": "Você jura que a água estava boa",
+     "texto": "Será que o problema é você?"
+    },
+    {
+     "titulo": "Chimarrão com saudade na cuia",
+     "texto": "Você toma sozinho e pensa na roda de casa."
+    },
+    {
+     "titulo": "Esse mate sem gosto é erva velha",
+     "texto": "Erva moída há muito tempo fica amarga."
+    },
+    {
+     "titulo": "Esse mate sem gosto é erva velha",
+     "texto": "Muita gente acha que não gosta de chimarrão por isso."
+    },
+    {
+     "titulo": "Mais de 40% das avaliações falam do cheiro",
+     "texto": "É o que o cliente nota primeiro quando abre o pacote."
+    },
+    {
+     "titulo": "Me chama no direct",
+     "texto": "Na Erva & Cuia a data de moagem vem impressa no pacote\nA gente manda para todo o Brasil\nMe chama no direct e conta como está o seu mate aí."
+    }
+   ],
+   "legenda": "Gaúcho fora do Sul abre a erva do mercado e quase nada se sente.\n\nSe você mora longe de casa, deve conhecer a cena: o pacote abre e não vem cheiro nenhum, o mate sai amargo, com gosto de papelão, e você acha que o problema é a água ou a cuia.\n\nQuase sempre é a erva. Erva muda muito de uma para outra, pelo frescor e pela secagem, e muita gente acha que não gosta de chimarrão porque só tomou erva velha.\n\nNas nossas avaliações, mais de 40% falam do cheiro quando o pacote abre. Por isso a data de moagem vem impressa em cada pacote, e a gente só manda erva moída há no máximo 45 dias para todo o Brasil.\n\nMe chama no direct e conta como está o seu mate aí.\n\n#chimarrao #ervamate #gauchofora",
+   "portao_gravado": [
+    "Frases como \"Muita gente acha que não gosta de chimarrão por isso\" e \"É o que o cliente nota primeiro\" têm ritmo de redação e de relatório de marca, não de fala. A lâmina 8 explica o dado como relatório (\"É o que o cliente nota primeiro quando abre o pacote\") e a 7 explica a piada em vez de deixar o leitor completar."
+   ]
+  },
+  {
+   "nicho": "fintech",
+   "id": "9ZJHtTCW-p1",
+   "forma": "cena_do_grupo_meme",
+   "gancho": "Dono de oficina cobrando: \"oi, tudo bem?\"",
+   "slides": [
+    {
+     "titulo": "Dono de oficina cobrando: \"oi, tudo bem?\"",
+     "texto": "Quem vende a prazo já mandou uma dessas"
+    },
+    {
+     "titulo": "O cliente, 40 dias depois: \"ia te pagar hoje\"",
+     "texto": "Já faz quatro semanas que ele diz que hoje é o dia."
+    },
+    {
+     "titulo": "O dono, olhando o extrato: \"deve ter caído\"",
+     "texto": "Ele confere linha por linha, e o medo é descobrir que não caiu."
+    },
+    {
+     "titulo": "O dono, às 22h: \"amanhã eu cobro\"",
+     "texto": "Ele escreve a mensagem, apaga, escreve de novo e deixa para depois."
+    },
+    {
+     "titulo": "Para o cliente, quem avisa antes não incomoda",
+     "texto": "Lembrar três dias antes do vencimento é um aviso simples."
+    },
+    {
+     "titulo": "Para o cliente, quem avisa antes não incomoda",
+     "texto": "Depois não precisa cobrar com cara fechada."
+    },
+    {
+     "titulo": "Cobrar faz parte do serviço",
+     "texto": ""
+    },
+    {
+     "titulo": "Qual desculpa você mais escuta ou dá?",
+     "texto": "Salve este post e mande para o sócio que também vive cobrando cliente\nQual é a sua desculpa?"
+    }
+   ],
+   "legenda": "Dono de oficina cobrando: \"oi, tudo bem?\".\n\nEu trabalhei quinze anos em banco, com crédito para pequena empresa, e vi essa cena em oficina, escola e distribuidora. O dono tem vergonha de mandar mensagem, deixa para amanhã, e a conta atrasada cresce sem ele perceber.\n\nO cliente também tem a dele. Hoje é o dia, deve ter caído, já fiz a transferência. Todo mundo que vende a prazo já ouviu uma dessas, e já deu uma parecida para si mesmo.\n\nPara mim, cobrar faz parte do serviço. Se o cliente aceitou o preço, aceitou o prazo também. Por isso, na Cobra Fácil o lembrete vai sozinho pelo WhatsApp, no tom que o dono escolhe, e dá para cobrar sem constrangimento.\n\nSalve este post e mande para o sócio que vive cobrando cliente. E me diga: qual desculpa você mais escuta, ou mais dá, na hora de cobrar?\n\n#cobranca #pequenonegocio #donodenegocio",
+   "portao_gravado": [
+    "Frases explicativas como 'Lembrar três dias antes do vencimento é um aviso simples' e 'Cobrar faz parte do serviço' soam de redação, não de gente. A lâmina 5 explica tudo como relatório ('3 dias, antes do vencimento, quando o aviso pesa menos') e a 7 vira lição de aula, sem deixar o leitor completar."
+   ]
+  },
+  {
+   "nicho": "fintech",
+   "id": "9ZJHtTCW-p2",
+   "forma": "serie_de_tweets_com_foto",
+   "gancho": "Vânia, dona de escola em Boa Viagem, tinha vergonha de cobrar mensalidade",
+   "slides": [
+    {
+     "titulo": "Vânia, dona de escola em Boa Viagem, tinha vergonha de cobrar mensalidade",
+     "texto": "Até mudar uma data"
+    },
+    {
+     "titulo": "Quatro horas por semana no extrato",
+     "texto": "Toda semana a Vânia sentava para conferir quem tinha pago a mensalidade."
+    },
+    {
+     "titulo": "Quatro horas por semana no extrato",
+     "texto": "Isso levava quatro horas."
+    },
+    {
+     "titulo": "Cobrar dava vergonha",
+     "texto": "Ela sabia quem tinha atrasado, mas adiava a mensagem para não parecer chata, e o tempo ia passando."
+    },
+    {
+     "titulo": "Quando o atraso já pesava",
+     "texto": "Na escola, 14% dos alunos estavam com a mensalidade atrasada\nQuem atrasava já tinha esquecido a data."
+    },
+    {
+     "titulo": "A virada foi uma data",
+     "texto": "A Vânia passou a mandar o lembrete três dias antes do vencimento, antes de qualquer atraso."
+    },
+    {
+     "titulo": "Pagou, o sistema já marca como pago",
+     "texto": "Ela só vê quem faltou."
+    },
+    {
+     "titulo": "Em quatro meses, de 14% para 8%",
+     "texto": "As mensalidades atrasadas caíram e o aviso antes do vencimento virou rotina."
+    },
+    {
+     "titulo": "O que ela diz hoje",
+     "texto": "Para a Vânia, o melhor foi parar de ter vergonha de cobrar."
+    },
+    {
+     "titulo": "Me chama no direct",
+     "texto": "Me conta como está a cobrança da mensalidade na sua escola ou academia."
+    }
+   ],
+   "legenda": "A Vânia perdia quatro horas por semana conferindo extrato e adiava a mensagem de cobrança porque dava vergonha.\n\nA escola dela, em Boa Viagem, estava com 14% dos alunos com a mensalidade atrasada, e ela não precisava de mais disciplina, precisava avisar antes. Quanto tempo você gasta nisso toda semana?\n\nPassou a mandar o lembrete três dias antes do vencimento, e em quatro meses o atraso caiu para 8%. O que ela diz é que o melhor foi parar de ter vergonha de cobrar.\n\nHoje o lembrete sai pelo WhatsApp antes da data, e o sistema marca como pago quem pagou, então ela vê só quem ficou para trás.\n\nSe você tem escola, academia ou curso e vive de mensalidade, me chama no direct e me conta como está a cobrança no seu negócio.\n\n#cobranca #pequenonegocio #inadimplencia",
+   "portao_gravado": [
+    "O ritmo é de relatório montado (\"Em quatro meses, de 14% para 8%\", \"A virada foi uma data\"), com títulos de seção e sem jeito de gente falando. Explica tudo como relatório (4 horas, 14%, 8%, quatro meses) e usa rótulos como \"O que ela diz hoje\"; não deixa nada para o leitor completar."
+   ]
+  },
+  {
+   "nicho": "fitness",
+   "id": "WgjEvRez-p1",
+   "forma": "frase_sobre_foto",
+   "gancho": "Sofá pesado aos 50?\nÉ falta de alguém olhando",
+   "slides": [
+    {
+     "titulo": "Luciana Moraes Vidal, Passo Firme",
+     "texto": "Sofá pesado aos 50?\nÉ falta de alguém olhando."
+    }
+   ],
+   "legenda": "Sofá pesado aos 50? É falta de alguém olhando.\n\nA dona Lourdes, 58 anos, estava quase desistindo da academia onde eu trabalhava. Fazia 2 anos que ela não levantava do sofá sem apoio, e eu fiquei 40 minutos com ela numa tarde, ensinando só a levantar de uma cadeira com controle.\n\nEla chorou, e naquela noite eu decidi abrir meu espaço.\n\nHoje a aluna mais velha do Passo Firme tem 72 anos e agacha com halter. Mais de 70% das alunas nunca tinham treinado força antes de chegar aqui.\n\nNo Passo Firme a turma tem no máximo 6 pessoas, e antes de começar eu avalio como você se movimenta, para ensinar no seu tamanho e devagar mas firme.\n\nSe você apoia a mão para levantar do sofá, me chama no direct e me conta como está seu levantar.\n\n#treinodeforca #depoisdos40 #ribeiraopreto",
+   "portao_gravado": [
+    "O texto tem cara de IA: reescreva a voz como fala de gente."
+   ]
+  },
+  {
+   "nicho": "imobiliario",
+   "id": "JDpFbHTk-p1",
+   "forma": "frase_sobre_foto",
+   "gancho": "Décimo apartamento do sábado e vocês ainda brigando no carro?",
+   "slides": [
+    {
+     "titulo": "Décimo apartamento do sábado e vocês ainda brigando no carro?",
+     "texto": ""
+    },
+    {
+     "titulo": "Quinze imóveis num sábado só deixam cansaço",
+     "texto": "Aí o quarto grande de um vira a varanda do outro."
+    },
+    {
+     "titulo": "Cada porta nova embaralha a anterior",
+     "texto": "No fim, ninguém mais sabe o que queria."
+    },
+    {
+     "titulo": "A decisão começa antes da primeira visita",
+     "texto": "Eu sento com vocês."
+    },
+    {
+     "titulo": "A decisão começa antes da primeira visita",
+     "texto": "A gente conversa sobre quanto cabe no orçamento de verdade."
+    },
+    {
+     "titulo": "Depois a gente confere os papéis",
+     "texto": "A matrícula atualizada vem primeiro, para vocês só visitarem o que cabe e está com o papel em dia."
+    },
+    {
+     "titulo": "Aí três visitas bastam",
+     "texto": "Vocês entram em três apartamentos que cabem no bolso."
+    },
+    {
+     "titulo": "Aí três visitas bastam",
+     "texto": "A escolha vem com segurança."
+    },
+    {
+     "titulo": "Me chama no direct",
+     "texto": "Me conta como está a busca de vocês pelo primeiro apartamento\nA gente começa pela conversa."
+    }
+   ],
+   "legenda": "Décimo apartamento do sábado e vocês ainda brigando no carro?? Eu já vi esse sábado acontecer muitas vezes: o casal sai de manhã animado, visita um monte de imóvel e à noite está só cansado, sem saber qual foi qual.\n\nQuando o cliente visita 15 imóveis num sábado, no fim ele só está cansado, e se a gente conversa direito antes, ele visita três e decide melhor.\n\nPor isso eu começo pelo orçamento real da família, depois confiro a matrícula atualizada e os documentos de quem vende. Aí vocês só visitam o que cabe no bolso e está com o papel em dia.\n\nMe chama no direct e me conta como está a busca de vocês pelo primeiro apartamento.\n\n#primeiroimovel #maceio #comprarapartamento",
+   "portao_gravado": [
+    "Frases montadas e simétricas (Cada porta nova embaralha a anterior, A decisão começa antes da primeira visita, Aí três visitas bastam) têm ritmo de redação, não de fala. A lâmina 6 e a legenda explicam o método passo a passo como relatório (orçamento, matrícula, dívida, documentos) sem deixar nada para o leitor completar."
+   ]
+  },
+  {
+   "nicho": "marketing-agencias",
+   "id": "TYx-IBv6-p1",
+   "forma": "cena_do_grupo_meme",
+   "gancho": "Relatório de 30 páginas chegou\nQual página diz quantas vendas?",
+   "slides": [
+    {
+     "titulo": "Relatório de 30 páginas chegou",
+     "texto": "Qual página diz quantas vendas?\nNenhuma responde"
+    },
+    {
+     "titulo": "Tem gráfico colorido e muita curtida",
+     "texto": "Você olha tudo e fica sem saber se vale continuar pagando."
+    },
+    {
+     "titulo": "Tem gráfico colorido e muita curtida",
+     "texto": "O sócio ainda pergunta."
+    },
+    {
+     "titulo": "O sócio pergunta se a agência compensa",
+     "texto": "Você responde que o relatório está bonito, porque é só isso que tem."
+    },
+    {
+     "titulo": "Curtida não paga boleto",
+     "texto": "Boleto chega todo mês."
+    },
+    {
+     "titulo": "Curtida não paga boleto",
+     "texto": "O que eu acompanho é a conversa no zap que vira venda."
+    },
+    {
+     "titulo": "Se precisa de 30 páginas, algo está errado",
+     "texto": "Quando o dono diz que a agência não funcionou, eu pergunto uma coisa: o que ele recebia por mês?"
+    },
+    {
+     "titulo": "Todo dia 5, uma página",
+     "texto": "Quanto entrou, quanto vendeu e o que vamos mudar."
+    },
+    {
+     "titulo": "Todo dia 5, uma página",
+     "texto": "Quem atende é quem faz o trabalho."
+    },
+    {
+     "titulo": "",
+     "texto": "Me chama no direct e conta como está o relatório que você recebe hoje."
+    }
+   ],
+   "legenda": "Relatório de 30 páginas chegou. Qual página diz quantas vendas?\n\nQuem chega aqui na Maré Alta costuma contar a mesma coisa: a agência anterior mandava um relatório lindo e ninguém entendia nada. O dono olhava aquilo, via curtida, via gráfico, e continuava sem saber se o dinheiro voltava.\n\nPara mim, se eu preciso de 30 páginas para explicar o mês, alguma coisa está errada. Curtida não paga boleto, e o que eu acompanho é a conversa no zap que vira venda.\n\nPor isso a gente manda uma página todo dia 5, com quanto entrou, quanto vendeu e o que vamos mudar. Quem atende é quem faz o trabalho.\n\nManda esse post para o seu sócio, aquele que discute com você todo mês se continua pagando a agência.\n\n#marketingparanegocios #salvador #donodenegocio",
+   "portao_gravado": []
+  },
+  {
+   "nicho": "pets",
+   "id": "Sa6__jl4-p1",
+   "forma": "cena_do_grupo_meme",
+   "gancho": "Fechar a porta e ouvir o choro lá do elevador\nNinguém desce bem",
+   "slides": [
+    {
+     "titulo": "Fechar a porta e ouvir o choro lá do elevador",
+     "texto": "Todo tutor que trabalha fora já desceu assim"
+    },
+    {
+     "titulo": "Você sai e o sofá fica lá, sozinho com ele",
+     "texto": "Na volta, almofada rasgada e aquele olhar de quem pede desculpa."
+    },
+    {
+     "titulo": "O grupo do prédio apita no meio da reunião",
+     "texto": "\"Seu cachorro latiu o dia inteiro de novo.\"\nE você sem poder sair."
+    },
+    {
+     "titulo": "Tem tutor que já ouviu do síndico o que não queria",
+     "texto": "O Wagner recebia reclamação do condomínio por causa do latido do Bidu."
+    },
+    {
+     "titulo": "Ele colocou o Bidu na creche três vezes por semana",
+     "texto": "Em dois meses as reclamações pararam, e o Bidu chegava em casa exausto."
+    },
+    {
+     "titulo": "Seu cachorro na creche, com foto no fim do dia",
+     "texto": "Grupo pequeno, e você vê como o bichinho passou o dia."
+    },
+    {
+     "titulo": "Quem divide o cachorro com você já viveu isso",
+     "texto": "Qual foi o último recado do síndico que você recebeu por causa do latido?"
+    }
+   ],
+   "legenda": "Fechar a porta e ouvir o choro lá do elevador já descer assim é a cena que o tutor leva para o trabalho.\n\nDepois vem o almofadão rasgado, o recado do prédio no meio da reunião e a culpa de quem sai cedo e só volta à noite.\n\nO Wagner passou por isso com o Bidu, um vira-lata de 2 anos. Colocou três vezes por semana na creche, e em dois meses as reclamações do condomínio pararam. Depois ele reduziu para duas vezes, porque o Bidu chegava em casa exausto.\n\nAqui na Pata Mansa o grupo é pequeno, e todo dia você recebe foto de como o bichinho passou o dia.\n\nQual foi o último recado do síndico que você recebeu por causa do latido? Manda este post para quem divide o cachorro com você.\n\n#cachorroemapartamento #crechecanina #tutor",
+   "portao_gravado": [
+    "A lâmina 5 explica tudo como relatório (três vezes por semana, dois meses, chegava exausto) e a 7 dá o rótulo 'quem divide o cachorro já viveu isso', sem deixar o leitor completar."
+   ]
+  },
+  {
+   "nicho": "psicologia",
+   "id": "WdEWr_my-p1",
+   "forma": "passo_a_passo_com_imagem",
+   "gancho": "Domingo, horas, você abre a agenda do psicólogo e desiste",
+   "slides": [
+    {
+     "titulo": "Domingo, horas, você abre a agenda do psicólogo e desiste",
+     "texto": "Frases prontas para a primeira conversa"
+    },
+    {
+     "titulo": "Passo 1: Diga que acha pouco",
+     "texto": "\"Meu problema é leve, mas está pesando.\""
+    },
+    {
+     "titulo": "Passo 2: Conte o que o corpo faz",
+     "texto": "\"Durmo mal no domingo e acordo cansado na segunda.\""
+    },
+    {
+     "titulo": "Passo 3: Fale do trabalho do jeito que é",
+     "texto": "\"Aceito tudo no trabalho e chego em casa sem energia.\""
+    },
+    {
+     "titulo": "Passo 4: Pergunte o que quiser",
+     "texto": "\"Como funciona aqui? Quanto custa? Você é a pessoa certa para mim?\""
+    },
+    {
+     "titulo": "Passo 5: Aceite se for outro colega",
+     "texto": "Em cerca de 1 a cada 6 conversas, indico outro colega, porque não era o nosso perfil."
+    },
+    {
+     "titulo": "Seis perguntas que ninguém precisa explicar antes",
+     "texto": "Você chega sem o problema explicado."
+    },
+    {
+     "titulo": "Seis perguntas que ninguém precisa explicar antes",
+     "texto": "A gente organiza junto, no seu tempo."
+    },
+    {
+     "titulo": "Salva para a próxima vez que você desistir",
+     "texto": "A primeira conversa dura 30 minutos, presencial em Ponta Negra ou online, à noite e aos sábados."
+    }
+   ],
+   "legenda": "Domingo, horas, você abre a agenda do psicólogo e desiste. Eu ouço isso quase toda semana: \"achava que não era tão grave\".\n\nPor isso a primeira conversa aqui dura 30 minutos, e você não precisa chegar com o problema explicado. Basta contar o que sente, do jeito que sair, porque terapia na prática é isso mesmo.\n\nTambém falamos do valor abertamente, logo de cara. E em cerca de 1 a cada 6 conversas eu indico outro colega, porque prefiro perder um paciente a atender mal.\n\nTem horário à noite e aos sábados, presencial em Ponta Negra ou online, e cada paciente tem um psicólogo de referência.\n\nSalva este post para a próxima vez que você abrir a agenda e quiser desistir.\n\n#psicologia #saudemental #terapia",
+   "portao_gravado": [
+    "Os títulos 'Seis perguntas que ninguém precisa explicar antes' e 'A gente organiza junto, no seu tempo' têm ritmo de redação publicitária."
+   ]
+  },
+  {
+   "nicho": "saas-b2b",
+   "id": "Ar9kN3gc-p1",
+   "forma": "cena_do_grupo_meme",
+   "gancho": "Dia 9, a planilha ainda tem R$ 312 sobrando sem explicação",
+   "slides": [
+    {
+     "titulo": "Dia 9, a planilha ainda tem R$ 312 sobrando sem explicação",
+     "texto": ""
+    },
+    {
+     "titulo": "O Pix caiu com nome errado de novo",
+     "texto": "Você abre o extrato, procura o valor e não acha de quem é."
+    },
+    {
+     "titulo": "A taxa do cartão ninguém entende",
+     "texto": "Duas vendas de terça, uma taxa a mais, e meia hora para descobrir qual."
+    },
+    {
+     "titulo": "O boleto foi pago duas vezes",
+     "texto": "Só aparece no dia 8, quando o saldo não bate com o extrato."
+    },
+    {
+     "titulo": "A diferença muda de nome, não some",
+     "texto": "Ontem era 'ajuste', hoje é 'a conferir', e o valor continua lá."
+    },
+    {
+     "titulo": "O Conciliaí mostra o motivo de cada diferença",
+     "texto": "Ele cruza extrato, maquininha e o sistema da empresa\nMe chama no direct e me conta como está o seu fechamento do mês."
+    }
+   ],
+   "legenda": "Dia 9, a planilha ainda tem R$ 312 sobrando sem explicação.\n\nSe você fecha o mês na mão, já conhece o roteiro: o Pix que cai com nome errado, a taxa de cartão que ninguém entende, o boleto pago em duplicidade. Quando você acha uma, aparece outra, e a primeira quinzena inteira vai embora nisso.\n\nJá vi diferença de caixa mudar de nome na planilha em vez de sumir. Foi num desses fechamentos, quando eu era analista, que dois dias foram embora atrás de uma diferença que era só taxa de antecipação.\n\nÉ por isso que o Conciliaí cruza extrato, maquininha e o sistema da empresa e mostra o motivo de cada diferença. Como está o seu fechamento do mês? Me chama no direct e conta.\n\n#financeiro #fechamentodomes",
+   "portao_gravado": []
+  }
+ ]
+}

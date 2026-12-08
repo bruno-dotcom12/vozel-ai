@@ -1,0 +1,128 @@
+{
+ "versao": 1,
+ "trechos": [
+  {
+   "ini_ms": 1080,
+   "fim_ms": 7280
+  },
+  {
+   "ini_ms": 7620,
+   "fim_ms": 10960
+  },
+  {
+   "ini_ms": 11480,
+   "fim_ms": 14860
+  },
+  {
+   "ini_ms": 16120,
+   "fim_ms": 17760
+  },
+  {
+   "ini_ms": 18040,
+   "fim_ms": 20300
+  },
+  {
+   "ini_ms": 21000,
+   "fim_ms": 22851
+  },
+  {
+   "ini_ms": 23200,
+   "fim_ms": 26920
+  },
+  {
+   "ini_ms": 27486,
+   "fim_ms": 29220
+  },
+  {
+   "ini_ms": 29560,
+   "fim_ms": 29860
+  },
+  {
+   "ini_ms": 30240,
+   "fim_ms": 32920
+  },
+  {
+   "ini_ms": 33660,
+   "fim_ms": 34820
+  },
+  {
+   "ini_ms": 34940,
+   "fim_ms": 36840
+  },
+  {
+   "ini_ms": 37800,
+   "fim_ms": 39760
+  },
+  {
+   "ini_ms": 39940,
+   "fim_ms": 40820
+  },
+  {
+   "ini_ms": 41120,
+   "fim_ms": 42160
+  },
+  {
+   "ini_ms": 42300,
+   "fim_ms": 46160
+  },
+  {
+   "ini_ms": 46720,
+   "fim_ms": 48040
+  },
+  {
+   "ini_ms": 48280,
+   "fim_ms": 51491
+  },
+  {
+   "ini_ms": 52015,
+   "fim_ms": 55449
+  },
+  {
+   "ini_ms": 56159,
+   "fim_ms": 57079
+  },
+  {
+   "ini_ms": 57870,
+   "fim_ms": 60000
+  }
+ ],
+ "gancho_tela": {
+  "texto": "Em 2026 não votaremos no candidato",
+  "ini_ms": 0,
+  "fim_ms": 3000
+ },
+ "legenda": {
+  "estilo": "destaque",
+  "cor_destaque": "#7C3AED",
+  "fonte": "Montserrat",
+  "palavras_por_bloco": 2,
+  "correcoes": []
+ },
+ "duracao_alvo_s": 45,
+ "capa": {
+  "quadro_ms": 1580,
+  "texto": "Em 2026 não votaremos no candidato"
+ },
+ "aparar": {
+  "inicio_ms": 0,
+  "fim_ms": 60000
+ },
+ "estilo_edicao": {
+  "id": "conversa-rapida",
+  "origem": "nicho",
+  "por_que": "Estilo comum nos Reels do seu nicho: conversa rápida.",
+  "ritmo": "rapido",
+  "movimento": "forte",
+  "legenda_tamanho": "normal",
+  "legenda_janela_ms": 1100,
+  "palavra_chave": true,
+  "gancho": {
+   "fonte": "DM Serif Display",
+   "posicao": "topo",
+   "fundo": "caixa",
+   "tom": "claro",
+   "caixa_alta": false,
+   "grifo": "cor"
+  }
+ }
+}

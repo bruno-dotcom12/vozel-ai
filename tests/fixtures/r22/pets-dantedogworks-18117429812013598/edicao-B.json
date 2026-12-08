@@ -1,0 +1,76 @@
+{
+ "versao": 1,
+ "trechos": [
+  {
+   "ini_ms": 0,
+   "fim_ms": 2180
+  },
+  {
+   "ini_ms": 2500,
+   "fim_ms": 6300
+  },
+  {
+   "ini_ms": 6620,
+   "fim_ms": 15760
+  },
+  {
+   "ini_ms": 15880,
+   "fim_ms": 21640
+  },
+  {
+   "ini_ms": 21780,
+   "fim_ms": 32340
+  },
+  {
+   "ini_ms": 32520,
+   "fim_ms": 34680
+  },
+  {
+   "ini_ms": 34840,
+   "fim_ms": 46380
+  },
+  {
+   "ini_ms": 46480,
+   "fim_ms": 56750
+  }
+ ],
+ "gancho_tela": {
+  "texto": "Eu não podia falar",
+  "ini_ms": 0,
+  "fim_ms": 3000
+ },
+ "legenda": {
+  "estilo": "destaque",
+  "cor_destaque": "#7C3AED",
+  "fonte": "Montserrat",
+  "palavras_por_bloco": 2,
+  "correcoes": []
+ },
+ "duracao_alvo_s": 45,
+ "capa": {
+  "quadro_ms": 500,
+  "texto": "Eu não podia falar"
+ },
+ "aparar": {
+  "inicio_ms": 0,
+  "fim_ms": 57285
+ },
+ "estilo_edicao": {
+  "id": "conversa-rapida",
+  "origem": "nicho",
+  "por_que": "Estilo comum nos Reels do seu nicho: conversa rápida.",
+  "ritmo": "rapido",
+  "movimento": "forte",
+  "legenda_tamanho": "normal",
+  "legenda_janela_ms": 1100,
+  "palavra_chave": true,
+  "gancho": {
+   "fonte": "DM Serif Display",
+   "posicao": "topo",
+   "fundo": "caixa",
+   "tom": "claro",
+   "caixa_alta": false,
+   "grifo": "cor"
+  }
+ }
+}

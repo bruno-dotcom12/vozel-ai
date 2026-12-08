@@ -1,0 +1,320 @@
+{
+ "fonte": "Reels virais lidos pela Forja (R21: 21 modelos e 54 referências; só os de vídeo com leitura do gancho). Exemplos de MECANISMO por nicho; a frase nunca é copiada.",
+ "ganchos": [
+  {
+   "id": "17894206203414062",
+   "nicho": "saas-b2b",
+   "nota": 8,
+   "modelo": true,
+   "tipo": "provocacao_contraintuitiva",
+   "mecanismo": "afirmação paradoxal e dramática que desafia o senso comum sobre otimismo",
+   "exemplo": "Os otimistas são sempre os primeiros a morrer."
+  },
+  {
+   "id": "18060660032742588",
+   "nicho": "arquitetura",
+   "nota": 8,
+   "modelo": true,
+   "tipo": "pergunta_reflexiva",
+   "mecanismo": "personificacao_de_objeto",
+   "exemplo": "Se cada maçaneta tivesse uma personalidade, qual seria a sua?"
+  },
+  {
+   "id": "17911454577466624",
+   "nicho": "odontologia",
+   "nota": 7,
+   "modelo": true,
+   "tipo": "pergunta_narrativa_com_contraste",
+   "mecanismo": "Exibe texto provocador sobre como acalmar a paciente e imagem de dente com flor criada por IA, gerando curiosidade.",
+   "exemplo": "como conseguimos acalmar essa paciente?"
+  },
+  {
+   "id": "18343173211284790",
+   "nicho": "psicologia",
+   "nota": 7,
+   "modelo": true,
+   "tipo": "quebra_de_expectativa",
+   "mecanismo": "curiosidade_e_tensao",
+   "exemplo": "Ela derrubou o bolo... mas os pais protegeram algo muito mais importante"
+  },
+  {
+   "id": "18094412267433176",
+   "nicho": "turismo",
+   "nota": 7,
+   "modelo": true,
+   "tipo": "noticia_curiosidade",
+   "mecanismo": "anuncio de ranking internacional destacando presenca nacional massiva",
+   "exemplo": "Saiu o Ranking das Melhores Pizzarias do Brasil"
+  },
+  {
+   "id": "18112624928144444",
+   "nicho": "agro",
+   "nota": 7,
+   "modelo": true,
+   "tipo": "narrativo/humor",
+   "mecanismo": "Paródia de clichê cinematográfico de ação adaptado ao contexto agro",
+   "exemplo": "Aquele filme em que um Ex Agente é chamado de volta"
+  },
+  {
+   "id": "18113362394048199",
+   "nicho": "turismo",
+   "nota": 7,
+   "modelo": true,
+   "tipo": "afirmação curiosa com prova visual extrema",
+   "mecanismo": "superlativo extremo ('mais frio do mundo') combinado com choque visual de peixe congelado rígido como madeira",
+   "exemplo": "MERCADO MAIS FRIO DO MUNDO -50° 🥶"
+  },
+  {
+   "id": "17956784568238724",
+   "nicho": "moda",
+   "nota": 7,
+   "modelo": true,
+   "tipo": "pergunta_reflexiva",
+   "mecanismo": "contraste de nostalgia vs exaustao do algoritmo",
+   "exemplo": "Quando é que a gente vai voltar a postar pra se divertir?"
+  },
+  {
+   "id": "18115229800795832",
+   "nicho": "fisioterapia",
+   "nota": 7,
+   "modelo": true,
+   "tipo": "demonstracao_pratica",
+   "mecanismo": "demonstrar erro vs acerto em modelo anatomico ao vivo",
+   "exemplo": "Enfaixamento de coto"
+  },
+  {
+   "id": "18122091214861019",
+   "nicho": "psicologia",
+   "nota": 7,
+   "modelo": true,
+   "tipo": "contraste_emocional",
+   "mecanismo": "frase de impacto sobre quebra de ciclos intergeracionais associada a animacao emotiva",
+   "exemplo": "Ciclos de dor se repetem. Mas os de cura também:"
+  },
+  {
+   "id": "18572198443003465",
+   "nicho": "maternidade-infantil",
+   "nota": 7,
+   "modelo": true,
+   "tipo": "instrucao_emocional",
+   "mecanismo": "chamada imperativa com apelo afetivo imediato e expressao de choro/emocao",
+   "exemplo": "FALE ISSO PARA O SEU FILHO HOJE!"
+  },
+  {
+   "id": "17874402819633439",
+   "nicho": "saas-b2b",
+   "nota": 7,
+   "modelo": true,
+   "tipo": "provocacao_contraintuitiva",
+   "mecanismo": "afirmação paradoxal sobre faixa etária produtiva gerando quebra de expectativa",
+   "exemplo": "Dos 20 aos 40 anos de idade é a fase da vida que você só tem que fazer o que não quer fazer"
+  },
+  {
+   "id": "18093116177555747",
+   "nicho": "odontologia",
+   "nota": 7,
+   "modelo": true,
+   "tipo": "promessa_direta",
+   "mecanismo": "contextualizacao_de_caso_critico",
+   "exemplo": "Dicas para ter sucesso na anestesia de dente com pulpite irreversível inferiores! Faça isso e depois me conta!"
+  },
+  {
+   "id": "18115345174800580",
+   "nicho": "ia-dev",
+   "nota": 7,
+   "modelo": true,
+   "tipo": "pergunta_pessoal",
+   "mecanismo": "curiosidade_e_aspiracao",
+   "exemplo": "COMO EU CONSEGUI MEU EMPREGO NO CANADÁ?"
+  },
+  {
+   "id": "18129060076665334",
+   "nicho": "moda",
+   "nota": 7,
+   "modelo": true,
+   "tipo": "promessa_direta",
+   "mecanismo": "demonstrar rotina de cuidados para recuperar cabelo pós-química",
+   "exemplo": "RECUPERANDO o cabelo pós progressiva"
+  },
+  {
+   "id": "18384731122228151",
+   "nicho": "ia-dev",
+   "nota": 6,
+   "modelo": false,
+   "tipo": "contraste e curiosidade de bastidores",
+   "mecanismo": "Contrapõe o uso generalizado de IA na indústria com o uso inusitado de dublês amarrados para criar movimentos orgânicos bizarros.",
+   "exemplo": "Enquanto grandes produções já usam IA para criar efeitos visuais, os criadores de Resident Evil usaram humanos para dar vida aos movimentos "
+  },
+  {
+   "id": "17901405219605697",
+   "nicho": "ia-dev",
+   "nota": 6,
+   "modelo": false,
+   "tipo": "POV situacional",
+   "mecanismo": "Identificação com o pânico de ter que ligar a câmera de surpresa no home office",
+   "exemplo": "POV: Você trabalha de casa e entra numa reunião que precisa ligar a camera"
+  },
+  {
+   "id": "17968103613140905",
+   "nicho": "seguros",
+   "nota": 6,
+   "modelo": false,
+   "tipo": "pergunta_curiosidade_fato",
+   "mecanismo": "relembrar meme recente e relacionar com dor cotidiana de desamparo",
+   "exemplo": "Tenha alguém para quem ligar / Vocês viram que duas meninas bateram o carro..."
+  },
+  {
+   "id": "17981564028095495",
+   "nicho": "ia-dev",
+   "nota": 6,
+   "modelo": false,
+   "tipo": "POV / Situação identificável",
+   "mecanismo": "Identificação com o pânico cômico de ligar a câmera de surpresa no home office",
+   "exemplo": "POV: Você trabalha de casa e entra numa reunião que precisa ligar a camera"
+  },
+  {
+   "id": "18016928072865435",
+   "nicho": "psicologia",
+   "nota": 6,
+   "modelo": false,
+   "tipo": "emocional e provocativo",
+   "mecanismo": "vídeo de câmera de segurança mostrando colapso emocional materno aliado a apelo direto aos maridos",
+   "exemplo": "A exaustão pós-parto é real. Maridos, por favor, não deixem suas esposas carregarem tudo sozinhas."
+  },
+  {
+   "id": "17914713651245549",
+   "nicho": "agro",
+   "nota": 6,
+   "modelo": false,
+   "tipo": "dor_identificacao",
+   "mecanismo": "conectar mudança climática (frio) a um problema prático incômodo do nicho (ratos no barracão)",
+   "exemplo": "Piazada, a gente que mora no interior sabe né, é só começar a esfriar que começa a aparecer rato no barracão"
+  },
+  {
+   "id": "17999189360654178",
+   "nicho": "logistica",
+   "nota": 6,
+   "modelo": false,
+   "tipo": "visual_situacional",
+   "mecanismo": "tour_bastidores",
+   "exemplo": "Chegada à empresa e pergunta sobre metragem do galpão"
+  },
+  {
+   "id": "18025471025871171",
+   "nicho": "consultoria",
+   "nota": 6,
+   "modelo": false,
+   "tipo": "vulnerabilidade_provocacao",
+   "mecanismo": "quebra_expectativa_visual",
+   "exemplo": "Esse vai ser um dos vídeos mais difíceis que eu já fiz..."
+  },
+  {
+   "id": "18108161450600240",
+   "nicho": "agro",
+   "nota": 6,
+   "modelo": false,
+   "tipo": "pergunta_retorica",
+   "mecanismo": "provocacao_custo_beneficio",
+   "exemplo": "Sera que comprar o fertilizante mais barato faz voce economizar?"
+  },
+  {
+   "id": "18126931735862647",
+   "nicho": "agro",
+   "nota": 6,
+   "modelo": false,
+   "tipo": "provocacao_opiniao",
+   "mecanismo": "contraste_critica_politica",
+   "exemplo": "Olha o que acontece quando a comunicacao comeca a revelar desespero"
+  },
+  {
+   "id": "18017912102938168",
+   "nicho": "franquias",
+   "nota": 6,
+   "modelo": false,
+   "tipo": "visual e situacional",
+   "mecanismo": "tensão dramática e expectativa cômica dos funcionários observando uma cliente comer pizza",
+   "exemplo": "nenhuma"
+  },
+  {
+   "id": "18034349363838876",
+   "nicho": "healthtech",
+   "nota": 6,
+   "modelo": false,
+   "tipo": "provocacao_visual_e_verbal",
+   "mecanismo": "contraste de aparencia fisica e acusacao humoristica de doping",
+   "exemplo": "DARONCO! Alguma coisa aconteceu..."
+  },
+  {
+   "id": "18072330620574796",
+   "nicho": "pets",
+   "nota": 6,
+   "modelo": false,
+   "tipo": "curiosidade_cultural",
+   "mecanismo": "contraste de expectativa geográfica mostrando como funciona o comércio pet na China",
+   "exemplo": "Como é uma Pet Shop na China 🇨🇳"
+  },
+  {
+   "id": "18088962230194363",
+   "nicho": "fitness",
+   "nota": 6,
+   "modelo": false,
+   "tipo": "provocacao_reflexiva",
+   "mecanismo": "inversao_de_perspectiva",
+   "exemplo": "A gente não deveria discutir o risco de praticar atividade física..."
+  },
+  {
+   "id": "18135511639722848",
+   "nicho": "advocacia",
+   "nota": 6,
+   "modelo": false,
+   "tipo": "provocacao_ironica",
+   "mecanismo": "quebra_de_expectativa",
+   "exemplo": "Será que um dia eu realizo esse sonho? 🥹"
+  },
+  {
+   "id": "18141799357717148",
+   "nicho": "ia-dev",
+   "nota": 6,
+   "modelo": false,
+   "tipo": "visual_surreal",
+   "mecanismo": "personificação humorística do troféu Bola de Ouro interagindo com Michael Olise",
+   "exemplo": "nenhum"
+  },
+  {
+   "id": "18333052252275974",
+   "nicho": "franquias",
+   "nota": 6,
+   "modelo": false,
+   "tipo": "efeito visual cgi",
+   "mecanismo": "um copo gigante caindo do céu sobre a loja para gerar impacto visual imediato",
+   "exemplo": "Quando meus favs se juntam e fazem a MELHOR COLLAB POSSÍVEL"
+  },
+  {
+   "id": "18395733814207004",
+   "nicho": "agro",
+   "nota": 6,
+   "modelo": false,
+   "tipo": "provocacao_direta",
+   "mecanismo": "Uso de fato recente (seguidor famoso) aliado a pergunta provocativa sobre impacto eleitoral",
+   "exemplo": "Ontem o Pablo Marçal começou a me seguir por aqui. E hoje, Marçal, você entrou na minha análise de comunicação."
+  },
+  {
+   "id": "17902667643285798",
+   "nicho": "medicina",
+   "nota": 6,
+   "modelo": false,
+   "tipo": "provocacao_dor_cenario",
+   "mecanismo": "Identificacao imediata com a inseguranca do recem-formado no pronto-atendimento diante de caso neurologico grave",
+   "exemplo": "Voce formou, comecou no pronto atendimento e chega um paciente com rebaixamento... E agora, o que voce faz?"
+  },
+  {
+   "id": "18563967040077577",
+   "nicho": "agro",
+   "nota": 6,
+   "modelo": false,
+   "tipo": "provocacao_polemica",
+   "mecanismo": "pergunta sobre adequacao de fala publica de autoridade",
+   "exemplo": "Essa é a postura de um presidente?"
+  }
+ ]
+}

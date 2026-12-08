@@ -1,0 +1,816 @@
+{
+ "nicho": "saas-b2b",
+ "kit": true,
+ "analise": {
+  "id": "R1f_0SMp",
+  "url": "https://sem-site.social.ai/conciliai-om7zic",
+  "nicho": "saas-b2b",
+  "resumo_negocio": "Conciliação financeira que fecha o mês sem planilha emendada Público: Donos de empresa e gerentes financeiros de distribuidoras, varejo e serviços com 20 a 300 funcionários",
+  "publico": "Donos de empresa e gerentes financeiros de distribuidoras, varejo e serviços com 20 a 300 funcionários",
+  "tom_de_voz": "Direto e simples, com humor leve, frases curtas e voz de quem já viveu o fechamento na mão, sem tom de guru.",
+  "posicionamento": "Conciliação financeira que fecha o mês sem planilha emendada",
+  "pilares": [
+   {
+    "nome": "Problema do cliente",
+    "descricao": "Posts que nomeiam a dor que o produto resolve, com exemplos do dia a dia de quem compra."
+   },
+   {
+    "nome": "Bastidor e opinião",
+    "descricao": "O que o time aprende construindo a empresa, contado em primeira pessoa e com posição clara."
+   },
+   {
+    "nome": "Prova e resultado",
+    "descricao": "Casos, números e relatos reais, só quando existirem e estiverem autorizados."
+   }
+  ],
+  "diagnostico": [
+   {
+    "titulo": "Ainda não sabemos o que já funcionou com o seu público",
+    "texto": "Registre curtidas, comentários e alcance dos posts publicados. O próximo lote aprende com isso."
+   },
+   {
+    "titulo": "Horários ainda são hipótese",
+    "texto": "Sem dados da sua audiência, os horários do calendário são pontos de partida para teste. Revise depois de 2 semanas."
+   },
+   {
+    "titulo": "Mais contexto deixa a pauta mais parecida com você",
+    "texto": "Adicione o @ das redes e grave 1 minuto contando sobre a empresa."
+   }
+  ],
+  "estrategia": [
+   {
+    "rede": "linkedin",
+    "frequencia_semanal": 1,
+    "foco": "Rede do plano: posts do calendário abaixo, com horários para testar."
+   }
+  ],
+  "posts": [
+   {
+    "id": "R1f_0SMp-p1",
+    "rede_principal": "linkedin",
+    "formato": "carrossel",
+    "template": "capa-gancho",
+    "hashtags": [
+     "financeiro",
+     "fechamentomensal",
+     "gestaofinanceira"
+    ],
+    "padrao_inspirador": "bastidor-founder--historia-pessoal",
+    "por_que": "Abre numa cena de rotina que todo financeiro reconhece e esconde a causa até a lâmina do meio, o que leva a deslizar até o fim.",
+    "trilho": "founder",
+    "estrategia_assunto": "A diferença que trava o fechamento quase nunca é erro de alguém, costuma ser taxa de cartão mal lançada.",
+    "chamada_tipo": "direct",
+    "autor": {
+     "nome": "Raquel Drummond Quintela",
+     "arroba": "",
+     "selo": false
+    },
+    "molde_gancho": "Cena de número e rotina que todo financeiro já viveu, com a causa escondida até o fim",
+    "leitor": "decisor_empresa",
+    "arquetipo": "cena_do_grupo",
+    "forma": "emocao_em_serie",
+    "assunto": "Diferença de caixa",
+    "objetivo": "autoridade_founder",
+    "enderecamento": {
+     "objetivo": "autoridade_founder",
+     "publico": "Dono ou gerente financeiro de distribuidora ou varejo médio que fecha o mês na mão",
+     "gatilho_identificacao": "Dias caçando uma diferença que ninguém explica e o medo de ter errado",
+     "acao_esperada": "Chamar a Raquel no direct para ver como a diferença aparece explicada no fechamento da própria empresa"
+    },
+    "formato_motor": "carrossel",
+    "origem_tema": "founder",
+    "padrao_referencia": {
+     "nome": "Bastidores com gancho de história pessoal",
+     "fonte_url": "https://www.instagram.com/p/DcBolJtEdqO/"
+    },
+    "chamada_final": "Se a sua diferença também não tem nome, me chama no direct e eu mostro como ela aparece explicada no seu fechamento, sem trocar o ERP.",
+    "precisa_revisao": [],
+    "padrao_viral": {
+     "nome": "Emoção em série, uma frase por lâmina",
+     "origem": "biblioteca"
+    },
+    "destaque": "balancete aberto, e a planilha",
+    "direcao_capa": {
+     "cena": "Candid phone photo: a tired finance manager in his 40s seen from the side, leaning over a cluttered desk in a small Brazilian distributor office, a coffee mug beside him, no readable text. Light: cold ceiling fluorescent lamp. Camera: chest height from the side.",
+     "estilo": "fotografia"
+    },
+    "gatilho_salvar": "checklist",
+    "gatilho_compartilhar": "mande_para_quem",
+    "por_que_este": {
+     "frase": "Mostra onde procurar primeiro quando o caixa não bate, e dá motivo para mandar à analista que concilia com você.",
+     "prova": "Aparece 2 vezes entre os posts fortes de SaaS B2B que acompanhamos.",
+     "nota_prova": "Ainda estamos juntando mais casos como este no seu nicho."
+    },
+    "principio_aplicado": null,
+    "pode_lista": true,
+    "virais_ref": [
+     "18121473385862277",
+     "saas-b2b-01",
+     "saas-b2b-42",
+     "fintech-15"
+    ],
+    "gancho": "Dia 9, balancete aberto, e a planilha ganhou outra aba",
+    "slides": [
+     {
+      "titulo": "Dia 9, balancete aberto, e a planilha ganhou outra aba",
+      "texto": "",
+      "cena": "Candid phone photo: a tired finance manager in his 40s seen from the side, leaning over a cluttered desk in a small Brazilian distributor office, a coffee mug beside him. Light: cold ceiling fluorescent lamp. Camera: chest height from the side."
+     },
+     {
+      "titulo": "Dia 9, a diferença continua lá",
+      "texto": "Você confere venda por venda, e o caixa segue sem bater.",
+      "cena": "Candid phone photo: a woman in her 30s, back to the camera, pointing a pen along rows of printed pages taped to an office wall. Light: window light late afternoon. Camera: over the shoulder.",
+      "visual": {
+       "tipo": "passo",
+       "numero": 1,
+       "icone": "alerta"
+      }
+     },
+     {
+      "titulo": "Dia 9, a analista já refez tudo",
+      "texto": "Ela ainda pergunta se foi ela quem errou.",
+      "cena": "Candid phone photo: a young analyst, partial face, rubbing her eyes at a desk in a Brazilian distributor back office at night. Light: warm desk lamp. Camera: from above, slightly angled.",
+      "visual": {
+       "tipo": "passo",
+       "numero": 2,
+       "icone": "pessoa"
+      }
+     },
+     {
+      "titulo": "Dia 9, a chefe ainda quer o balancete",
+      "texto": "E você promete para amanhã, sem saber onde olhar.",
+      "cena": "Candid phone photo: a manager in his 50s standing in a doorway of an office, arms crossed, talking to someone out of frame. Light: dim hallway light. Camera: chest height.",
+      "visual": {
+       "tipo": "passo",
+       "numero": 3,
+       "icone": "relogio"
+      }
+     },
+     {
+      "titulo": "Dois dias atrás de R$ 312",
+      "texto": "Em 2022, eu achei a taxa de antecipação do cartão.",
+      "cena": "Candid phone photo: hands of a woman holding a stack of orange card receipts on a messy desk in a Brazilian office, no readable text. Light: afternoon window light. Camera: from above."
+     },
+     {
+      "titulo": "Dois dias atrás de R$ 312",
+      "texto": "Estava em duas vendas de terça.",
+      "cena": "Candid phone photo: hands of a woman holding a stack of orange card receipts on a messy desk in a Brazilian office, no readable text. Light: afternoon window light. Camera: from above.",
+      "continua": true
+     },
+     {
+      "titulo": "A taxa sai antes",
+      "texto": "A maquininha desconta a taxa antes de pagar\nO sistema registra a venda cheia e o banco nunca bate.",
+      "cena": "Candid phone photo: a small shop counter in a Brazilian retail store, a card machine being handed over between a cashier and a customer, hands only. Light: bright store lights. Camera: counter height.",
+      "papel": "causa"
+     },
+     {
+      "titulo": "Hoje eu olho a antecipação primeiro",
+      "texto": "Antes de desconfiar de alguém, abro o extrato da maquininha e procuro a taxa\nCerca de 60% das divergências nos primeiros 90 dias vêm daí.",
+      "cena": "Candid phone photo: a woman's hands placing a pen on a desk beside a closed notebook, calm morning office in Belo Horizonte. Light: soft window light. Camera: from above.",
+      "visual": {
+       "tipo": "checklist",
+       "itens": [
+        "Extrato da maquininha aberto",
+        "Taxa de antecipação por venda",
+        "Taxa de cartão lançada de forma errada",
+        "Só depois, o erro de alguém"
+       ]
+      }
+     },
+     {
+      "titulo": "Sua diferença também tem nome",
+      "texto": "Me chama no direct e eu explico a sua diferença no fechamento.",
+      "cena": "Candid phone photo: two people in a Brazilian office shaking off a long day, one smiling relieved at the other, seen from the side. Light: late afternoon window. Camera: chest height."
+     }
+    ],
+    "legendas": {
+     "instagram": "Dia 9, balancete aberto, e a planilha ganhou outra aba.\n\nEm 2022 eu era analista financeira e passei dois dias atrás de R$ 312 que faltavam no fechamento do mês. A chefe queria saber por que o balancete não fechava, e eu já tinha refeito tudo duas vezes.\n\nEra taxa de antecipação de cartão cobrada em duas vendas de terça. A maquininha desconta a taxa antes de pagar, o sistema da empresa registra a venda cheia, e o banco nunca bate com o lançamento.\n\nHoje, quando o caixa não bate, eu procuro primeiro a taxa de cartão e a antecipação. Nas empresas que acompanho, cerca de 60% das divergências dos primeiros 90 dias vêm dali, e quase nunca é erro de alguém.\n\nSe a sua diferença também não tem nome, me chama no direct e eu mostro como ela aparece explicada no seu fechamento, sem trocar o ERP.\n\n#financeiro #fechamentomensal #gestaofinanceira",
+     "linkedin": "Dia 9, balancete aberto, e a planilha ganhou outra aba.\n\nEm 2022 eu era analista financeira e passei dois dias atrás de R$ 312 que faltavam no fechamento do mês. A chefe queria saber por que o balancete não fechava, e eu já tinha refeito tudo duas vezes.\n\nEra taxa de antecipação de cartão cobrada em duas vendas de terça. A maquininha desconta a taxa antes de pagar, o sistema da empresa registra a venda cheia, e o banco nunca bate com o lançamento.\n\nHoje, quando o caixa não bate, eu procuro primeiro a taxa de cartão e a antecipação. Nas empresas que acompanho, cerca de 60% das divergências dos primeiros 90 dias vêm dali, e quase nunca é erro de alguém.\n\nSe a sua diferença também não tem nome, me chama no direct e eu mostro como ela aparece explicada no seu fechamento, sem trocar o sistema da empresa.\n\n#financeiro #fechamentomensal #gestaofinanceira",
+     "x": "Dia 9, balancete aberto, e a planilha ganhou outra aba.\n\nEm 2022 eu era analista financeira e passei dois dias atrás de R$ 312 que faltavam no fechamento do mês. A chefe queria saber por que o balancete não fechava, e eu já tinha refeito tudo duas vezes.",
+     "facebook": "Dia 9, balancete aberto, e a planilha ganhou outra aba.\n\nEm 2022 eu era analista financeira e passei dois dias atrás de R$ 312 que faltavam no fechamento do mês. A chefe queria saber por que o balancete não fechava, e eu já tinha refeito tudo duas vezes.\n\nEra taxa de antecipação de cartão cobrada em duas vendas de terça. A maquininha desconta a taxa antes de pagar, o sistema da empresa registra a venda cheia, e o banco nunca bate com o lançamento.\n\nHoje, quando o caixa não bate, eu procuro primeiro a taxa de cartão e a antecipação."
+    },
+    "origem_numeros": [
+     {
+      "numero": "9",
+      "fonte": "respostas",
+      "trecho": "quase todos em Minas e em São Paulo, e uma equipe de nove pessoas. Eu vendo para dono de empresa e para gerente financeiro. A dor é sempre igual:"
+     },
+     {
+      "numero": "R$ 312",
+      "fonte": "memoria",
+      "trecho": "Em 2022 eu passei dois dias procurando R$ 312 que faltavam no fechamento do mês. Era taxa de antecipação de cartão em duas vendas de terça. Naquela noite"
+     },
+     {
+      "numero": "2022",
+      "fonte": "memoria",
+      "trecho": "Em 2022 eu passei dois dias procurando R$ 312 que faltavam no fechamento do mês. Era taxa de antecipação de cartão em duas vendas de terça. Naquela noite"
+     },
+     {
+      "numero": "60%",
+      "fonte": "memoria",
+      "trecho": "Cerca de 60% das divergências que o sistema acha nos primeiros 90 dias são taxa de cartão ou antecipação mal lançada. Quase nunca é erro de alguém."
+     },
+     {
+      "numero": "90 dias",
+      "fonte": "memoria",
+      "trecho": "de 60% das divergências que o sistema acha nos primeiros 90 dias são taxa de cartão ou antecipação mal lançada. Quase nunca é erro de alguém."
+     }
+    ],
+    "origem_caso": {
+     "memoria_id": "saas-b2b-m1",
+     "trecho": "Em 2022 eu passei dois dias procurando R$ 312 que faltavam no fechamento do mês. Era taxa de antecipação de cartão em duas vendas de terça. Naquela noite escrevi num caderno: isso não deveria ser trabalho de gente. Seis meses depois eu saí do emprego para montar o Conciliaí."
+    },
+    "cirurgia": {
+     "laminas": [
+      6,
+      7,
+      8
+     ],
+     "legenda": true,
+     "gatilhos": [
+      "voz_ia",
+      "U7",
+      "H11",
+      "causa-longa"
+     ],
+     "nota_antes": 31,
+     "dolares": 0.0339,
+     "trocou": false,
+     "nota_depois": 31,
+     "abertos": [
+      "voz_ia",
+      "U7",
+      "H11"
+     ],
+     "motivos_abertos": [
+      "voz_ia: \"A maquininha desconta a taxa antes de pagar. O sistema registra a venda cheia e o banco nunca bate.\" tem ritmo de redação montada e explica como relatório. \"Hoje eu olho a antecipação primeiro\" e \"Cerca de 60% das divergências nos primeiro",
+      "U7: A lâmina 9 manda para o direct explicar a diferença, sem convidar para o que a marca vende (o sistema de conciliação).",
+      "H11: A causa aparece na lâmina 7 em linguagem de manual (\"o sistema registra a venda cheia e o banco nunca bate\"), longa e pouco falada, e o \"60%\" não tem origem."
+     ]
+    },
+    "avaliacao": {
+     "nota": 31,
+     "criterios": {
+      "gancho": 0,
+      "compartilhavel": 13,
+      "utilidade": 8,
+      "historia": 3,
+      "imagem": 6,
+      "voz": 1,
+      "chamada": 0
+     },
+     "descontos": [
+      {
+       "criterio": "gancho",
+       "pontos": 25,
+       "motivo": "A capa \"Dia 9, balancete aberto, e a planilha ganhou outra aba\" descreve uma cena, mas não ataca um sentimento nem cria tensão forte; soa como legenda de diário. A capa não abre uma pergunta forte o bastante para obrigar a deslizar; só situa o dia 9."
+      },
+      {
+       "criterio": "compartilhavel",
+       "pontos": 7,
+       "motivo": "As lâminas 2 a 4 têm identificação, mas sem humor nem emoção forte; a lâmina 3 (\"foi ela quem errou?\") é a única que toca, e o resto é descritivo."
+      },
+      {
+       "criterio": "utilidade",
+       "pontos": 7,
+       "motivo": "A lâmina 8 dá uma ordem de conferência, mas o leitor não leva nada pronto como frase, conta ou modelo para copiar."
+      },
+      {
+       "criterio": "historia",
+       "pontos": 8,
+       "motivo": "As lâminas 2 a 4 repetem a mesma dor (a diferença continua) sem escalar; a virada só vem na lâmina 5, tarde e sem tensão. A série das lâminas 2 a 4 (\"Dia 9\") muda de fio na lâmina 5 para uma história de 2022 em primeira pessoa, e a lâmina 6 é só uma continuação solta; a 9 não amarra com o \"Dia 9\"."
+      },
+      {
+       "criterio": "historia",
+       "pontos": 3,
+       "motivo": "A lista da lâmina 8 repete em tópicos o que o texto já tinha dito."
+      },
+      {
+       "criterio": "historia",
+       "pontos": 1,
+       "motivo": "O corpo passa do teto (12 palavras em prosa, 25 em lista) na lâmina 7 (19 palavras): divida a lâmina em vez de encher."
+      },
+      {
+       "criterio": "imagem",
+       "pontos": 9,
+       "motivo": "A lâmina 8 mostra uma caneta ao lado de um caderno fechado, enquanto o texto fala de abrir o extrato da maquininha; a lâmina 6 repete a imagem da 5. Não há grifo indicado em \"R$ 312\" nem em outra palavra-chave, e o \"Dia 9\" repetido não destaca nada."
+      },
+      {
+       "criterio": "voz",
+       "pontos": 4,
+       "motivo": "\"A maquininha desconta a taxa antes de pagar. O sistema registra a venda cheia e o banco nunca bate.\" tem ritmo de redação montada e explica como relatório. \"Taxa de antecipação\", \"balancete\", \"divergências\" e \"fechamento\" são jargão do setor sem tradução para o brasileiro comum."
+      },
+      {
+       "criterio": "chamada",
+       "pontos": 5,
+       "motivo": "\"Me chama no direct e eu explico a sua diferença\" é um convite genérico de direct, não nasce da cena nem pede mandar para a analista ou o chefe. A lâmina 9 manda para o direct explicar a diferença, sem convidar para o que a marca vende (o sistema de conciliação)."
+      }
+     ],
+     "zerado": false,
+     "portao": [
+      {
+       "regra": "voz_ia",
+       "motivo": "\"A maquininha desconta a taxa antes de pagar. O sistema registra a venda cheia e o banco nunca bate.\" tem ritmo de redação montada e explica como relatório. \"Hoje eu olho a antecipação primeiro\" e \"Cerca de 60% das divergências nos primeiros 90 dias vêm daí\" explicam tudo como relatório, sem deixar nada para o leitor completar."
+      }
+     ],
+     "voltas": 0,
+     "aviso": "Nota 31 de 100. Não sai como está: \"A maquininha desconta a taxa antes de pagar. O sistema registra a venda cheia e o banco nunca bate.\" tem ritmo de redação montada e explica como relatório. \"Hoje eu olho a antecipação primeiro\" e \"Cerca de 60% das divergências nos primeiros 90 dias vêm daí\" explicam tudo como relatório, sem deixar nada para o leitor completar. O que ficou fraco: gancho (A capa \"Dia 9, balancete aberto, e a planilha ganhou outra aba\" descreve uma cena, mas não ataca um sentimento nem cria tensão forte; soa como legenda de diário. A capa não abre uma pergunta forte o bastante para obrigar a deslizar; só situa o dia 9); história (As lâminas 2 a 4 repetem a mesma dor (a diferença continua) sem escalar; a virada só vem na lâmina 5, tarde e sem tensão. A série das lâminas 2 a 4 (\"Dia 9\") muda de fio na lâmina 5 para uma história de 2022 em primeira pessoa, e a lâmina 6 é só uma continuação solta; a 9 não amarra com o \"Dia 9\"); imagem (A lâmina 8 mostra uma caneta ao lado de um caderno fechado, enquanto o texto fala de abrir o extrato da maquininha; a lâmina 6 repete a imagem da 5. Não há grifo indicado em \"R$ 312\" nem em outra palavra-chave, e o \"Dia 9\" repetido não destaca nada)."
+    },
+    "memoria_usada": [
+     "saas-b2b-m1",
+     "saas-b2b-m14"
+    ],
+    "revisao": [],
+    "estilo_visual": "foto_ia_realista",
+    "veio_de": [
+     {
+      "tipo": "cadastro",
+      "rotulo": "o que você contou no cadastro",
+      "item": {
+       "aba": "memoria",
+       "ancora": "memoria-saas-b2b-m1"
+      }
+     }
+    ]
+   }
+  ],
+  "calendario": [
+   {
+    "data": "2026-10-13",
+    "dia_semana": "terça",
+    "horario": "08:00",
+    "rede": "linkedin",
+    "post_id": "R1f_0SMp-p1",
+    "fonte": "teste"
+   }
+  ],
+  "brand": {
+   "url": "https://sem-site.social.ai/conciliai-om7zic",
+   "dominio": "sem-site.social.ai/conciliai-om7zic",
+   "nome": "Conciliaí",
+   "title": "Conciliação financeira que fecha o mês sem planilha emendada",
+   "description": "O Conciliaí cruza extrato bancário, maquininha e ERP e mostra o que não bate, com o motivo. Feito para distribuidoras e redes de varejo de médio porte que ainda fecham o caixa na mão.",
+   "og": {
+    "title": "Conciliação financeira que fecha o mês sem planilha emendada",
+    "description": "O Conciliaí cruza extrato bancário, maquininha e ERP e mostra o que não bate, com o motivo. Feito para distribuidoras e redes de varejo de médio porte que ainda fecham o caixa na mão.",
+    "image": null
+   },
+   "favicon": null,
+   "appleTouchIcon": null,
+   "logo": null,
+   "themeColor": null,
+   "headings": {
+    "h1": [
+     "Conciliação financeira que fecha o mês sem planilha emendada"
+    ],
+    "h2": [
+     "O problema do fechamento",
+     "Como funciona",
+     "Integrações",
+     "Quem usa",
+     "Planos",
+     "Perguntas frequentes"
+    ]
+   },
+   "paragrafos": [
+    "O Conciliaí é um sistema de conciliação financeira para empresas que recebem por vários caminhos: Pix, cartão, boleto, transferência. Ele puxa os dados do banco, da adquirente e do seu ERP e mostra, linha por linha, o que bateu e o que ficou pendente.",
+    "Feito para distribuidoras, redes de lojas e prestadores de serviço com 20 a 300 funcionários. Se o seu financeiro ainda passa os primeiros dez dias do mês montando planilha para descobrir uma diferença de R$ 312,40, a gente foi feito para você.",
+    "Como funciona: você conecta as contas em cerca de uma tarde, a gente importa o histórico dos últimos 90 dias e já aponta as divergências. A partir daí, a conciliação roda todo dia de manhã e o time só olha as exceções.",
+    "Nosso diferencial é explicar a diferença. Em vez de só dizer que faltam R$ 1.870, o sistema diz que o valor é uma taxa de antecipação cobrada em duas vendas de terça, e sugere o lançamento correto.",
+    "Integramos com os principais bancos, as maquininhas mais usadas no Brasil e ERPs de mercado. Se o seu sistema não está na lista, a gente monta a integração por arquivo em até duas semanas.",
+    "\"Antes eu e a Lari passávamos uns oito dias fechando o mês. Agora fecha na segunda semana e sobra tempo para olhar o fluxo de caixa de verdade.\" Josué, financeiro de uma distribuidora de bebidas em Contagem.",
+    "Time pequeno, atendimento por WhatsApp com gente de verdade, e suporte em português que responde no mesmo dia útil."
+   ],
+   "redesEncontradas": {},
+   "handles": {},
+   "paleta": {
+    "primaria": "#1F4B3F",
+    "secundaria": "#F2B84B",
+    "destaque": "#F7F5EF",
+    "fundo": "#f7f6f2",
+    "texto": "#16130f",
+    "todas": []
+   },
+   "fontes": {
+    "titulo": "Inter",
+    "corpo": "Inter",
+    "encontradas": [],
+    "sugeridas": true
+   },
+   "avisos": [],
+   "lidoEm": "2026-10-06T17:03:31.974Z",
+   "sem_site": true,
+   "identidade": {
+    "versao": 2,
+    "origem": "gerada",
+    "paleta": {
+     "primaria": "#1f4b3f",
+     "secundaria": "#f2b84b",
+     "destaque": "#f7f5ef"
+    },
+    "fonte_titulo": "Montserrat",
+    "assinatura": "canto",
+    "chamada": "ARRASTA →",
+    "base": "claro",
+    "capa": "secundaria",
+    "acento": "primaria",
+    "grifo": "sublinhado",
+    "composicao": "foto_atras",
+    "alinhamento": "esquerda",
+    "arquetipo": "jornal",
+    "referencias": [
+     "ig-17921448036224867",
+     "ig-18102583265276006",
+     "ig-17996340618041342"
+    ]
+   }
+  },
+  "origem": "ia",
+  "provedor": "claude:claude-sonnet-5-5",
+  "avisos": [
+   "Confirme se o prazo de dois meses e o 60% de divergências valem para a sua carteira atual antes de publicar.",
+   "Sua conta ainda não tem posts publicados com números de audiência, então horário e formato são hipóteses para testar nas primeiras semanas.",
+   "Os 60% de divergências ligadas a taxa de cartão vêm de clientes que você acompanha: no post, conte assim e não como número do mercado."
+  ],
+  "criadoEm": "2026-10-06T17:05:20.607Z",
+  "contexto_inferido": {
+   "nicho": "SaaS B2B financeiro (conciliação bancári",
+   "publico": "Donos de empresa e gerentes financeiros de distribuidoras, varejo e serviços com 20 a 300 funcionários",
+   "tom_resumo": "Direto e simples, com humor leve, frases curtas e voz de quem já viveu o fechamento na mão, sem tom de guru.",
+   "objetivos": [
+    "autoridade_founder",
+    "gerar_clientes"
+   ],
+   "confianca": "alta"
+  },
+  "por_rede": [],
+  "comentario_frequencia": "Com um post no lote, a frequência cabe na rotina de quem cuida do marketing sozinha. Para o objetivo de autoridade no LinkedIn, vale chegar a 2 ou 3 posts por semana quando houver mais material. O horário é um palpite para testar: compare manhã e fim de tarde nas próximas semanas.",
+  "perfil_alvo": "ambos",
+  "roteiros": [
+   {
+    "titulo": "Mais gente no mesmo processo",
+    "rede": "linkedin",
+    "duracao_seg": 55,
+    "gancho": "Contratar mais gente deixou seu fechamento mais lento. E mais caro.",
+    "gancho_tela": "Mais gente deixou mais lento?",
+    "cenas": [
+     {
+      "fala": "Nos clientes que acompanho, o financeiro gastava em média 7,5 dias úteis por mês só conferindo o banco.",
+      "tela": "7,5 dias úteis por mês",
+      "como_gravar": "Fale olhando para a câmera, sentada à mesa do escritório, como no corte de abertura.",
+      "papel": "historia"
+     },
+     {
+      "fala": "Quando o mês não fecha, o dono pensa que falta braço e põe mais uma pessoa para conferir na mão.",
+      "tela": "Falta braço?",
+      "como_gravar": "Corte para um plano mais aberto da mesa, com os comprovantes de papel à vista.",
+      "papel": "historia"
+     },
+     {
+      "fala": "Só que se três pessoas conferem na mão, cinco vão conferir do mesmo jeito. Só que mais caro.",
+      "tela": "3 pessoas na mão, 5 na mão",
+      "como_gravar": "Volte para a câmera de frente, com tom firme, sem sorrir.",
+      "papel": "virada"
+     },
+     {
+      "fala": "O atraso mora no caminho, não na equipe. Cada diferença é procurada venda por venda, e cinco pessoas procurando assim gastam o mesmo tempo.",
+      "tela": "O atraso está no caminho",
+      "como_gravar": "Mostre de perto os comprovantes sobre a mesa, passando o dedo venda por venda.",
+      "papel": "causa"
+     },
+     {
+      "fala": "Com o Conciliaí, o sistema acha a diferença e diz o motivo. A média dos clientes caiu para 3 dias.",
+      "tela": "De 7,5 para 3 dias úteis",
+      "como_gravar": "Corte curto para o número escrito na tela, depois volte para a câmera.",
+      "papel": "o_que_fazer"
+     },
+     {
+      "fala": "Primeiro arrume o fluxo, depois decida quantas pessoas o financeiro precisa de verdade.",
+      "tela": "Primeiro o fluxo. Depois a equipe",
+      "como_gravar": "Última tela parada com as duas frases para a pessoa salvar; fale para a câmera.",
+      "papel": "o_que_fazer"
+     }
+    ],
+    "chamada_final": "Me chama no direct que eu mostro, com o extrato da sua empresa, onde o seu fechamento está parado.",
+    "legenda": "Antes de abrir uma vaga no financeiro, vale olhar o que as pessoas fazem hoje.\n\nNos clientes que acompanho, o tempo só conferindo o banco com os lançamentos era de 7,5 dias úteis por mês. Dois meses após usar o Conciliaí, a média caiu para 3.\n\nSe quiser ver onde o seu fechamento trava antes de decidir sobre contratar, me chama no direct.\n\n#financeiro #fechamentodomes",
+    "dica_gravacao": "Grave em pé ou sentada com o celular na vertical (9:16), luz de janela de frente e comprovantes de papel sobre a mesa para o plano de perto.",
+    "assunto": "Mais gente num processo manual só deixa o fechamento mais ca",
+    "origem_tema": "founder",
+    "enderecamento": {
+     "objetivo": "gerar_clientes",
+     "publico": "Dono de empresa média que pensa em contratar mais gente para o financeiro porque o fechamento atrasa todo mês",
+     "gatilho_identificacao": "O fechamento atrasa todo mês e parece que falta braço no financeiro",
+     "acao_esperada": "Chamar a Raquel no direct para ver como funciona no caso da própria empresa"
+    },
+    "padrao_referencia": {
+     "nome": "Vídeo com gancho de contraintuitivo",
+     "fonte_url": ""
+    },
+    "precisa_revisao": [
+     "Este roteiro reconta uma história que já está em outro post da pauta. Troque por outro fato antes de gravar."
+    ],
+    "principio_aplicado": null,
+    "viral_origem": {
+     "id": "17894206203414062",
+     "nicho": "saas-b2b",
+     "emprestado": false,
+     "formato": "video",
+     "capa": {
+      "layout": "pessoa-falando",
+      "posicao_texto": "centro",
+      "tamanho_texto": "medio",
+      "caixa_alta": false,
+      "destaque": "cor",
+      "fundo": "foto",
+      "elementos": [],
+      "palavras": 10
+     },
+     "numero": "3x o normal do perfil",
+     "miniatura": "saas-b2b/17894206203414062.webp",
+     "publicado_em": "2026-09-21T21:25:25+00:00",
+     "dna": {
+      "versao": 1,
+      "quadro": "9:16",
+      "identidade": {
+       "cores": {
+        "fundo": "#181a1b",
+        "texto": "#ffffff",
+        "destaque": "#ffffff",
+        "apoio": null
+       },
+       "tom_fundo": "escuro",
+       "cores_fortes": 1,
+       "fonte_titulo": {
+        "estilo": "sans-grotesca",
+        "peso": "negrito"
+       },
+       "fonte_corpo": {
+        "estilo": "sans-grotesca",
+        "peso": "regular"
+       },
+       "textura": "foto"
+      },
+      "moldura": {
+       "cabecalho": "nenhum",
+       "rodape": "nenhum",
+       "seta_deslize": false,
+       "numeracao": false,
+       "borda": "nenhuma"
+      },
+      "motivo_recorrente": "legenda dinâmica branca centralizada com quebras curtas de palavras",
+      "laminas": [
+       {
+        "n": 1,
+        "papel": "capa",
+        "composicao": "texto-sobre-foto",
+        "texto": {
+         "posicao": "centro",
+         "alinhamento": "centro",
+         "tamanho_titulo": "grande",
+         "palavras_titulo": 9,
+         "palavras_corpo": 0,
+         "caixa_alta": false,
+         "grifo": "nenhum",
+         "onde_grifo": ""
+        },
+        "imagem": {
+         "tipo": "pessoa",
+         "quem": "criador",
+         "enquadramento": "meio-corpo",
+         "ocupa": "cheia",
+         "descricao": "fundador em camisa polo preta sentado em mesa de escritório de frente para a câmera"
+        },
+        "proporcao": "mais-imagem",
+        "fundo": "foto",
+        "texto_tom": "claro",
+        "funcao": "chama atenção com citação reflexiva sobre resiliência e fé",
+        "texto_visivel": "\"Eu nunca perdi a fé que eu ia vencer aquele lugar\"."
+       },
+       {
+        "n": 2,
+        "papel": "miolo",
+        "composicao": "texto-sobre-foto",
+        "texto": {
+         "posicao": "centro",
+         "alinhamento": "centro",
+         "tamanho_titulo": "medio",
+         "palavras_titulo": 2,
+         "palavras_corpo": 0,
+         "caixa_alta": false,
+         "grifo": "nenhum",
+         "onde_grifo": ""
+        },
+        "imagem": {
+         "tipo": "pessoa",
+         "quem": "criador",
+         "enquadramento": "meio-corpo",
+         "ocupa": "cheia",
+         "descricao": "fundador falando à mesa com cafeteria corporativa desfocada ao fundo"
+        },
+        "proporcao": "mais-imagem",
+        "fundo": "foto",
+        "texto_tom": "claro",
+        "funcao": "abre o gancho contra-intuitivo do vídeo",
+        "texto_visivel": "Os otimistas"
+       },
+       {
+        "n": 3,
+        "papel": "miolo",
+        "composicao": "cartao",
+        "texto": {
+         "posicao": "base",
+         "alinhamento": "centro",
+         "tamanho_titulo": "pequeno",
+         "palavras_titulo": 2,
+         "palavras_corpo": 0,
+         "caixa_alta": false,
+         "grifo": "nenhum",
+         "onde_grifo": ""
+        },
+        "imagem": {
+         "tipo": "documento",
+         "quem": "famoso",
+         "enquadramento": "meio-corpo",
+         "ocupa": "metade",
+         "descricao": "pintura em moldura quadrada arredondada de almirante militar fardado sobre fundo preto"
+        },
+        "proporcao": "mais-imagem",
+        "fundo": "escuro",
+        "texto_tom": "claro",
+        "funcao": "introduz o personagem histórico da narrativa de apoio",
+        "texto_visivel": "almirante americano"
+       },
+       {
+        "n": 4,
+        "papel": "miolo",
+        "composicao": "cartao",
+        "texto": {
+         "posicao": "base",
+         "alinhamento": "centro",
+         "tamanho_titulo": "pequeno",
+         "palavras_titulo": 3,
+         "palavras_corpo": 0,
+         "caixa_alta": false,
+         "grifo": "nenhum",
+         "onde_grifo": ""
+        },
+        "imagem": {
+         "tipo": "pessoa",
+         "quem": "pessoa-generica",
+         "enquadramento": "plano-aberto",
+         "ocupa": "metade",
+         "descricao": "foto preto e branco de soldados e helicópteros militares na guerra"
+        },
+        "proporcao": "mais-imagem",
+        "fundo": "escuro",
+        "texto_tom": "claro",
+        "funcao": "contextualiza o cenário de guerra e dificuldade extrema da história",
+        "texto_visivel": "no Vietnã."
+       },
+       {
+        "n": 5,
+        "papel": "fecho",
+        "composicao": "texto-sobre-foto",
+        "texto": {
+         "posicao": "centro",
+         "alinhamento": "centro",
+         "tamanho_titulo": "medio",
+         "palavras_titulo": 5,
+         "palavras_corpo": 0,
+         "caixa_alta": false,
+         "grifo": "nenhum",
+         "onde_grifo": ""
+        },
+        "imagem": {
+         "tipo": "pessoa",
+         "quem": "criador",
+         "enquadramento": "meio-corpo",
+         "ocupa": "cheia",
+         "descricao": "fundador gesticulando com foco e serenidade em ambiente de trabalho corporativo"
+        },
+        "proporcao": "mais-imagem",
+        "fundo": "foto",
+        "texto_tom": "claro",
+        "funcao": "conclui com metáfora de gestão e liderança pragmática",
+        "texto_visivel": "mas ele precisa saber quando"
+       }
+      ],
+      "ritmo": "depoimento em plano médio com cortes de imagens históricas de apoio e moral no final",
+      "exige": [
+       "video-founder"
+      ]
+     },
+     "video": {
+      "versao": 1,
+      "duracao_s": 45.5,
+      "transcricao": "Os otimistas são sempre os primeiros a morrer. Tem uma história de um almirante americano que foi sequestrado e ele ficou preso por mais de sete anos no Vietnã. E quando ele saiu, ele disse uma coisa muito impactante: 'Eu nunca perdi a fé que eu ia vencer aquele lugar'. Mas os otimistas que estavam presos junto com ele diziam que iam sair até o Natal. E esses aí foram os primeiros a morrer. Eles tinham certeza que alguma coisa ia acontecer, mas quando não aconteceu, eles quebraram. Mas o almirante sobreviveu porque ele não focou na saída. Ele focou em sobreviver até conseguir sair. Ele não ficou cego pelo otimismo. O que você precisa entender é que as crises vão acontecer, tanto na sua vida quanto nos seus negócios. Você vai precisar ser otimista, mas você vai precisar ler o cenário, os dados e os fatos, porque o comandante do navio até pode ser otimista, mas ele precisa saber quando a comida do navio vai acabar. Senão ele",
+      "primeiros_3s": {
+       "fala": "Os otimistas são sempre os primeiros a morrer. Tem uma história",
+       "texto_tela": "",
+       "imagem": "homem de camisa polo preta sentado à mesa em ambiente corporativo falando para a câmera"
+      },
+      "cena": "pessoa-falando-camera",
+      "cortes_por_10s": 2.2,
+      "texto_na_tela": {
+       "tem": true,
+       "estilo": "centralizado, branco, caixa mista com palavras em negrito alternado",
+       "grifa_palavra": true
+      },
+      "tom": "firme, reflexivo e instrutivo em tom de mentoria executiva",
+      "viradas": [
+       {
+        "s": 2,
+        "o_que": "afirmação contra-intuitiva forte: 'os otimistas são os primeiros a morrer'"
+       },
+       {
+        "s": 4,
+        "o_que": "corte para pintura histórica do almirante americano"
+       },
+       {
+        "s": 17,
+        "o_que": "revelação do motivo da quebra psicológica dos otimistas ingênuos"
+       },
+       {
+        "s": 31,
+        "o_que": "transição da lição histórica para a aplicação prática nos negócios"
+       }
+      ],
+      "por_que_segura": "Começa com uma quebra radical de senso comum ancorada numa história de sobrevivência extrema para embasar pragmatismo empresarial."
+     }
+    },
+    "estrategia_assunto": "Mais gente num processo manual só deixa o fechamento mais caro.",
+    "arquetipo": "confronto",
+    "chamada_tipo": "direct",
+    "id": "R1f_0SMp-v1",
+    "agenda": {
+     "data": "2026-10-13",
+     "dia_semana": "terça",
+     "horario": "08:00",
+     "fonte": "teste"
+    },
+    "prova": "Um vídeo assim teve 3x o normal do perfil, há 15 dias.",
+    "memoria_usada": [
+     "saas-b2b-m13",
+     "saas-b2b-m6"
+    ],
+    "origem_caso": {
+     "memoria_id": "saas-b2b-m13",
+     "trecho": "Nos clientes que a gente acompanha, o financeiro gastava em média 7,5 dias úteis por mês só conciliando. Depois de dois meses de uso, a média caiu para 3 dias. Foi só parar de procurar divergência que o sistema já achou."
+    },
+    "revisao": [
+     {
+      "texto": "Este roteiro reconta uma história que já está em outro post da pauta. Troque por outro fato antes de gravar.",
+      "nivel": "sugestao"
+     }
+    ]
+   }
+  ],
+  "sem_site": true
+ },
+ "usd": 0.4059,
+ "ms": 121973,
+ "log": [
+  "[ia] embeddings voyage-4 tokens=783 1770ms",
+  "[radar] 1 virais fora como referência (R1 a R3)",
+  "[analyze] escrita humana: 6 referências, 2 concorrentes",
+  "[analyze] emprestados: 3 de 10 com a mesma linguagem",
+  "[analyze] sem_viral_origem: 1 de 1 posts sem viral com receita (saas-b2b)",
+  "[analyze] plano de chamadas (recomendado): 1 direct",
+  "[ia] aquecer claude-sonnet-5-5 entrada=5 saida=0 cache_leitura=28683 cache_escrita=11956 1784ms",
+  "[ia] gerar claude-sonnet-5-5 entrada=4749 saida=278 2670ms",
+  "[analyze] casamento: 1 de 2 vagas pela IA, 1 sem modelo",
+  "[ia] gerar claude-opus-5-5 entrada=10202 saida=3543 cache_leitura=5629 31473ms",
+  "[ia] avaliador-ganchos claude-sonnet-5-5 entrada=616 saida=475 cache_leitura=4386 6159ms",
+  "[analyze] ciclo: ganchos pelo avaliador em 1 de 1 vagas (p1 cena_do_grupo 23/25)",
+  "[analyze] estrategia p1: {\"objetivo\":\"Mostrar que a diferença de caixa costuma ser taxa de cartão, para gerar autoridade e pedido de conversa.\",\"leitor\":\"Dono ou gerente financeiro de distribuidora ou varejo médio que fecha o mês na mão.\",\"sente\":\"Fico dias caçando uma diferença que ninguém explica e tenho medo de ter errado.\",\"assunto\":\"A diferença que trava o fechamento quase nunca é erro de alguém, costuma ser taxa de cartão mal lançada.\",\"forma\":\"nenhum:\",\"forma_copiavel\":0,\"formato\":\"carrossel\",\"gancho\":\"Dia 9, balancete aberto, e a planilha ganhou outra aba.\",\"fora\":[\"Nada do contexto fala mal da marca, mas não entram cancelamentos nem a madrugada de integração.\"],\"venda\":\"O Conciliaí cruza extrato, maquininha e ERP e diz o motivo da diferença, sem trocar o ERP.\"}",
+  "[analyze] estrategia v1: {\"objetivo\":\"Derrubar a ideia de que contratar mais gente resolve fechamento lento, posicionando Raquel como referência.\",\"leitor\":\"Dono de empresa média pensando em contratar mais gente para o financeiro.\",\"sente\":\"O fechamento atrasa todo mês e acho que falta braço.\",\"assunto\":\"Mais gente num processo manual só deixa o fechamento mais caro.\",\"forma\":\"radar:17894206203414062\",\"forma_copiavel\":9,\"formato\":\"roteiro\",\"gancho\":\"Contratar mais gente deixou seu fechamento mais lento. E mais caro.\",\"fora\":[\"O plano de contratar vendas no ano que vem.\"],\"venda\":\"O Conciliaí arruma o fluxo e acha a diferença com o motivo; daí você decide quantas pessoas precisa.\"}",
+  "[analyze] estrategista: 2 de 2 vagas em 37.6s (forma: 1 do radar, 0 de concorrente, 1 sem; 0 fio)",
+  "[ia] resto-geral claude-sonnet-5-5 entrada=409 saida=606 cache_leitura=40639 5751ms",
+  "[ia] post-1 claude-sonnet-5-5 entrada=6460 saida=2640 cache_leitura=40639 18044ms",
+  "[ia] gerar-ao-vivo claude-haiku-4-5-20251001 entrada=1720 saida=62 1080ms",
+  "[analyze] português (post 1): 1 correções",
+  "[ia] gerar gemini-3.8-flash entrada=3148 saida=6 2915ms",
+  "[ia] roteiro-1 claude-sonnet-5-5 entrada=4711 saida=4241 cache_leitura=40639 pensou 30087ms",
+  "[ia] gerar claude-sonnet-5-5 entrada=5426 saida=1912 9634ms",
+  "[ia] gerar claude-sonnet-5-5 entrada=4661 saida=1130 6801ms",
+  "[analyze] portão: R1f_0SMp-p1 rotulo-repete-destaque,texto-se-anuncia,fim-da-serie-longo,fecho-de-efeito,sigla-na-tela,lamina-longa,ritmo-de-ia,gancho-fraco,causa-longa",
+  "[analyze] portão (post 1): 1 posts reprovados, 1 limpos na reescrita",
+  "[ia] gerar-ao-vivo claude-haiku-4-5-20251001 entrada=1673 saida=61 987ms",
+  "[analyze] português depois do portão (post 1): 1 correções",
+  "[ia] avaliador-post claude-sonnet-5-5 entrada=2261 saida=1781 cache_leitura=7568 12048ms",
+  "[ia] gerar claude-sonnet-5-5 entrada=2871 saida=581 5080ms",
+  "[ia] avaliador-post claude-sonnet-5-5 entrada=2132 saida=1655 cache_leitura=7568 11374ms",
+  "[analyze] ciclo (post 1): R1f_0SMp-p1 nota 31 > 31 (0 voltas, 28.5 s, US$ 0.0577)",
+  "[analyze] costura: R1f_0SMp-p1 frases 17->20, palavras por frase 10.2->8.4, ligadas 0.71->0.65",
+  "[analyze] post 1 checado aos 108.6s",
+  "[analyze] lote em paralelo: 1 posts em 109s",
+  "[ia] gerar-ao-vivo claude-haiku-4-5-20251001 entrada=1288 saida=235 2081ms",
+  "[ia] gerar gemini-3.8-flash entrada=2704 saida=6 1894ms",
+  "[ia] gerar claude-sonnet-5-5 entrada=2237 saida=1039 7196ms",
+  "[analyze] portão: R1f_0SMp-v1 fala-longa,causa-sem-nucleo,ritmo-de-ia",
+  "[analyze] portão dos roteiros: 1 reprovados, 1 limpos na reescrita",
+  "[ia] gerar-ao-vivo claude-haiku-4-5-20251001 entrada=1285 saida=224 1961ms",
+  "[analyze] roteiros checados antes do fim dos posts: 1 de 1",
+  "[analyze] etapas: referências do nicho 2.6s US$0.0000 | contexto 0.0s US$0.0000 | casamento empresa x viral 2.7s US$0.0123 | estrategista do lote 37.6s US$0.1208 | tiques (post 1) 0.0s US$0.0000 | português (post 1) 1.1s US$0.0020 | portão (post 1) 19.6s US$0.0530 | português depois do portão (post 1) 1.0s US$0.0020 | ciclo (post 1) 28.5s US$0.0577 | escrita e checagem dos posts 68.3s US$0.2371 | português dos roteiros 2.1s US$0.0025 | tiques dos roteiros 0.0s US$0.0000 | portão dos roteiros 9.2s US$0.0169 | português depois do portão dos roteiros 2.0s US$0.0024 | tiques do lote 0.0s US$0.0000 | fotos e origens 0.0s US$0.0000 | checagens 13.3s US$0.0000 | total 121.9s"
+ ]
+}

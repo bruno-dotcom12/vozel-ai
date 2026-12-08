@@ -1,0 +1,427 @@
+{
+ "nicho": "imobiliario",
+ "kit": false,
+ "analise": {
+  "id": "v000ZYQ7",
+  "url": "https://sem-site.social.ai/casa-certa-maceio-imoveis-10m5k9",
+  "nicho": "imobiliario",
+  "resumo_negocio": "Casa Certa Maceió: comprar, vender e alugar com calma e com papel em dia Público: Compradores de primeiro imóvel, famílias que querem trocar de casa e proprietários que querem alugar",
+  "publico": "Compradores de primeiro imóvel, famílias que querem trocar de casa e proprietários que querem alugar",
+  "tom_de_voz": "Conversa de corretora experiente: frases curtas, direta e acolhedora, com linguagem simples e sem promessa de valorização ou prazo. Conta o problema antes da vantagem.",
+  "posicionamento": "Casa Certa Maceió: comprar, vender e alugar com calma e com papel em dia",
+  "pilares": [
+   {
+    "nome": "Problema do cliente",
+    "descricao": "Posts que nomeiam a dor que o produto resolve, com exemplos do dia a dia de quem compra."
+   },
+   {
+    "nome": "Bastidor e opinião",
+    "descricao": "O que o time aprende construindo a empresa, contado em primeira pessoa e com posição clara."
+   },
+   {
+    "nome": "Prova e resultado",
+    "descricao": "Casos, números e relatos reais, só quando existirem e estiverem autorizados."
+   }
+  ],
+  "diagnostico": [
+   {
+    "titulo": "Ainda não sabemos o que já funcionou com o seu público",
+    "texto": "Registre curtidas, comentários e alcance dos posts publicados. O próximo lote aprende com isso."
+   },
+   {
+    "titulo": "Horários ainda são hipótese",
+    "texto": "Sem dados da sua audiência, os horários do calendário são pontos de partida para teste. Revise depois de 2 semanas."
+   },
+   {
+    "titulo": "Mais contexto deixa a pauta mais parecida com você",
+    "texto": "Adicione o @ das redes e grave 1 minuto contando sobre a empresa."
+   }
+  ],
+  "estrategia": [
+   {
+    "rede": "instagram",
+    "frequencia_semanal": 1,
+    "foco": "Rede do plano: posts do calendário abaixo, com horários para testar."
+   }
+  ],
+  "posts": [
+   {
+    "id": "v000ZYQ7-p1",
+    "rede_principal": "instagram",
+    "formato": "carrossel",
+    "template": "capa-gancho",
+    "hashtags": [
+     "primeiroimovel",
+     "imoveismaceio"
+    ],
+    "padrao_inspirador": "Emoção em série, uma frase por lâmina",
+    "por_que": "Abre pelo sentimento de quem já se apaixonou pelo apartamento e termina numa frase pronta que o casal guarda e usa na próxima visita.",
+    "trilho": "founder",
+    "estrategia_assunto": "O erro é se apaixonar pelo apartamento antes de ver a matrícula atualizada.",
+    "chamada_tipo": "direct",
+    "autor": {
+     "nome": "Simone Rangel Tenório",
+     "arroba": "",
+     "selo": false
+    },
+    "molde_gancho": "Cena concreta de desejo, virada na segunda batida, sem entregar onde está o problema",
+    "leitor": "cliente_final",
+    "arquetipo": "cena_do_grupo",
+    "forma": "emocao_em_serie",
+    "assunto": "matrícula atualizada",
+    "pedido_kit": {
+     "fotos": 3,
+     "numero": false,
+     "para": "a próxima pauta",
+     "texto": "Mande 3 fotos reais desta semana (o trabalho, o produto ou o lugar): com elas, a próxima pauta usa foto sua no lugar de ilustração."
+    },
+    "objetivo": "autoridade_founder",
+    "enderecamento": {
+     "objetivo": "autoridade_founder",
+     "publico": "casal ou mãe solo que visita apartamentos para comprar o primeiro imóvel em Maceió",
+     "gatilho_identificacao": "Medo de cair em golpe ou em dívida escondida na maior compra da vida, enquanto já está apaixonado pelo apartamento",
+     "acao_esperada": "Mandar o post para quem visita os apartamentos junto e chamar no direct para ver como a matrícula é conferida antes da proposta"
+    },
+    "formato_motor": "carrossel",
+    "origem_tema": "founder",
+    "padrao_referencia": {
+     "nome": "Emoção em série, uma frase por lâmina",
+     "fonte_url": ""
+    },
+    "chamada_final": "Achou um apartamento e já está apaixonado? Me chama no direct que eu te mostro como a Casa Certa confere a matrícula e as certidões antes de qualquer proposta.",
+    "precisa_revisao": [
+     "Mande 3 fotos reais desta semana (o trabalho, o produto ou o lugar): com elas, a próxima pauta usa foto sua no lugar de ilustração."
+    ],
+    "padrao_viral": {
+     "nome": "Emoção em série, uma frase por lâmina",
+     "origem": "biblioteca"
+    },
+    "destaque": "um papel que ninguém pediu",
+    "direcao_capa": {
+     "cena": "Candid phone photo: a couple in their thirties, seen from behind, standing in the empty living room of a bright apartment looking toward a balcony. Light: warm afternoon light through the window. Camera: chest height from behind them.",
+     "estilo": "fotografia"
+    },
+    "gatilho_salvar": "modelo_para_copiar",
+    "gatilho_compartilhar": "mande_para_quem",
+    "por_que_este": {
+     "frase": "Põe o casal na visita ao apartamento dos sonhos e entrega a frase para pedir o papel, boa de guardar e mandar a quem visita junto."
+    },
+    "principio_aplicado": null,
+    "pode_lista": true,
+    "gancho": "Apartamento lindo na Jatiúca, preço ótimo, e um papel que ninguém pediu",
+    "slides": [
+     {
+      "titulo": "Apartamento lindo na Jatiúca, preço ótimo, e um papel que ninguém pediu",
+      "texto": "",
+      "cena": "Candid phone photo: a couple in their thirties, seen from behind, standing in the empty living room of a bright apartment looking out at a balcony. Light: warm afternoon light through the window. Camera: chest height from behind them."
+     },
+     {
+      "titulo": "A varanda é linda e vocês já escolheram o sofá",
+      "texto": "",
+      "cena": "Candid phone photo: a young woman, side view, pointing at a corner of an empty living room while her partner nods. Light: soft window light. Camera: over the shoulder.",
+      "visual": {
+       "tipo": "grifo",
+       "trecho": "já escolheram onde vai o sofá"
+      }
+     },
+     {
+      "titulo": "O preço está abaixo do que as outras ofereciam na região",
+      "texto": "Dá vontade de fechar hoje, antes que alguém pegue.",
+      "cena": "Candid phone photo: a mother in her late thirties, partly turned away, looking at the front of a residential building in Maceió with a real estate sign without text. Light: late afternoon sun. Camera: chest height from the sidewalk."
+     },
+     {
+      "titulo": "O corretor da outra parte diz que está tudo certo",
+      "texto": "E ninguém na sala pergunta por qual papel.",
+      "cena": "Candid phone photo: three people in a small living room, a man in a polo shirt gesturing reassuringly while a couple listens, faces partly turned. Light: cool ceiling lamp. Camera: from across the room."
+     },
+     {
+      "titulo": "Dívida fica registrada no imóvel",
+      "texto": "Quem comprou sem conferir recebeu a dívida junto com a chave.",
+      "cena": "Candid phone photo: a woman's hands holding a house key on a keyring at a front door of an apartment. Light: hallway light from a window. Camera: close, from above.",
+      "papel": "causa"
+     },
+     {
+      "titulo": "A frase que eu mando antes de falar de preço",
+      "texto": "\"Me manda a matrícula atualizada antes de a gente falar de preço.\"",
+      "cena": "Candid phone photo: a couple at a kitchen table at home, side view, talking seriously with coffee cups in front of them. Light: morning window light. Camera: from the side at table height.",
+      "visual": {
+       "tipo": "checklist",
+       "itens": [
+        "Peça a matrícula atualizada",
+        "Desconfie de preço baixo demais",
+        "Fale de preço só então",
+        "Mande para quem visita junto"
+       ]
+      }
+     },
+     {
+      "titulo": "A Casa Certa confere a matrícula antes da proposta",
+      "texto": "Me chama no WhatsApp, e a gente olha o papel antes do preço.",
+      "cena": "Candid phone photo: a woman in her forties, real estate agent, smiling slightly while walking out of an apartment building entrance in Maceió. Light: warm late afternoon. Camera: chest height, three-quarter view."
+     }
+    ],
+    "legendas": {
+     "instagram": "Apartamento lindo na Jatiúca, preço ótimo, e um papel que ninguém pediu.\n\nEm 2019 achei uma penhora na matrícula de um apartamento que minha cliente já queria fechar. Ela ficou brava comigo na hora, e três meses depois comprou outro, com papel limpo.\n\nImóvel barato demais para a região pede desconfiança. Antes de se empolgar, peça a matrícula atualizada, porque a dívida fica registrada no imóvel e não na conversa do vendedor.\n\nMande este post para quem está visitando apartamentos com você, para vocês combinarem de pedir o papel antes de se empolgar.\n\nAchou um apartamento e já está apaixonado? Me chama no direct que eu te mostro como a Casa Certa confere a matrícula e as certidões antes de qualquer proposta.\n\n#primeiroimovel #imoveismaceio",
+     "linkedin": "Apartamento lindo na Jatiúca, preço ótimo, e um papel que ninguém pediu.\n\nEm 2019 achei uma penhora na matrícula de um apartamento que minha cliente já queria fechar. Ela ficou brava comigo na hora, e três meses depois comprou outro, com papel limpo.\n\nImóvel barato demais para a região pede desconfiança. Antes de se empolgar, peça a matrícula atualizada, porque a dívida fica registrada no imóvel e não na conversa do vendedor.\n\nMande este post para quem está visitando apartamentos com você, para vocês combinarem de pedir o papel antes de se empolgar.\n\nAchou um apartamento e já está apaixonado? Me chama no direct que eu te mostro como a Casa Certa confere a matrícula e as certidões antes de qualquer proposta.",
+     "x": "Apartamento lindo na Jatiúca, preço ótimo, e um papel que ninguém pediu.\n\nEm 2019 achei uma penhora na matrícula de um apartamento que minha cliente já queria fechar. Ela ficou brava comigo na hora, e três meses depois comprou outro, com papel limpo.",
+     "facebook": "Apartamento lindo na Jatiúca, preço ótimo, e um papel que ninguém pediu.\n\nEm 2019 achei uma penhora na matrícula de um apartamento que minha cliente já queria fechar. Ela ficou brava comigo na hora, e três meses depois comprou outro, com papel limpo.\n\nImóvel barato demais para a região pede desconfiança. Antes de se empolgar, peça a matrícula atualizada, porque a dívida fica registrada no imóvel e não na conversa do vendedor.\n\nMande este post para quem está visitando apartamentos com você, para vocês combinarem de pedir o papel antes de se empolgar.\n\nAchou um apartamento e já está apaixonado?"
+    },
+    "origem_numeros": [
+     {
+      "numero": "2019",
+      "fonte": "memoria",
+      "trecho": "Em 2019 achei uma penhora na matrícula de um apartamento que minha cliente já queria fechar. Ela ficou brava comigo na hora. Três meses depois comprou outro,"
+     }
+    ],
+    "origem_caso": {
+     "memoria_id": "imobiliario-m2",
+     "trecho": "Em 2019 achei uma penhora na matrícula de um apartamento que minha cliente já queria fechar. Ela ficou brava comigo na hora. Três meses depois comprou outro, com papel limpo, e agradeceu. Hoje me indica pra todo mundo."
+    },
+    "cirurgia": {
+     "laminas": [
+      4
+     ],
+     "legenda": true,
+     "gatilhos": [
+      "H11"
+     ],
+     "nota_antes": 65,
+     "dolares": 0.0258,
+     "trocou": false,
+     "nota_depois": 61,
+     "abertos": [
+      "H11"
+     ],
+     "motivos_abertos": [
+      "H11: A dúvida do 'papel que ninguém pediu' é respondida na lâmina 5, mas o mecanismo fica curto. Falta explicar o que é a matrícula e como a dívida passa ao comprador."
+     ]
+    },
+    "avaliacao": {
+     "nota": 65,
+     "criterios": {
+      "gancho": 13,
+      "compartilhavel": 13,
+      "utilidade": 10,
+      "historia": 11,
+      "imagem": 9,
+      "voz": 4,
+      "chamada": 5
+     },
+     "descontos": [
+      {
+       "criterio": "gancho",
+       "pontos": 12,
+       "motivo": "A capa já entrega a causa: 'um papel que ninguém pediu'. Falta esconder o papel (matrícula) para só a lâmina 5 revelar. A frase mais forte, 'Dívida fica registrada no imóvel', está enterrada na lâmina 5. Não abre nem fecha a história como gancho ou lição."
+      },
+      {
+       "criterio": "compartilhavel",
+       "pontos": 7,
+       "motivo": "A emoção é morna. Não há humor nem um susto forte; a cena da dívida junto com a chave aparece só de passagem na lâmina 5."
+      },
+      {
+       "criterio": "utilidade",
+       "pontos": 5,
+       "motivo": "A lâmina 6 junta quatro itens numa lista pequena na arte, sem passo a passo ilustrado. Só a frase da matrícula é copiável; os outros itens são conselho."
+      },
+      {
+       "criterio": "historia",
+       "pontos": 3,
+       "motivo": "As lâminas 2 a 4 repetem a empolgação (sofá, preço, corretor) sem situação nova. O 'papel' só vira dívida na lâmina 5. A dúvida do 'papel que ninguém pediu' é respondida na lâmina 5, mas o mecanismo fica curto. Falta explicar o que é a matrícula e como a dívida passa ao comprador."
+      },
+      {
+       "criterio": "historia",
+       "pontos": 1,
+       "motivo": "O corpo passa do teto (12 palavras em prosa, 25 em lista) na lâmina 7 (13 palavras): divida a lâmina em vez de encher."
+      },
+      {
+       "criterio": "imagem",
+       "pontos": 6,
+       "motivo": "A lâmina 3 mostra um prédio com placa sem texto, e a 7 mostra uma corretora sorrindo. Nenhuma das duas mostra a matrícula nem o papel falado no texto. Só a lâmina 2 tem grifo. O grifo deveria estar em 'Dívida fica registrada no imóvel' (lâmina 5) ou em 'matrícula atualizada' (lâmina 6)."
+      },
+      {
+       "criterio": "voz",
+       "pontos": 1,
+       "motivo": "\"Quem comprou sem conferir recebeu a dívida junto com a chave.\" soa como frase montada de redação."
+      }
+     ],
+     "zerado": false,
+     "portao": [],
+     "voltas": 0,
+     "aviso": "Nota 65 de 100. O que ficou fraco: gancho (A capa já entrega a causa: 'um papel que ninguém pediu'. Falta esconder o papel (matrícula) para só a lâmina 5 revelar. A frase mais forte, 'Dívida fica registrada no imóvel', está enterrada na lâmina 5. Não abre nem fecha a história como gancho ou lição); mandaria para alguém (A emoção é morna. Não há humor nem um susto forte; a cena da dívida junto com a chave aparece só de passagem na lâmina 5); imagem (A lâmina 3 mostra um prédio com placa sem texto, e a 7 mostra uma corretora sorrindo. Nenhuma das duas mostra a matrícula nem o papel falado no texto. Só a lâmina 2 tem grifo. O grifo deveria estar em 'Dívida fica registrada no imóvel' (lâmina 5) ou em 'matrícula atualizada' (lâmina 6))."
+    },
+    "memoria_usada": [
+     "imobiliario-m2",
+     "imobiliario-m9",
+     "imobiliario-m11",
+     "imobiliario-m13"
+    ],
+    "revisao": [
+     {
+      "texto": "Mande 3 fotos reais desta semana (o trabalho, o produto ou o lugar): com elas, a próxima pauta usa foto sua no lugar de ilustração.",
+      "nivel": "sugestao"
+     }
+    ],
+    "estilo_visual": "foto_ia_realista",
+    "veio_de": [
+     {
+      "tipo": "cadastro",
+      "rotulo": "o que você contou no cadastro",
+      "item": {
+       "aba": "memoria",
+       "ancora": "memoria-imobiliario-m2"
+      }
+     }
+    ]
+   }
+  ],
+  "calendario": [
+   {
+    "data": "2026-10-13",
+    "dia_semana": "terça",
+    "horario": "19:00",
+    "rede": "instagram",
+    "post_id": "v000ZYQ7-p1",
+    "fonte": "teste"
+   }
+  ],
+  "brand": {
+   "url": "https://sem-site.social.ai/casa-certa-maceio-imoveis-10m5k9",
+   "dominio": "sem-site.social.ai/casa-certa-maceio-imoveis-10m5k9",
+   "nome": "Casa Certa Maceió Imóveis",
+   "title": "Casa Certa Maceió: comprar, vender e alugar com calma e com papel em dia",
+   "description": "Imobiliária pequena de Maceió, focada em famílias que compram o primeiro imóvel e em proprietários que querem alugar sem dor de cabeça. Acompanhamento do primeiro contato até a entrega das chaves.",
+   "og": {
+    "title": "Casa Certa Maceió: comprar, vender e alugar com calma e com papel em dia",
+    "description": "Imobiliária pequena de Maceió, focada em famílias que compram o primeiro imóvel e em proprietários que querem alugar sem dor de cabeça. Acompanhamento do primeiro contato até a entrega das chaves.",
+    "image": null
+   },
+   "favicon": null,
+   "appleTouchIcon": null,
+   "logo": null,
+   "themeColor": null,
+   "headings": {
+    "h1": [
+     "Casa Certa Maceió: comprar, vender e alugar com calma e com papel em dia"
+    ],
+    "h2": [
+     "Quem somos",
+     "Comprar",
+     "Vender",
+     "Alugar e administrar",
+     "Como trabalhamos",
+     "O que dizem nossos clientes"
+    ]
+   },
+   "paragrafos": [
+    "A Casa Certa nasceu em 2016, no Farol, com uma mesa, dois telefones e a ideia de que comprar um imóvel não precisa ser uma experiência de medo. Hoje somos uma equipe de sete pessoas atendendo Maceió e arredores, com foco em Jatiúca, Ponta Verde, Farol, Cruz das Almas e Cidade Universitária.",
+    "Atendemos quem está comprando o primeiro apartamento, quem quer trocar de imóvel por causa de filho ou trabalho, e quem tem uma casa ou sala para alugar e não quer perder fim de semana com inquilino. A gente também ajuda herdeiros que precisam vender um imóvel de família com inventário em andamento.",
+    "Antes de mostrar qualquer imóvel, conversamos com você sobre orçamento real, financiamento, entrada, documentação e o que você aceita ou não aceita abrir mão. Só depois a gente marca visita. Isso evita cinco visitas à toa num sábado e deixa a decisão mais tranquila.",
+    "Todo imóvel que entra no nosso portfólio passa por uma checagem: matrícula atualizada, certidões, situação de IPTU, condomínio e, quando é apartamento, a ata da última assembleia. Se alguma coisa não bate, a gente avisa você antes de qualquer proposta, mesmo que isso atrase a venda.",
+    "Não prometemos prazo de venda nem valorização do imóvel. Você sabe o que estamos fazendo, o que está pendente e quem é a pessoa responsável pelo seu processo. Você tem o WhatsApp direto da corretora, sem robô no meio.",
+    "Na administração de aluguel, cuidamos de vistoria de entrada e saída, cobrança, repasse e contato com inquilino. O proprietário recebe um relatório mensal simples, sem planilha complicada.",
+    "\"Eu tinha pavor de financiamento. A Simone sentou comigo, mostrou a simulação no papel e me explicou cada taxa. Fechei meu primeiro apartamento no Farol e entendi tudo que assinei.\" Viviane, cliente de 2025."
+   ],
+   "redesEncontradas": {},
+   "handles": {},
+   "paleta": {
+    "primaria": "#1F6F78",
+    "secundaria": "#F2E8DA",
+    "destaque": "#D9822B",
+    "fundo": "#f7f6f2",
+    "texto": "#16130f",
+    "todas": []
+   },
+   "fontes": {
+    "titulo": "Inter",
+    "corpo": "Inter",
+    "encontradas": [],
+    "sugeridas": true
+   },
+   "avisos": [],
+   "lidoEm": "2026-10-06T17:00:19.045Z",
+   "sem_site": true,
+   "identidade": {
+    "versao": 2,
+    "origem": "gerada",
+    "paleta": {
+     "primaria": "#1f6f78",
+     "secundaria": "#f2e8da",
+     "destaque": "#d9822b"
+    },
+    "fonte_titulo": "Archivo Black",
+    "assinatura": "numero",
+    "chamada": "ARRASTA →",
+    "base": "claro",
+    "capa": "papel",
+    "acento": "primaria",
+    "grifo": "caixa_invertida",
+    "composicao": "foto_atras",
+    "alinhamento": "esquerda",
+    "arquetipo": "foto_real",
+    "referencias": [
+     "ig-17933853861381305",
+     "ig-18101580458379401",
+     "ig-17885783076486812"
+    ]
+   }
+  },
+  "origem": "ia",
+  "provedor": "claude:claude-sonnet-5-5",
+  "avisos": [
+   "Sem dados de audiência, o dia e o horário do post são um teste: compare com outro horário nas próximas semanas.",
+   "Você ainda não tem Instagram cadastrado, então confira se o perfil certo está conectado antes de publicar."
+  ],
+  "criadoEm": "2026-10-06T17:01:51.614Z",
+  "contexto_inferido": {
+   "nicho": "Mercado imobiliário residencial em Macei",
+   "publico": "Compradores de primeiro imóvel, famílias que querem trocar de casa e proprietários que querem alugar",
+   "tom_resumo": "Conversa de corretora experiente: frases curtas, direta e acolhedora, com linguagem simples e sem promessa de valorização ou prazo. Conta o problema antes da vantagem.",
+   "objetivos": [
+    "autoridade_founder",
+    "gerar_clientes"
+   ],
+   "confianca": "alta"
+  },
+  "por_rede": [],
+  "comentario_frequencia": "Você não definiu uma frequência. Um post por semana cabe na rotina de quem cuida de tudo sozinha, mas para medir o que funciona vale chegar a 2 ou 3 por semana nas próximas semanas.",
+  "perfil_alvo": "ambos",
+  "sem_site": true
+ },
+ "usd": 0.285,
+ "ms": 92678,
+ "log": [
+  "[ia] embeddings voyage-4 tokens=2203 1186ms",
+  "[radar] 1 virais fora como referência (R1 a R3)",
+  "[analyze] escrita humana: 7 referências, 2 concorrentes",
+  "[analyze] emprestados: 3 de 11 com a mesma linguagem",
+  "[analyze] sem_viral_origem: 1 de 1 posts sem viral com receita (imobiliario)",
+  "[analyze] plano de chamadas (recomendado): 1 direct",
+  "[ia] gerar claude-sonnet-5-5 entrada=3236 saida=56 1293ms",
+  "[analyze] casamento: 0 de 1 vagas pela IA, 1 sem modelo",
+  "[ia] aquecer claude-sonnet-5-5 entrada=5 saida=0 cache_leitura=28683 cache_escrita=11102 1966ms",
+  "[ia] gerar claude-opus-5-5 entrada=8201 saida=2042 cache_leitura=5629 22958ms",
+  "[ia] avaliador-ganchos claude-sonnet-5-5 entrada=627 saida=435 cache_leitura=4386 6735ms",
+  "[analyze] ciclo: ganchos pelo avaliador em 1 de 1 vagas (p1 cena_do_grupo 20/25)",
+  "[analyze] estrategia p1: {\"objetivo\":\"Ganhar confiança e autoridade mostrando o erro de se apaixonar pelo imóvel antes de ver o papel, e levar ao direct.\",\"leitor\":\"Casal ou mãe solo comprando o primeiro imóvel em Maceió.\",\"sente\":\"Medo de cair em golpe ou em dívida escondida na maior compra da vida.\",\"assunto\":\"O erro é se apaixonar pelo apartamento antes de ver a matrícula atualizada.\",\"forma\":\"nenhum:\",\"forma_copiavel\":0,\"formato\":\"carrossel\",\"gancho\":\"Apartamento lindo na Jatiúca, preço ótimo, e um papel que ninguém pediu.\",\"fora\":[\"A saída da sócia e o aluguel da sala atrasado em 2020\",\"Perder venda contado como prejuízo da empresa\"],\"venda\":\"A Casa Certa confere a matrícula e as certidões antes de qualquer proposta.\"}",
+  "[analyze] estrategista: 1 de 1 vagas em 29.7s (forma: 0 do radar, 0 de concorrente, 1 sem; 0 fio)",
+  "[ia] resto-geral claude-sonnet-5-5 entrada=406 saida=501 cache_leitura=39785 4717ms",
+  "[ia] post-1 claude-sonnet-5-5 entrada=6557 saida=2310 cache_leitura=39785 15721ms",
+  "[ia] gerar-ao-vivo claude-haiku-4-5-20251001 entrada=1541 saida=58 1015ms",
+  "[analyze] português (post 1): 1 correções",
+  "[ia] gerar gemini-3.8-flash entrada=2975 saida=6 1812ms",
+  "[ia] gerar claude-sonnet-5-5 entrada=4519 saida=1482 7790ms",
+  "[ia] gerar claude-sonnet-5-5 entrada=4223 saida=1484 7225ms",
+  "[analyze] portão: v000ZYQ7-p1 texto-se-anuncia,fim-da-serie-longo,lamina-longa,chamada-dupla,causa-longa",
+  "[analyze] portão (post 1): 1 posts reprovados, 1 limpos na reescrita",
+  "[ia] gerar-ao-vivo claude-haiku-4-5-20251001 entrada=1522 saida=294 2382ms",
+  "[analyze] visual: v000ZYQ7-p1 passo-solto",
+  "[ia] avaliador-post claude-sonnet-5-5 entrada=1935 saida=1177 cache_leitura=4571 cache_escrita=2953 8774ms",
+  "[ia] gerar claude-sonnet-5-5 entrada=1960 saida=397 3363ms",
+  "[ia] avaliador-post claude-sonnet-5-5 entrada=1948 saida=1253 cache_leitura=7524 11834ms",
+  "[analyze] ciclo (post 1): v000ZYQ7-p1 nota 65 > 61 (0 voltas, 24.0 s, US$ 0.0497)",
+  "[analyze] costura: v000ZYQ7-p1 frases 13->13, palavras por frase 11.2->10.2, ligadas 0.77->0.69",
+  "[analyze] post 1 checado aos 92.5s",
+  "[analyze] lote em paralelo: 1 posts em 92s",
+  "[analyze] etapas: referências do nicho 2.3s US$0.0001 | contexto 0.0s US$0.0000 | casamento empresa x viral 1.3s US$0.0070 | estrategista do lote 29.7s US$0.0824 | tiques (post 1) 0.0s US$0.0000 | português (post 1) 1.0s US$0.0018 | portão (post 1) 17.2s US$0.0494 | português depois do portão (post 1) 2.4s US$0.0030 | ciclo (post 1) 24.0s US$0.0498 | escrita e checagem dos posts 60.4s US$0.1619 | tiques do lote 0.0s US$0.0000 | fotos e origens 0.0s US$0.0000 | checagens 0.0s US$0.0000 | total 92.6s"
+ ]
+}

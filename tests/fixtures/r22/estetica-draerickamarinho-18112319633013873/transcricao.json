@@ -1,0 +1,807 @@
+{
+ "provedor": "whisper-1",
+ "idioma": "pt",
+ "palavras": [
+  {
+   "texto": "Em",
+   "ini_ms": 1360,
+   "fim_ms": 1960
+  },
+  {
+   "texto": "2026",
+   "ini_ms": 1960,
+   "fim_ms": 2560
+  },
+  {
+   "texto": "não",
+   "ini_ms": 2560,
+   "fim_ms": 3460
+  },
+  {
+   "texto": "votaremos",
+   "ini_ms": 3460,
+   "fim_ms": 4020
+  },
+  {
+   "texto": "no",
+   "ini_ms": 4020,
+   "fim_ms": 5120
+  },
+  {
+   "texto": "candidato",
+   "ini_ms": 5120,
+   "fim_ms": 5120
+  },
+  {
+   "texto": "que",
+   "ini_ms": 5120,
+   "fim_ms": 5360
+  },
+  {
+   "texto": "gostaríamos",
+   "ini_ms": 5360,
+   "fim_ms": 6220
+  },
+  {
+   "texto": "que",
+   "ini_ms": 6220,
+   "fim_ms": 6420
+  },
+  {
+   "texto": "fosse",
+   "ini_ms": 6420,
+   "fim_ms": 6600
+  },
+  {
+   "texto": "presidente,",
+   "ini_ms": 6600,
+   "fim_ms": 7120
+  },
+  {
+   "texto": "mas",
+   "ini_ms": 7880,
+   "fim_ms": 7960
+  },
+  {
+   "texto": "com",
+   "ini_ms": 7960,
+   "fim_ms": 8440
+  },
+  {
+   "texto": "certeza",
+   "ini_ms": 8440,
+   "fim_ms": 8920
+  },
+  {
+   "texto": "votaremos",
+   "ini_ms": 8920,
+   "fim_ms": 9840
+  },
+  {
+   "texto": "por",
+   "ini_ms": 9840,
+   "fim_ms": 10160
+  },
+  {
+   "texto": "exclusão,",
+   "ini_ms": 10160,
+   "fim_ms": 10440
+  },
+  {
+   "texto": "né,",
+   "ini_ms": 10840,
+   "fim_ms": 10840
+  },
+  {
+   "texto": "Marco?",
+   "ini_ms": 10840,
+   "fim_ms": 10900
+  },
+  {
+   "texto": "Exatamente.",
+   "ini_ms": 11600,
+   "fim_ms": 11960
+  },
+  {
+   "texto": "Esse",
+   "ini_ms": 12300,
+   "fim_ms": 12300
+  },
+  {
+   "texto": "ano",
+   "ini_ms": 12300,
+   "fim_ms": 12400
+  },
+  {
+   "texto": "vai",
+   "ini_ms": 12400,
+   "fim_ms": 12640
+  },
+  {
+   "texto": "ser",
+   "ini_ms": 12640,
+   "fim_ms": 12720
+  },
+  {
+   "texto": "um",
+   "ini_ms": 12720,
+   "fim_ms": 13100
+  },
+  {
+   "texto": "voto",
+   "ini_ms": 13100,
+   "fim_ms": 13100
+  },
+  {
+   "texto": "por",
+   "ini_ms": 13100,
+   "fim_ms": 13540
+  },
+  {
+   "texto": "exclusão,",
+   "ini_ms": 13540,
+   "fim_ms": 13820
+  },
+  {
+   "texto": "não",
+   "ini_ms": 14120,
+   "fim_ms": 14160
+  },
+  {
+   "texto": "por",
+   "ini_ms": 14160,
+   "fim_ms": 14380
+  },
+  {
+   "texto": "convicção.",
+   "ini_ms": 14380,
+   "fim_ms": 14680
+  },
+  {
+   "texto": "E",
+   "ini_ms": 16240,
+   "fim_ms": 16540
+  },
+  {
+   "texto": "exclusão",
+   "ini_ms": 16540,
+   "fim_ms": 16860
+  },
+  {
+   "texto": "por",
+   "ini_ms": 16860,
+   "fim_ms": 17460
+  },
+  {
+   "texto": "quê?",
+   "ini_ms": 17460,
+   "fim_ms": 17660
+  },
+  {
+   "texto": "Porque",
+   "ini_ms": 18100,
+   "fim_ms": 18380
+  },
+  {
+   "texto": "existe",
+   "ini_ms": 18380,
+   "fim_ms": 18680
+  },
+  {
+   "texto": "um",
+   "ini_ms": 18680,
+   "fim_ms": 19000
+  },
+  {
+   "texto": "candidato",
+   "ini_ms": 19000,
+   "fim_ms": 19140
+  },
+  {
+   "texto": "que",
+   "ini_ms": 19140,
+   "fim_ms": 19260
+  },
+  {
+   "texto": "nós",
+   "ini_ms": 19260,
+   "fim_ms": 19660
+  },
+  {
+   "texto": "não",
+   "ini_ms": 19660,
+   "fim_ms": 19900
+  },
+  {
+   "texto": "queremos.",
+   "ini_ms": 19900,
+   "fim_ms": 20180
+  },
+  {
+   "texto": "É",
+   "ini_ms": 21180,
+   "fim_ms": 21640
+  },
+  {
+   "texto": "um",
+   "ini_ms": 21640,
+   "fim_ms": 21800
+  },
+  {
+   "texto": "candidato",
+   "ini_ms": 21800,
+   "fim_ms": 22180
+  },
+  {
+   "texto": "que",
+   "ini_ms": 22180,
+   "fim_ms": 23040
+  },
+  {
+   "texto": "faz",
+   "ini_ms": 23040,
+   "fim_ms": 23760
+  },
+  {
+   "texto": "mais",
+   "ini_ms": 23760,
+   "fim_ms": 23940
+  },
+  {
+   "texto": "de",
+   "ini_ms": 23940,
+   "fim_ms": 24120
+  },
+  {
+   "texto": "20",
+   "ini_ms": 24120,
+   "fim_ms": 24260
+  },
+  {
+   "texto": "anos",
+   "ini_ms": 24260,
+   "fim_ms": 24360
+  },
+  {
+   "texto": "que",
+   "ini_ms": 24360,
+   "fim_ms": 24560
+  },
+  {
+   "texto": "ele",
+   "ini_ms": 24560,
+   "fim_ms": 24760
+  },
+  {
+   "texto": "é",
+   "ini_ms": 24760,
+   "fim_ms": 24940
+  },
+  {
+   "texto": "o",
+   "ini_ms": 24940,
+   "fim_ms": 25280
+  },
+  {
+   "texto": "líder",
+   "ini_ms": 25280,
+   "fim_ms": 25280
+  },
+  {
+   "texto": "e",
+   "ini_ms": 25280,
+   "fim_ms": 25480
+  },
+  {
+   "texto": "é",
+   "ini_ms": 25480,
+   "fim_ms": 25580
+  },
+  {
+   "texto": "um",
+   "ini_ms": 25580,
+   "fim_ms": 25720
+  },
+  {
+   "texto": "cara",
+   "ini_ms": 25720,
+   "fim_ms": 25720
+  },
+  {
+   "texto": "muito",
+   "ini_ms": 25720,
+   "fim_ms": 25920
+  },
+  {
+   "texto": "influente",
+   "ini_ms": 25920,
+   "fim_ms": 26160
+  },
+  {
+   "texto": "no",
+   "ini_ms": 26160,
+   "fim_ms": 26700
+  },
+  {
+   "texto": "país.",
+   "ini_ms": 26700,
+   "fim_ms": 26700
+  },
+  {
+   "texto": "E",
+   "ini_ms": 27340,
+   "fim_ms": 27860
+  },
+  {
+   "texto": "quando",
+   "ini_ms": 27860,
+   "fim_ms": 28120
+  },
+  {
+   "texto": "a",
+   "ini_ms": 28120,
+   "fim_ms": 28400
+  },
+  {
+   "texto": "gente",
+   "ini_ms": 28400,
+   "fim_ms": 28400
+  },
+  {
+   "texto": "fala",
+   "ini_ms": 28400,
+   "fim_ms": 28460
+  },
+  {
+   "texto": "de",
+   "ini_ms": 28460,
+   "fim_ms": 28840
+  },
+  {
+   "texto": "líder,",
+   "ini_ms": 28840,
+   "fim_ms": 29040
+  },
+  {
+   "texto": "de",
+   "ini_ms": 29680,
+   "fim_ms": 29680
+  },
+  {
+   "texto": "liderança,",
+   "ini_ms": 29680,
+   "fim_ms": 29680
+  },
+  {
+   "texto": "você",
+   "ini_ms": 30360,
+   "fim_ms": 30520
+  },
+  {
+   "texto": "tem",
+   "ini_ms": 30520,
+   "fim_ms": 30580
+  },
+  {
+   "texto": "que",
+   "ini_ms": 30580,
+   "fim_ms": 30820
+  },
+  {
+   "texto": "ver",
+   "ini_ms": 30820,
+   "fim_ms": 30820
+  },
+  {
+   "texto": "o",
+   "ini_ms": 30820,
+   "fim_ms": 30960
+  },
+  {
+   "texto": "resultado",
+   "ini_ms": 30960,
+   "fim_ms": 31260
+  },
+  {
+   "texto": "que",
+   "ini_ms": 31260,
+   "fim_ms": 31420
+  },
+  {
+   "texto": "ele",
+   "ini_ms": 31420,
+   "fim_ms": 31560
+  },
+  {
+   "texto": "entregou",
+   "ini_ms": 31560,
+   "fim_ms": 31800
+  },
+  {
+   "texto": "depois",
+   "ini_ms": 31800,
+   "fim_ms": 32180
+  },
+  {
+   "texto": "de",
+   "ini_ms": 32180,
+   "fim_ms": 32260
+  },
+  {
+   "texto": "20",
+   "ini_ms": 32260,
+   "fim_ms": 32520
+  },
+  {
+   "texto": "anos.",
+   "ini_ms": 32520,
+   "fim_ms": 32740
+  },
+  {
+   "texto": "E",
+   "ini_ms": 33980,
+   "fim_ms": 34100
+  },
+  {
+   "texto": "quando",
+   "ini_ms": 34100,
+   "fim_ms": 34140
+  },
+  {
+   "texto": "a",
+   "ini_ms": 34140,
+   "fim_ms": 34440
+  },
+  {
+   "texto": "gente",
+   "ini_ms": 34440,
+   "fim_ms": 34440
+  },
+  {
+   "texto": "pega,",
+   "ini_ms": 34440,
+   "fim_ms": 34740
+  },
+  {
+   "texto": "para",
+   "ini_ms": 35000,
+   "fim_ms": 35280
+  },
+  {
+   "texto": "fazer",
+   "ini_ms": 35280,
+   "fim_ms": 35420
+  },
+  {
+   "texto": "uma",
+   "ini_ms": 35420,
+   "fim_ms": 35780
+  },
+  {
+   "texto": "análise",
+   "ini_ms": 35780,
+   "fim_ms": 35840
+  },
+  {
+   "texto": "de",
+   "ini_ms": 35840,
+   "fim_ms": 36040
+  },
+  {
+   "texto": "como",
+   "ini_ms": 36040,
+   "fim_ms": 36100
+  },
+  {
+   "texto": "o",
+   "ini_ms": 36100,
+   "fim_ms": 36220
+  },
+  {
+   "texto": "nosso",
+   "ini_ms": 36220,
+   "fim_ms": 36380
+  },
+  {
+   "texto": "país",
+   "ini_ms": 36380,
+   "fim_ms": 36440
+  },
+  {
+   "texto": "está,",
+   "ini_ms": 36440,
+   "fim_ms": 36780
+  },
+  {
+   "texto": "crise",
+   "ini_ms": 38160,
+   "fim_ms": 38160
+  },
+  {
+   "texto": "política,",
+   "ini_ms": 38160,
+   "fim_ms": 38580
+  },
+  {
+   "texto": "crise",
+   "ini_ms": 39080,
+   "fim_ms": 39100
+  },
+  {
+   "texto": "financeira,",
+   "ini_ms": 39100,
+   "fim_ms": 39680
+  },
+  {
+   "texto": "crise",
+   "ini_ms": 40120,
+   "fim_ms": 40140
+  },
+  {
+   "texto": "na",
+   "ini_ms": 40140,
+   "fim_ms": 40340
+  },
+  {
+   "texto": "educação,",
+   "ini_ms": 40340,
+   "fim_ms": 40700
+  },
+  {
+   "texto": "crise",
+   "ini_ms": 41320,
+   "fim_ms": 41320
+  },
+  {
+   "texto": "na",
+   "ini_ms": 41320,
+   "fim_ms": 41700
+  },
+  {
+   "texto": "segurança",
+   "ini_ms": 41700,
+   "fim_ms": 41700
+  },
+  {
+   "texto": "pública,",
+   "ini_ms": 41700,
+   "fim_ms": 42100
+  },
+  {
+   "texto": "se",
+   "ini_ms": 42380,
+   "fim_ms": 42500
+  },
+  {
+   "texto": "você",
+   "ini_ms": 42500,
+   "fim_ms": 42780
+  },
+  {
+   "texto": "for",
+   "ini_ms": 42780,
+   "fim_ms": 42960
+  },
+  {
+   "texto": "enumerar,",
+   "ini_ms": 42960,
+   "fim_ms": 43560
+  },
+  {
+   "texto": "o",
+   "ini_ms": 44320,
+   "fim_ms": 44380
+  },
+  {
+   "texto": "nosso",
+   "ini_ms": 44380,
+   "fim_ms": 44580
+  },
+  {
+   "texto": "país",
+   "ini_ms": 44580,
+   "fim_ms": 44740
+  },
+  {
+   "texto": "está",
+   "ini_ms": 44740,
+   "fim_ms": 44880
+  },
+  {
+   "texto": "com",
+   "ini_ms": 44880,
+   "fim_ms": 44980
+  },
+  {
+   "texto": "uma",
+   "ini_ms": 44980,
+   "fim_ms": 45320
+  },
+  {
+   "texto": "crise",
+   "ini_ms": 45320,
+   "fim_ms": 45320
+  },
+  {
+   "texto": "de",
+   "ini_ms": 45320,
+   "fim_ms": 45600
+  },
+  {
+   "texto": "confiança.",
+   "ini_ms": 45600,
+   "fim_ms": 45980
+  },
+  {
+   "texto": "Poucas",
+   "ini_ms": 46900,
+   "fim_ms": 46920
+  },
+  {
+   "texto": "pessoas",
+   "ini_ms": 46920,
+   "fim_ms": 47140
+  },
+  {
+   "texto": "querem",
+   "ini_ms": 47140,
+   "fim_ms": 47320
+  },
+  {
+   "texto": "investir",
+   "ini_ms": 47320,
+   "fim_ms": 47540
+  },
+  {
+   "texto": "aqui.",
+   "ini_ms": 47540,
+   "fim_ms": 47940
+  },
+  {
+   "texto": "Então,",
+   "ini_ms": 48340,
+   "fim_ms": 48860
+  },
+  {
+   "texto": "se",
+   "ini_ms": 49540,
+   "fim_ms": 49720
+  },
+  {
+   "texto": "você",
+   "ini_ms": 49720,
+   "fim_ms": 49900
+  },
+  {
+   "texto": "for",
+   "ini_ms": 49900,
+   "fim_ms": 50160
+  },
+  {
+   "texto": "pegar",
+   "ini_ms": 50160,
+   "fim_ms": 50180
+  },
+  {
+   "texto": "o",
+   "ini_ms": 50180,
+   "fim_ms": 50380
+  },
+  {
+   "texto": "resultado",
+   "ini_ms": 50380,
+   "fim_ms": 50660
+  },
+  {
+   "texto": "desses",
+   "ini_ms": 50660,
+   "fim_ms": 51520
+  },
+  {
+   "texto": "20",
+   "ini_ms": 51520,
+   "fim_ms": 52460
+  },
+  {
+   "texto": "anos",
+   "ini_ms": 52460,
+   "fim_ms": 52580
+  },
+  {
+   "texto": "de",
+   "ini_ms": 52580,
+   "fim_ms": 52800
+  },
+  {
+   "texto": "liderança",
+   "ini_ms": 52800,
+   "fim_ms": 53080
+  },
+  {
+   "texto": "de",
+   "ini_ms": 53080,
+   "fim_ms": 53300
+  },
+  {
+   "texto": "um",
+   "ini_ms": 53300,
+   "fim_ms": 54000
+  },
+  {
+   "texto": "partido",
+   "ini_ms": 54000,
+   "fim_ms": 54340
+  },
+  {
+   "texto": "ou",
+   "ini_ms": 54340,
+   "fim_ms": 54500
+  },
+  {
+   "texto": "de",
+   "ini_ms": 54500,
+   "fim_ms": 55420
+  },
+  {
+   "texto": "um",
+   "ini_ms": 55420,
+   "fim_ms": 55480
+  },
+  {
+   "texto": "governo,",
+   "ini_ms": 55480,
+   "fim_ms": 57900
+  },
+  {
+   "texto": "nos",
+   "ini_ms": 57900,
+   "fim_ms": 58140
+  },
+  {
+   "texto": "ajuda",
+   "ini_ms": 58140,
+   "fim_ms": 58400
+  },
+  {
+   "texto": "a",
+   "ini_ms": 58400,
+   "fim_ms": 58740
+  },
+  {
+   "texto": "definir",
+   "ini_ms": 58740,
+   "fim_ms": 58880
+  },
+  {
+   "texto": "o",
+   "ini_ms": 58880,
+   "fim_ms": 59380
+  },
+  {
+   "texto": "que",
+   "ini_ms": 59380,
+   "fim_ms": 59380
+  },
+  {
+   "texto": "a",
+   "ini_ms": 59380,
+   "fim_ms": 59480
+  },
+  {
+   "texto": "gente",
+   "ini_ms": 59480,
+   "fim_ms": 59580
+  },
+  {
+   "texto": "não",
+   "ini_ms": 59580,
+   "fim_ms": 59800
+  },
+  {
+   "texto": "quer.",
+   "ini_ms": 59800,
+   "fim_ms": 59980
+  }
+ ],
+ "texto": "Em 2026 não votaremos no candidato que gostaríamos que fosse presidente, mas com certeza votaremos por exclusão, né, Marco? Exatamente. Esse ano vai ser um voto por exclusão, não por convicção. E exclusão por quê? Porque existe um candidato que nós não queremos. É um candidato que faz mais de 20 anos que ele é o líder e é um cara muito influente no país. E quando a gente fala de líder, de liderança, você tem que ver o resultado que ele entregou depois de 20 anos. E quando a gente pega, para fazer uma análise de como o nosso país está, crise política, crise financeira, crise na educação, crise na segurança pública, se você for enumerar, o nosso país está com uma crise de confiança. Poucas pessoas querem investir aqui. Então, se você for pegar o resultado desses 20 anos de liderança de um partido ou de um governo, nos ajuda a definir o que a gente não quer."
+}

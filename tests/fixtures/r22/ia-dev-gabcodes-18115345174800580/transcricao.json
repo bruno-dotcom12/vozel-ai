@@ -1,0 +1,1077 @@
+{
+ "provedor": "whisper-1",
+ "idioma": "pt",
+ "palavras": [
+  {
+   "texto": "Como",
+   "ini_ms": 0,
+   "fim_ms": 220
+  },
+  {
+   "texto": "eu",
+   "ini_ms": 220,
+   "fim_ms": 540
+  },
+  {
+   "texto": "consegui",
+   "ini_ms": 540,
+   "fim_ms": 600
+  },
+  {
+   "texto": "meu",
+   "ini_ms": 600,
+   "fim_ms": 1020
+  },
+  {
+   "texto": "emprego",
+   "ini_ms": 1020,
+   "fim_ms": 1100
+  },
+  {
+   "texto": "como",
+   "ini_ms": 1100,
+   "fim_ms": 1380
+  },
+  {
+   "texto": "programadora",
+   "ini_ms": 1380,
+   "fim_ms": 2000
+  },
+  {
+   "texto": "no",
+   "ini_ms": 2000,
+   "fim_ms": 2260
+  },
+  {
+   "texto": "Canadá?",
+   "ini_ms": 2260,
+   "fim_ms": 2700
+  },
+  {
+   "texto": "Já",
+   "ini_ms": 3040,
+   "fim_ms": 3040
+  },
+  {
+   "texto": "fazem",
+   "ini_ms": 3040,
+   "fim_ms": 3280
+  },
+  {
+   "texto": "4",
+   "ini_ms": 3280,
+   "fim_ms": 3660
+  },
+  {
+   "texto": "anos",
+   "ini_ms": 3660,
+   "fim_ms": 3860
+  },
+  {
+   "texto": "que",
+   "ini_ms": 3860,
+   "fim_ms": 4020
+  },
+  {
+   "texto": "eu",
+   "ini_ms": 4020,
+   "fim_ms": 4380
+  },
+  {
+   "texto": "trabalho",
+   "ini_ms": 4380,
+   "fim_ms": 4380
+  },
+  {
+   "texto": "pra",
+   "ini_ms": 4380,
+   "fim_ms": 4540
+  },
+  {
+   "texto": "uma",
+   "ini_ms": 4540,
+   "fim_ms": 4760
+  },
+  {
+   "texto": "empresa",
+   "ini_ms": 4760,
+   "fim_ms": 5000
+  },
+  {
+   "texto": "no",
+   "ini_ms": 5000,
+   "fim_ms": 5300
+  },
+  {
+   "texto": "Canadá.",
+   "ini_ms": 5300,
+   "fim_ms": 5800
+  },
+  {
+   "texto": "Eu",
+   "ini_ms": 5980,
+   "fim_ms": 6100
+  },
+  {
+   "texto": "comecei",
+   "ini_ms": 6100,
+   "fim_ms": 6360
+  },
+  {
+   "texto": "trabalhando",
+   "ini_ms": 6360,
+   "fim_ms": 6720
+  },
+  {
+   "texto": "remoto",
+   "ini_ms": 6720,
+   "fim_ms": 7280
+  },
+  {
+   "texto": "lá",
+   "ini_ms": 7280,
+   "fim_ms": 7540
+  },
+  {
+   "texto": "do",
+   "ini_ms": 7540,
+   "fim_ms": 7640
+  },
+  {
+   "texto": "Brasil",
+   "ini_ms": 7640,
+   "fim_ms": 7920
+  },
+  {
+   "texto": "e",
+   "ini_ms": 7920,
+   "fim_ms": 8140
+  },
+  {
+   "texto": "depois",
+   "ini_ms": 8140,
+   "fim_ms": 8380
+  },
+  {
+   "texto": "eu",
+   "ini_ms": 8380,
+   "fim_ms": 8540
+  },
+  {
+   "texto": "me",
+   "ini_ms": 8540,
+   "fim_ms": 8780
+  },
+  {
+   "texto": "mudei",
+   "ini_ms": 8780,
+   "fim_ms": 9000
+  },
+  {
+   "texto": "pra",
+   "ini_ms": 9000,
+   "fim_ms": 9160
+  },
+  {
+   "texto": "cá",
+   "ini_ms": 9160,
+   "fim_ms": 9320
+  },
+  {
+   "texto": "com",
+   "ini_ms": 9320,
+   "fim_ms": 9620
+  },
+  {
+   "texto": "visto",
+   "ini_ms": 9620,
+   "fim_ms": 9840
+  },
+  {
+   "texto": "de",
+   "ini_ms": 9840,
+   "fim_ms": 10500
+  },
+  {
+   "texto": "trabalho.",
+   "ini_ms": 10500,
+   "fim_ms": 10500
+  },
+  {
+   "texto": "Mas",
+   "ini_ms": 10820,
+   "fim_ms": 11120
+  },
+  {
+   "texto": "como",
+   "ini_ms": 11120,
+   "fim_ms": 11260
+  },
+  {
+   "texto": "foi",
+   "ini_ms": 11260,
+   "fim_ms": 11500
+  },
+  {
+   "texto": "que",
+   "ini_ms": 11500,
+   "fim_ms": 11540
+  },
+  {
+   "texto": "eu",
+   "ini_ms": 11540,
+   "fim_ms": 11760
+  },
+  {
+   "texto": "consegui?",
+   "ini_ms": 11760,
+   "fim_ms": 12000
+  },
+  {
+   "texto": "Em",
+   "ini_ms": 12100,
+   "fim_ms": 12180
+  },
+  {
+   "texto": "2022",
+   "ini_ms": 12180,
+   "fim_ms": 12840
+  },
+  {
+   "texto": "eu",
+   "ini_ms": 12840,
+   "fim_ms": 12980
+  },
+  {
+   "texto": "já",
+   "ini_ms": 12980,
+   "fim_ms": 13220
+  },
+  {
+   "texto": "trabalhava",
+   "ini_ms": 13220,
+   "fim_ms": 13540
+  },
+  {
+   "texto": "como",
+   "ini_ms": 13540,
+   "fim_ms": 13780
+  },
+  {
+   "texto": "programadora",
+   "ini_ms": 13780,
+   "fim_ms": 14240
+  },
+  {
+   "texto": "há",
+   "ini_ms": 14240,
+   "fim_ms": 14500
+  },
+  {
+   "texto": "5",
+   "ini_ms": 14500,
+   "fim_ms": 14760
+  },
+  {
+   "texto": "anos",
+   "ini_ms": 14760,
+   "fim_ms": 15000
+  },
+  {
+   "texto": "e",
+   "ini_ms": 15000,
+   "fim_ms": 15160
+  },
+  {
+   "texto": "eu",
+   "ini_ms": 15160,
+   "fim_ms": 15440
+  },
+  {
+   "texto": "tinha",
+   "ini_ms": 15440,
+   "fim_ms": 15440
+  },
+  {
+   "texto": "muita",
+   "ini_ms": 15440,
+   "fim_ms": 15880
+  },
+  {
+   "texto": "vontade",
+   "ini_ms": 15880,
+   "fim_ms": 16040
+  },
+  {
+   "texto": "de",
+   "ini_ms": 16040,
+   "fim_ms": 16360
+  },
+  {
+   "texto": "morar",
+   "ini_ms": 16360,
+   "fim_ms": 16360
+  },
+  {
+   "texto": "fora",
+   "ini_ms": 16360,
+   "fim_ms": 16720
+  },
+  {
+   "texto": "e",
+   "ini_ms": 16720,
+   "fim_ms": 16900
+  },
+  {
+   "texto": "trabalhar",
+   "ini_ms": 16900,
+   "fim_ms": 17120
+  },
+  {
+   "texto": "pra",
+   "ini_ms": 17120,
+   "fim_ms": 17260
+  },
+  {
+   "texto": "uma",
+   "ini_ms": 17260,
+   "fim_ms": 17640
+  },
+  {
+   "texto": "empresa",
+   "ini_ms": 17640,
+   "fim_ms": 17640
+  },
+  {
+   "texto": "gringa.",
+   "ini_ms": 17640,
+   "fim_ms": 18080
+  },
+  {
+   "texto": "Então",
+   "ini_ms": 18160,
+   "fim_ms": 18380
+  },
+  {
+   "texto": "eu",
+   "ini_ms": 18380,
+   "fim_ms": 18780
+  },
+  {
+   "texto": "comecei",
+   "ini_ms": 18780,
+   "fim_ms": 18840
+  },
+  {
+   "texto": "a",
+   "ini_ms": 18840,
+   "fim_ms": 19260
+  },
+  {
+   "texto": "procurar",
+   "ini_ms": 19260,
+   "fim_ms": 19260
+  },
+  {
+   "texto": "as",
+   "ini_ms": 19260,
+   "fim_ms": 19660
+  },
+  {
+   "texto": "minhas",
+   "ini_ms": 19660,
+   "fim_ms": 19720
+  },
+  {
+   "texto": "possibilidades.",
+   "ini_ms": 19720,
+   "fim_ms": 20480
+  },
+  {
+   "texto": "Eu",
+   "ini_ms": 20700,
+   "fim_ms": 20860
+  },
+  {
+   "texto": "apliquei",
+   "ini_ms": 20860,
+   "fim_ms": 21200
+  },
+  {
+   "texto": "pra",
+   "ini_ms": 21200,
+   "fim_ms": 21440
+  },
+  {
+   "texto": "muitas",
+   "ini_ms": 21440,
+   "fim_ms": 21920
+  },
+  {
+   "texto": "vagas",
+   "ini_ms": 21920,
+   "fim_ms": 22260
+  },
+  {
+   "texto": "no",
+   "ini_ms": 22260,
+   "fim_ms": 22420
+  },
+  {
+   "texto": "LinkedIn.",
+   "ini_ms": 22420,
+   "fim_ms": 22900
+  },
+  {
+   "texto": "Muitas",
+   "ini_ms": 23440,
+   "fim_ms": 23620
+  },
+  {
+   "texto": "mesmo.",
+   "ini_ms": 23620,
+   "fim_ms": 23980
+  },
+  {
+   "texto": "E",
+   "ini_ms": 24060,
+   "fim_ms": 24260
+  },
+  {
+   "texto": "fiquei",
+   "ini_ms": 24260,
+   "fim_ms": 24360
+  },
+  {
+   "texto": "no",
+   "ini_ms": 24360,
+   "fim_ms": 24620
+  },
+  {
+   "texto": "vácuo",
+   "ini_ms": 24620,
+   "fim_ms": 25100
+  },
+  {
+   "texto": "quase",
+   "ini_ms": 25100,
+   "fim_ms": 25460
+  },
+  {
+   "texto": "todas",
+   "ini_ms": 25460,
+   "fim_ms": 25920
+  },
+  {
+   "texto": "as",
+   "ini_ms": 25920,
+   "fim_ms": 26320
+  },
+  {
+   "texto": "vezes.",
+   "ini_ms": 26320,
+   "fim_ms": 26320
+  },
+  {
+   "texto": "Isso",
+   "ini_ms": 26320,
+   "fim_ms": 26680
+  },
+  {
+   "texto": "acontecia",
+   "ini_ms": 26680,
+   "fim_ms": 27180
+  },
+  {
+   "texto": "principalmente",
+   "ini_ms": 27180,
+   "fim_ms": 27880
+  },
+  {
+   "texto": "porque",
+   "ini_ms": 27880,
+   "fim_ms": 27980
+  },
+  {
+   "texto": "a",
+   "ini_ms": 27980,
+   "fim_ms": 28160
+  },
+  {
+   "texto": "maioria",
+   "ini_ms": 28160,
+   "fim_ms": 28300
+  },
+  {
+   "texto": "das",
+   "ini_ms": 28300,
+   "fim_ms": 28780
+  },
+  {
+   "texto": "vagas",
+   "ini_ms": 28780,
+   "fim_ms": 28780
+  },
+  {
+   "texto": "que",
+   "ini_ms": 28780,
+   "fim_ms": 28920
+  },
+  {
+   "texto": "eu",
+   "ini_ms": 28920,
+   "fim_ms": 29080
+  },
+  {
+   "texto": "estava",
+   "ini_ms": 29080,
+   "fim_ms": 29120
+  },
+  {
+   "texto": "aplicando",
+   "ini_ms": 29120,
+   "fim_ms": 29540
+  },
+  {
+   "texto": "não",
+   "ini_ms": 29540,
+   "fim_ms": 29740
+  },
+  {
+   "texto": "ofereciam",
+   "ini_ms": 29740,
+   "fim_ms": 30380
+  },
+  {
+   "texto": "a",
+   "ini_ms": 30380,
+   "fim_ms": 30500
+  },
+  {
+   "texto": "possibilidade",
+   "ini_ms": 30500,
+   "fim_ms": 30980
+  },
+  {
+   "texto": "do",
+   "ini_ms": 30980,
+   "fim_ms": 31240
+  },
+  {
+   "texto": "sponsor,",
+   "ini_ms": 31240,
+   "fim_ms": 31640
+  },
+  {
+   "texto": "que",
+   "ini_ms": 31800,
+   "fim_ms": 31860
+  },
+  {
+   "texto": "é",
+   "ini_ms": 31860,
+   "fim_ms": 31860
+  },
+  {
+   "texto": "o",
+   "ini_ms": 31860,
+   "fim_ms": 32020
+  },
+  {
+   "texto": "visto",
+   "ini_ms": 32020,
+   "fim_ms": 32180
+  },
+  {
+   "texto": "de",
+   "ini_ms": 32180,
+   "fim_ms": 32460
+  },
+  {
+   "texto": "trabalho.",
+   "ini_ms": 32460,
+   "fim_ms": 32760
+  },
+  {
+   "texto": "Então",
+   "ini_ms": 33200,
+   "fim_ms": 33320
+  },
+  {
+   "texto": "a",
+   "ini_ms": 33320,
+   "fim_ms": 33700
+  },
+  {
+   "texto": "pessoa",
+   "ini_ms": 33700,
+   "fim_ms": 33700
+  },
+  {
+   "texto": "já",
+   "ini_ms": 33700,
+   "fim_ms": 34120
+  },
+  {
+   "texto": "tinha",
+   "ini_ms": 34120,
+   "fim_ms": 34180
+  },
+  {
+   "texto": "que",
+   "ini_ms": 34180,
+   "fim_ms": 34440
+  },
+  {
+   "texto": "estar",
+   "ini_ms": 34440,
+   "fim_ms": 34480
+  },
+  {
+   "texto": "no",
+   "ini_ms": 34480,
+   "fim_ms": 34700
+  },
+  {
+   "texto": "país,",
+   "ini_ms": 34700,
+   "fim_ms": 35140
+  },
+  {
+   "texto": "no",
+   "ini_ms": 35260,
+   "fim_ms": 35380
+  },
+  {
+   "texto": "Canadá",
+   "ini_ms": 35380,
+   "fim_ms": 35700
+  },
+  {
+   "texto": "no",
+   "ini_ms": 35700,
+   "fim_ms": 36120
+  },
+  {
+   "texto": "caso.",
+   "ini_ms": 36120,
+   "fim_ms": 36120
+  },
+  {
+   "texto": "Até",
+   "ini_ms": 36360,
+   "fim_ms": 36440
+  },
+  {
+   "texto": "que",
+   "ini_ms": 36440,
+   "fim_ms": 36540
+  },
+  {
+   "texto": "eu",
+   "ini_ms": 36540,
+   "fim_ms": 36720
+  },
+  {
+   "texto": "achei",
+   "ini_ms": 36720,
+   "fim_ms": 36720
+  },
+  {
+   "texto": "um",
+   "ini_ms": 36720,
+   "fim_ms": 37160
+  },
+  {
+   "texto": "evento",
+   "ini_ms": 37160,
+   "fim_ms": 37160
+  },
+  {
+   "texto": "pra",
+   "ini_ms": 37160,
+   "fim_ms": 37380
+  },
+  {
+   "texto": "mulheres",
+   "ini_ms": 37380,
+   "fim_ms": 37700
+  },
+  {
+   "texto": "na",
+   "ini_ms": 37700,
+   "fim_ms": 37960
+  },
+  {
+   "texto": "tecnologia",
+   "ini_ms": 37960,
+   "fim_ms": 38500
+  },
+  {
+   "texto": "que",
+   "ini_ms": 38500,
+   "fim_ms": 38820
+  },
+  {
+   "texto": "eram",
+   "ini_ms": 38820,
+   "fim_ms": 38980
+  },
+  {
+   "texto": "empresas",
+   "ini_ms": 38980,
+   "fim_ms": 39360
+  },
+  {
+   "texto": "que",
+   "ini_ms": 39360,
+   "fim_ms": 39620
+  },
+  {
+   "texto": "justamente",
+   "ini_ms": 39620,
+   "fim_ms": 40320
+  },
+  {
+   "texto": "iam",
+   "ini_ms": 40320,
+   "fim_ms": 40560
+  },
+  {
+   "texto": "fazer",
+   "ini_ms": 40560,
+   "fim_ms": 40860
+  },
+  {
+   "texto": "esse",
+   "ini_ms": 40860,
+   "fim_ms": 41180
+  },
+  {
+   "texto": "processo",
+   "ini_ms": 41180,
+   "fim_ms": 41520
+  },
+  {
+   "texto": "de",
+   "ini_ms": 41520,
+   "fim_ms": 41920
+  },
+  {
+   "texto": "sponsor",
+   "ini_ms": 41920,
+   "fim_ms": 42300
+  },
+  {
+   "texto": "e",
+   "ini_ms": 42300,
+   "fim_ms": 42480
+  },
+  {
+   "texto": "também",
+   "ini_ms": 42480,
+   "fim_ms": 42820
+  },
+  {
+   "texto": "tinham",
+   "ini_ms": 42820,
+   "fim_ms": 43140
+  },
+  {
+   "texto": "vagas",
+   "ini_ms": 43140,
+   "fim_ms": 43480
+  },
+  {
+   "texto": "remotas.",
+   "ini_ms": 43480,
+   "fim_ms": 44060
+  },
+  {
+   "texto": "E",
+   "ini_ms": 44120,
+   "fim_ms": 44300
+  },
+  {
+   "texto": "aí",
+   "ini_ms": 44300,
+   "fim_ms": 44380
+  },
+  {
+   "texto": "eu",
+   "ini_ms": 44380,
+   "fim_ms": 44540
+  },
+  {
+   "texto": "pensei,",
+   "ini_ms": 44540,
+   "fim_ms": 44980
+  },
+  {
+   "texto": "agora",
+   "ini_ms": 45120,
+   "fim_ms": 45300
+  },
+  {
+   "texto": "é",
+   "ini_ms": 45300,
+   "fim_ms": 45540
+  },
+  {
+   "texto": "minha",
+   "ini_ms": 45540,
+   "fim_ms": 45680
+  },
+  {
+   "texto": "chance.",
+   "ini_ms": 45680,
+   "fim_ms": 45820
+  },
+  {
+   "texto": "Esse",
+   "ini_ms": 46060,
+   "fim_ms": 46160
+  },
+  {
+   "texto": "evento",
+   "ini_ms": 46160,
+   "fim_ms": 46400
+  },
+  {
+   "texto": "se",
+   "ini_ms": 46400,
+   "fim_ms": 46740
+  },
+  {
+   "texto": "chamava",
+   "ini_ms": 46740,
+   "fim_ms": 46820
+  },
+  {
+   "texto": "Women",
+   "ini_ms": 46820,
+   "fim_ms": 47180
+  },
+  {
+   "texto": "in",
+   "ini_ms": 47180,
+   "fim_ms": 47400
+  },
+  {
+   "texto": "Tech,",
+   "ini_ms": 47400,
+   "fim_ms": 47660
+  },
+  {
+   "texto": "de",
+   "ini_ms": 47740,
+   "fim_ms": 47840
+  },
+  {
+   "texto": "uma",
+   "ini_ms": 47840,
+   "fim_ms": 48040
+  },
+  {
+   "texto": "empresa",
+   "ini_ms": 48040,
+   "fim_ms": 48220
+  },
+  {
+   "texto": "que",
+   "ini_ms": 48220,
+   "fim_ms": 48400
+  },
+  {
+   "texto": "chama",
+   "ini_ms": 48400,
+   "fim_ms": 48600
+  },
+  {
+   "texto": "VanHack",
+   "ini_ms": 48600,
+   "fim_ms": 49260
+  },
+  {
+   "texto": "e",
+   "ini_ms": 49260,
+   "fim_ms": 49540
+  },
+  {
+   "texto": "conecta",
+   "ini_ms": 49540,
+   "fim_ms": 49960
+  },
+  {
+   "texto": "programadores",
+   "ini_ms": 49960,
+   "fim_ms": 50660
+  },
+  {
+   "texto": "com",
+   "ini_ms": 50660,
+   "fim_ms": 51100
+  },
+  {
+   "texto": "empresas",
+   "ini_ms": 51100,
+   "fim_ms": 51400
+  },
+  {
+   "texto": "de",
+   "ini_ms": 51400,
+   "fim_ms": 51700
+  },
+  {
+   "texto": "tecnologia.",
+   "ini_ms": 51700,
+   "fim_ms": 52240
+  },
+  {
+   "texto": "E",
+   "ini_ms": 52480,
+   "fim_ms": 52540
+  },
+  {
+   "texto": "aí",
+   "ini_ms": 52540,
+   "fim_ms": 52680
+  },
+  {
+   "texto": "foi",
+   "ini_ms": 52680,
+   "fim_ms": 52740
+  },
+  {
+   "texto": "a",
+   "ini_ms": 52740,
+   "fim_ms": 53120
+  },
+  {
+   "texto": "partir",
+   "ini_ms": 53120,
+   "fim_ms": 53120
+  },
+  {
+   "texto": "desse",
+   "ini_ms": 53120,
+   "fim_ms": 53480
+  },
+  {
+   "texto": "evento",
+   "ini_ms": 53480,
+   "fim_ms": 53800
+  },
+  {
+   "texto": "que",
+   "ini_ms": 53800,
+   "fim_ms": 53960
+  },
+  {
+   "texto": "eu",
+   "ini_ms": 53960,
+   "fim_ms": 54100
+  },
+  {
+   "texto": "me",
+   "ini_ms": 54100,
+   "fim_ms": 54240
+  },
+  {
+   "texto": "conectei",
+   "ini_ms": 54240,
+   "fim_ms": 54620
+  },
+  {
+   "texto": "com",
+   "ini_ms": 54620,
+   "fim_ms": 54840
+  },
+  {
+   "texto": "algumas",
+   "ini_ms": 54840,
+   "fim_ms": 55160
+  },
+  {
+   "texto": "pessoas",
+   "ini_ms": 55160,
+   "fim_ms": 55360
+  },
+  {
+   "texto": "no",
+   "ini_ms": 55360,
+   "fim_ms": 55520
+  },
+  {
+   "texto": "LinkedIn",
+   "ini_ms": 55520,
+   "fim_ms": 55940
+  },
+  {
+   "texto": "e",
+   "ini_ms": 55940,
+   "fim_ms": 56080
+  },
+  {
+   "texto": "marquei",
+   "ini_ms": 56080,
+   "fim_ms": 56540
+  },
+  {
+   "texto": "algumas",
+   "ini_ms": 56540,
+   "fim_ms": 56820
+  },
+  {
+   "texto": "entrevistas,",
+   "ini_ms": 56820,
+   "fim_ms": 57580
+  },
+  {
+   "texto": "inclusive",
+   "ini_ms": 57740,
+   "fim_ms": 58200
+  },
+  {
+   "texto": "a",
+   "ini_ms": 58200,
+   "fim_ms": 58400
+  },
+  {
+   "texto": "entrevista",
+   "ini_ms": 58400,
+   "fim_ms": 58820
+  },
+  {
+   "texto": "da",
+   "ini_ms": 58820,
+   "fim_ms": 58940
+  },
+  {
+   "texto": "empresa",
+   "ini_ms": 58940,
+   "fim_ms": 59280
+  },
+  {
+   "texto": "que",
+   "ini_ms": 59280,
+   "fim_ms": 59460
+  },
+  {
+   "texto": "eu",
+   "ini_ms": 59460,
+   "fim_ms": 59600
+  },
+  {
+   "texto": "trabalho",
+   "ini_ms": 59600,
+   "fim_ms": 59860
+  },
+  {
+   "texto": "hoje.",
+   "ini_ms": 59860,
+   "fim_ms": 59980
+  }
+ ],
+ "texto": "Como eu consegui meu emprego como programadora no Canadá? Já fazem 4 anos que eu trabalho pra uma empresa no Canadá. Eu comecei trabalhando remoto lá do Brasil e depois eu me mudei pra cá com visto de trabalho. Mas como foi que eu consegui? Em 2022 eu já trabalhava como programadora há 5 anos e eu tinha muita vontade de morar fora e trabalhar pra uma empresa gringa. Então eu comecei a procurar as minhas possibilidades. Eu apliquei pra muitas vagas no LinkedIn. Muitas mesmo. E fiquei no vácuo quase todas as vezes. Isso acontecia principalmente porque a maioria das vagas que eu estava aplicando não ofereciam a possibilidade do sponsor, que é o visto de trabalho. Então a pessoa já tinha que estar no país, no Canadá no caso. Até que eu achei um evento pra mulheres na tecnologia que eram empresas que justamente iam fazer esse processo de sponsor e também tinham vagas remotas. E aí eu pensei, agora é minha chance. Esse evento se chamava Women in Tech, de uma empresa que chama VanHack e conecta programadores com empresas de tecnologia. E aí foi a partir desse evento que eu me conectei com algumas pessoas no LinkedIn e marquei algumas entrevistas, inclusive a entrevista da empresa que eu trabalho hoje."
+}

@@ -1,0 +1,29 @@
+# Não vai para a Vercel no deploy pela CLI: cópias de trabalho de agentes, dados locais de teste
+# (podem ter leads e entrevistas), variáveis de ambiente e arquivos temporários.
+.claude
+.agents
+.tmp
+.data
+.env*
+!.env.example
+*.tsbuildinfo
+.superpowers
+
+# Vídeos e saídas de teste (só na máquina) e o pacote do VPS de render
+video-teste
+.teste-video
+infra/render-vps/build
+validacao/fotos-founder
+validacao/dados
+docs/pesquisa/capturas-ux
+
+# Amostras, provas e imagens de teste da qualidade (só na máquina). O app importa só estes dois arquivos.
+data/qualidade/*
+!data/qualidade/amostra-notas.json
+!data/qualidade/r14
+data/qualidade/r14/*
+!data/qualidade/r14/limiar-publico.json
+# Testes e scripts de rodada não entram no app; o build da Vercel confere os tipos de tudo o que sobe, e eles importam
+# arquivos de data/qualidade que ficam acima.
+tests
+scripts

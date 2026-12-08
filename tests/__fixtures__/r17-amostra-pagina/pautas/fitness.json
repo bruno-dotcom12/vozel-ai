@@ -1,0 +1,25 @@
+{
+ "nicho": "fitness",
+ "analise": {
+  "posts": [
+   {
+    "id": "p-treino",
+    "forma": "emocao_em_serie",
+    "slides": [
+     {
+      "titulo": "Terceiro mês e o treino já pesa",
+      "texto": "Você ia toda semana."
+     },
+     {
+      "continua": true,
+      "texto": "Agora até a cadeira da sala parece mais perto."
+     }
+    ],
+    "legendas": {
+     "instagram": "Voltar devagar também conta."
+    }
+   }
+  ],
+  "roteiros": []
+ }
+}

@@ -1,0 +1,446 @@
+{
+  "id": "sallve",
+  "url": "https://www.sallve.com.br/",
+  "nicho": "ecommerce-dtc",
+  "resumo_negocio": "A Sallve é uma marca brasileira de cuidados com a pele que vende direto ao consumidor pelo site e também em lojas e farmácias. Constrói as fórmulas junto com a comunidade e usa conteúdo sobre pele como porta de entrada para a compra.",
+  "publico": "Pessoas que querem cuidar da pele sem se perder em rotina de dez passos, desconfiam de promessa milagrosa e decidem a compra lendo avaliação de quem já usou.",
+  "tom_de_voz": "Fala de pele como uma amiga que entende de ciência: sincera, leve, em letra minúscula e sem julgamento.",
+  "posicionamento": "Para quem quer uma rotina de pele simples e honesta, a Sallve cria fórmulas com ciência e com a própria comunidade, e explica tudo sem enrolação.",
+  "pilares": [
+    {
+      "nome": "Escute sua pele",
+      "descricao": "Conteúdo educativo curto para a pessoa entender o que a pele está pedindo e montar a própria rotina."
+    },
+    {
+      "nome": "Comunidade que cria",
+      "descricao": "Avaliações, dúvidas e participação das clientes transformadas em conteúdo e em produto."
+    },
+    {
+      "nome": "Ciência sem pose",
+      "descricao": "Ingredientes e fórmulas explicados com clareza, sem prometer milagre."
+    }
+  ],
+  "diagnostico": [
+    {
+      "titulo": "A comunidade está no site, mas não no feed",
+      "texto": "As avaliações da comunidade são o conteúdo mais persuasivo do site da Sallve. Na nossa base de DTC há marcas que transformam depoimentos em série fixa de posts, com a fala da cliente em destaque."
+    },
+    {
+      "titulo": "Marca DTC com opinião chama atenção",
+      "texto": "Vários virais de DTC da base vêm de marcas que tomam posição, brincam com crítica e falam como gente. A Sallve já tem a voz certa, conversas sinceras, e pode usá-la para provocar mais, por exemplo contra rotinas longas e promessas milagrosas."
+    },
+    {
+      "titulo": "Educação que dá para salvar",
+      "texto": "Perguntas como o que a sua pele precisa hoje rendem carrosséis e checklists salváveis. O site já oferece ajuda para montar a rotina ideal, e esse conteúdo pode sair do site e ir para o feed."
+    }
+  ],
+  "estrategia": [
+    {
+      "rede": "instagram",
+      "frequencia_semanal": 4,
+      "foco": "Canal principal. Carrosséis educativos sobre rotina, avaliações da comunidade como série fixa e checklists salváveis."
+    },
+    {
+      "rede": "x",
+      "frequencia_semanal": 3,
+      "foco": "Conversas sinceras e bem-humoradas sobre pele e beleza, respondendo à comunidade."
+    },
+    {
+      "rede": "facebook",
+      "frequencia_semanal": 2,
+      "foco": "Depoimentos e guias de rotina para um público que compra também em farmácia."
+    }
+  ],
+  "posts": [
+    {
+      "id": "sallve-p1",
+      "rede_principal": "instagram",
+      "formato": "carrossel",
+      "template": "capa-gancho",
+      "gancho": "sua pele não precisa de 10 passos",
+      "slides": [
+        {
+          "titulo": "sua pele não precisa de 10 passos",
+          "texto": "uma rotina que cabe na vida real"
+        },
+        {
+          "titulo": "1. limpar",
+          "texto": "tira o que o dia deixou na pele. sem esfregar, sem deixar repuxando."
+        },
+        {
+          "titulo": "2. tratar",
+          "texto": "é aqui que entra o que a sua pele pede hoje: oleosidade, manchas, linhas finas."
+        },
+        {
+          "titulo": "3. hidratar",
+          "texto": "toda pele precisa, até a oleosa. hidratação equilibra."
+        },
+        {
+          "titulo": "4. proteger",
+          "texto": "de dia, protetor solar. é o passo que mais faz diferença com o tempo."
+        },
+        {
+          "titulo": "escute sua pele",
+          "texto": "no site da sallve tem ajuda para montar a rotina ideal para você."
+        }
+      ],
+      "legendas": {
+        "instagram": "sua pele não precisa de 10 passos ✨\n\nlimpar, tratar, hidratar e proteger já resolvem muito. o que funciona é escolher o que a sua pele está pedindo hoje e manter.\n\nsalva para montar a sua rotina e conta aqui qual passo você mais pula 👇",
+        "linkedin": "Um dos erros mais comuns de quem começa a cuidar da pele é achar que precisa de dez produtos.\n\nQuatro passos resolvem a maior parte: limpar, tratar, hidratar e proteger.\n\nNa Sallve, a gente prefere uma rotina simples que a pessoa mantém a uma rotina perfeita que dura uma semana.",
+        "x": "sua pele não precisa de 10 passos. limpar, tratar, hidratar e proteger. o resto é constância.",
+        "facebook": "Sua pele não precisa de 10 passos. Uma rotina simples com limpar, tratar, hidratar e proteger já faz muita diferença. Salve para montar a sua."
+      },
+      "hashtags": [
+        "skincare",
+        "rotinadepele",
+        "cuidadoscomapele",
+        "sallve"
+      ],
+      "padrao_inspirador": "carrossel--erro-comum",
+      "por_que": "Segue o padrão carrossel com gancho de erro comum: desmonta uma crença comum com um passo a passo simples e salvável."
+    },
+    {
+      "id": "sallve-p2",
+      "rede_principal": "instagram",
+      "formato": "citacao",
+      "template": "citacao",
+      "gancho": "\"o creme noturno devolve saúde à pele\", disse uma cliente",
+      "slides": [
+        {
+          "titulo": "avaliação da comunidade sallve",
+          "texto": "enquanto dormimos, a pele se recupera e ao amanhecer é possível perceber o viço!"
+        }
+      ],
+      "legendas": {
+        "instagram": "quem fala é a comunidade 💜\n\nessa avaliação apareceu no nosso site e resume bem o que a gente quer com o creme noturno: acordar com a pele descansada.\n\njá usou? conta aqui como foi.",
+        "linkedin": "O conteúdo mais convincente de uma marca DTC raramente é escrito pela marca.\n\nÉ a avaliação de quem usou. Na Sallve, a comunidade participa das fórmulas e depois conta como foi.",
+        "x": "\"enquanto dormimos, a pele se recupera e ao amanhecer é possível perceber o viço\" palavras da comunidade, não nossas 💜",
+        "facebook": "Uma avaliação da nossa comunidade sobre o creme noturno: ao amanhecer é possível perceber o viço. Obrigada por compartilhar!"
+      },
+      "hashtags": [
+        "skincare",
+        "comunidadesallve",
+        "sallve"
+      ],
+      "padrao_inspirador": "citacao--contraintuitivo",
+      "por_que": "Segue o padrão citação: um depoimento real, tirado das avaliações do site, em destaque como prova social."
+    },
+    {
+      "id": "sallve-p3",
+      "rede_principal": "x",
+      "formato": "print-tweet",
+      "template": "print-x",
+      "gancho": "se uma fórmula promete milagre, desconfia",
+      "slides": [
+        {
+          "titulo": "",
+          "texto": "se um produto de pele promete milagre em 3 dias, desconfia. pele é constância, não mágica. a gente prefere conversa sincera a promessa bonita."
+        }
+      ],
+      "legendas": {
+        "instagram": "pele é constância, não mágica.\n\npor aqui a gente prefere conversa sincera a promessa bonita 💜",
+        "linkedin": "Uma decisão de marca da Sallve: nada de promessa milagrosa.\n\nPele é constância. Conversas sinceras constroem mais confiança do que qualquer antes e depois de três dias.",
+        "x": "se um produto de pele promete milagre em 3 dias, desconfia. pele é constância, não mágica.",
+        "facebook": "Se um produto de pele promete milagre em 3 dias, desconfie. Pele é constância. Aqui a gente prefere conversa sincera."
+      },
+      "hashtags": [
+        "skincare",
+        "sallve"
+      ],
+      "padrao_inspirador": "print-tweet--polemica",
+      "por_que": "Segue o padrão print de tweet com polêmica: uma posição clara contra promessas milagrosas do mercado."
+    },
+    {
+      "id": "sallve-p4",
+      "rede_principal": "instagram",
+      "formato": "lista",
+      "template": "checklist",
+      "gancho": "o que a sua pele precisa hoje?",
+      "slides": [
+        {
+          "titulo": "o que a sua pele precisa hoje?",
+          "texto": ""
+        },
+        {
+          "titulo": "ficou repuxando depois de lavar",
+          "texto": ""
+        },
+        {
+          "titulo": "brilha no meio da tarde",
+          "texto": ""
+        },
+        {
+          "titulo": "tem manchinhas que não saem",
+          "texto": ""
+        },
+        {
+          "titulo": "acorda com cara de cansada",
+          "texto": ""
+        },
+        {
+          "titulo": "esqueceu o protetor ontem",
+          "texto": ""
+        }
+      ],
+      "legendas": {
+        "instagram": "marca quantos você sentiu essa semana 👇\n\ncada item pede um cuidado diferente. no site da sallve tem ajuda para descobrir o que a sua pele está pedindo e montar a rotina ideal.",
+        "linkedin": "Um formato simples que funciona muito em marcas de beleza: perguntar antes de vender.\n\nO que a sua pele precisa hoje? A resposta muda a rotina, e a rotina certa muda a relação com a marca.",
+        "x": "o que a sua pele precisa hoje? repuxando, brilhando, manchinha, cara de cansada. cada uma pede um cuidado diferente.",
+        "facebook": "O que a sua pele precisa hoje? Marque quantos sinais você sentiu essa semana e encontre a rotina ideal no site da Sallve."
+      },
+      "hashtags": [
+        "skincare",
+        "rotinadepele",
+        "sallve"
+      ],
+      "padrao_inspirador": "lista--pergunta",
+      "por_que": "Segue o padrão lista com gancho de pergunta: um autodiagnóstico que gera comentário e leva para a ferramenta de rotina do site."
+    },
+    {
+      "id": "sallve-p5",
+      "rede_principal": "instagram",
+      "formato": "antes-depois",
+      "template": "antes-depois",
+      "gancho": "sua rotina antes e depois de escutar a pele",
+      "slides": [
+        {
+          "titulo": "antes",
+          "texto": "dez produtos comprados por impulso e nenhum usado por mais de duas semanas."
+        },
+        {
+          "titulo": "depois",
+          "texto": "poucos produtos, escolhidos pelo que a pele pede, usados todo dia."
+        }
+      ],
+      "legendas": {
+        "instagram": "a gente já foi o antes 😅\n\nescutar a pele é trocar a gaveta cheia por poucos produtos certos, usados todo dia. qual dos dois é você hoje?",
+        "linkedin": "Menos produtos, usados todo dia, funcionam melhor que uma gaveta cheia usada de vez em quando.\n\nÉ a ideia por trás do escute sua pele da Sallve.",
+        "x": "antes: 10 produtos comprados por impulso. depois: poucos, escolhidos pelo que a pele pede, usados todo dia.",
+        "facebook": "Antes: gaveta cheia de produtos. Depois: poucos produtos certos, usados todo dia. Escute sua pele."
+      },
+      "hashtags": [
+        "skincare",
+        "menosemais",
+        "sallve"
+      ],
+      "padrao_inspirador": "antes-depois--contraintuitivo",
+      "por_que": "Segue o padrão antes e depois: mostra mudança de comportamento, não de rosto, sem prometer resultado."
+    },
+    {
+      "id": "sallve-p6",
+      "rede_principal": "facebook",
+      "formato": "bastidor-founder",
+      "template": "bastidor",
+      "gancho": "nossas fórmulas começam em uma conversa",
+      "slides": [
+        {
+          "titulo": "nossas fórmulas começam em uma conversa",
+          "texto": "ciência e comunidade juntas: a sallve escuta quem usa para decidir o que criar e como melhorar."
+        }
+      ],
+      "legendas": {
+        "instagram": "por aqui, fórmula começa em conversa 💜\n\nciência e comunidade juntas para decidir o que criar. se você já deixou uma avaliação, você faz parte disso.",
+        "linkedin": "Na Sallve, uma fórmula começa em uma conversa.\n\nCiência e comunidade andam juntas: a gente escuta quem usa para decidir o que criar e como melhorar. É o jeito mais honesto que encontramos de fazer produto de beleza.",
+        "x": "fórmula por aqui começa em conversa. ciência + comunidade.",
+        "facebook": "Nossas fórmulas começam em uma conversa. Ciência e comunidade juntas para criar produtos que fazem sentido para a sua pele."
+      },
+      "hashtags": [
+        "bastidores",
+        "sallve"
+      ],
+      "padrao_inspirador": "bastidor-founder--historia-pessoal",
+      "por_que": "Segue o padrão bastidor do founder: mostra o processo de criação com a comunidade, o diferencial da marca."
+    }
+  ],
+  "calendario": [
+    {
+      "data": "2026-09-27",
+      "dia_semana": "domingo",
+      "horario": "10:00",
+      "rede": "facebook",
+      "post_id": "sallve-p6"
+    },
+    {
+      "data": "2026-09-28",
+      "dia_semana": "segunda",
+      "horario": "19:00",
+      "rede": "instagram",
+      "post_id": "sallve-p1"
+    },
+    {
+      "data": "2026-09-29",
+      "dia_semana": "terça",
+      "horario": "09:00",
+      "rede": "x",
+      "post_id": "sallve-p3"
+    },
+    {
+      "data": "2026-09-30",
+      "dia_semana": "quarta",
+      "horario": "19:00",
+      "rede": "instagram",
+      "post_id": "sallve-p2"
+    },
+    {
+      "data": "2026-10-02",
+      "dia_semana": "sexta",
+      "horario": "19:00",
+      "rede": "instagram",
+      "post_id": "sallve-p4"
+    },
+    {
+      "data": "2026-10-03",
+      "dia_semana": "sábado",
+      "horario": "11:00",
+      "rede": "instagram",
+      "post_id": "sallve-p5"
+    }
+  ],
+  "brand": {
+    "url": "https://www.sallve.com.br/",
+    "dominio": "sallve.com.br",
+    "nome": "Sallve",
+    "title": "Sallve - escute sua pele",
+    "description": "Conversas sinceras, escolhas seguras e fórmulas incríveis. Mais do que produtos para a pele, a Sallve é um lugar que conecta pessoas, ideias e conteúdo sobre beleza.",
+    "og": {
+      "title": "Sallve - escute sua pele",
+      "description": "Conversas sinceras, escolhas seguras e fórmulas incríveis. Mais do que produtos para a pele, a Sallve é um lugar que conecta pessoas, ideias e conteúdo sobre beleza.",
+      "image": "http://www.sallve.com.br/cdn/shop/files/sallve-alta-roxo_1_1_d7787ee5-f860-47db-acfc-8b7742617de7.png?height=628&pad_color=f1eaf5&v=1626743929&width=1200"
+    },
+    "favicon": "https://www.sallve.com.br/cdn/shop/files/favicon_040a61ac-c560-4ea0-b08c-2fcde7e939f2.png?crop=center&height=32&v=1787783767&width=32",
+    "appleTouchIcon": null,
+    "logo": "https://www.sallve.com.br/cdn/shop/files/sallve-logo_60507188-dee8-49ff-9609-d0de92304987.png?v=1787784199",
+    "themeColor": null,
+    "headings": {
+      "h1": [
+        "Sallve — viva sua pele"
+      ],
+      "h2": [
+        "seu carrinho",
+        "ops! seu carrinho ainda está vazio vem cá descobrir nossas fórmulas e escolher a sua.",
+        "encontre a rotina ideal para sua pele",
+        "encontre o produto ideal para sua pele",
+        "o que a sua pele precisa hoje?",
+        "avaliações da comunidade",
+        "pele, ciência e cuidado",
+        "O que é a Sallve?",
+        "Ciência e comunidade para construir fórmulas incríveis",
+        "Onde encontrar a Sallve"
+      ]
+    },
+    "paragrafos": [
+      "vem cá descobrir nossas fórmulas e escolher a sua.",
+      "Ganhe necessaire DUPLA FACE acima de R$209 🎁",
+      "✨ CHEGUEI20: 20% OFF na 1ª compra acima de R$139 ✨",
+      "compre nas lojas e farmácias perto de você",
+      "escute sua pele, tire suas dúvidas e receba ajuda para montar a rotina ideal",
+      "Usando continuadamente há 3 meses, percebi melhora das linhas finas e bolsas na pálpebra inferior. Viciada neste produto!",
+      "parece magia, o meu nariz acumula muita oleosidade ao longo do dia e ao utilizar o bastão, aparentemente a oleosidade some na hora e a pele na região aplicada parece uniformizar.",
+      "O creme noturno devolve saúde à pele! Enquando dormimos, a pele se recupera e ao amanhecer é possível perceber o viço! Super recomendo este tratamento maravilhoso da Sallve!"
+    ],
+    "redesEncontradas": {
+      "x": "https://twitter.com/sallve",
+      "facebook": "https://www.facebook.com/sallve",
+      "instagram": "https://instagram.com/sallve/",
+      "tiktok": "https://tiktok.com/@sallve?lang=en"
+    },
+    "handles": {
+      "instagram": "@sallve",
+      "x": "@sallve",
+      "facebook": "@sallve"
+    },
+    "paleta": {
+      "primaria": "#9f77ff",
+      "secundaria": "#fc5132",
+      "destaque": "#7045f5",
+      "fundo": "#ffffff",
+      "texto": "#333333",
+      "todas": [
+        {
+          "hex": "#9f77ff",
+          "fonte": "css",
+          "peso": 10
+        },
+        {
+          "hex": "#7045f5",
+          "fonte": "css",
+          "peso": 3.3
+        },
+        {
+          "hex": "#9c74fc",
+          "fonte": "og-image",
+          "peso": 3
+        },
+        {
+          "hex": "#f3eeeb",
+          "fonte": "css",
+          "peso": 2.2
+        },
+        {
+          "hex": "#fc5132",
+          "fonte": "css",
+          "peso": 2.2
+        },
+        {
+          "hex": "#334fb4",
+          "fonte": "css",
+          "peso": 2
+        },
+        {
+          "hex": "#fa8cff",
+          "fonte": "css",
+          "peso": 2
+        },
+        {
+          "hex": "#fdd5bb",
+          "fonte": "css",
+          "peso": 2
+        },
+        {
+          "hex": "#f7c4a7",
+          "fonte": "css",
+          "peso": 2
+        },
+        {
+          "hex": "#ebb697",
+          "fonte": "css",
+          "peso": 2
+        },
+        {
+          "hex": "#e2a088",
+          "fonte": "css",
+          "peso": 2
+        },
+        {
+          "hex": "#e08b6c",
+          "fonte": "css",
+          "peso": 2
+        },
+        {
+          "hex": "#bf6743",
+          "fonte": "css",
+          "peso": 2
+        }
+      ]
+    },
+    "fontes": {
+      "titulo": "Space Grotesk",
+      "corpo": "Inter",
+      "encontradas": [
+        "owners-wide",
+        "owners"
+      ],
+      "sugeridas": true
+    },
+    "avisos": [
+      "O site usa owners-wide, que não está no Google Fonts. Sugeri Space Grotesk e Inter como alternativa parecida."
+    ],
+    "lidoEm": "2026-09-26T04:57:50.333Z"
+  },
+  "origem": "demo",
+  "provedor": "pré-processado",
+  "avisos": [
+    "O site usa owners-wide, que não está no Google Fonts. Sugeri Space Grotesk e Inter como alternativa parecida."
+  ],
+  "criadoEm": "2026-09-26T04:57:50.333Z"
+}

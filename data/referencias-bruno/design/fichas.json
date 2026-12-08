@@ -1,0 +1,2586 @@
+[
+ {
+  "ref_id": "ig-17996340618041342",
+  "n": 1,
+  "arquivo_ou_link": "https://www.instagram.com/p/Dd_qfSbukDq/",
+  "handle": "@altemirrochacv",
+  "usuario": "altemirrochacv",
+  "nicho": "servicos-locais",
+  "formato": "imagem",
+  "permalink": "https://www.instagram.com/p/Dd_qfSbukDq/",
+  "gosto": "bonito",
+  "arquetipo": "foto_real",
+  "fonte_titulo": {
+   "categoria": "serifa_texto",
+   "google_font_parecida": "EB Garamond",
+   "peso": 400
+  },
+  "fonte_corpo": null,
+  "contraste_peso": "baixo",
+  "caixa": "mista",
+  "tamanho_titulo_px": 46,
+  "tamanho_corpo_px": null,
+  "palavras_por_lamina": {
+   "media": 21,
+   "maximo": 21
+  },
+  "paleta": {
+   "fundo": "#222126",
+   "superficie": null,
+   "texto": "#FFFFFF",
+   "acento": null
+  },
+  "fundo_tipo": "foto_cheia",
+  "foto_presenca": "todas",
+  "foto_tratamento": "estudio",
+  "foto_origem": "real_cliente",
+  "grifo_estilo": "nenhum",
+  "grifo_por_lamina": 0,
+  "grade": {
+   "alinhamento": "centro",
+   "posicao_titulo": "topo"
+  },
+  "capa_padrao": "afirmacao_polemica",
+  "lamina2_segunda_capa": false,
+  "ritmo": "F+T",
+  "elemento_assinatura": "tipografia clássica serifada centralizada sobre imagem cinematográfica",
+  "navegacao": "nenhuma",
+  "cta_estilo": null,
+  "notas_gosto": "porque ataca um sentimento mutuo de muitas pessoas que tem esse cargo de corretor",
+  "anti_padroes": null,
+  "bruno": {
+   "balde": "postaria",
+   "nota": 8,
+   "motivos": [
+    "Gancho forte",
+    "Foto real",
+    "Grifo bom"
+   ],
+   "frase": "porque ataca um sentimento mutuo de muitas pessoas que tem esse cargo de corretor",
+   "gosta_de": [
+    "Fonte do título",
+    "Composição"
+   ],
+   "frase_design": ""
+  },
+  "design_destaques": [
+   "foto real",
+   "grifo",
+   "fonte do título",
+   "composição"
+  ],
+  "conteudo_destaques": [
+   "ataca um sentimento comum de quem tem o cargo"
+  ],
+  "pediu_para_mudar": [],
+  "_evidencia": {
+   "foto_origem": "motivo: Foto real"
+  },
+  "tokens": [
+   "foto_atras_do_texto",
+   "frase_de_impacto_sobre_foto"
+  ],
+  "veu_sobre_foto": "nenhum",
+  "observacao": "A ironia do texto ganha tom sofisticado com a tipografia serifada elegante contrastando com a cena noturna e intimista.",
+  "_origem": {
+   "arquetipo": "imagem",
+   "fonte_titulo": "imagem",
+   "contraste_peso": "imagem",
+   "caixa": "imagem",
+   "tamanho_titulo_px": "imagem",
+   "palavras_por_lamina": "imagem",
+   "paleta": "imagem",
+   "fundo_tipo": "imagem",
+   "foto_presenca": "imagem",
+   "foto_tratamento": "imagem",
+   "foto_origem": "bruno",
+   "grifo_estilo": "imagem",
+   "grifo_por_lamina": "imagem",
+   "grade": "imagem",
+   "capa_padrao": "imagem",
+   "lamina2_segunda_capa": "imagem",
+   "ritmo": "imagem",
+   "elemento_assinatura": "imagem",
+   "navegacao": "imagem",
+   "tokens": "imagem",
+   "veu_sobre_foto": "imagem",
+   "observacao": "imagem",
+   "notas_gosto": "bruno",
+   "anti_padroes": "bruno",
+   "gosto": "bruno",
+   "design_destaques": "bruno",
+   "conteudo_destaques": "bruno",
+   "pediu_para_mudar": "bruno",
+   "bruno": "bruno"
+  }
+ },
+ {
+  "ref_id": "ig-18101580458379401",
+  "n": 11,
+  "arquivo_ou_link": "https://www.instagram.com/p/Ddyj2YsCSIs/",
+  "handle": "@daniel.lagoborges",
+  "usuario": "daniel.lagoborges",
+  "nicho": "fisioterapia",
+  "formato": "carrossel",
+  "permalink": "https://www.instagram.com/p/Ddyj2YsCSIs/",
+  "gosto": "bonito",
+  "arquetipo": "foto_real",
+  "fonte_titulo": {
+   "categoria": "grotesca",
+   "google_font_parecida": "Inter",
+   "peso": 800
+  },
+  "fonte_corpo": null,
+  "contraste_peso": "baixo",
+  "caixa": "mista",
+  "tamanho_titulo_px": 54,
+  "tamanho_corpo_px": null,
+  "palavras_por_lamina": {
+   "media": 17,
+   "maximo": 38
+  },
+  "paleta": {
+   "fundo": "#2c3e50",
+   "superficie": null,
+   "texto": "#ffffff",
+   "acento": "#f5d130"
+  },
+  "fundo_tipo": "foto_cheia",
+  "foto_presenca": "todas",
+  "foto_tratamento": "documental",
+  "foto_origem": "real_cliente",
+  "grifo_estilo": "palavra_cor",
+  "grifo_por_lamina": 1,
+  "grade": {
+   "alinhamento": "esquerda",
+   "posicao_titulo": "centro"
+  },
+  "capa_padrao": "afirmacao_polemica",
+  "lamina2_segunda_capa": false,
+  "ritmo": "F, F, F, F, F, F",
+  "elemento_assinatura": "tipografia sem serifa pesada branca com destaque em amarelo sobre fotografias documentais de hospital",
+  "navegacao": "numero_pagina",
+  "cta_estilo": null,
+  "notas_gosto": "gosto do tipo, gancho forte, so a formatado que esta errada mas esta bom, imagens em todos, ganchos fortes em todos",
+  "anti_padroes": "a formatação (ele não disse qual)",
+  "bruno": {
+   "balde": "postaria",
+   "nota": 8,
+   "motivos": [],
+   "frase": "gosto do tipo, gancho forte, so a formatado que esta errada mas esta bom, imagens em todos, ganchos fortes em todos",
+   "gosta_de": [
+    "Fonte do título",
+    "Par de fontes",
+    "Tratamento da foto"
+   ],
+   "frase_design": ""
+  },
+  "design_destaques": [
+   "imagem em todas as lâminas",
+   "fonte do título",
+   "par de fontes",
+   "tratamento da foto"
+  ],
+  "conteudo_destaques": [
+   "gancho forte em todas as lâminas"
+  ],
+  "pediu_para_mudar": [
+   "a formatação (ele não disse qual)"
+  ],
+  "_evidencia": {
+   "foto_presenca": "imagens em todos"
+  },
+  "tokens": [
+   "foto_atras_do_texto",
+   "frase_de_impacto_sobre_foto"
+  ],
+  "veu_sobre_foto": "leve",
+  "observacao": "A atmosfera crua e documental do ambiente hospitalar ganha tom confessional através de textos curtos e impactantes aplicados diretamente sobre as fotos com realce amarelo.",
+  "_origem": {
+   "arquetipo": "imagem",
+   "fonte_titulo": "imagem",
+   "contraste_peso": "imagem",
+   "caixa": "imagem",
+   "tamanho_titulo_px": "imagem",
+   "palavras_por_lamina": "imagem",
+   "paleta": "imagem",
+   "fundo_tipo": "imagem",
+   "foto_presenca": "bruno",
+   "foto_tratamento": "imagem",
+   "foto_origem": "imagem",
+   "grifo_estilo": "imagem",
+   "grifo_por_lamina": "imagem",
+   "grade": "imagem",
+   "capa_padrao": "imagem",
+   "lamina2_segunda_capa": "imagem",
+   "ritmo": "imagem",
+   "elemento_assinatura": "imagem",
+   "navegacao": "imagem",
+   "tokens": "imagem",
+   "veu_sobre_foto": "imagem",
+   "observacao": "imagem",
+   "notas_gosto": "bruno",
+   "anti_padroes": "bruno",
+   "gosto": "bruno",
+   "design_destaques": "bruno",
+   "conteudo_destaques": "bruno",
+   "pediu_para_mudar": "bruno",
+   "bruno": "bruno"
+  }
+ },
+ {
+  "ref_id": "ig-18085401923694588",
+  "n": 14,
+  "arquivo_ou_link": "https://www.instagram.com/p/DdttHOpD-TI/",
+  "handle": "@stjnoticias",
+  "usuario": "stjnoticias",
+  "nicho": "advocacia",
+  "formato": "carrossel",
+  "permalink": "https://www.instagram.com/p/DdttHOpD-TI/",
+  "gosto": "bonito",
+  "arquetipo": "ilustrado",
+  "fonte_titulo": {
+   "categoria": "condensada",
+   "google_font_parecida": "Bebas Neue",
+   "peso": 700
+  },
+  "fonte_corpo": {
+   "categoria": "geometrica",
+   "google_font_parecida": "Montserrat",
+   "peso": 400
+  },
+  "contraste_peso": "alto",
+  "caixa": "alta",
+  "tamanho_titulo_px": 65,
+  "tamanho_corpo_px": 28,
+  "palavras_por_lamina": {
+   "media": 23,
+   "maximo": 32
+  },
+  "paleta": {
+   "fundo": "#0b587d",
+   "superficie": "#4da1cf",
+   "texto": "#ffffff",
+   "acento": "#f3a918"
+  },
+  "fundo_tipo": "solido",
+  "foto_presenca": "algumas",
+  "foto_tratamento": "recorte_sem_fundo",
+  "foto_origem": "banco",
+  "grifo_estilo": "palavra_cor",
+  "grifo_por_lamina": 2,
+  "grade": {
+   "alinhamento": "centro",
+   "posicao_titulo": "topo"
+  },
+  "capa_padrao": "pergunta",
+  "lamina2_segunda_capa": false,
+  "ritmo": "T, T, CTA",
+  "elemento_assinatura": "tarjetas coloridas inclinadas para títulos e rabiscos gestuais coloridos de fundo",
+  "navegacao": "nenhuma",
+  "cta_estilo": "compartilhar o carrossel",
+  "notas_gosto": "gosto, ensina algo, pega emocional das pessoas",
+  "anti_padroes": null,
+  "bruno": {
+   "balde": "postaria",
+   "nota": 8,
+   "motivos": [],
+   "frase": "gosto, ensina algo, pega emocional das pessoas",
+   "gosta_de": [],
+   "frase_design": ""
+  },
+  "design_destaques": [],
+  "conteudo_destaques": [
+   "ensina algo",
+   "pega o emocional"
+  ],
+  "pediu_para_mudar": [],
+  "_evidencia": {},
+  "tokens": null,
+  "veu_sobre_foto": "nenhum",
+  "observacao": "O uso de referências da cultura pop dos anos 90 combinadas com rabiscos informais desconstrói a sobriedade jurídica institucional.",
+  "_origem": {
+   "arquetipo": "imagem",
+   "fonte_titulo": "imagem",
+   "fonte_corpo": "imagem",
+   "contraste_peso": "imagem",
+   "caixa": "imagem",
+   "tamanho_titulo_px": "imagem",
+   "tamanho_corpo_px": "imagem",
+   "palavras_por_lamina": "imagem",
+   "paleta": "imagem",
+   "fundo_tipo": "imagem",
+   "foto_presenca": "imagem",
+   "foto_tratamento": "imagem",
+   "foto_origem": "imagem",
+   "grifo_estilo": "imagem",
+   "grifo_por_lamina": "imagem",
+   "grade": "imagem",
+   "capa_padrao": "imagem",
+   "lamina2_segunda_capa": "imagem",
+   "ritmo": "imagem",
+   "elemento_assinatura": "imagem",
+   "navegacao": "imagem",
+   "cta_estilo": "imagem",
+   "veu_sobre_foto": "imagem",
+   "observacao": "imagem",
+   "notas_gosto": "bruno",
+   "anti_padroes": "bruno",
+   "gosto": "bruno",
+   "design_destaques": "bruno",
+   "conteudo_destaques": "bruno",
+   "pediu_para_mudar": "bruno",
+   "bruno": "bruno"
+  }
+ },
+ {
+  "ref_id": "ig-18029066054896709",
+  "n": 16,
+  "arquivo_ou_link": "https://www.instagram.com/p/Dcdr-WKkX2n/",
+  "handle": "@cachorroverde",
+  "usuario": "cachorroverde",
+  "nicho": "pets",
+  "formato": "carrossel",
+  "permalink": "https://www.instagram.com/p/Dcdr-WKkX2n/",
+  "gosto": "bonito",
+  "arquetipo": "minimal",
+  "fonte_titulo": {
+   "categoria": "condensada",
+   "google_font_parecida": "Oswald",
+   "peso": 700
+  },
+  "fonte_corpo": {
+   "categoria": "geometrica",
+   "google_font_parecida": "Open Sans",
+   "peso": 400
+  },
+  "contraste_peso": "alto",
+  "caixa": "mista",
+  "tamanho_titulo_px": 110,
+  "tamanho_corpo_px": 44,
+  "palavras_por_lamina": {
+   "media": 26,
+   "maximo": 32
+  },
+  "paleta": {
+   "fundo": "#F5F3EF",
+   "superficie": null,
+   "texto": "#111111",
+   "acento": "#C59B27"
+  },
+  "fundo_tipo": "foto_cheia",
+  "foto_presenca": "todas",
+  "foto_tratamento": "estudio",
+  "foto_origem": "banco",
+  "grifo_estilo": "palavra_cor",
+  "grifo_por_lamina": 1,
+  "grade": {
+   "alinhamento": "esquerda",
+   "posicao_titulo": "base"
+  },
+  "capa_padrao": "afirmacao_polemica",
+  "lamina2_segunda_capa": false,
+  "ritmo": "T, T, T, T, T, T",
+  "elemento_assinatura": "logotipo Cachorro Verde centralizado na base ou no topo",
+  "navegacao": "nenhuma",
+  "cta_estilo": null,
+  "notas_gosto": "gosto, mudaria a fonte e colocaria a foto menos transparente atras nos posts",
+  "anti_padroes": "trocar a fonte; a foto atrás menos transparente",
+  "bruno": {
+   "balde": "editaria",
+   "nota": 8,
+   "motivos": [],
+   "frase": "gosto, mudaria a fonte e colocaria a foto menos transparente atras nos posts",
+   "gosta_de": [],
+   "frase_design": ""
+  },
+  "design_destaques": [
+   "foto atrás do texto"
+  ],
+  "conteudo_destaques": [],
+  "pediu_para_mudar": [
+   "trocar a fonte",
+   "a foto atrás menos transparente"
+  ],
+  "_evidencia": {
+   "fundo_tipo": "colocaria a foto menos transparente atras"
+  },
+  "tokens": [
+   "foto_atras_do_texto"
+  ],
+  "veu_sobre_foto": "forte",
+  "observacao": "O uso de fotografias com opacidade muito baixa ao fundo cria textura sutil mantendo a leitura leve e limpa.",
+  "_origem": {
+   "arquetipo": "imagem",
+   "fonte_titulo": "imagem",
+   "fonte_corpo": "imagem",
+   "contraste_peso": "imagem",
+   "caixa": "imagem",
+   "tamanho_titulo_px": "imagem",
+   "tamanho_corpo_px": "imagem",
+   "palavras_por_lamina": "imagem",
+   "paleta": "imagem",
+   "fundo_tipo": "bruno",
+   "foto_presenca": "imagem",
+   "foto_tratamento": "imagem",
+   "foto_origem": "imagem",
+   "grifo_estilo": "imagem",
+   "grifo_por_lamina": "imagem",
+   "grade": "imagem",
+   "capa_padrao": "imagem",
+   "lamina2_segunda_capa": "imagem",
+   "ritmo": "imagem",
+   "elemento_assinatura": "imagem",
+   "navegacao": "imagem",
+   "tokens": "imagem",
+   "veu_sobre_foto": "imagem",
+   "observacao": "imagem",
+   "notas_gosto": "bruno",
+   "anti_padroes": "bruno",
+   "gosto": "bruno",
+   "design_destaques": "bruno",
+   "conteudo_destaques": "bruno",
+   "pediu_para_mudar": "bruno",
+   "bruno": "bruno"
+  }
+ },
+ {
+  "ref_id": "ig-17882982132505846",
+  "n": 19,
+  "arquivo_ou_link": "https://www.instagram.com/p/DdUHi3iGit7/",
+  "handle": "@microlinsbrasil.oficial",
+  "usuario": "microlinsbrasil.oficial",
+  "nicho": "franquias",
+  "formato": "carrossel",
+  "permalink": "https://www.instagram.com/p/DdUHi3iGit7/",
+  "gosto": "bonito",
+  "arquetipo": "ilustrado",
+  "fonte_titulo": {
+   "categoria": "geometrica",
+   "google_font_parecida": "Poppins",
+   "peso": 700
+  },
+  "fonte_corpo": {
+   "categoria": "geometrica",
+   "google_font_parecida": "Poppins",
+   "peso": 400
+  },
+  "contraste_peso": "alto",
+  "caixa": "baixa",
+  "tamanho_titulo_px": 80,
+  "tamanho_corpo_px": 36,
+  "palavras_por_lamina": {
+   "media": 25,
+   "maximo": 38
+  },
+  "paleta": {
+   "fundo": "#2c5496",
+   "superficie": "#ffffff",
+   "texto": "#261d67",
+   "acento": "#ff621f"
+  },
+  "fundo_tipo": "foto_cheia",
+  "foto_presenca": "todas",
+  "foto_tratamento": "estudio",
+  "foto_origem": "banco",
+  "grifo_estilo": "caixa_invertida",
+  "grifo_por_lamina": 1,
+  "grade": {
+   "alinhamento": "centro",
+   "posicao_titulo": "centro"
+  },
+  "capa_padrao": "pergunta",
+  "lamina2_segunda_capa": false,
+  "ritmo": "T, T, T",
+  "elemento_assinatura": "folha de caderno pautada e rasgada sobre fundo de céu com grama",
+  "navegacao": "seta",
+  "cta_estilo": null,
+  "notas_gosto": "gosto do tipo passo a passo ( alta taxa de salvamento ), gosto do design tb",
+  "anti_padroes": null,
+  "bruno": {
+   "balde": "postaria",
+   "nota": null,
+   "motivos": [],
+   "frase": "gosto do tipo passo a passo ( alta taxa de salvamento ), gosto do design tb",
+   "gosta_de": [],
+   "frase_design": ""
+  },
+  "design_destaques": [
+   "passo a passo",
+   "o design (sem dizer o quê)"
+  ],
+  "conteudo_destaques": [
+   "alta taxa de salvamento"
+  ],
+  "pediu_para_mudar": [],
+  "_evidencia": {},
+  "tokens": [
+   "lista_numerada",
+   "foto_atras_do_texto"
+  ],
+  "veu_sobre_foto": "nenhum",
+  "observacao": "A estética simula colagem e papelaria sobre uma paisagem ensolarada, combinando o aspecto analógico de caderno com elementos digitais.",
+  "_origem": {
+   "arquetipo": "imagem",
+   "fonte_titulo": "imagem",
+   "fonte_corpo": "imagem",
+   "contraste_peso": "imagem",
+   "caixa": "imagem",
+   "tamanho_titulo_px": "imagem",
+   "tamanho_corpo_px": "imagem",
+   "palavras_por_lamina": "imagem",
+   "paleta": "imagem",
+   "fundo_tipo": "imagem",
+   "foto_presenca": "imagem",
+   "foto_tratamento": "imagem",
+   "foto_origem": "imagem",
+   "grifo_estilo": "imagem",
+   "grifo_por_lamina": "imagem",
+   "grade": "imagem",
+   "capa_padrao": "imagem",
+   "lamina2_segunda_capa": "imagem",
+   "ritmo": "imagem",
+   "elemento_assinatura": "imagem",
+   "navegacao": "imagem",
+   "tokens": "imagem",
+   "veu_sobre_foto": "imagem",
+   "observacao": "imagem",
+   "notas_gosto": "bruno",
+   "anti_padroes": "bruno",
+   "gosto": "bruno",
+   "design_destaques": "bruno",
+   "conteudo_destaques": "bruno",
+   "pediu_para_mudar": "bruno",
+   "bruno": "bruno"
+  }
+ },
+ {
+  "ref_id": "ig-18090098141679463",
+  "n": 21,
+  "arquivo_ou_link": "https://www.instagram.com/p/Dd0u3Ozl-7V/",
+  "handle": "@janguiediniz",
+  "usuario": "janguiediniz",
+  "nicho": "servicos-locais",
+  "formato": "imagem",
+  "permalink": "https://www.instagram.com/p/Dd0u3Ozl-7V/",
+  "gosto": "bonito",
+  "arquetipo": "print",
+  "fonte_titulo": {
+   "categoria": "grotesca",
+   "google_font_parecida": "Inter",
+   "peso": 700
+  },
+  "fonte_corpo": {
+   "categoria": "grotesca",
+   "google_font_parecida": "Inter",
+   "peso": 600
+  },
+  "contraste_peso": "medio",
+  "caixa": "mista",
+  "tamanho_titulo_px": 54,
+  "tamanho_corpo_px": 24,
+  "palavras_por_lamina": {
+   "media": 17,
+   "maximo": 17
+  },
+  "paleta": {
+   "fundo": "#FBF7F2",
+   "superficie": null,
+   "texto": "#1D1D1D",
+   "acento": "#C89D42"
+  },
+  "fundo_tipo": "solido",
+  "foto_presenca": "nenhuma",
+  "foto_tratamento": null,
+  "foto_origem": "ilustracao",
+  "grifo_estilo": "sublinhado",
+  "grifo_por_lamina": 1,
+  "grade": {
+   "alinhamento": "esquerda",
+   "posicao_titulo": "topo"
+  },
+  "capa_padrao": "print",
+  "lamina2_segunda_capa": false,
+  "ritmo": "P",
+  "elemento_assinatura": "cabecalho simulando tweet com foto de perfil e linha dourada divisoria",
+  "navegacao": "nenhuma",
+  "cta_estilo": null,
+  "notas_gosto": "gosto, pega um pouco emocial, bom post",
+  "anti_padroes": null,
+  "bruno": {
+   "balde": null,
+   "nota": null,
+   "motivos": [],
+   "frase": "gosto, pega um pouco emocial, bom post",
+   "gosta_de": [],
+   "frase_design": ""
+  },
+  "design_destaques": [],
+  "conteudo_destaques": [
+   "pega o emocional"
+  ],
+  "pediu_para_mudar": [],
+  "_evidencia": {},
+  "tokens": [
+   "tweet_com_foto"
+  ],
+  "veu_sobre_foto": null,
+  "observacao": "O layout emula a estrutura de um post do Twitter sobre um fundo suave, complementado por uma ilustracao conceitual de linha editorial com toques dourados.",
+  "_origem": {
+   "arquetipo": "imagem",
+   "fonte_titulo": "imagem",
+   "fonte_corpo": "imagem",
+   "contraste_peso": "imagem",
+   "caixa": "imagem",
+   "tamanho_titulo_px": "imagem",
+   "tamanho_corpo_px": "imagem",
+   "palavras_por_lamina": "imagem",
+   "paleta": "imagem",
+   "fundo_tipo": "imagem",
+   "foto_presenca": "imagem",
+   "foto_origem": "imagem",
+   "grifo_estilo": "imagem",
+   "grifo_por_lamina": "imagem",
+   "grade": "imagem",
+   "capa_padrao": "imagem",
+   "lamina2_segunda_capa": "imagem",
+   "ritmo": "imagem",
+   "elemento_assinatura": "imagem",
+   "navegacao": "imagem",
+   "tokens": "imagem",
+   "observacao": "imagem",
+   "notas_gosto": "bruno",
+   "anti_padroes": "bruno",
+   "gosto": "bruno",
+   "design_destaques": "bruno",
+   "conteudo_destaques": "bruno",
+   "pediu_para_mudar": "bruno",
+   "bruno": "bruno"
+  }
+ },
+ {
+  "ref_id": "ig-17933853861381305",
+  "n": 24,
+  "arquivo_ou_link": "https://www.instagram.com/p/DdF20HPEbsh/",
+  "handle": "@mauricioarruda",
+  "usuario": "mauricioarruda",
+  "nicho": "arquitetura",
+  "formato": "carrossel",
+  "permalink": "https://www.instagram.com/p/DdF20HPEbsh/",
+  "gosto": "bonito",
+  "arquetipo": "foto_real",
+  "fonte_titulo": {
+   "categoria": "manuscrita",
+   "google_font_parecida": "Caveat Brush",
+   "peso": 700
+  },
+  "fonte_corpo": null,
+  "contraste_peso": "baixo",
+  "caixa": "alta",
+  "tamanho_titulo_px": 56,
+  "tamanho_corpo_px": null,
+  "palavras_por_lamina": {
+   "media": 8,
+   "maximo": 11
+  },
+  "paleta": {
+   "fundo": "#8A9482",
+   "superficie": null,
+   "texto": "#FFFFFF",
+   "acento": "#000000"
+  },
+  "fundo_tipo": "foto_cheia",
+  "foto_presenca": "todas",
+  "foto_tratamento": "documental",
+  "foto_origem": "real_cliente",
+  "grifo_estilo": "nenhum",
+  "grifo_por_lamina": 0,
+  "grade": {
+   "alinhamento": "centro",
+   "posicao_titulo": "centro"
+  },
+  "capa_padrao": "foto_rosto",
+  "lamina2_segunda_capa": false,
+  "ritmo": "F, F, F, F, F, F",
+  "elemento_assinatura": "tipografia pincelada orgânica aplicada diretamente sobre a fotografia documental",
+  "navegacao": "nenhuma",
+  "cta_estilo": "pergunta em aberto convidando a adivinhar",
+  "notas_gosto": "gosto, fala algo novo e faz design  bonitos com isso",
+  "anti_padroes": null,
+  "bruno": {
+   "balde": null,
+   "nota": null,
+   "motivos": [],
+   "frase": "gosto, fala algo novo e faz design  bonitos com isso",
+   "gosta_de": [],
+   "frase_design": ""
+  },
+  "design_destaques": [
+   "design bonito (sem dizer o quê)"
+  ],
+  "conteudo_destaques": [
+   "fala algo novo"
+  ],
+  "pediu_para_mudar": [],
+  "_evidencia": {},
+  "tokens": [
+   "foto_atras_do_texto",
+   "frase_de_impacto_sobre_foto",
+   "letra_a_mao"
+  ],
+  "veu_sobre_foto": "nenhum",
+  "observacao": "A estética aproxima os bastidores reais do projeto através de fotos espontâneas com texto rústico que simula escrita manual com pincel.",
+  "_origem": {
+   "arquetipo": "imagem",
+   "fonte_titulo": "imagem",
+   "contraste_peso": "imagem",
+   "caixa": "imagem",
+   "tamanho_titulo_px": "imagem",
+   "palavras_por_lamina": "imagem",
+   "paleta": "imagem",
+   "fundo_tipo": "imagem",
+   "foto_presenca": "imagem",
+   "foto_tratamento": "imagem",
+   "foto_origem": "imagem",
+   "grifo_estilo": "imagem",
+   "grifo_por_lamina": "imagem",
+   "grade": "imagem",
+   "capa_padrao": "imagem",
+   "lamina2_segunda_capa": "imagem",
+   "ritmo": "imagem",
+   "elemento_assinatura": "imagem",
+   "navegacao": "imagem",
+   "cta_estilo": "imagem",
+   "tokens": "imagem",
+   "veu_sobre_foto": "imagem",
+   "observacao": "imagem",
+   "notas_gosto": "bruno",
+   "anti_padroes": "bruno",
+   "gosto": "bruno",
+   "design_destaques": "bruno",
+   "conteudo_destaques": "bruno",
+   "pediu_para_mudar": "bruno",
+   "bruno": "bruno"
+  }
+ },
+ {
+  "ref_id": "ig-18102583265276006",
+  "n": 25,
+  "arquivo_ou_link": "https://www.instagram.com/p/DZ-K5BsDjd-/",
+  "handle": "@jotade.mkt",
+  "usuario": "jotade.mkt",
+  "nicho": "marketing-agencias",
+  "formato": "carrossel",
+  "permalink": "https://www.instagram.com/p/DZ-K5BsDjd-/",
+  "gosto": "bonito",
+  "arquetipo": "editorial",
+  "fonte_titulo": {
+   "categoria": "serifa_display",
+   "google_font_parecida": "Cooper Black",
+   "peso": 800
+  },
+  "fonte_corpo": null,
+  "contraste_peso": "baixo",
+  "caixa": "baixa",
+  "tamanho_titulo_px": 65,
+  "tamanho_corpo_px": null,
+  "palavras_por_lamina": {
+   "media": 18,
+   "maximo": 19
+  },
+  "paleta": {
+   "fundo": "#F7E6B8",
+   "superficie": null,
+   "texto": "#E34A1B",
+   "acento": "#231F20"
+  },
+  "fundo_tipo": "textura_papel",
+  "foto_presenca": "todas",
+  "foto_tratamento": "recorte_sem_fundo",
+  "foto_origem": "banco",
+  "grifo_estilo": "italico_serifa",
+  "grifo_por_lamina": 1,
+  "grade": {
+   "alinhamento": "esquerda",
+   "posicao_titulo": "centro"
+  },
+  "capa_padrao": "afirmacao_polemica",
+  "lamina2_segunda_capa": true,
+  "ritmo": "T+F, T+F",
+  "elemento_assinatura": "recorte em meio-tom pontilhado de animal com tipografia setentista em fundo amarelado texturizado",
+  "navegacao": "nenhuma",
+  "cta_estilo": null,
+  "notas_gosto": "gosto desse design, imapctante, diminuiria o tamanho do texto e grifaria oq for mais importante mas é legalzinho",
+  "anti_padroes": "diminuir o tamanho do texto; grifar o que for mais importante",
+  "bruno": {
+   "balde": "editaria",
+   "nota": null,
+   "motivos": [],
+   "frase": "gosto desse design, imapctante, diminuiria o tamanho do texto e grifaria oq for mais importante mas é legalzinho",
+   "gosta_de": [
+    "Paleta",
+    "Fonte do título"
+   ],
+   "frase_design": ""
+  },
+  "design_destaques": [
+   "design impactante",
+   "paleta",
+   "fonte do título"
+  ],
+  "conteudo_destaques": [],
+  "pediu_para_mudar": [
+   "diminuir o tamanho do texto",
+   "grifar o que for mais importante"
+  ],
+  "_evidencia": {},
+  "tokens": [
+   "foto_atras_do_texto"
+  ],
+  "veu_sobre_foto": "nenhum",
+  "observacao": "A estética retrô de zine com retícula de meio-tom e tipografia serifada gorda cria um tom irônico e bem-humorado.",
+  "_origem": {
+   "arquetipo": "imagem",
+   "fonte_titulo": "imagem",
+   "contraste_peso": "imagem",
+   "caixa": "imagem",
+   "tamanho_titulo_px": "imagem",
+   "palavras_por_lamina": "imagem",
+   "paleta": "imagem",
+   "fundo_tipo": "imagem",
+   "foto_presenca": "imagem",
+   "foto_tratamento": "imagem",
+   "foto_origem": "imagem",
+   "grifo_estilo": "imagem",
+   "grifo_por_lamina": "imagem",
+   "grade": "imagem",
+   "capa_padrao": "imagem",
+   "lamina2_segunda_capa": "imagem",
+   "ritmo": "imagem",
+   "elemento_assinatura": "imagem",
+   "navegacao": "imagem",
+   "tokens": "imagem",
+   "veu_sobre_foto": "imagem",
+   "observacao": "imagem",
+   "notas_gosto": "bruno",
+   "anti_padroes": "bruno",
+   "gosto": "bruno",
+   "design_destaques": "bruno",
+   "conteudo_destaques": "bruno",
+   "pediu_para_mudar": "bruno",
+   "bruno": "bruno"
+  }
+ },
+ {
+  "ref_id": "ig-17901019083657645",
+  "n": 28,
+  "arquivo_ou_link": "https://www.instagram.com/p/DdwAMYJGQGk/",
+  "handle": "@tramposco",
+  "usuario": "tramposco",
+  "nicho": "edtech",
+  "formato": "carrossel",
+  "permalink": "https://www.instagram.com/p/DdwAMYJGQGk/",
+  "gosto": "bonito",
+  "arquetipo": null,
+  "fonte_titulo": null,
+  "fonte_corpo": null,
+  "contraste_peso": null,
+  "caixa": null,
+  "tamanho_titulo_px": null,
+  "tamanho_corpo_px": null,
+  "palavras_por_lamina": null,
+  "paleta": null,
+  "fundo_tipo": null,
+  "foto_presenca": null,
+  "foto_tratamento": null,
+  "foto_origem": null,
+  "grifo_estilo": null,
+  "grifo_por_lamina": null,
+  "grade": null,
+  "capa_padrao": null,
+  "lamina2_segunda_capa": null,
+  "ritmo": null,
+  "elemento_assinatura": null,
+  "navegacao": null,
+  "cta_estilo": null,
+  "notas_gosto": "gosto, design bonito e mostra algumas útil para as pessoas so tomar cuidado com transparencia dms nas fontes",
+  "anti_padroes": "cuidado com transparência demais nas fontes",
+  "bruno": {
+   "balde": null,
+   "nota": null,
+   "motivos": [],
+   "frase": "gosto, design bonito e mostra algumas útil para as pessoas so tomar cuidado com transparencia dms nas fontes",
+   "gosta_de": [],
+   "frase_design": ""
+  },
+  "design_destaques": [
+   "design bonito (sem dizer o quê)"
+  ],
+  "conteudo_destaques": [
+   "útil para as pessoas"
+  ],
+  "pediu_para_mudar": [
+   "cuidado com transparência demais nas fontes"
+  ],
+  "_evidencia": {},
+  "tokens": null,
+  "veu_sobre_foto": null,
+  "observacao": null,
+  "_origem": {
+   "notas_gosto": "bruno",
+   "anti_padroes": "bruno",
+   "gosto": "bruno",
+   "design_destaques": "bruno",
+   "conteudo_destaques": "bruno",
+   "pediu_para_mudar": "bruno",
+   "bruno": "bruno"
+  }
+ },
+ {
+  "ref_id": "ig-18292921681174835",
+  "n": 29,
+  "arquivo_ou_link": "https://www.instagram.com/p/DGiwzuvpH8r/",
+  "handle": "@janelasabertas",
+  "usuario": "janelasabertas",
+  "nicho": "turismo",
+  "formato": "carrossel",
+  "permalink": "https://www.instagram.com/p/DGiwzuvpH8r/",
+  "gosto": "bonito",
+  "arquetipo": "foto_real",
+  "fonte_titulo": {
+   "categoria": "manuscrita",
+   "google_font_parecida": "Caveat Brush",
+   "peso": 700
+  },
+  "fonte_corpo": {
+   "categoria": "geometrica",
+   "google_font_parecida": "Montserrat",
+   "peso": 400
+  },
+  "contraste_peso": "medio",
+  "caixa": "alta",
+  "tamanho_titulo_px": 44,
+  "tamanho_corpo_px": 28,
+  "palavras_por_lamina": {
+   "media": 72,
+   "maximo": 115
+  },
+  "paleta": {
+   "fundo": "#3999e5",
+   "superficie": "#f9f9f9",
+   "texto": "#1c2430",
+   "acento": "#0f52ba"
+  },
+  "fundo_tipo": "foto_cheia",
+  "foto_presenca": "todas",
+  "foto_tratamento": "crua_celular",
+  "foto_origem": "real_cliente",
+  "grifo_estilo": "nenhum",
+  "grifo_por_lamina": 0,
+  "grade": {
+   "alinhamento": "centro",
+   "posicao_titulo": "topo"
+  },
+  "capa_padrao": "numero_lista",
+  "lamina2_segunda_capa": false,
+  "ritmo": "T, T, T, T, T, T",
+  "elemento_assinatura": "card branco preso por fita adesiva sobre foto real",
+  "navegacao": "nenhuma",
+  "cta_estilo": null,
+  "notas_gosto": "gosto porque envolve historia, fotos legais, passo a passo e impacto cultural forte",
+  "anti_padroes": null,
+  "bruno": {
+   "balde": null,
+   "nota": null,
+   "motivos": [],
+   "frase": "gosto porque envolve historia, fotos legais, passo a passo e impacto cultural forte",
+   "gosta_de": [],
+   "frase_design": ""
+  },
+  "design_destaques": [
+   "fotos",
+   "passo a passo"
+  ],
+  "conteudo_destaques": [
+   "envolve história",
+   "impacto cultural"
+  ],
+  "pediu_para_mudar": [],
+  "_evidencia": {},
+  "tokens": [
+   "foto_atras_do_texto",
+   "letra_a_mao"
+  ],
+  "veu_sobre_foto": "nenhum",
+  "observacao": "O uso de uma foto única repetida em quase todo o carrossel sob um bloco de papel colado com fita adesiva cria um efeito simples de lambe-lambe ou cartaz de rua.",
+  "_origem": {
+   "arquetipo": "imagem",
+   "fonte_titulo": "imagem",
+   "fonte_corpo": "imagem",
+   "contraste_peso": "imagem",
+   "caixa": "imagem",
+   "tamanho_titulo_px": "imagem",
+   "tamanho_corpo_px": "imagem",
+   "palavras_por_lamina": "imagem",
+   "paleta": "imagem",
+   "fundo_tipo": "imagem",
+   "foto_presenca": "imagem",
+   "foto_tratamento": "imagem",
+   "foto_origem": "imagem",
+   "grifo_estilo": "imagem",
+   "grifo_por_lamina": "imagem",
+   "grade": "imagem",
+   "capa_padrao": "imagem",
+   "lamina2_segunda_capa": "imagem",
+   "ritmo": "imagem",
+   "elemento_assinatura": "imagem",
+   "navegacao": "imagem",
+   "tokens": "imagem",
+   "veu_sobre_foto": "imagem",
+   "observacao": "imagem",
+   "notas_gosto": "bruno",
+   "anti_padroes": "bruno",
+   "gosto": "bruno",
+   "design_destaques": "bruno",
+   "conteudo_destaques": "bruno",
+   "pediu_para_mudar": "bruno",
+   "bruno": "bruno"
+  }
+ },
+ {
+  "ref_id": "ig-18109003340044032",
+  "n": 37,
+  "arquivo_ou_link": "https://www.instagram.com/p/Db38FJEGjhH/",
+  "handle": "@casabeterraba",
+  "usuario": "casabeterraba",
+  "nicho": "ecommerce-dtc",
+  "formato": "carrossel",
+  "permalink": "https://www.instagram.com/p/Db38FJEGjhH/",
+  "gosto": "bonito",
+  "arquetipo": "foto_real",
+  "fonte_titulo": {
+   "categoria": "grotesca",
+   "google_font_parecida": "Inter",
+   "peso": 700
+  },
+  "fonte_corpo": null,
+  "contraste_peso": "baixo",
+  "caixa": "baixa",
+  "tamanho_titulo_px": 55,
+  "tamanho_corpo_px": null,
+  "palavras_por_lamina": {
+   "media": 6,
+   "maximo": 7
+  },
+  "paleta": {
+   "fundo": "#C7B29A",
+   "superficie": null,
+   "texto": "#FBE6A2",
+   "acento": null
+  },
+  "fundo_tipo": "foto_cheia",
+  "foto_presenca": "todas",
+  "foto_tratamento": "crua_celular",
+  "foto_origem": "real_cliente",
+  "grifo_estilo": "nenhum",
+  "grifo_por_lamina": 0,
+  "grade": {
+   "alinhamento": "centro",
+   "posicao_titulo": "centro"
+  },
+  "capa_padrao": "afirmacao_polemica",
+  "lamina2_segunda_capa": false,
+  "ritmo": "F, F, F",
+  "elemento_assinatura": "tipografia amarelada centralizada diretamente sobre fotos afetivas de produtos infantis",
+  "navegacao": "nenhuma",
+  "cta_estilo": null,
+  "notas_gosto": "gosto, conta historia, gancho forte para a pessoa arrastar pro lado",
+  "anti_padroes": null,
+  "bruno": {
+   "balde": null,
+   "nota": null,
+   "motivos": [],
+   "frase": "gosto, conta historia, gancho forte para a pessoa arrastar pro lado",
+   "gosta_de": [
+    "Fonte do título",
+    "Paleta",
+    "Capa",
+    "Ritmo entre lâminas"
+   ],
+   "frase_design": ""
+  },
+  "design_destaques": [
+   "fonte do título",
+   "paleta",
+   "capa",
+   "ritmo entre lâminas"
+  ],
+  "conteudo_destaques": [
+   "conta história",
+   "gancho para arrastar"
+  ],
+  "pediu_para_mudar": [],
+  "_evidencia": {},
+  "tokens": [
+   "foto_atras_do_texto",
+   "frase_de_impacto_sobre_foto"
+  ],
+  "veu_sobre_foto": "nenhum",
+  "observacao": "A estética caseira e acolhedora é construída pela sobreposição despretensiosa de texto amarelo claro centralizado sobre fotografias de iluminação quente.",
+  "_origem": {
+   "arquetipo": "imagem",
+   "fonte_titulo": "imagem",
+   "contraste_peso": "imagem",
+   "caixa": "imagem",
+   "tamanho_titulo_px": "imagem",
+   "palavras_por_lamina": "imagem",
+   "paleta": "imagem",
+   "fundo_tipo": "imagem",
+   "foto_presenca": "imagem",
+   "foto_tratamento": "imagem",
+   "foto_origem": "imagem",
+   "grifo_estilo": "imagem",
+   "grifo_por_lamina": "imagem",
+   "grade": "imagem",
+   "capa_padrao": "imagem",
+   "lamina2_segunda_capa": "imagem",
+   "ritmo": "imagem",
+   "elemento_assinatura": "imagem",
+   "navegacao": "imagem",
+   "tokens": "imagem",
+   "veu_sobre_foto": "imagem",
+   "observacao": "imagem",
+   "notas_gosto": "bruno",
+   "anti_padroes": "bruno",
+   "gosto": "bruno",
+   "design_destaques": "bruno",
+   "conteudo_destaques": "bruno",
+   "pediu_para_mudar": "bruno",
+   "bruno": "bruno"
+  }
+ },
+ {
+  "ref_id": "ig-17930910528407429",
+  "n": 42,
+  "arquivo_ou_link": "https://www.instagram.com/p/DdylnnQGvEJ/",
+  "handle": "@thiago.nigro",
+  "usuario": "thiago.nigro",
+  "nicho": "fintech",
+  "formato": "carrossel",
+  "permalink": "https://www.instagram.com/p/DdylnnQGvEJ/",
+  "gosto": "bonito",
+  "arquetipo": "print",
+  "fonte_titulo": {
+   "categoria": "geometrica",
+   "google_font_parecida": "Inter",
+   "peso": 700
+  },
+  "fonte_corpo": {
+   "categoria": "geometrica",
+   "google_font_parecida": "Inter",
+   "peso": 400
+  },
+  "contraste_peso": "alto",
+  "caixa": "mista",
+  "tamanho_titulo_px": 64,
+  "tamanho_corpo_px": 44,
+  "palavras_por_lamina": {
+   "media": 11,
+   "maximo": 14
+  },
+  "paleta": {
+   "fundo": "#FFFFFF",
+   "superficie": null,
+   "texto": "#000000",
+   "acento": "#1DA1F2"
+  },
+  "fundo_tipo": "solido",
+  "foto_presenca": "todas",
+  "foto_tratamento": "recorte_sem_fundo",
+  "foto_origem": "banco",
+  "grifo_estilo": "nenhum",
+  "grifo_por_lamina": 0,
+  "grade": {
+   "alinhamento": "esquerda",
+   "posicao_titulo": "topo"
+  },
+  "capa_padrao": "print",
+  "lamina2_segunda_capa": false,
+  "ritmo": "P, P, P, P, P, P",
+  "elemento_assinatura": "cabeçalho simulando post de Twitter com foto de perfil e selo de verificado",
+  "navegacao": "seta",
+  "cta_estilo": null,
+  "notas_gosto": "gosto, tweet com história e pega emocional do dinheiro",
+  "anti_padroes": null,
+  "bruno": {
+   "balde": null,
+   "nota": null,
+   "motivos": [],
+   "frase": "gosto, tweet com história e pega emocional do dinheiro",
+   "gosta_de": [],
+   "frase_design": ""
+  },
+  "design_destaques": [
+   "tweet"
+  ],
+  "conteudo_destaques": [
+   "tweet com história",
+   "emocional do dinheiro"
+  ],
+  "pediu_para_mudar": [],
+  "_evidencia": {
+   "arquetipo": "tweet com história"
+  },
+  "tokens": [
+   "tweet_com_foto"
+  ],
+  "veu_sobre_foto": null,
+  "observacao": "Usa a estética de prints de rede social combinada com imagens recortadas de produtos de consumo para criar identificação imediata sobre inflação.",
+  "_origem": {
+   "arquetipo": "bruno",
+   "fonte_titulo": "imagem",
+   "fonte_corpo": "imagem",
+   "contraste_peso": "imagem",
+   "caixa": "imagem",
+   "tamanho_titulo_px": "imagem",
+   "tamanho_corpo_px": "imagem",
+   "palavras_por_lamina": "imagem",
+   "paleta": "imagem",
+   "fundo_tipo": "imagem",
+   "foto_presenca": "imagem",
+   "foto_tratamento": "imagem",
+   "foto_origem": "imagem",
+   "grifo_estilo": "imagem",
+   "grifo_por_lamina": "imagem",
+   "grade": "imagem",
+   "capa_padrao": "imagem",
+   "lamina2_segunda_capa": "imagem",
+   "ritmo": "imagem",
+   "elemento_assinatura": "imagem",
+   "navegacao": "imagem",
+   "tokens": "imagem",
+   "observacao": "imagem",
+   "notas_gosto": "bruno",
+   "anti_padroes": "bruno",
+   "gosto": "bruno",
+   "design_destaques": "bruno",
+   "conteudo_destaques": "bruno",
+   "pediu_para_mudar": "bruno",
+   "bruno": "bruno"
+  }
+ },
+ {
+  "ref_id": "ig-18095287592432466",
+  "n": 45,
+  "arquivo_ou_link": "https://www.instagram.com/p/DdB-UARlX80/",
+  "handle": "@postarpravender",
+  "usuario": "postarpravender",
+  "nicho": "marketing-agencias",
+  "formato": "carrossel",
+  "permalink": "https://www.instagram.com/p/DdB-UARlX80/",
+  "gosto": "bonito",
+  "arquetipo": "editorial",
+  "fonte_titulo": {
+   "categoria": "serifa_display",
+   "google_font_parecida": "Playfair Display",
+   "peso": 400
+  },
+  "fonte_corpo": {
+   "categoria": "grotesca",
+   "google_font_parecida": "Inter",
+   "peso": 400
+  },
+  "contraste_peso": "alto",
+  "caixa": "mista",
+  "tamanho_titulo_px": 64,
+  "tamanho_corpo_px": 28,
+  "palavras_por_lamina": {
+   "media": 55,
+   "maximo": 110
+  },
+  "paleta": {
+   "fundo": "#F4F3F0",
+   "superficie": "#FFFFFF",
+   "texto": "#111111",
+   "acento": "#6B4438"
+  },
+  "fundo_tipo": "solido",
+  "foto_presenca": "algumas",
+  "foto_tratamento": "estudio",
+  "foto_origem": "real_cliente",
+  "grifo_estilo": "palavra_cor",
+  "grifo_por_lamina": 3,
+  "grade": {
+   "alinhamento": "esquerda",
+   "posicao_titulo": "topo"
+  },
+  "capa_padrao": "foto_rosto",
+  "lamina2_segunda_capa": false,
+  "ritmo": "F, T, F, F, P, P",
+  "elemento_assinatura": "handle centralizado no topo e caixas brancas destacando subtítulos de passos",
+  "navegacao": "nenhuma",
+  "cta_estilo": null,
+  "notas_gosto": "gosto, design bonito, fonte bonita, talvez melhoraria texto maior mas esta muito bom",
+  "anti_padroes": "texto maior",
+  "bruno": {
+   "balde": null,
+   "nota": null,
+   "motivos": [],
+   "frase": "gosto, design bonito, fonte bonita, talvez melhoraria texto maior mas esta muito bom",
+   "gosta_de": [
+    "Fonte do título",
+    "Tratamento da foto",
+    "Composição",
+    "Ritmo entre lâminas",
+    "Capa"
+   ],
+   "frase_design": ""
+  },
+  "design_destaques": [
+   "design bonito",
+   "fonte bonita",
+   "fonte do título",
+   "tratamento da foto",
+   "composição",
+   "ritmo entre lâminas",
+   "capa"
+  ],
+  "conteudo_destaques": [],
+  "pediu_para_mudar": [
+   "texto maior"
+  ],
+  "_evidencia": {},
+  "tokens": [
+   "foto_atras_do_texto",
+   "frase_de_impacto_sobre_foto",
+   "passo_a_passo_com_imagem",
+   "letra_a_mao"
+  ],
+  "veu_sobre_foto": "leve",
+  "observacao": "O contraste entre a tipografia serifada clássica e a estética moderna de prints de stories cria um visual editorial sofisticado e funcional.",
+  "_origem": {
+   "arquetipo": "imagem",
+   "fonte_titulo": "imagem",
+   "fonte_corpo": "imagem",
+   "contraste_peso": "imagem",
+   "caixa": "imagem",
+   "tamanho_titulo_px": "imagem",
+   "tamanho_corpo_px": "imagem",
+   "palavras_por_lamina": "imagem",
+   "paleta": "imagem",
+   "fundo_tipo": "imagem",
+   "foto_presenca": "imagem",
+   "foto_tratamento": "imagem",
+   "foto_origem": "imagem",
+   "grifo_estilo": "imagem",
+   "grifo_por_lamina": "imagem",
+   "grade": "imagem",
+   "capa_padrao": "imagem",
+   "lamina2_segunda_capa": "imagem",
+   "ritmo": "imagem",
+   "elemento_assinatura": "imagem",
+   "navegacao": "imagem",
+   "tokens": "imagem",
+   "veu_sobre_foto": "imagem",
+   "observacao": "imagem",
+   "notas_gosto": "bruno",
+   "anti_padroes": "bruno",
+   "gosto": "bruno",
+   "design_destaques": "bruno",
+   "conteudo_destaques": "bruno",
+   "pediu_para_mudar": "bruno",
+   "bruno": "bruno"
+  }
+ },
+ {
+  "ref_id": "ig-18016986599869145",
+  "n": 49,
+  "arquivo_ou_link": "https://www.instagram.com/p/Db_bMjhiSqj/",
+  "handle": "@lojaintegrada",
+  "usuario": "lojaintegrada",
+  "nicho": "ecommerce-dtc",
+  "formato": "carrossel",
+  "permalink": "https://www.instagram.com/p/Db_bMjhiSqj/",
+  "gosto": "bonito",
+  "arquetipo": "editorial",
+  "fonte_titulo": {
+   "categoria": "condensada",
+   "google_font_parecida": "Oswald",
+   "peso": 700
+  },
+  "fonte_corpo": {
+   "categoria": "geometrica",
+   "google_font_parecida": "Inter",
+   "peso": 400
+  },
+  "contraste_peso": "alto",
+  "caixa": "mista",
+  "tamanho_titulo_px": 72,
+  "tamanho_corpo_px": 28,
+  "palavras_por_lamina": {
+   "media": 29,
+   "maximo": 47
+  },
+  "paleta": {
+   "fundo": "#083333",
+   "superficie": "#cbe675",
+   "texto": "#ffffff",
+   "acento": "#d2ea5e"
+  },
+  "fundo_tipo": "foto_cheia",
+  "foto_presenca": "todas",
+  "foto_tratamento": "estudio",
+  "foto_origem": "banco",
+  "grifo_estilo": "nenhum",
+  "grifo_por_lamina": 0,
+  "grade": {
+   "alinhamento": "centro",
+   "posicao_titulo": "base"
+  },
+  "capa_padrao": "afirmacao_polemica",
+  "lamina2_segunda_capa": false,
+  "ritmo": "F, T, D",
+  "elemento_assinatura": "barra inferior ou topo com gradiente verde limão e logo da marca",
+  "navegacao": "nenhuma",
+  "cta_estilo": null,
+  "notas_gosto": "gosto bastante, gancho forte de curiosidade e imagens boas e fontes boas e historia boa",
+  "anti_padroes": null,
+  "bruno": {
+   "balde": null,
+   "nota": null,
+   "motivos": [],
+   "frase": "gosto bastante, gancho forte de curiosidade e imagens boas e fontes boas e historia boa",
+   "gosta_de": [
+    "Fonte do título",
+    "Par de fontes",
+    "Ritmo entre lâminas",
+    "Composição"
+   ],
+   "frase_design": ""
+  },
+  "design_destaques": [
+   "imagens boas",
+   "fontes boas",
+   "fonte do título",
+   "par de fontes",
+   "ritmo entre lâminas",
+   "composição"
+  ],
+  "conteudo_destaques": [
+   "gancho de curiosidade",
+   "história boa"
+  ],
+  "pediu_para_mudar": [],
+  "_evidencia": {},
+  "tokens": [
+   "foto_atras_do_texto",
+   "frase_de_impacto_sobre_foto"
+  ],
+  "veu_sobre_foto": "forte",
+  "observacao": "Uso de tipografia condensada de forte impacto sobre fotografias conceituais em grande plano, combinadas a detalhes gráficos no verde característico da marca.",
+  "_origem": {
+   "arquetipo": "imagem",
+   "fonte_titulo": "imagem",
+   "fonte_corpo": "imagem",
+   "contraste_peso": "imagem",
+   "caixa": "imagem",
+   "tamanho_titulo_px": "imagem",
+   "tamanho_corpo_px": "imagem",
+   "palavras_por_lamina": "imagem",
+   "paleta": "imagem",
+   "fundo_tipo": "imagem",
+   "foto_presenca": "imagem",
+   "foto_tratamento": "imagem",
+   "foto_origem": "imagem",
+   "grifo_estilo": "imagem",
+   "grifo_por_lamina": "imagem",
+   "grade": "imagem",
+   "capa_padrao": "imagem",
+   "lamina2_segunda_capa": "imagem",
+   "ritmo": "imagem",
+   "elemento_assinatura": "imagem",
+   "navegacao": "imagem",
+   "tokens": "imagem",
+   "veu_sobre_foto": "imagem",
+   "observacao": "imagem",
+   "notas_gosto": "bruno",
+   "anti_padroes": "bruno",
+   "gosto": "bruno",
+   "design_destaques": "bruno",
+   "conteudo_destaques": "bruno",
+   "pediu_para_mudar": "bruno",
+   "bruno": "bruno"
+  }
+ },
+ {
+  "ref_id": "ig-18109230944287914",
+  "n": 54,
+  "arquivo_ou_link": "https://www.instagram.com/p/DbTnM6eFOXC/",
+  "handle": "@sairdovermelho",
+  "usuario": "sairdovermelho",
+  "nicho": "fintech",
+  "formato": "carrossel",
+  "permalink": "https://www.instagram.com/p/DbTnM6eFOXC/",
+  "gosto": "bonito",
+  "arquetipo": "foto_real",
+  "fonte_titulo": {
+   "categoria": "condensada",
+   "google_font_parecida": "Bebas Neue",
+   "peso": 700
+  },
+  "fonte_corpo": {
+   "categoria": "geometrica",
+   "google_font_parecida": "Inter",
+   "peso": 500
+  },
+  "contraste_peso": "alto",
+  "caixa": "alta",
+  "tamanho_titulo_px": 68,
+  "tamanho_corpo_px": 24,
+  "palavras_por_lamina": {
+   "media": 45,
+   "maximo": 60
+  },
+  "paleta": {
+   "fundo": "#F4EFE6",
+   "superficie": "#000000",
+   "texto": "#000000",
+   "acento": "#FFFFFF"
+  },
+  "fundo_tipo": "solido",
+  "foto_presenca": "todas",
+  "foto_tratamento": "documental",
+  "foto_origem": "ia",
+  "grifo_estilo": "nenhum",
+  "grifo_por_lamina": 0,
+  "grade": {
+   "alinhamento": "esquerda",
+   "posicao_titulo": "topo"
+  },
+  "capa_padrao": "afirmacao_polemica",
+  "lamina2_segunda_capa": false,
+  "ritmo": "F, T, T, T, T, T",
+  "elemento_assinatura": "layout dividido com bloco de texto à esquerda e foto vertical à direita",
+  "navegacao": "nenhuma",
+  "cta_estilo": null,
+  "notas_gosto": "gosto, gancho bom, gatilho curiosidade, fotos boas",
+  "anti_padroes": null,
+  "bruno": {
+   "balde": null,
+   "nota": null,
+   "motivos": [],
+   "frase": "gosto, gancho bom, gatilho curiosidade, fotos boas",
+   "gosta_de": [],
+   "frase_design": ""
+  },
+  "design_destaques": [
+   "fotos boas"
+  ],
+  "conteudo_destaques": [
+   "gancho bom",
+   "gatilho de curiosidade"
+  ],
+  "pediu_para_mudar": [],
+  "_evidencia": {},
+  "tokens": [
+   "lista_numerada",
+   "passo_a_passo_com_imagem",
+   "frase_de_impacto_sobre_foto"
+  ],
+  "veu_sobre_foto": "forte",
+  "observacao": "A diagramação editorial dividida ao meio combina tipografia condensada de forte presença com fotografias temáticas realistas geradas por inteligência artificial.",
+  "_origem": {
+   "arquetipo": "imagem",
+   "fonte_titulo": "imagem",
+   "fonte_corpo": "imagem",
+   "contraste_peso": "imagem",
+   "caixa": "imagem",
+   "tamanho_titulo_px": "imagem",
+   "tamanho_corpo_px": "imagem",
+   "palavras_por_lamina": "imagem",
+   "paleta": "imagem",
+   "fundo_tipo": "imagem",
+   "foto_presenca": "imagem",
+   "foto_tratamento": "imagem",
+   "foto_origem": "imagem",
+   "grifo_estilo": "imagem",
+   "grifo_por_lamina": "imagem",
+   "grade": "imagem",
+   "capa_padrao": "imagem",
+   "lamina2_segunda_capa": "imagem",
+   "ritmo": "imagem",
+   "elemento_assinatura": "imagem",
+   "navegacao": "imagem",
+   "tokens": "imagem",
+   "veu_sobre_foto": "imagem",
+   "observacao": "imagem",
+   "notas_gosto": "bruno",
+   "anti_padroes": "bruno",
+   "gosto": "bruno",
+   "design_destaques": "bruno",
+   "conteudo_destaques": "bruno",
+   "pediu_para_mudar": "bruno",
+   "bruno": "bruno"
+  }
+ },
+ {
+  "ref_id": "ig-17907172587506893",
+  "n": 57,
+  "arquivo_ou_link": "https://www.instagram.com/p/DdZLrOZoPmu/",
+  "handle": "@rafagoncalvesoficial",
+  "usuario": "rafagoncalvesoficial",
+  "nicho": "advocacia",
+  "formato": "carrossel",
+  "permalink": "https://www.instagram.com/p/DdZLrOZoPmu/",
+  "gosto": "bonito",
+  "arquetipo": "print",
+  "fonte_titulo": {
+   "categoria": "grotesca",
+   "google_font_parecida": "Inter",
+   "peso": 700
+  },
+  "fonte_corpo": {
+   "categoria": "grotesca",
+   "google_font_parecida": "Inter",
+   "peso": 400
+  },
+  "contraste_peso": "alto",
+  "caixa": "mista",
+  "tamanho_titulo_px": 44,
+  "tamanho_corpo_px": 30,
+  "palavras_por_lamina": {
+   "media": 45,
+   "maximo": 52
+  },
+  "paleta": {
+   "fundo": "#FFFFFF",
+   "superficie": null,
+   "texto": "#111111",
+   "acento": "#E1306C"
+  },
+  "fundo_tipo": "solido",
+  "foto_presenca": "todas",
+  "foto_tratamento": "estudio",
+  "foto_origem": "ia",
+  "grifo_estilo": "nenhum",
+  "grifo_por_lamina": 0,
+  "grade": {
+   "alinhamento": "esquerda",
+   "posicao_titulo": "topo"
+  },
+  "capa_padrao": "afirmacao_polemica",
+  "lamina2_segunda_capa": false,
+  "ritmo": "T, T, T, T, T, T",
+  "elemento_assinatura": "cabeçalho de post em formato tweet/perfil com foto circular e borda gradiente",
+  "navegacao": "numero_pagina",
+  "cta_estilo": null,
+  "notas_gosto": "gosto, conta historia com tweet com imagens ( sempre levar esse tipo de referencia para posts estilo tweet )",
+  "anti_padroes": null,
+  "bruno": {
+   "balde": null,
+   "nota": null,
+   "motivos": [],
+   "frase": "gosto, conta historia com tweet com imagens ( sempre levar esse tipo de referencia para posts estilo tweet )",
+   "gosta_de": [],
+   "frase_design": ""
+  },
+  "design_destaques": [
+   "tweet com imagens",
+   "levar esse tipo de referência para todo post estilo tweet"
+  ],
+  "conteudo_destaques": [
+   "conta história"
+  ],
+  "pediu_para_mudar": [],
+  "_evidencia": {
+   "arquetipo": "conta historia com tweet com imagens"
+  },
+  "tokens": [
+   "tweet_com_foto"
+  ],
+  "veu_sobre_foto": null,
+  "observacao": "A narrativa seriada combina layout clássico de tweet no topo com fotografias hiper-realistas geradas por IA na metade inferior para ilustrar uma crônica familiar.",
+  "_origem": {
+   "arquetipo": "bruno",
+   "fonte_titulo": "imagem",
+   "fonte_corpo": "imagem",
+   "contraste_peso": "imagem",
+   "caixa": "imagem",
+   "tamanho_titulo_px": "imagem",
+   "tamanho_corpo_px": "imagem",
+   "palavras_por_lamina": "imagem",
+   "paleta": "imagem",
+   "fundo_tipo": "imagem",
+   "foto_presenca": "imagem",
+   "foto_tratamento": "imagem",
+   "foto_origem": "imagem",
+   "grifo_estilo": "imagem",
+   "grifo_por_lamina": "imagem",
+   "grade": "imagem",
+   "capa_padrao": "imagem",
+   "lamina2_segunda_capa": "imagem",
+   "ritmo": "imagem",
+   "elemento_assinatura": "imagem",
+   "navegacao": "imagem",
+   "tokens": "imagem",
+   "observacao": "imagem",
+   "notas_gosto": "bruno",
+   "anti_padroes": "bruno",
+   "gosto": "bruno",
+   "design_destaques": "bruno",
+   "conteudo_destaques": "bruno",
+   "pediu_para_mudar": "bruno",
+   "bruno": "bruno"
+  }
+ },
+ {
+  "ref_id": "ig-17903188086577035",
+  "n": 63,
+  "arquivo_ou_link": "https://www.instagram.com/p/DdgkBONoH_N/",
+  "handle": "@yazigi_oficial",
+  "usuario": "yazigi_oficial",
+  "nicho": "franquias",
+  "formato": "carrossel",
+  "permalink": "https://www.instagram.com/p/DdgkBONoH_N/",
+  "gosto": "bonito",
+  "arquetipo": "foto_real",
+  "fonte_titulo": {
+   "categoria": "geometrica",
+   "google_font_parecida": "Inter",
+   "peso": 400
+  },
+  "fonte_corpo": null,
+  "contraste_peso": "baixo",
+  "caixa": "mista",
+  "tamanho_titulo_px": 64,
+  "tamanho_corpo_px": null,
+  "palavras_por_lamina": {
+   "media": 4,
+   "maximo": 4
+  },
+  "paleta": {
+   "fundo": "#FFFFFF",
+   "superficie": null,
+   "texto": "#000000",
+   "acento": null
+  },
+  "fundo_tipo": "solido",
+  "foto_presenca": "todas",
+  "foto_tratamento": "crua_celular",
+  "foto_origem": "banco",
+  "grifo_estilo": "nenhum",
+  "grifo_por_lamina": 0,
+  "grade": {
+   "alinhamento": "esquerda",
+   "posicao_titulo": "centro"
+  },
+  "capa_padrao": "afirmacao_polemica",
+  "lamina2_segunda_capa": false,
+  "ritmo": "F, F, F",
+  "elemento_assinatura": "grade 3x3 com 8 fotos estéticas e quadrado central branco com texto minimalista",
+  "navegacao": "nenhuma",
+  "cta_estilo": null,
+  "notas_gosto": "gosto, varias imagens cool com uma frase no meio, bem jovem",
+  "anti_padroes": null,
+  "bruno": {
+   "balde": null,
+   "nota": null,
+   "motivos": [],
+   "frase": "gosto, varias imagens cool com uma frase no meio, bem jovem",
+   "gosta_de": [],
+   "frase_design": ""
+  },
+  "design_destaques": [
+   "várias imagens com uma frase no meio",
+   "jovem"
+  ],
+  "conteudo_destaques": [],
+  "pediu_para_mudar": [],
+  "_evidencia": {},
+  "tokens": [
+   "varias_imagens_frase_no_meio"
+  ],
+  "veu_sobre_foto": "nenhum",
+  "observacao": "Uso do formato moodboard aesthetic do Pinterest em grade 3x3, delegando toda a narrativa visual às fotos de rotina de estudo com tipografia limpa ao centro.",
+  "_origem": {
+   "arquetipo": "imagem",
+   "fonte_titulo": "imagem",
+   "contraste_peso": "imagem",
+   "caixa": "imagem",
+   "tamanho_titulo_px": "imagem",
+   "palavras_por_lamina": "imagem",
+   "paleta": "imagem",
+   "fundo_tipo": "imagem",
+   "foto_presenca": "imagem",
+   "foto_tratamento": "imagem",
+   "foto_origem": "imagem",
+   "grifo_estilo": "imagem",
+   "grifo_por_lamina": "imagem",
+   "grade": "imagem",
+   "capa_padrao": "imagem",
+   "lamina2_segunda_capa": "imagem",
+   "ritmo": "imagem",
+   "elemento_assinatura": "imagem",
+   "navegacao": "imagem",
+   "tokens": "imagem",
+   "veu_sobre_foto": "imagem",
+   "observacao": "imagem",
+   "notas_gosto": "bruno",
+   "anti_padroes": "bruno",
+   "gosto": "bruno",
+   "design_destaques": "bruno",
+   "conteudo_destaques": "bruno",
+   "pediu_para_mudar": "bruno",
+   "bruno": "bruno"
+  }
+ },
+ {
+  "ref_id": "ig-17908947279519810",
+  "n": 65,
+  "arquivo_ou_link": "https://www.instagram.com/p/Ddr1r-dieL3/",
+  "handle": "@portal_solar",
+  "usuario": "portal_solar",
+  "nicho": "energia-solar",
+  "formato": "carrossel",
+  "permalink": "https://www.instagram.com/p/Ddr1r-dieL3/",
+  "gosto": "bonito",
+  "arquetipo": "jornal",
+  "fonte_titulo": {
+   "categoria": "condensada",
+   "google_font_parecida": "Oswald",
+   "peso": 700
+  },
+  "fonte_corpo": {
+   "categoria": "grotesca",
+   "google_font_parecida": "Inter",
+   "peso": 600
+  },
+  "contraste_peso": "alto",
+  "caixa": "mista",
+  "tamanho_titulo_px": 56,
+  "tamanho_corpo_px": 38,
+  "palavras_por_lamina": {
+   "media": 16,
+   "maximo": 20
+  },
+  "paleta": {
+   "fundo": "#ffffff",
+   "superficie": "#f39c12",
+   "texto": "#111111",
+   "acento": "#f39c12"
+  },
+  "fundo_tipo": "solido",
+  "foto_presenca": "maioria",
+  "foto_tratamento": "documental",
+  "foto_origem": "banco",
+  "grifo_estilo": "palavra_cor",
+  "grifo_por_lamina": 1,
+  "grade": {
+   "alinhamento": "esquerda",
+   "posicao_titulo": "base"
+  },
+  "capa_padrao": "afirmacao_polemica",
+  "lamina2_segunda_capa": false,
+  "ritmo": "F, F, F, T, CTA",
+  "elemento_assinatura": "cabeçalho simulando navegador com a url portalsolar.com.br e botão de arrasta amarelo no rodapé",
+  "navegacao": "seta",
+  "cta_estilo": "crédito da fonte da notícia com link de perfil",
+  "notas_gosto": "gosto do design mas algo temporal o assunto, mas bom post",
+  "anti_padroes": null,
+  "bruno": {
+   "balde": null,
+   "nota": null,
+   "motivos": [],
+   "frase": "gosto do design mas algo temporal o assunto, mas bom post",
+   "gosta_de": [],
+   "frase_design": ""
+  },
+  "design_destaques": [
+   "o design (sem dizer o quê)"
+  ],
+  "conteudo_destaques": [
+   "assunto temporal"
+  ],
+  "pediu_para_mudar": [],
+  "_evidencia": {},
+  "tokens": [
+   "foto_atras_do_texto",
+   "frase_de_impacto_sobre_foto"
+  ],
+  "veu_sobre_foto": "forte",
+  "observacao": "Usa a metáfora de uma janela de navegador e notícias de impacto econômico com estética de portal jornalístico rápido.",
+  "_origem": {
+   "arquetipo": "imagem",
+   "fonte_titulo": "imagem",
+   "fonte_corpo": "imagem",
+   "contraste_peso": "imagem",
+   "caixa": "imagem",
+   "tamanho_titulo_px": "imagem",
+   "tamanho_corpo_px": "imagem",
+   "palavras_por_lamina": "imagem",
+   "paleta": "imagem",
+   "fundo_tipo": "imagem",
+   "foto_presenca": "imagem",
+   "foto_tratamento": "imagem",
+   "foto_origem": "imagem",
+   "grifo_estilo": "imagem",
+   "grifo_por_lamina": "imagem",
+   "grade": "imagem",
+   "capa_padrao": "imagem",
+   "lamina2_segunda_capa": "imagem",
+   "ritmo": "imagem",
+   "elemento_assinatura": "imagem",
+   "navegacao": "imagem",
+   "cta_estilo": "imagem",
+   "tokens": "imagem",
+   "veu_sobre_foto": "imagem",
+   "observacao": "imagem",
+   "notas_gosto": "bruno",
+   "anti_padroes": "bruno",
+   "gosto": "bruno",
+   "design_destaques": "bruno",
+   "conteudo_destaques": "bruno",
+   "pediu_para_mudar": "bruno",
+   "bruno": "bruno"
+  }
+ },
+ {
+  "ref_id": "ig-18167724121412551",
+  "n": 70,
+  "arquivo_ou_link": "https://www.instagram.com/p/DW1USMzli9O/",
+  "handle": "@geracaoinvestidora_",
+  "usuario": "geracaoinvestidora_",
+  "nicho": "financas-pessoais",
+  "formato": "carrossel",
+  "permalink": "https://www.instagram.com/p/DW1USMzli9O/",
+  "gosto": "bonito",
+  "arquetipo": "ilustrado",
+  "fonte_titulo": {
+   "categoria": "geometrica",
+   "google_font_parecida": "Poppins",
+   "peso": 700
+  },
+  "fonte_corpo": {
+   "categoria": "geometrica",
+   "google_font_parecida": "Poppins",
+   "peso": 600
+  },
+  "contraste_peso": "baixo",
+  "caixa": "mista",
+  "tamanho_titulo_px": 54,
+  "tamanho_corpo_px": 44,
+  "palavras_por_lamina": {
+   "media": 8,
+   "maximo": 9
+  },
+  "paleta": {
+   "fundo": "#2e6f66",
+   "superficie": "#245f57",
+   "texto": "#ffffff",
+   "acento": "#e8ba3b"
+  },
+  "fundo_tipo": "foto_cheia",
+  "foto_presenca": "todas",
+  "foto_tratamento": null,
+  "foto_origem": "ia",
+  "grifo_estilo": "palavra_cor",
+  "grifo_por_lamina": 1,
+  "grade": {
+   "alinhamento": "centro",
+   "posicao_titulo": "base"
+  },
+  "capa_padrao": "pergunta",
+  "lamina2_segunda_capa": false,
+  "ritmo": "T, T, T, T, T, T",
+  "elemento_assinatura": "personagem ilustrado em estilo cartoon com balão ou caixa de legenda arredondada na base",
+  "navegacao": "nenhuma",
+  "cta_estilo": null,
+  "notas_gosto": "gosto, passo a passo com imagens, melhoria essa fonte para uma mais cool  mas com alta taxa de salvamento",
+  "anti_padroes": "uma fonte mais cool",
+  "bruno": {
+   "balde": null,
+   "nota": null,
+   "motivos": [],
+   "frase": "gosto, passo a passo com imagens, melhoria essa fonte para uma mais cool  mas com alta taxa de salvamento",
+   "gosta_de": [],
+   "frase_design": ""
+  },
+  "design_destaques": [
+   "passo a passo com imagens"
+  ],
+  "conteudo_destaques": [
+   "alta taxa de salvamento"
+  ],
+  "pediu_para_mudar": [
+   "uma fonte mais cool"
+  ],
+  "_evidencia": {},
+  "tokens": [
+   "foto_atras_do_texto"
+  ],
+  "veu_sobre_foto": "nenhum",
+  "observacao": "Narrativa puramente visual conduzida por um personagem ilustrado por IA, usando caixas flutuantes com valores financeiros destacados em amarelo.",
+  "_origem": {
+   "arquetipo": "imagem",
+   "fonte_titulo": "imagem",
+   "fonte_corpo": "imagem",
+   "contraste_peso": "imagem",
+   "caixa": "imagem",
+   "tamanho_titulo_px": "imagem",
+   "tamanho_corpo_px": "imagem",
+   "palavras_por_lamina": "imagem",
+   "paleta": "imagem",
+   "fundo_tipo": "imagem",
+   "foto_presenca": "imagem",
+   "foto_origem": "imagem",
+   "grifo_estilo": "imagem",
+   "grifo_por_lamina": "imagem",
+   "grade": "imagem",
+   "capa_padrao": "imagem",
+   "lamina2_segunda_capa": "imagem",
+   "ritmo": "imagem",
+   "elemento_assinatura": "imagem",
+   "navegacao": "imagem",
+   "tokens": "imagem",
+   "veu_sobre_foto": "imagem",
+   "observacao": "imagem",
+   "notas_gosto": "bruno",
+   "anti_padroes": "bruno",
+   "gosto": "bruno",
+   "design_destaques": "bruno",
+   "conteudo_destaques": "bruno",
+   "pediu_para_mudar": "bruno",
+   "bruno": "bruno"
+  }
+ },
+ {
+  "ref_id": "ig-17869910190643911",
+  "n": 78,
+  "arquivo_ou_link": "https://www.instagram.com/p/Dd4J97XKRD4/",
+  "handle": "@neyfelipef",
+  "usuario": "neyfelipef",
+  "nicho": "nutricao",
+  "formato": "imagem",
+  "permalink": "https://www.instagram.com/p/Dd4J97XKRD4/",
+  "gosto": "bonito",
+  "arquetipo": "foto_real",
+  "fonte_titulo": {
+   "categoria": "manuscrita",
+   "google_font_parecida": "Caveat",
+   "peso": 400
+  },
+  "fonte_corpo": null,
+  "contraste_peso": "baixo",
+  "caixa": "mista",
+  "tamanho_titulo_px": 52,
+  "tamanho_corpo_px": null,
+  "palavras_por_lamina": {
+   "media": 11,
+   "maximo": 11
+  },
+  "paleta": {
+   "fundo": "#374151",
+   "superficie": "#E9EDF0",
+   "texto": "#1E3A8A",
+   "acento": null
+  },
+  "fundo_tipo": "foto_cheia",
+  "foto_presenca": "todas",
+  "foto_tratamento": "crua_celular",
+  "foto_origem": "real_cliente",
+  "grifo_estilo": "nenhum",
+  "grifo_por_lamina": 0,
+  "grade": {
+   "alinhamento": "esquerda",
+   "posicao_titulo": "centro"
+  },
+  "capa_padrao": "afirmacao_polemica",
+  "lamina2_segunda_capa": false,
+  "ritmo": "F",
+  "elemento_assinatura": "bloco de notas com escrita manual segurado no ambiente de trabalho",
+  "navegacao": "nenhuma",
+  "cta_estilo": null,
+  "notas_gosto": "gosto do estilo de caneta",
+  "anti_padroes": null,
+  "bruno": {
+   "balde": null,
+   "nota": null,
+   "motivos": [],
+   "frase": "gosto do estilo de caneta",
+   "gosta_de": [],
+   "frase_design": ""
+  },
+  "design_destaques": [
+   "estilo de caneta"
+  ],
+  "conteudo_destaques": [],
+  "pediu_para_mudar": [],
+  "_evidencia": {},
+  "tokens": [
+   "letra_a_mao"
+  ],
+  "veu_sobre_foto": "nenhum",
+  "observacao": "A estética crua e íntima da caligrafia manual em folha pautada transmite pessoalidade e autenticidade imediata.",
+  "_origem": {
+   "arquetipo": "imagem",
+   "fonte_titulo": "imagem",
+   "contraste_peso": "imagem",
+   "caixa": "imagem",
+   "tamanho_titulo_px": "imagem",
+   "palavras_por_lamina": "imagem",
+   "paleta": "imagem",
+   "fundo_tipo": "imagem",
+   "foto_presenca": "imagem",
+   "foto_tratamento": "imagem",
+   "foto_origem": "imagem",
+   "grifo_estilo": "imagem",
+   "grifo_por_lamina": "imagem",
+   "grade": "imagem",
+   "capa_padrao": "imagem",
+   "lamina2_segunda_capa": "imagem",
+   "ritmo": "imagem",
+   "elemento_assinatura": "imagem",
+   "navegacao": "imagem",
+   "tokens": "imagem",
+   "veu_sobre_foto": "imagem",
+   "observacao": "imagem",
+   "notas_gosto": "bruno",
+   "anti_padroes": "bruno",
+   "gosto": "bruno",
+   "design_destaques": "bruno",
+   "conteudo_destaques": "bruno",
+   "pediu_para_mudar": "bruno",
+   "bruno": "bruno"
+  }
+ },
+ {
+  "ref_id": "ig-17903759124660502",
+  "n": 80,
+  "arquivo_ou_link": "https://www.instagram.com/p/DdwTqZtFdtD/",
+  "handle": "@cambruzzifelipe",
+  "usuario": "cambruzzifelipe",
+  "nicho": "pets",
+  "formato": "carrossel",
+  "permalink": "https://www.instagram.com/p/DdwTqZtFdtD/",
+  "gosto": "bonito",
+  "arquetipo": "foto_real",
+  "fonte_titulo": {
+   "categoria": "geometrica",
+   "google_font_parecida": "Montserrat",
+   "peso": 700
+  },
+  "fonte_corpo": null,
+  "contraste_peso": "baixo",
+  "caixa": "baixa",
+  "tamanho_titulo_px": 52,
+  "tamanho_corpo_px": null,
+  "palavras_por_lamina": {
+   "media": 8,
+   "maximo": 11
+  },
+  "paleta": {
+   "fundo": "#ffffff",
+   "superficie": "#ffffff",
+   "texto": "#ffffff",
+   "acento": "#f7dcdb"
+  },
+  "fundo_tipo": "foto_cheia",
+  "foto_presenca": "todas",
+  "foto_tratamento": "crua_celular",
+  "foto_origem": "real_cliente",
+  "grifo_estilo": "caixa_invertida",
+  "grifo_por_lamina": 1,
+  "grade": {
+   "alinhamento": "centro",
+   "posicao_titulo": "topo"
+  },
+  "capa_padrao": "afirmacao_polemica",
+  "lamina2_segunda_capa": false,
+  "ritmo": "F, F, F, F, F, F",
+  "elemento_assinatura": "legendas de meme sobrepostas diretamente na foto com contorno preto ou caixa branca arredondada",
+  "navegacao": "nenhuma",
+  "cta_estilo": null,
+  "notas_gosto": "gosto, gancho forte da imagem inicial, historia boa com poucas frases",
+  "anti_padroes": null,
+  "bruno": {
+   "balde": null,
+   "nota": null,
+   "motivos": [],
+   "frase": "gosto, gancho forte da imagem inicial, historia boa com poucas frases",
+   "gosta_de": [],
+   "frase_design": ""
+  },
+  "design_destaques": [
+   "imagem inicial como gancho"
+  ],
+  "conteudo_destaques": [
+   "história boa com poucas frases"
+  ],
+  "pediu_para_mudar": [],
+  "_evidencia": {},
+  "tokens": [
+   "foto_atras_do_texto",
+   "frase_de_impacto_sobre_foto"
+  ],
+  "veu_sobre_foto": "nenhum",
+  "observacao": "O conteúdo aposta na estética pura de meme de rotina com fotos reais e espontâneas da prática veterinária acompanhadas de tipografia direta.",
+  "_origem": {
+   "arquetipo": "imagem",
+   "fonte_titulo": "imagem",
+   "contraste_peso": "imagem",
+   "caixa": "imagem",
+   "tamanho_titulo_px": "imagem",
+   "palavras_por_lamina": "imagem",
+   "paleta": "imagem",
+   "fundo_tipo": "imagem",
+   "foto_presenca": "imagem",
+   "foto_tratamento": "imagem",
+   "foto_origem": "imagem",
+   "grifo_estilo": "imagem",
+   "grifo_por_lamina": "imagem",
+   "grade": "imagem",
+   "capa_padrao": "imagem",
+   "lamina2_segunda_capa": "imagem",
+   "ritmo": "imagem",
+   "elemento_assinatura": "imagem",
+   "navegacao": "imagem",
+   "tokens": "imagem",
+   "veu_sobre_foto": "imagem",
+   "observacao": "imagem",
+   "notas_gosto": "bruno",
+   "anti_padroes": "bruno",
+   "gosto": "bruno",
+   "design_destaques": "bruno",
+   "conteudo_destaques": "bruno",
+   "pediu_para_mudar": "bruno",
+   "bruno": "bruno"
+  }
+ },
+ {
+  "ref_id": "ig-17885783076486812",
+  "n": 83,
+  "arquivo_ou_link": "https://www.instagram.com/p/DdjiH5ykZnr/",
+  "handle": "@angelini.psi",
+  "usuario": "angelini.psi",
+  "nicho": "healthtech",
+  "formato": "carrossel",
+  "permalink": "https://www.instagram.com/p/DdjiH5ykZnr/",
+  "gosto": "bonito",
+  "arquetipo": "print",
+  "fonte_titulo": {
+   "categoria": "grotesca",
+   "google_font_parecida": "Inter",
+   "peso": 700
+  },
+  "fonte_corpo": {
+   "categoria": "grotesca",
+   "google_font_parecida": "Inter",
+   "peso": 400
+  },
+  "contraste_peso": "medio",
+  "caixa": "mista",
+  "tamanho_titulo_px": 36,
+  "tamanho_corpo_px": 32,
+  "palavras_por_lamina": {
+   "media": 16,
+   "maximo": 18
+  },
+  "paleta": {
+   "fundo": "#3a0d11",
+   "superficie": "#ffffff",
+   "texto": "#0f1419",
+   "acento": "#1d9bf0"
+  },
+  "fundo_tipo": "foto_cheia",
+  "foto_presenca": "todas",
+  "foto_tratamento": null,
+  "foto_origem": "banco",
+  "grifo_estilo": "nenhum",
+  "grifo_por_lamina": 0,
+  "grade": {
+   "alinhamento": "esquerda",
+   "posicao_titulo": "centro"
+  },
+  "capa_padrao": "afirmacao_polemica",
+  "lamina2_segunda_capa": false,
+  "ritmo": "P, P, P, P",
+  "elemento_assinatura": "simulação de tweet centralizada sobre colagem estética dark romance",
+  "navegacao": "nenhuma",
+  "cta_estilo": null,
+  "notas_gosto": "gosto desse estilo de tweet com foto atras",
+  "anti_padroes": null,
+  "bruno": {
+   "balde": null,
+   "nota": null,
+   "motivos": [],
+   "frase": "gosto desse estilo de tweet com foto atras",
+   "gosta_de": [],
+   "frase_design": ""
+  },
+  "design_destaques": [
+   "tweet com foto atrás"
+  ],
+  "conteudo_destaques": [],
+  "pediu_para_mudar": [],
+  "_evidencia": {
+   "arquetipo": "estilo de tweet com foto atras",
+   "fundo_tipo": "tweet com foto atras"
+  },
+  "tokens": [
+   "foto_atras_do_texto",
+   "tweet_sem_foto"
+  ],
+  "veu_sobre_foto": "leve",
+  "observacao": "O contraste entre o card limpo de rede social e a estética dark academia de fundo cria uma atmosfera melancólica e intimista.",
+  "_origem": {
+   "arquetipo": "bruno",
+   "fonte_titulo": "imagem",
+   "fonte_corpo": "imagem",
+   "contraste_peso": "imagem",
+   "caixa": "imagem",
+   "tamanho_titulo_px": "imagem",
+   "tamanho_corpo_px": "imagem",
+   "palavras_por_lamina": "imagem",
+   "paleta": "imagem",
+   "fundo_tipo": "bruno",
+   "foto_presenca": "imagem",
+   "foto_origem": "imagem",
+   "grifo_estilo": "imagem",
+   "grifo_por_lamina": "imagem",
+   "grade": "imagem",
+   "capa_padrao": "imagem",
+   "lamina2_segunda_capa": "imagem",
+   "ritmo": "imagem",
+   "elemento_assinatura": "imagem",
+   "navegacao": "imagem",
+   "tokens": "imagem",
+   "veu_sobre_foto": "imagem",
+   "observacao": "imagem",
+   "notas_gosto": "bruno",
+   "anti_padroes": "bruno",
+   "gosto": "bruno",
+   "design_destaques": "bruno",
+   "conteudo_destaques": "bruno",
+   "pediu_para_mudar": "bruno",
+   "bruno": "bruno"
+  }
+ },
+ {
+  "ref_id": "ig-17942634273087256",
+  "n": 86,
+  "arquivo_ou_link": "https://www.instagram.com/p/DduYVxInRWK/",
+  "handle": "@angelini.psi",
+  "usuario": "angelini.psi",
+  "nicho": "healthtech",
+  "formato": "carrossel",
+  "permalink": "https://www.instagram.com/p/DduYVxInRWK/",
+  "gosto": "bonito",
+  "arquetipo": "ilustrado",
+  "fonte_titulo": {
+   "categoria": "grotesca",
+   "google_font_parecida": "Impact",
+   "peso": 800
+  },
+  "fonte_corpo": {
+   "categoria": "serifa_texto",
+   "google_font_parecida": "Cinzel Decorative",
+   "peso": 700
+  },
+  "contraste_peso": "alto",
+  "caixa": "baixa",
+  "tamanho_titulo_px": 54,
+  "tamanho_corpo_px": 44,
+  "palavras_por_lamina": {
+   "media": 11,
+   "maximo": 14
+  },
+  "paleta": {
+   "fundo": "#d8b283",
+   "superficie": "#7d1b19",
+   "texto": "#111111",
+   "acento": "#821c17"
+  },
+  "fundo_tipo": "textura_papel",
+  "foto_presenca": "nenhuma",
+  "foto_tratamento": null,
+  "foto_origem": "ilustracao",
+  "grifo_estilo": "palavra_cor",
+  "grifo_por_lamina": 2,
+  "grade": {
+   "alinhamento": "esquerda",
+   "posicao_titulo": "topo"
+  },
+  "capa_padrao": "numero_lista",
+  "lamina2_segunda_capa": false,
+  "ritmo": "T, T, T, T, T, T",
+  "elemento_assinatura": "moldura ornamental mística com gatos dançando ao redor da fogueira",
+  "navegacao": "nenhuma",
+  "cta_estilo": null,
+  "notas_gosto": "gosto, so tomar cuidado com muito texto mas cores bonitas",
+  "anti_padroes": "cuidado com muito texto",
+  "bruno": {
+   "balde": null,
+   "nota": null,
+   "motivos": [],
+   "frase": "gosto, so tomar cuidado com muito texto mas cores bonitas",
+   "gosta_de": [],
+   "frase_design": ""
+  },
+  "design_destaques": [
+   "cores bonitas"
+  ],
+  "conteudo_destaques": [],
+  "pediu_para_mudar": [
+   "cuidado com muito texto"
+  ],
+  "_evidencia": {},
+  "tokens": [
+   "lista_numerada",
+   "numero_gigante"
+  ],
+  "veu_sobre_foto": null,
+  "observacao": "Visual inspirado em cartas de tarô e gravuras antigas, mantendo rigorosamente a mesma moldura e ilustração de fundo em todas as lâminas.",
+  "_origem": {
+   "arquetipo": "imagem",
+   "fonte_titulo": "imagem",
+   "fonte_corpo": "imagem",
+   "contraste_peso": "imagem",
+   "caixa": "imagem",
+   "tamanho_titulo_px": "imagem",
+   "tamanho_corpo_px": "imagem",
+   "palavras_por_lamina": "imagem",
+   "paleta": "imagem",
+   "fundo_tipo": "imagem",
+   "foto_presenca": "imagem",
+   "foto_origem": "imagem",
+   "grifo_estilo": "imagem",
+   "grifo_por_lamina": "imagem",
+   "grade": "imagem",
+   "capa_padrao": "imagem",
+   "lamina2_segunda_capa": "imagem",
+   "ritmo": "imagem",
+   "elemento_assinatura": "imagem",
+   "navegacao": "imagem",
+   "tokens": "imagem",
+   "observacao": "imagem",
+   "notas_gosto": "bruno",
+   "anti_padroes": "bruno",
+   "gosto": "bruno",
+   "design_destaques": "bruno",
+   "conteudo_destaques": "bruno",
+   "pediu_para_mudar": "bruno",
+   "bruno": "bruno"
+  }
+ },
+ {
+  "ref_id": "ig-17921448036224867",
+  "n": 88,
+  "arquivo_ou_link": "https://www.instagram.com/p/Dd4Psk9oDUt/",
+  "handle": "@olhardigital",
+  "usuario": "olhardigital",
+  "nicho": "ia-dev",
+  "formato": "carrossel",
+  "permalink": "https://www.instagram.com/p/Dd4Psk9oDUt/",
+  "gosto": "bonito",
+  "arquetipo": "jornal",
+  "fonte_titulo": {
+   "categoria": "geometrica",
+   "google_font_parecida": "Montserrat",
+   "peso": 800
+  },
+  "fonte_corpo": {
+   "categoria": "geometrica",
+   "google_font_parecida": "Montserrat",
+   "peso": 400
+  },
+  "contraste_peso": "alto",
+  "caixa": "alta",
+  "tamanho_titulo_px": 54,
+  "tamanho_corpo_px": 34,
+  "palavras_por_lamina": {
+   "media": 35,
+   "maximo": 52
+  },
+  "paleta": {
+   "fundo": "#000000",
+   "superficie": null,
+   "texto": "#FFFFFF",
+   "acento": "#00FF66"
+  },
+  "fundo_tipo": "gradiente",
+  "foto_presenca": "todas",
+  "foto_tratamento": "estudio",
+  "foto_origem": "ia",
+  "grifo_estilo": "nenhum",
+  "grifo_por_lamina": 0,
+  "grade": {
+   "alinhamento": "esquerda",
+   "posicao_titulo": "base"
+  },
+  "capa_padrao": "afirmacao_polemica",
+  "lamina2_segunda_capa": false,
+  "ritmo": "F, F, F",
+  "elemento_assinatura": "logotipo do olho verde circular no canto superior e gradiente escuro na base",
+  "navegacao": "seta",
+  "cta_estilo": null,
+  "notas_gosto": "gosto, muito texto ent diminuiria mas conta algo interessante e com Imagens de alta qualidade",
+  "anti_padroes": "muito texto, diminuiria",
+  "bruno": {
+   "balde": null,
+   "nota": null,
+   "motivos": [],
+   "frase": "gosto, muito texto ent diminuiria mas conta algo interessante e com Imagens de alta qualidade",
+   "gosta_de": [],
+   "frase_design": ""
+  },
+  "design_destaques": [
+   "imagens de alta qualidade"
+  ],
+  "conteudo_destaques": [
+   "conta algo interessante"
+  ],
+  "pediu_para_mudar": [
+   "muito texto, diminuiria"
+  ],
+  "_evidencia": {},
+  "tokens": [
+   "foto_atras_do_texto",
+   "frase_de_impacto_sobre_foto"
+  ],
+  "veu_sobre_foto": "forte",
+  "observacao": "O uso de gradiente preto cobrindo a metade inferior das imagens cria uma área de leitura limpa e padronizada para notícias de tecnologia.",
+  "_origem": {
+   "arquetipo": "imagem",
+   "fonte_titulo": "imagem",
+   "fonte_corpo": "imagem",
+   "contraste_peso": "imagem",
+   "caixa": "imagem",
+   "tamanho_titulo_px": "imagem",
+   "tamanho_corpo_px": "imagem",
+   "palavras_por_lamina": "imagem",
+   "paleta": "imagem",
+   "fundo_tipo": "imagem",
+   "foto_presenca": "imagem",
+   "foto_tratamento": "imagem",
+   "foto_origem": "imagem",
+   "grifo_estilo": "imagem",
+   "grifo_por_lamina": "imagem",
+   "grade": "imagem",
+   "capa_padrao": "imagem",
+   "lamina2_segunda_capa": "imagem",
+   "ritmo": "imagem",
+   "elemento_assinatura": "imagem",
+   "navegacao": "imagem",
+   "tokens": "imagem",
+   "veu_sobre_foto": "imagem",
+   "observacao": "imagem",
+   "notas_gosto": "bruno",
+   "anti_padroes": "bruno",
+   "gosto": "bruno",
+   "design_destaques": "bruno",
+   "conteudo_destaques": "bruno",
+   "pediu_para_mudar": "bruno",
+   "bruno": "bruno"
+  }
+ }
+]

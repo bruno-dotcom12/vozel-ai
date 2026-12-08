@@ -1,0 +1,7 @@
+{
+  "name": "vozel-render-vps",
+  "private": true,
+  "type": "module",
+  "dependencies": { "onnxruntime-node": "1.22.0" },
+  "engines": { "node": ">=24" }
+}
