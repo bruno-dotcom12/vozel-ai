@@ -1,5 +1,7 @@
 # vozel.ai
 
+> **Why one commit:** this is a public snapshot of a private repository with about 1,400 commits since the Adapta Hackathon. The history stays private because it contains customer research and third-party material. Details in [About this repository](#about-this-repository).
+
 Small-business founders know their market, their product and their customer better than any agency. What they lack is the time to turn that into posts every week. vozel.ai does that part.
 
 The founder pastes the company's website (or says they have none), answers three short questions about the business, and gets the week back: static posts with artwork in the brand's own colors and fonts, captions for Instagram, LinkedIn, X and Facebook, short video scripts to record, and the day and time to post each one. After posting, the founder types in reach, likes, saves and shares, and the next week's plan changes based on what worked.
